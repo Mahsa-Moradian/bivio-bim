@@ -1,43 +1,43 @@
 {
  "what-is-bim": {
-  "hash": "9c013735353b2ba3",
+  "hash": "f3a1f12d987b29e1",
   "date": "2026-12-26"
  },
  "it/cos-e-il-bim": {
-  "hash": "ca95d8fd5a6df681",
+  "hash": "4bc80df8f26a89b2",
   "date": "2026-12-26"
  },
  "iso-19650": {
-  "hash": "843897f27dcecec2",
+  "hash": "cbadb55a6e6438c8",
   "date": "2026-12-26"
  },
  "it/iso-19650": {
-  "hash": "6fa26235baf81ac7",
+  "hash": "2c776239c8e44ac5",
   "date": "2026-12-26"
  },
  "uni-11337": {
-  "hash": "08a9f40e6c0c79f2",
-  "date": "2026-12-25"
+  "hash": "b435d2f444ef1879",
+  "date": "2026-12-26"
  },
  "it/uni-11337": {
-  "hash": "48e9a8d600072ca2",
-  "date": "2026-12-25"
+  "hash": "982e83d36c504811",
+  "date": "2026-12-26"
  },
  "cde-acdat": {
-  "hash": "214254780129340d",
+  "hash": "a26f8b8d61303e52",
   "date": "2026-12-26"
  },
  "it/acdat-cde": {
-  "hash": "dd0add1460b62f6c",
+  "hash": "c373e12ef3585b75",
   "date": "2026-12-26"
  },
  "bim-mandatory-italy": {
-  "hash": "b16162ce2295f506",
-  "date": "2026-12-25"
+  "hash": "dd2a2cc27d3e2378",
+  "date": "2026-12-26"
  },
  "it/obbligo-bim": {
-  "hash": "462d3da4d92d1d07",
-  "date": "2026-12-25"
+  "hash": "d14c09ce65ddb6bd",
+  "date": "2026-12-26"
  },
  "bim-coordinator-italy": {
   "hash": "5a31663c40aa9419",
@@ -48,19 +48,19 @@
   "date": "2026-12-26"
  },
  "bim-consultant-italy": {
-  "hash": "014e16245b72ae6f",
-  "date": "2026-12-25"
+  "hash": "a97f41a3b6cb1fec",
+  "date": "2026-12-26"
  },
  "it/consulente-bim": {
-  "hash": "b0701f9e5999ecd5",
-  "date": "2026-12-25"
+  "hash": "4a2147d2287b6f7c",
+  "date": "2026-12-26"
  },
  "which-bim-certificate": {
-  "hash": "30f59d71fcd9688d",
+  "hash": "ec1ef4c4958266f1",
   "date": "2026-12-26"
  },
  "it/quale-certificazione-bim": {
-  "hash": "5db522e4d401cd4c",
+  "hash": "b86ea3c7b975ac0d",
   "date": "2026-12-26"
  }
 }

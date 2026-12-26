@@ -38,14 +38,14 @@ Plan for electrical
 You often work on existing buildings. From one model of a surveyed building you get plans, sections, areas and quantities, and a before and after for the works. Architectural modelling is the closest start.
 Plan for geometri
 #### Infrastructure: roads, railways, bridges
-Large public works are where the Italian obligation applies. This site has no infrastructure plan yet: the BIM specialist plan gives you the common part, and Civil 3D is named in 8 of the 53 adverts we counted.
+Large public works are where the Italian obligation applies. This site has no infrastructure plan yet: the BIM specialist plan gives you the common part, and Civil 3D is named in 6 of the 56 adverts we counted.
 BIM specialist plan
 ### Why now
 - Italian law asks for it in public works. Since 1 January 2025 it is mandatory above €2 million, with some exceptions. See the rule
 - Tenders ask for it more often. BIM was in 27% of public tenders for engineering and architecture services in 2025, and in 13.2% in 2024 (OICE).
-- Employers ask for it, and most often for Revit. Of the 53 Italian BIM job adverts we counted, 47 name Revit, 23 Navisworks, 10 Solibri and 6 Tekla. See the adverts
+- Employers ask for it, and most often for Revit. Of the 56 Italian BIM job adverts we counted, 48 name Revit, 22 Navisworks, 8 Solibri and 6 Tekla. See the adverts
 - Other European countries are moving too, at different speeds. Spain asks for BIM in large state contracts since 2024, Germany in complex federal buildings, and the Czech Republic in large public works from 1 January 2027. Others, such as Austria, Greece and Hungary, were still at an early stage in 2025.
-To be fair: the Italian obligation covers public works, not private houses or small renovations. CAD is still used: AutoCAD is in 19 of the same 53 adverts. Rules of other countries read on 25 December 2026.
+To be fair: the Italian obligation covers public works, not private houses or small renovations. CAD is still used: AutoCAD is in 20 of the same 56 adverts. Rules of other countries read on 25 December 2026.
 ### How to start
 - Get the idea. Follow the buildingSMART Entry Level course: 30 minutes, free, for people with little or no BIM experience.
 - Get the software. Students of universities and technical institutes can ask Autodesk for free education access. It lasts one year, can be renewed while you study, and is for learning only, not for paid work.
@@ -54,7 +54,7 @@ To be fair: the Italian obligation covers public works, not private houses or sm
 ### BIM is not only modelling
 Not everyone has to become a modeler. Modelling is one way in, and these are different jobs:
 Modeler builds the model. Specialist knows one discipline or tool in depth. Coordinator brings the models together and solves the conflicts. Manager sets the rules for the company or the project. CDE manager looks after the shared place for project files. Consultant helps companies start with BIM, write their BIM execution plan (BEP) and apply ISO 19650, often without modelling. What a coordinator needs · What a consultant does
-Two honest notes. Of the 53 adverts, 32 state a minimum experience, never less than one year, so a model you can show matters. And the UNI 11337 certification asks for work experience first, so it is not the first step.
+Two honest notes. Of the 56 adverts, 30 state a minimum experience, never less than one year, so a model you can show matters. And the UNI 11337 certification asks for work experience first, so it is not the first step.
 Sources
 - Centre for Digital Built Britain: BIM definition of ISO 19650-1
 - codiceappalti.it: D.Lgs. 36/2023, art. 43
@@ -111,7 +111,7 @@ More on UNI 11337
 - Cost: start free with ISO 19650 Expert by Plannerly. BSI Part 1 Fundamentals is £799 plus VAT (seen in November 2026). BRE gives its price on request.
 What ISO 19650 says, in plain words
 ### Before you pay
-- Not every job needs one: 14 of 51 Italian BIM adverts in our small sample name a BIM certificate. See the counts
+- Not every job needs one: 14 of 54 Italian BIM adverts in our small sample name a BIM certificate. See the counts
 - A certificate does not replace a project you can explain, or the conversation with a client.
 - Check that the body is in the Accredia database for the exact role you want.
 Make my learning plan
@@ -137,98 +137,100 @@ What Italian BIM employers ask for | Bivio BIM
 Skip to the content
 ‹ At work: Italy now
 # What Italian BIM employers ask for
-What 53 public BIM job adverts in Italy name, read on 24 December 2026 and counted on 25 December 2026. The most frequent: Revit (47 of 53), Navisworks (23 of 53).
+What 56 public BIM job adverts in Italy name, read between 24 December 2026 and 26 December 2026. The most frequent: Revit (48 of 56), Navisworks (22 of 56).
 ### Read this first
-This is a small sample of adverts found with a search engine on public pages, not a complete list and not market statistics. LinkedIn and Indeed are not included. Differences between two updates are not a trend. For some entries one or two adverts could not be checked, so their total is lower than 53.
+This is a small sample of adverts found with a search engine on public pages, not a complete list and not market statistics. LinkedIn and Indeed are not included. Differences between two updates are not a trend. For some entries one or two adverts could not be checked, so their total is lower than 56.
 ### Software
 Adverts that name each one, out of those checked for it.
-- Revit47 of 53
-- Navisworks23 of 53
-- AutoCAD19 of 53
-- Dynamo16 of 53
-- Autodesk Construction Cloud / BIM 36012 of 53
-- Solibri10 of 53
-- Civil 3D8 of 53
-- Tekla6 of 53
-- Python5 of 53
-- C# or the Revit API3 of 52
-- Power BI2 of 52
-- SQL0 of 52
+- Revit48 of 56
+- Navisworks22 of 56
+- AutoCAD20 of 56
+- Dynamo15 of 56
+- Autodesk Construction Cloud / BIM 36011 of 56
+- Solibri8 of 56
+- Civil 3D6 of 56
+- Tekla6 of 56
+- Python5 of 56
+- C# or the Revit API3 of 55
+- Power BI2 of 55
+- SQL0 of 55
 ### Standards, documents and data environment
 Adverts that name each one, out of those checked for it.
-- Clash detection20 of 52
-- Model checking and quality control19 of 52
-- Common data environment (CDE)17 of 53
-- BIM certificate14 of 51
-- Writing or updating company BIM standards14 of 52
-- UNI 1133712 of 53
-- Information documents (EIR, BEP, oGI, pGI)10 of 53
-- IFC or openBIM9 of 52
-- ISO 196508 of 53
-- Level of detail or information need (LOD, LOIN)5 of 52
-- Point clouds and laser scanning4 of 52
-- COBie2 of 52
-- Public-works law (D.Lgs. 36/2023)2 of 52
-- BCF1 of 52
-- Digital twin1 of 52
-- CAM (environmental criteria)0 of 52
-- IDS0 of 52
+- Clash detection18 of 55
+- Model checking and quality control17 of 55
+- Common data environment (CDE)16 of 56
+- BIM certificate14 of 54
+- Writing or updating company BIM standards14 of 55
+- Information documents (EIR, BEP, oGI, pGI)10 of 56
+- IFC or openBIM9 of 55
+- UNI 113379 of 56
+- ISO 196506 of 56
+- Point clouds and laser scanning5 of 55
+- Level of detail or information need (LOD, LOIN)4 of 55
+- COBie2 of 55
+- Public-works law (D.Lgs. 36/2023)2 of 55
+- BCF1 of 55
+- Digital twin1 of 55
+- CAM (environmental criteria)0 of 55
+- IDS0 of 55
 ### Experience and languages
-32 of 53 adverts state a minimum: 16 ask for 1–2 years, 14 for 3–4 years and 2 for 5 or more. The other 21 give no number, which does not mean that they accept beginners.
-28 of 52 adverts name English. 7 of them are written in English, require English and do not mention Italian in the text: ask the employer before you apply.
+30 of 56 adverts state a minimum: 16 ask for 1–2 years, 12 for 3–4 years and 2 for 5 or more. The other 26 give no number, which does not mean that they accept beginners.
+27 of 55 adverts name English. 7 of them are written in English, require English and do not mention Italian in the text: ask the employer before you apply.
 ### What is in the sample
 #### Discipline
-- Architecture18 of 53
-- Multidisciplinary8 of 53
-- MEP7 of 53
-- Other / not stated6 of 53
-- Structures6 of 53
-- Infrastructure4 of 53
-- Construction2 of 53
-- Information management2 of 53
+- Architecture18 of 56
+- MEP9 of 56
+- Multidisciplinary9 of 56
+- Other / not stated6 of 56
+- Structures6 of 56
+- Infrastructure4 of 56
+- Construction2 of 56
+- Information management2 of 56
 #### Level, from the job title
-- Specialist / modeller35 of 53
-- Coordinator12 of 53
-- Manager / lead4 of 53
-- Consultant1 of 53
-- Internship1 of 53
+- Specialist / modeller39 of 56
+- Coordinator11 of 56
+- Manager / lead4 of 56
+- Consultant1 of 56
+- Internship1 of 56
 #### Region
 An advert with several cities counts in each region.
-- Lombardy24 of 53
-- Lazio15 of 53
-- Piedmont6 of 53
-- Not stated5 of 53
-- Veneto5 of 53
-- Emilia-Romagna4 of 53
-- Liguria4 of 53
-- Apulia2 of 53
-- Trentino-Alto Adige2 of 53
-- Tuscany2 of 53
-One advert each: Abruzzo, All Italy / remote, Campania, Sicily.
+- Lombardy24 of 56
+- Lazio11 of 56
+- Veneto7 of 56
+- Piedmont6 of 56
+- Liguria5 of 56
+- Not stated5 of 56
+- Tuscany5 of 56
+- Abruzzo2 of 56
+- Apulia2 of 56
+- Emilia-Romagna2 of 56
+- Trentino-Alto Adige2 of 56
+One advert each: All Italy / remote, Campania, Sicily.
 ### A larger study to compare
 Researchers, most of them at Politecnico di Milano, compared 261 LinkedIn adverts found with the word “BIM” in Milan, Rome and Naples with the four roles of UNI 11337-7. 187 of the 261 did not use enough of the standard’s terms to match any role. So read the tasks in an advert, not only its title.
 Adverts from November 2024. The study counts words, with a threshold set by its authors, so its numbers cannot be compared with the counts on this page. Source: Gatto et al., Buildings, 2025
 ### How the count works
 - An AI assistant finds and reads the adverts and fills in the table, so a reading mistake is possible. If you see one, tell me with the feedback form.
-- Each advert was open, or looked open, when it was read. 11 more could not be confirmed as open and are left out, with 6 that had closed.
+- Each advert was open, or looked open, when it was read. 17 more could not be confirmed as open and are left out, with 8 that had closed.
 - Only adverts read in the last 90 days count, and none published more than a year ago (left out: 1). Some pages show no date, so a few may still be old.
 - A skill counts once per advert when the text names it, as a requirement or as a plus. If an advert does not name it, that does not mean the job never needs it.
 - The same role at the same employer counts once.
 - The job demand scores in the radar use a dated copy of these counts. An update here does not change the scores by itself.
-The 53 adverts counted33 named employers; 5 adverts without the employer’s name. An advert may have closed since it was read. A link here is not a recommendation.
+The 56 adverts counted36 named employers; 5 adverts without the employer’s name. An advert may have closed since it was read. A link here is not a recommendation.
 - BIM Specialist14P · Not stated
 - BIM CoordinatorACPV Architects · Not stated
 - BIM TechnicianACPV Architects · Not stated
 - BIM CoordinatorArchea Associati · Lombardy, Tuscany, Lazio, Liguria
 - BIM SpecialistArchea Associati · Lombardy, Tuscany, Lazio, Liguria
 - Young BIM designerArchistart Studio · Apulia
-- BIM Coordinator, architectArcomproject · Lazio
-- BIM Specialist, architectArcomproject · Lazio
 - BIM Engineer / Architect / SpecialistARCUP · Lombardy
 - Infrastructure BIM ModellerArup · Lombardy
 - Engineer or Architect with BIM experience (BIM Specialist)B&B Progetti · Lombardy, Piedmont, Abruzzo
 - BIM ArchitectBarreca & La Varra · Lombardy
 - Junior BIM ArchitectBarreca & La Varra · Lombardy
+- BIM CoordinatorBim Is More · Tuscany
+- BIM Specialist MEPBim Is More · Tuscany
+- BIM Specialist, architectureBim Is More · Tuscany
 - BIM Specialist MEPBimep · Not stated
 - BIM Coordinator MEPBIMON · Lazio, Lombardy
 - BIM ExpertBIMON · Lazio, Lombardy
@@ -242,13 +244,12 @@ The 53 adverts counted33 named employers; 5 adverts without the employer’s nam
 - BIM Manager, railway constructionGenerale Costruzioni Ferroviarie (GCF) · Lazio
 - BIM Specialist, architectureICIS · Piedmont
 - BIM Specialist, structuresICIS · Piedmont
-- BIM CoordinatorIncico · Emilia-Romagna, Lazio
-- BIM Specialist, structuresIncico · Emilia-Romagna, Lazio
 - BIM CoordinatorItaly Re · Lombardy, Piedmont
 - BIM Specialist, architecture and/or MEPItaly Re · Piedmont, Lombardy, Apulia, Lazio
 - BIM CoordinatorKanadevia Inova · Lombardy
 - BIM InternshipMatteo Thun · Lombardy
 - BIM SpecialistMatteo Thun · Lombardy
+- BIM Specialist MEPMountech · Veneto
 - BIM Specialist / BIM CoordinatorNuova PSC · Liguria
 - BIM SpecialistOIT · Veneto
 - BIM CoordinatorOne Works · Veneto, Lombardy
@@ -256,8 +257,11 @@ The 53 adverts counted33 named employers; 5 adverts without the employer’s nam
 - BIM Coordinator, architecturePolitecnica · Emilia-Romagna
 - BIM Modeler, structuresPolitecnica · Lombardy
 - BIM MEP SpecialistProspettiva · Lombardy
+- BIM SpecialistSchema 17 Project · Abruzzo
+- BIM Drafter, 3D/2D graphicsSeteco · Liguria
 - BIM Specialist, electrical systemsSinelec · Veneto
 - BIM Specialist, mechanical systemsSinelec · Veneto
+- BIM SpecialistSogen · Veneto
 - BIM SpecialistSTRESS · Campania
 - BIM Specialist / Coordinator, multidisciplinaryStudio PRD · Not stated
 - BIM CoordinatorTekne · Lombardy
@@ -306,7 +310,7 @@ Why:
 - How settled: established standard
 - Time to working level: a few weeks
 - Evidence: strong
-- Named in 2 of 52 public Italian BIM job ads (a sample from 25 December 2026, not market statistics).
+- Named in 2 of 55 public Italian BIM job ads (a sample from 26 December 2026, not market statistics).
 ### Courses
 Cost and language as shown on the official page on the date checked; prices can change.
 - Gestione Informativa dei Dati: normativa, appalti e processi BIM avanzatiIQUA NQA Italia · Paid · Italian · Length: 8 h
@@ -371,7 +375,7 @@ Why:
 - How settled: established standard
 - Time to working level: about 1–3 months
 - Evidence: strong
-- Named in 8 of 53 public Italian BIM job ads (a sample from 25 December 2026, not market statistics).
+- Named in 6 of 56 public Italian BIM job ads (a sample from 26 December 2026, not market statistics).
 ### Certification bodies (not courses)
 Official pages about role certification. Check the current requirements there before you apply.
 - buildingSMART Professional Certification – Foundation (buildingSMART International)
@@ -434,7 +438,7 @@ Why:
 - How settled: established standard
 - Time to working level: about 1–3 months
 - Evidence: strong
-- Named in 12 of 53 public Italian BIM job ads (a sample from 25 December 2026, not market statistics).
+- Named in 9 of 56 public Italian BIM job ads (a sample from 26 December 2026, not market statistics).
 ### Certification bodies (not courses)
 Official pages about role certification. Check the current requirements there before you apply.
 - Find an accredited body for BIM role certification (UNI/PdR 78) (Accredia: accreditation body; it accredits the certification bodies and does not certify people)
@@ -503,7 +507,7 @@ Why:
 - How settled: stable, widely used
 - Time to working level: about 1–3 months
 - Evidence: strong
-- Named in 17 of 53 public Italian BIM job ads (a sample from 25 December 2026, not market statistics).
+- Named in 16 of 56 public Italian BIM job ads (a sample from 26 December 2026, not market statistics).
 ### Courses
 Cost and language as shown on the official page on the date checked; prices can change.
 - BIM ISO 19650 Pro: CDE & Information ManagementUdemy (Amir Karami) · Paid · English · Length: 3 h 30 m
@@ -624,8 +628,8 @@ Firms that publish their method follow similar steps (Harpaceas, BIMON, Fraunhof
 - Try it on one real project, correct the rules, then use them on the next ones.
 The gap is real: in a survey of Italian engineers from autumn 2025, 58.6% of those in individual or loosely organised practices had never worked on a BIM project. That does not prove that they would pay for a consultant.
 ### Is it a first job?
-Usually not. Of the 53 Italian BIM adverts we counted, 1 has “consultant” in the title. The EY advert we read in December 2026 asks for 2 to 5 years of experience. Modelling is not among its tasks, but you must know tools such as Revit, Navisworks, Civil 3D, a CDE and Power BI.
-The same skills are asked in other jobs too: 14 of 52 adverts name writing or updating company BIM standards, and 10 of 53 name documents such as the BEP, the oGI or the pGI. See the counts
+Usually not. Of the 56 Italian BIM adverts we counted, 1 has “consultant” in the title. The EY advert we read in December 2026 asks for 2 to 5 years of experience. Modelling is not among its tasks, but you must know tools such as Revit, Navisworks, Civil 3D, a CDE and Power BI.
+The same skills are asked in other jobs too: 14 of 55 adverts name writing or updating company BIM standards, and 10 of 56 name documents such as the BEP, the oGI or the pGI. See the counts
 ### Ways to get there
 This site has no consultant plan, because so few adverts would make its scores a guess. These plans build many of the same skills:
 #### You model today
