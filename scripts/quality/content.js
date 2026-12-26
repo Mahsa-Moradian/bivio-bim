@@ -11,8 +11,11 @@ const walk=(o,p)=>{if(!o||typeof o!=='object')return;if(o.it&&typeof o.it==='obj
 for(const m of app.matchAll(/tr\('((?:[^'\\]|\\.)*)',\s*'((?:[^'\\]|\\.)*)'\)/g))pair('app.js',m[1],m[2]);
 // page intros
 const pi=JSON.parse(fs.readFileSync(path.join(root,'scripts/pages-it.json'),'utf8'));for(const k in pi){const x=pi[k];if(x&&x.en&&x.it)pair('pages-it.'+k,JSON.stringify(x.en),JSON.stringify(x.it))}
-// numbers of adverts written by hand
-const sites=fs.readFileSync(path.join(root,'index.html'),'utf8')+app+JSON.stringify(d.topics);for(const m of sites.matchAll(/(?:sample of|campione di|of|su) (\d\d) (?:public|annunci|ads|adverts)/g))if(![25,d.jobSample.n,jobs.n,51,52].includes(+m[1]))say('advert total',m[0]);
+// numbers of adverts written by hand: the total must be one of the current count
+const totals=new Set([jobs.n,...jobs.skills.map(s=>s.of)]);
+// the skill cards use a dated copy of the count (radar.json): two counts at once confuse visitors
+if(d.jobSample.date!==jobs.updated)say('two advert counts',`skill cards ${d.jobSample.date}, job-advert page ${jobs.updated}`);
+const sites=fs.readFileSync(path.join(root,'index.html'),'utf8')+app+JSON.stringify(d.topics);for(const m of sites.matchAll(/(?:sample of|campione di|of|su) (\d\d) (?:public|annunci|ads|adverts)/g))if(!totals.has(+m[1]))say('advert total',m[0]);
 // rules (prices are checked by validate-radar.js)
 const all=JSON.stringify(d);for(const m of all.matchAll(/.{40}(?:we|I) (?:have )?(?:tested|installed|watched) .{40}/g))if(!/not/.test(m[0]))say('claims a test',m[0]);
 for(const c of d.courses){if(/[?&](ref|aff|affiliate|coupon|couponCode|deal_code|ranMID)=/i.test(c.url))say('affiliate or coupon link',c.url)}
