@@ -1878,6 +1878,21 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "One source for job adverts, and roles as reference profiles",
+   "kind": "Correction",
+   "text": "Three older samples from LinkedIn and Indeed are gone from Italy now: the page with 53 public adverts leaves those two sites out, so the two together were confusing. Each plan now also says that companies use the same job title for different work.",
+   "effect": "Texts, no scores",
+   "topics": [],
+   "roles": "all",
+   "it": {
+    "src": "f8fea364306d",
+    "topic": "Una sola fonte per gli annunci, e ruoli come profili di riferimento",
+    "text": "Tre campioni meno recenti da LinkedIn e Indeed non sono più in Italia adesso: la pagina con 53 annunci pubblici esclude questi due siti, quindi insieme creavano confusione. Ogni piano ora dice anche che le aziende usano lo stesso titolo per lavori diversi.",
+    "effect": "Testi, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "CDE manager, exam fee and CV lines",
    "kind": "Correction",
    "text": "The quality step of the CDE manager now starts with a course on files, versions and reviews, not on checking models. The buildingSMART Foundation exam in Italy costs from €125 plus VAT with a recognised course and €200 plus VAT alone: the certificate page gave €125 without VAT. CV lines about real projects no longer say “practice project”.",
@@ -8087,92 +8102,6 @@
      "title": "Linee guida MIT sulla gestione informativa digitale per le stazioni appaltanti",
      "text": "Il Ministero delle Infrastrutture ha pubblicato le «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti». Descrivono tre ruoli (paragrafi 2.4.1–2.4.3): il gestore dei processi digitali (BIM Manager), il gestore dell’ambiente di condivisione dei dati, ACDat (CDE Manager), e il coordinatore dei flussi informativi (BIM Coordinator).",
      "why": "I committenti pubblici dovrebbero organizzarsi intorno a questi ruoli: le competenze su ACDat e gestione informativa diventano più visibili nelle gare."
-    }
-   },
-   {
-    "kind": "job",
-    "date": "2026-12-22",
-    "status": "Sample, not statistics",
-    "title": "What 25 Italian BIM job ads on LinkedIn ask for",
-    "text": "Out of 25 ads (search “BIM”, Italy): Revit 20, Navisworks 11, AutoCAD 11, clash detection 10, Dynamo 7, Autodesk Construction Cloud / BIM 360 7, UNI 11337 5, Solibri 4, CDE 4, Python 4, point clouds 4, a BIM role certification 4, ISO 19650 3, IFC/openBIM 3, information specifications (BEP, EIR, capitolato) 3, Power BI 1, SQL 0, IDS 0. English was asked for in 16. Of the 8 ads that showed a yearly salary on the card, the ranges went from €24,000 to €50,000.",
-    "why": "Italian employers still ask mostly for modelling and coordination tools; data skills such as Python, Power BI and SQL are rare in general BIM ads. They matter for data-focused roles, which this search did not target.",
-    "note": "LinkedIn ranks and personalises results, and some ads were posted weeks earlier. Whether each salary was set by the employer or estimated by LinkedIn was not checked.",
-    "topics": [
-     "dynamo",
-     "accadmin",
-     "uni11337",
-     "solibri",
-     "python",
-     "powerbi",
-     "sql"
-    ],
-    "sources": [
-     [
-      "LinkedIn Jobs, search of 22 Dec 2026",
-      "https://www.linkedin.com/jobs/search/?keywords=BIM&geoId=103350119"
-     ]
-    ],
-    "it": {
-     "src": "d30163f0e162",
-     "status": "Campione, non statistica",
-     "title": "Cosa chiedono 25 annunci di lavoro BIM italiani su LinkedIn",
-     "text": "Su 25 annunci (ricerca “BIM”, Italia): Revit 20, Navisworks 11, AutoCAD 11, clash detection 10, Dynamo 7, Autodesk Construction Cloud / BIM 360 7, UNI 11337 5, Solibri 4, CDE 4, Python 4, nuvole di punti 4, una certificazione di ruolo BIM 4, ISO 19650 3, IFC/openBIM 3, specifiche informative (BEP, EIR, capitolato) 3, Power BI 1, SQL 0, IDS 0. L’inglese era richiesto in 16. Negli 8 annunci che mostravano uno stipendio annuo, gli intervalli andavano da 24.000 a 50.000 euro.",
-     "why": "Le aziende italiane chiedono ancora soprattutto strumenti di modellazione e coordinamento; competenze sui dati come Python, Power BI e SQL sono rare negli annunci BIM generici. Contano per i ruoli dedicati ai dati, che questa ricerca non riguardava.",
-     "note": "LinkedIn ordina e personalizza i risultati, e alcuni annunci erano stati pubblicati settimane prima. Non è stato controllato se gli stipendi fossero indicati dall’azienda o stimati da LinkedIn."
-    }
-   },
-   {
-    "kind": "job",
-    "date": "2026-12-18",
-    "status": "Sample, not statistics",
-    "title": "'BIM manager' jobs in Lombardy on Indeed: 41 results",
-    "text": "Indeed reported 41 results; 16 were readable (15 in Milan, 1 in Dalmine). Employers included Mercury Engineering, Webuild, Stantec, Tekne, Matteo Thun & Partners and BIP. Skills named in the readable texts: ISO 19650 (2 listings), UNI 11337 (1), digital twin (2 titles), automation and reality capture (1). Most short texts named no software.",
-    "why": "Standards and digital twin work appear next to modelling. Posting dates were not shown, so some listings may be older.",
-    "topics": [
-     "iso19650",
-     "uni11337",
-     "twins",
-     "scan2bim"
-    ],
-    "sources": [
-     [
-      "Indeed Italia search, copy of 18 Dec 2026",
-      "https://it.indeed.com/q-bim-manager-l-lombardia-offerte-lavoro.html"
-     ]
-    ],
-    "it": {
-     "src": "107ca95fe5d5",
-     "status": "Campione, non statistica",
-     "title": "Annunci per «BIM manager» in Lombardia su Indeed: 41 risultati",
-     "text": "Indeed riportava 41 risultati; 16 erano leggibili (15 a Milano, 1 a Dalmine). Tra le aziende: Mercury Engineering, Webuild, Stantec, Tekne, Matteo Thun & Partners e BIP. Competenze citate nei testi leggibili: ISO 19650 (2 annunci), UNI 11337 (1), digital twin (2 titoli), automazione e rilievo digitale (1). La maggior parte dei testi brevi non citava software.",
-     "why": "Norme e digital twin compaiono accanto alla modellazione. Le date di pubblicazione non erano indicate, quindi alcuni annunci potrebbero essere meno recenti."
-    }
-   },
-   {
-    "kind": "job",
-    "date": "2026-09-30",
-    "status": "Sample, not statistics · older",
-    "title": "'BIM coordinator' jobs in Rome on Indeed: 10 results",
-    "text": "Indeed reported 10 results; 7 were readable. One BIM Coordinator listing (NET Engineering) named Revit, Navisworks or Solibri, BIM Track, the Autodesk COBie extension, IFC exchange, information specifications (Capitolato informativo, BEP, pGI) and a BIM Coordinator certification.",
-    "why": "An example of what a coordinator role in Rome asks for: model checking, COBie and certification next to Revit.",
-    "topics": [
-     "solibri",
-     "cobie",
-     "uni11337",
-     "qaqc"
-    ],
-    "sources": [
-     [
-      "Indeed Italia search, copy of 30 Sep 2026",
-      "https://it.indeed.com/q-bim-coordinator-l-roma,-lazio-offerte-lavoro.html"
-     ]
-    ],
-    "it": {
-     "src": "974a916d03b9",
-     "status": "Campione, non statistica · meno recente",
-     "title": "Annunci per «BIM coordinator» a Roma su Indeed: 10 risultati",
-     "text": "Indeed riportava 10 risultati; 7 erano leggibili. Un annuncio per BIM Coordinator (NET Engineering) citava Revit, Navisworks o Solibri, BIM Track, l’estensione COBie di Autodesk, lo scambio IFC, specifiche informative (capitolato informativo, BEP, pGI) e una certificazione da BIM Coordinator.",
-     "why": "Un esempio di cosa chiede un ruolo da coordinator a Roma: model checking, COBie e certificazione accanto a Revit."
     }
    },
    {

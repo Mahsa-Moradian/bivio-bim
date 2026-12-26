@@ -303,12 +303,19 @@ else if (JSON.stringify(JSON.parse(m[1])) !== JSON.stringify(IT.topicNames)) pro
 // ---- build ----
 const out = {};
 for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage})[p.type](p, lang);
-const indexHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+// the review date is also in the HTML itself, for readers without JavaScript (search engines, AI tools); same text as reviewDates() in app.js
+const MON = {en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], it: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']};
+const shortDate = (d, lang) => { const [y, m, day] = d.split('-'); return `${+day} ${MON[lang][m - 1]} ${y}`; };
+const lastFix = data.changes.filter(c => c.kind === 'Correction').map(c => c.date).sort().pop();
+const withDate = (html, lang) => { const re = /(<span id="lastReview">)[^<]*(<\/span>)/; if (!re.test(html)) problems.push(`${lang} home page: no place for the review date`);
+  return html.replace(re, (_, a, b) => a + shortDate(data.lastReview, lang) + (lastFix && lastFix !== data.lastReview ? ` · ${lang === 'it' ? 'ultima correzione' : 'last correction'} ${shortDate(lastFix, lang)}` : '') + b); };
+const indexHtml = withDate(fs.readFileSync(path.join(root, 'index.html'), 'utf8'), 'en');
+out['index.html'] = indexHtml;
 const homeAlt = {en: BASE, it: BASE + 'it/'};
 for (const [l, u] of [...Object.entries(homeAlt), ['x-default', BASE]]) if (!indexHtml.includes(`<link rel="alternate" hreflang="${l}" href="${u}">`)) problems.push(`index.html: the hreflang link for "${l}" must be ${u}`);
 if (!indexHtml.includes(`<link rel="canonical" href="${BASE}">`)) problems.push('index.html: the canonical link must be ' + BASE);
 try {
-  out['it/index.html'] = italianHome({html: indexHtml, appJs, base: BASE, texts: IT.home});
+  out['it/index.html'] = withDate(italianHome({html: indexHtml, appJs, base: BASE, texts: IT.home}), 'it');
 } catch(e) { problems.push('Italian home page: ' + e.message); }
 const urls = [BASE, BASE + 'it/'].map(loc => ({loc, mod: data.lastReview, alt: homeAlt})).concat(PAGES.flatMap(p => ['en','it'].map(lang => ({loc: BASE + p[lang] + '/', mod: p.type === 'jobs' ? JOBS.updated : newDates[p[lang]].date, alt: {en: BASE + p.en + '/', it: BASE + p.it + '/'}}))));
 out['scripts/pages-dates.json'] = JSON.stringify(newDates, null, 1) + '\n';
@@ -328,4 +335,4 @@ for (const [f, html] of Object.entries(out)){
 }
 if (CHECK && stale.length){ console.error('Guide pages are out of date. Run: node scripts/build-pages.js\n- ' + stale.join('\n- ')); process.exit(1); }
 const nPages = Object.keys(out).filter(f => f.endsWith('index.html')).length;
-console.log(CHECK ? `Guide pages and Italian home page up to date (${nPages} pages, plus sitemap.xml and pages-dates.json).` : `Wrote ${nPages} pages (guides and Italian home page), sitemap.xml and pages-dates.json.`);
+console.log(CHECK ? `Guide pages and Italian home page up to date (${nPages} pages, both home pages included, plus sitemap.xml and pages-dates.json).` : `Wrote ${nPages} pages (guides and Italian home page), sitemap.xml and pages-dates.json.`);
