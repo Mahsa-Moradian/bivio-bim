@@ -71,5 +71,11 @@ for (const lang of ['en','it']) for (const [role, sys] of [['mod-arc','all'],['m
   const h = plans.map(p => p.ids.reduce((s, id) => s + H[p.list.find(t => t.id === id).effort], 0)), lo = Math.min(...h), hi = Math.max(...h);
   const txt = `about ${Math.round(lo / 10) * 10}–${Math.round(hi / 10) * 10} hours in 9 months (39 weeks): ${Math.round(lo / 39 * 2) / 2}–${Math.round(hi / 39 * 2) / 2} hours a week`;
   if (!page.includes(txt)) errors.push(`index.html: the study hours should say "${txt}" (and the Italian text in app.js the same numbers)`); }
+// a senior step with an exercise of its own also needs a test of its own (SENIOR_TEST or SENIOR_TEXT in app.js)
+for (const {st, ids, k} of plans) if (st.level === 'senior') for (const id of ids) {
+  if (id === 'uni11337') continue; // the requirements of the certificate are the same at every level
+  const find = level => Object.values(textsFor(st.role, level, st.goal, st.sys)).find(t => t.id === id), up = find('senior'), low = find('junior');
+  if (up && low && up.next !== low.next && up.test === low.test) errors.push(`${k}: ${id} has a senior exercise but the junior test`);
+}
 if (errors.length){ console.error(`Plan check failed with ${errors.length} error(s):`); errors.forEach(e => console.error('- ' + e)); process.exit(1); }
 console.log(`Plans checked: ${plans.length}. Every "Learn now" skill is in its roadmap and prerequisites come first.`);
