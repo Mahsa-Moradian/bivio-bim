@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "windowDays": 90,
- "n": 53,
+ "n": 56,
  "firstRead": "2026-12-24",
- "lastRead": "2026-12-24",
- "employers": 33,
+ "lastRead": "2026-12-26",
+ "employers": 36,
  "unnamed": 5,
  "left": {
-  "unconfirmed": 11,
+  "unconfirmed": 17,
   "old": 0,
   "stale": 1,
-  "closed": 6
+  "closed": 8
  },
  "skills": [
   {
@@ -18,56 +18,56 @@
    "en": "Revit",
    "it": "Revit",
    "group": "software",
-   "n": 47,
-   "of": 53
+   "n": 48,
+   "of": 56
   },
   {
    "id": "navisworks",
    "en": "Navisworks",
    "it": "Navisworks",
    "group": "software",
-   "n": 23,
-   "of": 53
-  },
-  {
-   "id": "clash",
-   "en": "Clash detection",
-   "it": "Clash detection (interferenze)",
-   "group": "method",
-   "n": 20,
-   "of": 52
-  },
-  {
-   "id": "qaqc",
-   "en": "Model checking and quality control",
-   "it": "Verifica e controllo qualità dei modelli",
-   "group": "method",
-   "n": 19,
-   "of": 52
+   "n": 22,
+   "of": 56
   },
   {
    "id": "autocad",
    "en": "AutoCAD",
    "it": "AutoCAD",
    "group": "software",
-   "n": 19,
-   "of": 53
+   "n": 20,
+   "of": 56
+  },
+  {
+   "id": "clash",
+   "en": "Clash detection",
+   "it": "Clash detection (interferenze)",
+   "group": "method",
+   "n": 18,
+   "of": 55
+  },
+  {
+   "id": "qaqc",
+   "en": "Model checking and quality control",
+   "it": "Verifica e controllo qualità dei modelli",
+   "group": "method",
+   "n": 17,
+   "of": 55
   },
   {
    "id": "cde",
    "en": "Common data environment (CDE)",
    "it": "Ambiente di condivisione dati (ACDat)",
    "group": "method",
-   "n": 17,
-   "of": 53
+   "n": 16,
+   "of": 56
   },
   {
    "id": "dynamo",
    "en": "Dynamo",
    "it": "Dynamo",
    "group": "software",
-   "n": 16,
-   "of": 53
+   "n": 15,
+   "of": 56
   },
   {
    "id": "certificate",
@@ -75,7 +75,7 @@
    "it": "Certificazione BIM",
    "group": "method",
    "n": 14,
-   "of": 51
+   "of": 54
   },
   {
    "id": "bimorg",
@@ -83,23 +83,15 @@
    "it": "Definire o aggiornare gli standard BIM aziendali",
    "group": "method",
    "n": 14,
-   "of": 52
+   "of": 55
   },
   {
    "id": "acc",
    "en": "Autodesk Construction Cloud / BIM 360",
    "it": "Autodesk Construction Cloud / BIM 360",
    "group": "software",
-   "n": 12,
-   "of": 53
-  },
-  {
-   "id": "uni11337",
-   "en": "UNI 11337",
-   "it": "UNI 11337",
-   "group": "method",
-   "n": 12,
-   "of": 53
+   "n": 11,
+   "of": 56
   },
   {
    "id": "infodocs",
@@ -107,15 +99,7 @@
    "it": "Documenti informativi (capitolato informativo, BEP, oGI, pGI)",
    "group": "method",
    "n": 10,
-   "of": 53
-  },
-  {
-   "id": "solibri",
-   "en": "Solibri",
-   "it": "Solibri",
-   "group": "software",
-   "n": 10,
-   "of": 53
+   "of": 56
   },
   {
    "id": "ifc",
@@ -123,23 +107,39 @@
    "it": "IFC o openBIM",
    "group": "method",
    "n": 9,
-   "of": 52
+   "of": 55
+  },
+  {
+   "id": "uni11337",
+   "en": "UNI 11337",
+   "it": "UNI 11337",
+   "group": "method",
+   "n": 9,
+   "of": 56
+  },
+  {
+   "id": "solibri",
+   "en": "Solibri",
+   "it": "Solibri",
+   "group": "software",
+   "n": 8,
+   "of": 56
   },
   {
    "id": "civil3d",
    "en": "Civil 3D",
    "it": "Civil 3D",
    "group": "software",
-   "n": 8,
-   "of": 53
+   "n": 6,
+   "of": 56
   },
   {
    "id": "iso19650",
    "en": "ISO 19650",
    "it": "ISO 19650",
    "group": "method",
-   "n": 8,
-   "of": 53
+   "n": 6,
+   "of": 56
   },
   {
    "id": "tekla",
@@ -147,15 +147,15 @@
    "it": "Tekla",
    "group": "software",
    "n": 6,
-   "of": 53
+   "of": 56
   },
   {
-   "id": "loin",
-   "en": "Level of detail or information need (LOD, LOIN)",
-   "it": "Livello di dettaglio o di fabbisogno informativo (LOD, LOIN)",
+   "id": "scan2bim",
+   "en": "Point clouds and laser scanning",
+   "it": "Nuvole di punti e laser scanner",
    "group": "method",
    "n": 5,
-   "of": 52
+   "of": 55
   },
   {
    "id": "python",
@@ -163,15 +163,15 @@
    "it": "Python",
    "group": "software",
    "n": 5,
-   "of": 53
+   "of": 56
   },
   {
-   "id": "scan2bim",
-   "en": "Point clouds and laser scanning",
-   "it": "Nuvole di punti e laser scanner",
+   "id": "loin",
+   "en": "Level of detail or information need (LOD, LOIN)",
+   "it": "Livello di dettaglio o di fabbisogno informativo (LOD, LOIN)",
    "group": "method",
    "n": 4,
-   "of": 52
+   "of": 55
   },
   {
    "id": "pyrevit",
@@ -179,7 +179,7 @@
    "it": "C# o API di Revit",
    "group": "software",
    "n": 3,
-   "of": 52
+   "of": 55
   },
   {
    "id": "cobie",
@@ -187,7 +187,7 @@
    "it": "COBie",
    "group": "method",
    "n": 2,
-   "of": 52
+   "of": 55
   },
   {
    "id": "powerbi",
@@ -195,7 +195,7 @@
    "it": "Power BI",
    "group": "software",
    "n": 2,
-   "of": 52
+   "of": 55
   },
   {
    "id": "law",
@@ -203,7 +203,7 @@
    "it": "Codice dei contratti pubblici (D.Lgs. 36/2023)",
    "group": "method",
    "n": 2,
-   "of": 52
+   "of": 55
   },
   {
    "id": "bcf",
@@ -211,7 +211,7 @@
    "it": "BCF",
    "group": "method",
    "n": 1,
-   "of": 52
+   "of": 55
   },
   {
    "id": "twins",
@@ -219,7 +219,7 @@
    "it": "Digital twin",
    "group": "method",
    "n": 1,
-   "of": 52
+   "of": 55
   },
   {
    "id": "cam",
@@ -227,7 +227,7 @@
    "it": "CAM (criteri ambientali minimi)",
    "group": "method",
    "n": 0,
-   "of": 52
+   "of": 55
   },
   {
    "id": "ids",
@@ -235,7 +235,7 @@
    "it": "IDS",
    "group": "method",
    "n": 0,
-   "of": 52
+   "of": 55
   },
   {
    "id": "sql",
@@ -243,7 +243,7 @@
    "it": "SQL",
    "group": "software",
    "n": 0,
-   "of": 52
+   "of": 55
   }
  ],
  "disciplines": [
@@ -253,14 +253,14 @@
    "n": 18
   },
   {
-   "en": "Multidisciplinary",
-   "it": "Multidisciplinare",
-   "n": 8
-  },
-  {
    "en": "MEP",
    "it": "Impianti (MEP)",
-   "n": 7
+   "n": 9
+  },
+  {
+   "en": "Multidisciplinary",
+   "it": "Multidisciplinare",
+   "n": 9
   },
   {
    "en": "Other / not stated",
@@ -292,12 +292,12 @@
   {
    "en": "Specialist / modeller",
    "it": "Specialist o modellatore",
-   "n": 35
+   "n": 39
   },
   {
    "en": "Coordinator",
    "it": "Coordinator",
-   "n": 12
+   "n": 11
   },
   {
    "en": "Manager / lead",
@@ -324,7 +324,12 @@
   {
    "en": "Lazio",
    "it": "Lazio",
-   "n": 15
+   "n": 11
+  },
+  {
+   "en": "Veneto",
+   "it": "Veneto",
+   "n": 7
   },
   {
    "en": "Piedmont",
@@ -332,24 +337,24 @@
    "n": 6
   },
   {
+   "en": "Liguria",
+   "it": "Liguria",
+   "n": 5
+  },
+  {
    "en": "Not stated",
    "it": "Non indicata",
    "n": 5
   },
   {
-   "en": "Veneto",
-   "it": "Veneto",
+   "en": "Tuscany",
+   "it": "Toscana",
    "n": 5
   },
   {
-   "en": "Emilia-Romagna",
-   "it": "Emilia-Romagna",
-   "n": 4
-  },
-  {
-   "en": "Liguria",
-   "it": "Liguria",
-   "n": 4
+   "en": "Abruzzo",
+   "it": "Abruzzo",
+   "n": 2
   },
   {
    "en": "Apulia",
@@ -357,19 +362,14 @@
    "n": 2
   },
   {
+   "en": "Emilia-Romagna",
+   "it": "Emilia-Romagna",
+   "n": 2
+  },
+  {
    "en": "Trentino-Alto Adige",
    "it": "Trentino-Alto Adige",
    "n": 2
-  },
-  {
-   "en": "Tuscany",
-   "it": "Toscana",
-   "n": 2
-  },
-  {
-   "en": "Abruzzo",
-   "it": "Abruzzo",
-   "n": 1
   },
   {
    "en": "All Italy / remote",
@@ -389,13 +389,13 @@
  ],
  "years": {
   "1-2": 16,
-  "3-4": 14,
+  "3-4": 12,
   "5+": 2,
-  "none": 21
+  "none": 26
  },
  "languages": {
-  "of": 52,
-  "english": 28,
+  "of": 55,
+  "english": 27,
   "englishNoItalian": 7
  },
  "ads": [
@@ -454,22 +454,6 @@
    "url": "https://www.archistartstudio.it/careers/"
   },
   {
-   "company": "Arcomproject",
-   "role": "BIM Coordinator, architect",
-   "regions": [
-    "Lazio"
-   ],
-   "url": "https://www.arcomproject.com/job/"
-  },
-  {
-   "company": "Arcomproject",
-   "role": "BIM Specialist, architect",
-   "regions": [
-    "Lazio"
-   ],
-   "url": "https://www.arcomproject.com/job/"
-  },
-  {
    "company": "ARCUP",
    "role": "BIM Engineer / Architect / Specialist",
    "regions": [
@@ -510,6 +494,30 @@
     "Lombardy"
    ],
    "url": "https://barrecaelavarra.it/lavora-con-noi/"
+  },
+  {
+   "company": "Bim Is More",
+   "role": "BIM Coordinator",
+   "regions": [
+    "Tuscany"
+   ],
+   "url": "https://www.bimismore.it/lavora-con-noi/"
+  },
+  {
+   "company": "Bim Is More",
+   "role": "BIM Specialist MEP",
+   "regions": [
+    "Tuscany"
+   ],
+   "url": "https://www.bimismore.it/lavora-con-noi/"
+  },
+  {
+   "company": "Bim Is More",
+   "role": "BIM Specialist, architecture",
+   "regions": [
+    "Tuscany"
+   ],
+   "url": "https://www.bimismore.it/lavora-con-noi/"
   },
   {
    "company": "Bimep",
@@ -620,24 +628,6 @@
    "url": "https://www.icis.it/lavora-con-noi/"
   },
   {
-   "company": "Incico",
-   "role": "BIM Coordinator",
-   "regions": [
-    "Emilia-Romagna",
-    "Lazio"
-   ],
-   "url": "https://www.incico.com/careers/"
-  },
-  {
-   "company": "Incico",
-   "role": "BIM Specialist, structures",
-   "regions": [
-    "Emilia-Romagna",
-    "Lazio"
-   ],
-   "url": "https://www.incico.com/careers/"
-  },
-  {
    "company": "Italy Re",
    "role": "BIM Coordinator",
    "regions": [
@@ -680,6 +670,14 @@
     "Lombardy"
    ],
    "url": "https://careers.matteothun.com/"
+  },
+  {
+   "company": "Mountech",
+   "role": "BIM Specialist MEP",
+   "regions": [
+    "Veneto"
+   ],
+   "url": "https://www.mountech.it/lavora-con-noi/"
   },
   {
    "company": "Nuova PSC",
@@ -739,6 +737,22 @@
    "url": "https://www.prospettiva.eu/en/lavora-con-noi/"
   },
   {
+   "company": "Schema 17 Project",
+   "role": "BIM Specialist",
+   "regions": [
+    "Abruzzo"
+   ],
+   "url": "https://www.schema17project.com/lavora-con-noi/"
+  },
+  {
+   "company": "Seteco",
+   "role": "BIM Drafter, 3D/2D graphics",
+   "regions": [
+    "Liguria"
+   ],
+   "url": "https://seteco.com/posizioni-aperte/disegnatore-bim-grafica-3d-2d/"
+  },
+  {
    "company": "Sinelec",
    "role": "BIM Specialist, electrical systems",
    "regions": [
@@ -753,6 +767,14 @@
     "Veneto"
    ],
    "url": null
+  },
+  {
+   "company": "Sogen",
+   "role": "BIM Specialist",
+   "regions": [
+    "Veneto"
+   ],
+   "url": "https://www.sogen.it/careers/"
   },
   {
    "company": "STRESS",
@@ -1026,6 +1048,128 @@
     "sql": [
      0,
      52
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "n": 56,
+   "counts": {
+    "revit": [
+     48,
+     56
+    ],
+    "navisworks": [
+     22,
+     56
+    ],
+    "autocad": [
+     20,
+     56
+    ],
+    "clash": [
+     18,
+     55
+    ],
+    "qaqc": [
+     17,
+     55
+    ],
+    "cde": [
+     16,
+     56
+    ],
+    "dynamo": [
+     15,
+     56
+    ],
+    "certificate": [
+     14,
+     54
+    ],
+    "bimorg": [
+     14,
+     55
+    ],
+    "acc": [
+     11,
+     56
+    ],
+    "infodocs": [
+     10,
+     56
+    ],
+    "ifc": [
+     9,
+     55
+    ],
+    "uni11337": [
+     9,
+     56
+    ],
+    "solibri": [
+     8,
+     56
+    ],
+    "civil3d": [
+     6,
+     56
+    ],
+    "iso19650": [
+     6,
+     56
+    ],
+    "tekla": [
+     6,
+     56
+    ],
+    "scan2bim": [
+     5,
+     55
+    ],
+    "python": [
+     5,
+     56
+    ],
+    "loin": [
+     4,
+     55
+    ],
+    "pyrevit": [
+     3,
+     55
+    ],
+    "cobie": [
+     2,
+     55
+    ],
+    "powerbi": [
+     2,
+     55
+    ],
+    "law": [
+     2,
+     55
+    ],
+    "bcf": [
+     1,
+     55
+    ],
+    "twins": [
+     1,
+     55
+    ],
+    "cam": [
+     0,
+     55
+    ],
+    "ids": [
+     0,
+     55
+    ],
+    "sql": [
+     0,
+     55
     ]
    }
   }
