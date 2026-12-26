@@ -1565,7 +1565,7 @@ function renderVideos(){
       <details class="cdet"><summary>${tr('More details','Più dettagli')}</summary>
         ${v.note ? `<p>${esc(itOf(v, 'note'))}</p>` : ''}
         <p><b>${tr('All supported skills:','Tutte le competenze collegate:')}</b> ${allFits}</p>
-        <p class="muted">${tr('Title and channel checked via YouTube oEmbed on','Titolo e canale controllati tramite oEmbed di YouTube il')} ${esc(fmtDate(v.checked))}. ${v.stats ? tr(`${v.stats[0].toLocaleString('en')} views and ${v.stats[1].toLocaleString('en')} likes on that day.`,`${v.stats[0].toLocaleString('de')} visualizzazioni e ${v.stats[1].toLocaleString('de')} “mi piace” in quella data.`) : tr('Views and likes: not verified.','Visualizzazioni e “mi piace”: non verificati.')}</p>
+        <p class="muted">${tr('YouTube page checked on','Pagina YouTube controllata il')} ${esc(fmtDate(v.checked))}. ${v.stats ? tr(`${v.stats[0].toLocaleString('en')} views and ${v.stats[1].toLocaleString('en')} likes on that day.`,`${v.stats[0].toLocaleString('de')} visualizzazioni e ${v.stats[1].toLocaleString('de')} “mi piace” in quella data.`) : tr('Views and likes: not verified.','Visualizzazioni e “mi piace”: non verificati.')}</p>
       </details>
     </article>`; };
   // for the plan: every step in order; a step without a checked video gets YouTube's own search

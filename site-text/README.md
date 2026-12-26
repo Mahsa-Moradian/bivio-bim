@@ -11,7 +11,7 @@ More detail, each a plain-text page:
 - [Part 3: the guide pages](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/claude/project-thread-p86uys/site-text/3-guides.md)
 
 ## In numbers
-39 skills, 123 plans, 105 courses, certifications and guides, 24 videos, 45 tools, 20 work problems.
+39 skills, 123 plans, 105 courses, certifications and guides, 36 videos, 45 tools, 20 work problems.
 
 ## 8. First page and method (text in the HTML)
 
@@ -33,15 +33,16 @@ Skip to the content
  Junior (0–2 yrs)
  Mid (3–6 yrs)
  Senior (7+ yrs)
+ Your main system
+ All / not sureHVACPlumbing and drainageElectricalFire protection
  Your goal
  Start working in BIM
  Get stronger in my current role
  Move to the next role
  Get a UNI 11337 role certification
  Move toward BIM data and automation
- Your main system
- All systems / not sureHVACPlumbing and drainageElectricalFire protection
  I already model in Revit in another discipline
+ The plans need JavaScript. The guides linked at the end of the page work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.
  See my plan
 ### Your plan at a glance
 ### What else do you need to know?

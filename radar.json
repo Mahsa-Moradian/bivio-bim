@@ -1878,6 +1878,43 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "Videos checked again, one by one",
+   "kind": "Correction",
+   "text": "Ten weak videos are gone: product adverts, clips of a minute or two, and talks on rules that have changed. Twenty-two new ones take their place, chosen from their YouTube pages and, for many, parts of the transcript. Every video now says what it teaches, how long it is, and when a seller made it. The step on openings between MEP and structure still has no good free video.",
+   "effect": "Videos, no scores",
+   "topics": [
+    "cde",
+    "uni11337",
+    "art43",
+    "ifc43",
+    "qaqc",
+    "ids",
+    "assetinfo",
+    "dynamo",
+    "bsdd",
+    "speckle",
+    "twins",
+    "cam",
+    "scan2bim",
+    "solibri",
+    "accadmin",
+    "revitmep",
+    "mepparams",
+    "infoplans",
+    "bimorg",
+    "tekla",
+    "arcdocs",
+    "strdocs"
+   ],
+   "it": {
+    "src": "6f19fc5e2338",
+    "topic": "Video ricontrollati uno per uno",
+    "text": "Dieci video deboli non ci sono più: pubblicità di prodotti, clip di uno o due minuti e interventi su regole ormai cambiate. Al loro posto ce ne sono ventidue nuovi, scelti leggendo le pagine di YouTube e, per molti, parti della trascrizione. Ogni video ora dice che cosa insegna, quanto dura e quando è fatto da chi vende un prodotto. Il passo sulle aperture tra impianti e strutture non ha ancora un buon video gratuito.",
+    "effect": "Video, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "CV lines and first page on a phone",
    "kind": "Correction",
    "text": "Some CV lines said “your model” or “your clashes”; now they can be pasted into a CV as they are. On most phones “See my plan” is on the first screen for almost every role. A page explains what to do when an address does not exist.",
@@ -7007,56 +7044,17 @@
     "uni11337",
     "art43"
    ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "TLiNxUSBmRE",
-   "title": "La figura del BIM Specialist alla luce della nuova UNI 11337-7",
-   "channel": "Graitec Italia",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "uni11337"
+   "checked": "2026-12-26",
+   "stats": [
+    1205,
+    21
    ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "Q0mq0_vdfQM",
-   "title": "Obbligatorietà BIM 2025",
-   "channel": "BIMportale",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "art43"
-   ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "gZosbg7L5dE",
-   "title": "Approfondimento regole BIM dal 2025 - Avv. Barutta",
-   "channel": "Copernico Centro Studi",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "art43"
-   ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "DoG_9BbB5z8",
-   "title": "Implementing IFC 4.3 in the Infrastructure Domain - Challenges and Opportunities",
-   "channel": "buildingSMART International",
-   "official": true,
-   "lang": "EN",
-   "topics": [
-    "ifc43"
-   ],
-   "checked": "2026-10-07",
-   "stats": null
+   "length": "1 h 57 m",
+   "published": "2024-06-07",
+   "teaches": "A seminar on the first part of UNI 11337 and its link with the public contracts code, with speakers from UNI, the state property agency, Italferr and two universities. It is from May 2024, before the changes to the code of December 2024.",
+   "it": {
+    "teaches": "Un seminario sulla parte 0 della UNI 11337 e sul legame con il codice dei contratti pubblici, con relatori di UNI, Agenzia del Demanio, Italferr e due università. È di maggio 2024, prima del correttivo di dicembre 2024."
+   }
   },
   {
    "id": "5lzMUsai7vU",
@@ -7068,8 +7066,17 @@
     "powerbi",
     "speckle"
    ],
-   "checked": "2026-12-21",
-   "stats": null
+   "checked": "2026-12-26",
+   "stats": [
+    11472,
+    186
+   ],
+   "length": "5 min",
+   "published": "2025-03-12",
+   "teaches": "How to turn a Revit model into an interactive Power BI report. It uses Speckle’s own connectors and comes from the company that makes them.",
+   "it": {
+    "teaches": "Come trasformare un modello Revit in un report interattivo di Power BI. Usa i connettori di Speckle ed è fatto dall’azienda che li produce."
+   }
   },
   {
    "id": "Gw2dOtJAoew",
@@ -7081,12 +7088,16 @@
     "assetinfo",
     "twins"
    ],
-   "checked": "2026-10-20",
-   "stats": null,
-   "note": "BSI is the UK national standards body that publishes BS EN ISO 19650.",
+   "checked": "2026-12-26",
+   "stats": [
+    2016,
+    16
+   ],
+   "length": "2 h",
+   "published": "2020-10-08",
+   "teaches": "The launch event of ISO 19650-3, the part about running a building, by the UK standards body: an introduction to the standard and how it relates to digital twins. A recorded event from 2020, not a lesson.",
    "it": {
-    "src": "8a2fa5749622",
-    "note": "BSI è l’ente di normazione nazionale britannico che pubblica la BS EN ISO 19650."
+    "teaches": "L’evento di lancio della ISO 19650-3, la parte sulla gestione degli edifici, dell’ente di normazione britannico: introduzione alla norma e legame con i gemelli digitali. È la registrazione di un evento del 2020, non una lezione."
    }
   },
   {
@@ -7098,20 +7109,17 @@
    "topics": [
     "bsdd"
    ],
-   "checked": "2026-11-24",
-   "stats": null
-  },
-  {
-   "id": "95czAkmoIYw",
-   "title": "Il buildingSMART Data Dictionary per i tuoi modelli BIM IFC",
-   "channel": "ACCA software",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "bsdd"
+   "checked": "2026-12-26",
+   "stats": [
+    6250,
+    48
    ],
-   "checked": "2026-12-21",
-   "stats": null
+   "length": "1 h 13 m",
+   "published": "2023-03-16",
+   "teaches": "Three talks: how the data dictionary extends IFC, how the Finnish transport agency uses it, and an example for railways.",
+   "it": {
+    "teaches": "Tre interventi: come il dizionario dati estende IFC, come lo usa l’agenzia finlandese dei trasporti e un esempio per le ferrovie."
+   }
   },
   {
    "id": "zYV-jznr2Fs",
@@ -7122,37 +7130,16 @@
    "topics": [
     "aecdm"
    ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "9YidTm0KExs",
-   "title": "Welcome to Speckle: The open data layer for AEC",
-   "channel": "Speckle",
-   "official": true,
-   "lang": "EN",
-   "topics": [
-    "speckle"
+   "checked": "2026-12-26",
+   "stats": [
+    539,
+    7
    ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "tZupdzQhliI",
-   "title": "Autodesk Tandem 2024 Overview",
-   "channel": "Autodesk Tandem",
-   "official": true,
-   "lang": "EN",
-   "topics": [
-    "twins",
-    "assetinfo"
-   ],
-   "checked": "2026-12-21",
-   "stats": null,
-   "note": "The title says 2024: newer Tandem features are not shown.",
+   "length": "20 min",
+   "published": "2026-04-14",
+   "teaches": "For people who already write code: reading model data through Autodesk’s API, tracking changes, geometry, and what is planned next.",
    "it": {
-    "src": "2d8097c31aca",
-    "note": "Il titolo dice 2024: le funzioni più recenti di Tandem non si vedono."
+    "teaches": "Per chi già programma: leggere i dati dei modelli con le API di Autodesk, seguire le modifiche, la geometria e gli sviluppi previsti."
    }
   },
   {
@@ -7164,50 +7151,17 @@
    "topics": [
     "ifc5"
    ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "sQlxm-gUKlg",
-   "title": "Il principio \"DNSH\" e i Criteri Ambientali Minimi (CAM) nel settore delle costruzioni",
-   "channel": "anceveneto",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "cam"
+   "checked": "2026-12-26",
+   "stats": [
+    507,
+    4
    ],
-   "checked": "2026-12-21",
-   "stats": null,
-   "note": "Publish date not verified. The building CAM were replaced by the DM of 24 Nov 2025: check that the video covers the current rules.",
+   "length": "22 min",
+   "published": "2025-11-04",
+   "teaches": "An introduction to IFC 5 while it is still an early test version, shown with the software of ACCA. Good for knowing where IFC is going, not for daily work.",
    "it": {
-    "src": "c227077d1ed9",
-    "note": "Data di pubblicazione non verificata. I CAM edilizia sono stati sostituiti dal DM 24 nov 2025: controlla che il video tratti le regole attuali."
+    "teaches": "Un’introduzione a IFC 5, ancora in versione di prova iniziale, mostrata con il software di ACCA. Utile per capire dove va IFC, non per il lavoro quotidiano."
    }
-  },
-  {
-   "id": "bxYAks4OUUs",
-   "title": "What's New in ReCap Pro 2026: Scan to Mesh Workflow",
-   "channel": "Autodesk Building Solutions",
-   "official": true,
-   "lang": "EN",
-   "topics": [
-    "scan2bim"
-   ],
-   "checked": "2026-12-21",
-   "stats": null
-  },
-  {
-   "id": "Z7xYO7WqfNQ",
-   "title": "Checking models with Solibri",
-   "channel": "Solibri Inc.",
-   "official": true,
-   "lang": "EN",
-   "topics": [
-    "solibri",
-    "qaqc"
-   ],
-   "checked": "2026-10-27",
-   "stats": null
   },
   {
    "id": "pQLrIcVxTy4",
@@ -7367,6 +7321,466 @@
    "teaches": "Python from zero in 23 chapters with small projects: data types, lists, loops, functions, files and packages. General examples, not BIM.",
    "it": {
     "teaches": "Python da zero in 23 capitoli con piccoli progetti: tipi di dati, liste, cicli, funzioni, file e pacchetti. Esempi generali, non BIM."
+   }
+  },
+  {
+   "id": "htm0uFxOO-g",
+   "title": "BIM Conference 2025 | Normativa BIM e Codice degli Appalti con Barbara Salomone",
+   "channel": "NTI Italy",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "art43"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    874,
+    11
+   ],
+   "length": "53 min",
+   "published": "2025-04-10",
+   "teaches": "A certified BIM manager reads article 43 and annex I.9 of the public contracts code with the changes of December 2024: when BIM is required, the roles, and the information documents.",
+   "it": {
+    "teaches": "Una BIM manager certificata legge l’articolo 43 e l’allegato I.9 del codice dei contratti pubblici con le modifiche del correttivo di dicembre 2024: quando il BIM è obbligatorio, i ruoli e i documenti informativi."
+   }
+  },
+  {
+   "id": "kY_ooKQYbMs",
+   "title": "Certificazione BIM: quali norme UNI 11337 devi conoscere per superare l’esame",
+   "channel": "Adara Architettura - Centro di Formazione",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "uni11337"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    4130,
+    19
+   ],
+   "length": "14 min",
+   "published": "2026-05-11",
+   "teaches": "What each published part of UNI 11337 is about, and why the certification exam asks about all of them, not only part 7. The channel sells courses.",
+   "it": {
+    "teaches": "Di che cosa parla ogni parte pubblicata della UNI 11337 e perché l’esame di certificazione le riguarda tutte, non solo la parte 7. Il canale vende corsi."
+   }
+  },
+  {
+   "id": "FPl5obfCGg4",
+   "title": "Nuovi CAM Edilizia: cosa cambia davvero? Le novità spiegate da Sergio Saporetti (MASE)",
+   "channel": "INGENIOvideo",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "cam"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    876,
+    8
+   ],
+   "length": "14 min",
+   "published": "2025-12-12",
+   "teaches": "An official of the environment ministry explains the current rules (decree of 24 November 2025): when the old and new ones apply, the CAM report, and what changes for designers and builders.",
+   "it": {
+    "teaches": "Un funzionario del Ministero dell’Ambiente spiega le regole attuali (decreto del 24 novembre 2025): quando si applicano le vecchie e le nuove, la relazione CAM e che cosa cambia per progettisti e imprese."
+   }
+  },
+  {
+   "id": "SswHKtcM3mI",
+   "title": "Export any Revit property to IFC using custom Property Sets",
+   "channel": "BIM me up!",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "ifc43"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    46229,
+    611
+   ],
+   "length": "6 min",
+   "published": "2021-04-10",
+   "teaches": "Two ways to send your own Revit parameters to IFC: with schedules and with a mapping table. Made in 2021: some menus may look different.",
+   "it": {
+    "teaches": "Due modi per portare i tuoi parametri di Revit in IFC: con gli abachi e con una tabella di mappatura. È del 2021: alcuni menu possono essere diversi."
+   }
+  },
+  {
+   "id": "SSF_sq2Ao74",
+   "title": "#01 Scan to BIM Tutorial: Point Cloud to Revit Workflow",
+   "channel": "BIM For Construction",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "scan2bim"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    4146,
+    70
+   ],
+   "length": "16 min",
+   "published": "2025-09-15",
+   "teaches": "The four steps from laser scan to Revit model: scanning, cleaning the points, converting the files and modelling, with typical interview questions. An overview, first of a series.",
+   "it": {
+    "teaches": "I quattro passi dalla scansione laser al modello Revit: rilievo, pulizia dei punti, conversione dei file e modellazione, con domande tipiche da colloquio. È una panoramica, la prima di una serie."
+   }
+  },
+  {
+   "id": "f06GNu1LkWE",
+   "title": "Creating Ruleset / Rules | Solibri Tutorials",
+   "channel": "Solibri Inc.",
+   "official": true,
+   "lang": "EN",
+   "topics": [
+    "solibri"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    22707,
+    101
+   ],
+   "length": "12 min",
+   "published": "2021-05-31",
+   "teaches": "Building your own set of checking rules in Solibri, with an example of clashes between structure and MEP models. Made in 2021.",
+   "it": {
+    "teaches": "Come creare un proprio insieme di regole di controllo in Solibri, con l’esempio delle interferenze tra strutture e impianti. È del 2021."
+   }
+  },
+  {
+   "id": "O54jCHM_HaY",
+   "title": "Webinar | Come verificare i modelli BIM in modo rapido, affidabile e senza errori con Solibri",
+   "channel": "Harpaceas",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "solibri",
+    "qaqc"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    294,
+    1
+   ],
+   "length": "44 min",
+   "published": "2025-12-10",
+   "teaches": "Checking IFC and Revit models with Solibri Office and Checkpoint: missing data, clashes, and results grouped for the team. Harpaceas sells Solibri in Italy.",
+   "it": {
+    "teaches": "Controllo di modelli IFC e Revit con Solibri Office e Checkpoint: dati mancanti, interferenze e risultati raggruppati per il team. Harpaceas vende Solibri in Italia."
+   }
+  },
+  {
+   "id": "lqMld9sJAWc",
+   "title": "Getting Started with Quality Assurance using Autodesk Revit Model Checker",
+   "channel": "Man and Machine Limited",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "qaqc"
+   ],
+   "checked": "2026-12-26",
+   "stats": null,
+   "length": "8 min",
+   "published": "2022-08-12",
+   "teaches": "Checking your own Revit model with Autodesk’s Model Checker: choosing rules, finding duplicates, reading the report, correcting and running it again. Shown in Revit 2023.",
+   "it": {
+    "teaches": "Controllo del proprio modello Revit con il Model Checker di Autodesk: scegliere le regole, trovare i duplicati, leggere il report, correggere e ripetere. Mostrato in Revit 2023."
+   }
+  },
+  {
+   "id": "6cmJBteWY5c",
+   "title": "Capitolato Informativo, Offerta Gestione e Piano Gestione Informativa",
+   "channel": "ASSOBIM",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "infoplans"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    573,
+    7
+   ],
+   "length": "59 min",
+   "published": "2025-02-21",
+   "teaches": "What to write in the client’s requirements (capitolato informativo), the offer (oGI) and the plan (pGI), with advice from consultants, such as software versions and file names. A seminar of June 2024.",
+   "it": {
+    "teaches": "Che cosa scrivere nel capitolato informativo, nell’offerta (oGI) e nel piano di gestione informativa (pGI), con i consigli di chi fa consulenza, per esempio su versioni dei software e nomi dei file. Seminario di giugno 2024."
+   }
+  },
+  {
+   "id": "fHzoyavNyyk",
+   "title": "Ambiente di Condivisione Dati — ACDat o CDE: configurazione e responsabilità del CDE Manager",
+   "channel": "Blumatica",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "cde"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    89,
+    0
+   ],
+   "length": "12 min",
+   "published": "2026-07-15",
+   "teaches": "What the CDE manager does next to the BIM manager and coordinator: setting up the platform, access rights, approvals and data security. By a software company; an article read aloud.",
+   "it": {
+    "teaches": "Che cosa fa il CDE manager accanto a BIM manager e coordinator: configurazione della piattaforma, permessi, approvazioni e sicurezza dei dati. È di una software house: un articolo letto a voce."
+   }
+  },
+  {
+   "id": "BNIIeABrGrs",
+   "title": "What is a CDE? | ISO 19650 Common Data Environment Explained",
+   "channel": "BIMViktor",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "cde"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    672,
+    3
+   ],
+   "length": "3 min",
+   "published": "2026-06-05",
+   "teaches": "A short first explanation of the shared project platform in ISO 19650: file names and data, and the states from work in progress to archive.",
+   "it": {
+    "teaches": "Una prima spiegazione breve dell’ambiente di condivisione dati nella ISO 19650: nomi e dati dei file, e gli stati dalla lavorazione all’archivio."
+   }
+  },
+  {
+   "id": "kAxnquwYnyM",
+   "title": "Dynamo Tutorial - Creating Your First Script",
+   "channel": "BIM Pure",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "dynamo"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    51676,
+    493
+   ],
+   "length": "17 min",
+   "published": "2021-10-21",
+   "teaches": "A first Dynamo script from zero, step by step: the words you need, numbers and texts, then a script that works on the elements of a Revit model. Part of a paid course, made in 2021.",
+   "it": {
+    "teaches": "Un primo script di Dynamo da zero, passo per passo: i termini, numeri e testi, poi uno script che lavora sugli elementi di un modello Revit. Fa parte di un corso a pagamento, del 2021."
+   }
+  },
+  {
+   "id": "gO0tjfUKDPU",
+   "title": "Revit MEP Tutorial: The Only Guide You Need to Start",
+   "channel": "SourceCAD",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "revitmep"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    81993,
+    1344
+   ],
+   "length": "1 h 20 m",
+   "published": "2024-06-22",
+   "teaches": "MEP in Revit from zero on one building: ducts and air terminals, electrical panels and lights, water pipes and drains. The practice files need a sign-up on the author’s site.",
+   "it": {
+    "teaches": "Gli impianti in Revit da zero su un edificio: canali e bocchette, quadri elettrici e luci, tubi dell’acqua e scarichi. Per i file di esercizio serve l’iscrizione al sito dell’autore."
+   }
+  },
+  {
+   "id": "4D1eTaTkOtk",
+   "title": "Revit MEP Impianto idraulico",
+   "channel": "Biagio Zarbano",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "revitmep"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    13467,
+    117
+   ],
+   "length": "47 min",
+   "published": "2023-09-26",
+   "teaches": "The water and drainage system of a small office building in Revit, with pipe slopes and the check for open connections. It follows two videos on air conditioning by the same author.",
+   "it": {
+    "teaches": "L’impianto idrico e di scarico di un piccolo edificio per uffici in Revit, con le pendenze dei tubi e il controllo delle connessioni aperte. Segue due video dello stesso autore sulla climatizzazione."
+   }
+  },
+  {
+   "id": "AkDEGc5ATMY",
+   "title": "Shared Parameters in Revit: How and why you should use them",
+   "channel": "The Electrical Department",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "mepparams"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    2450,
+    83
+   ],
+   "length": "15 min",
+   "published": "2025-03-18",
+   "teaches": "Shared parameters for MEP families: creating them, adding them to light fixtures, and reading them in a schedule.",
+   "it": {
+    "teaches": "I parametri condivisi per le famiglie MEP: crearli, aggiungerli agli apparecchi di illuminazione e leggerli in un abaco."
+   }
+  },
+  {
+   "id": "ZYwtz841XEU",
+   "title": "How to create an IDS (buildingSMART Information Delivery Specification)",
+   "channel": "Plannerly - The BIM Management Platform",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "ids"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    2696,
+    15
+   ],
+   "length": "7 min",
+   "published": "2024-04-17",
+   "teaches": "From a table of who delivers which data and when to an IDS file that software can check. Shown only in Plannerly, by the company that makes it.",
+   "it": {
+    "teaches": "Da una tabella di chi consegna quali dati e quando a un file IDS che il software può controllare. Mostrato solo in Plannerly, dall’azienda che lo produce."
+   }
+  },
+  {
+   "id": "u1gUyW8aZBc",
+   "title": "How to Detail Rebar in Revit (Beginner Tutorial)",
+   "channel": "Nagash Architecture",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "strdocs"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    604,
+    6
+   ],
+   "length": "21 min",
+   "published": "2026-09-08",
+   "teaches": "Placing reinforcement in Revit in columns, beams, slabs and footings. It covers modelling the bars, not the final drawing sheets.",
+   "it": {
+    "teaches": "Come inserire le armature in Revit in pilastri, travi, solai e fondazioni. Tratta la modellazione delle barre, non le tavole finali."
+   }
+  },
+  {
+   "id": "wYbIuzBYlaY",
+   "title": "Understanding Sheets & Views in Revit 2024: A Step-by-Step Tutorial",
+   "channel": "VERB Workshop",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "arcdocs"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    8740,
+    168
+   ],
+   "length": "23 min",
+   "published": "2024-02-02",
+   "teaches": "A set of drawings in Revit by an architect who teaches at university: view templates, title block, sheet names, placing and cropping views, and a cover sheet.",
+   "it": {
+    "teaches": "Una serie di tavole in Revit, a cura di chi insegna architettura all’università: modelli di vista, cartiglio, nomi delle tavole, viste sulla tavola e copertina."
+   }
+  },
+  {
+   "id": "DT0E9LxRIco",
+   "title": "Manage Project Members, Choose Access Levels, and Set Permissions | Autodesk Docs",
+   "channel": "Hagerman & Company",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "accadmin"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    2227,
+    12
+   ],
+   "length": "12 min",
+   "published": "2025-03-11",
+   "teaches": "Adding people to a project in Autodesk Docs, the difference between account and project members, and folder permissions, also for outside companies.",
+   "it": {
+    "teaches": "Aggiungere persone a un progetto in Autodesk Docs, la differenza tra membri dell’account e del progetto e i permessi delle cartelle, anche per aziende esterne."
+   }
+  },
+  {
+   "id": "IeJvrAiJEq8",
+   "title": "Tekla Structures for Steel and Miscellaneous Detailing",
+   "channel": "Tekla Software",
+   "official": true,
+   "lang": "EN",
+   "topics": [
+    "tekla"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    219832,
+    1892
+   ],
+   "length": "49 min",
+   "published": "2019-10-30",
+   "teaches": "A tour of Tekla for steel by its maker: modelling over a PDF, changes, drawings and project management. For people new to Tekla; an overview from 2019, not an exercise.",
+   "it": {
+    "teaches": "Una panoramica di Tekla per l’acciaio, di chi lo produce: modellare sopra un PDF, modifiche, disegni e gestione del progetto. Per chi non conosce Tekla; è del 2019 e non è un esercizio."
+   }
+  },
+  {
+   "id": "jOp9_aQnPjs",
+   "title": "Developing a Pro Revit Template | Revit Pure Live #057",
+   "channel": "BIM Pure",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "bimorg"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    39753,
+    792
+   ],
+   "length": "1 h 14 m",
+   "published": "2023-08-16",
+   "teaches": "How to organise a company Revit template: browser, naming, view templates and filters, phases, schedules and tags. The author also sells the finished template.",
+   "it": {
+    "teaches": "Come organizzare un template Revit aziendale: browser, nomi, modelli di vista e filtri, fasi, abachi ed etichette. L’autore vende anche il template finito."
+   }
+  },
+  {
+   "id": "D66OzHpIxLA",
+   "title": "(AIR) How to create AIR Asset Information Requirements (for ISO 19650 Compliance)",
+   "channel": "Plannerly - The BIM Management Platform",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "assetinfo"
+   ],
+   "checked": "2026-12-26",
+   "stats": [
+    1916,
+    12
+   ],
+   "length": "7 min",
+   "published": "2024-11-14",
+   "teaches": "What the owner of a building should ask for in data about its equipment (AIR), with examples, and how it follows from the goals of the organisation. The last part shows the company’s own software.",
+   "it": {
+    "teaches": "Quali dati sugli impianti e sui componenti deve chiedere il proprietario di un edificio (AIR), con esempi, e come derivano dagli obiettivi dell’organizzazione. L’ultima parte mostra il software dell’azienda."
    }
   }
  ],
