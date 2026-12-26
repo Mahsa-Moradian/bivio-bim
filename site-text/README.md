@@ -49,7 +49,7 @@ Skip to the content
  Which certificate should I take?UNI, ISO 19650, buildingSMART or Autodesk: answer three questions.
  What do Italian employers ask for?Software, standards and experience counted in public job adverts.
  Can I work in BIM without modelling all day?What a BIM consultant does, and how to get there.
- By Mahsa Moradian · latest review . Scores are judgments based on sources, not facts.
+ By Mahsa Moradian · latest review 23 Dec 2026 · last correction 26 Dec 2026. Scores are judgments based on sources, not facts.
  How it works
 - Name: Bivio is Italian for a fork in the road.
 - Scores: every skill is scored with the same method. See the method
@@ -82,7 +82,7 @@ Videos are linked, not embedded, so no YouTube player or Google tracking loads o
 ### 
  The problems of your role come first: why each one matters, what you can do without buying anything, and which tools can help. We have not installed or tested the tools: try them on a copy of your file first.
  New tools, plugins and methods from around the world, chosen for the repetitive work they save. Those for your role come first. We have not installed or tested them: each card says why it is listed and where the information comes from. Try them on a copy of your file first, and on a company computer ask IT before you install anything.
- What changed in the Italian BIM market in the last weeks: rules and tenders, job demand and events. Every item has a date and a source. Job items are small samples from job searches (Indeed, and one earlier LinkedIn search of 25 ads, read with an AI assistant), not market statistics. LinkedIn posts are not included.
+ What changed in the Italian BIM market in the last weeks: rules, tenders and events. Every item has a date and a source. What job adverts ask for is on its own page, linked here.
  What Italian BIM employers ask forSoftware, standards and experience counted in public job adverts, updated every two weeks. A small sample, not market statistics.
  The basics: obligation, tenders and certified roles
  €2 millionBIM is mandatory in public works above this estimated cost since 1 Jan 2025, for new works and for work on existing buildings. For protected heritage buildings the EU threshold applies (€5,404,000 from 1 Jan 2026). D.Lgs. 36/2023 art. 43, as amended by D.Lgs. 209/2024. Source
@@ -94,7 +94,7 @@ Videos are linked, not embedded, so no YouTube player or Google tracking loads o
  One page for each question, with its sources.
 #### Which certificate is useful for me?
  The plan comes first. Each role has its own path of learning, in study order: the core work of the role, then checking and exchanging it, then the work with others or the next role. Job adverts do not choose or order the steps.
- The tasks of BIM specialist, coordinator, manager and CDE manager follow UNI 11337-7, as summarised by BibLus. The order of the steps, and the paths of the modelers and of the BIM data manager, are my judgement.
+ The tasks of BIM specialist, coordinator, manager and CDE manager follow UNI 11337-7, as summarised by BibLus. The order of the steps, and the paths of the modelers and of the BIM data manager, are my judgement. The roles are reference profiles: companies use the same title for different work, so compare the steps with your own tasks.
  Every skill also gets a verdict. Learn now: the first four steps of your plan. Learn later, Watch or Ignore: for the skills outside the plan, the verdict comes from five reasons:
 - Value for your role How much the skill matters for the role you are aiming at, from very minor to core. This is the author’s judgment, set separately for each role; architecture, structure and MEP modelers have different values. Counts three times.
 - Job demand in Italy How much Italian job ads ask for it, from low to strong, in a sample of 53 public BIM ads, counted on 25 December 2026. A skill that was not counted in the sample is “low” until it is measured. The exact rule is below. Counts once.

@@ -197,6 +197,7 @@ if (data.italyNow){
     if (it.date && !/^20\d{2}-\d{2}(-\d{2})?$/.test(it.date)) errors.push(`italyNow ${n}: invalid date`);
     if (it.end && !isDate(it.end)) errors.push(`italyNow ${n}: invalid end date`);
     if (it.kind === 'job' && !/sample/i.test(it.status || '')) errors.push(`italyNow ${n}: job items must be labelled as a sample`);
+    if (it.kind === 'job' && (it.sources || []).some(x => /linkedin\.|indeed\./.test(x[1] || ''))) errors.push(`italyNow ${n}: LinkedIn and Indeed samples contradict the job-advert page, which leaves them out`);
     for (const id of it.topics || []) if (!ids.has(id)) errors.push(`italyNow ${n}: unknown topic ${id}`);
     if (!Array.isArray(it.sources) || !it.sources.length || it.sources.some(x => !Array.isArray(x) || !/^https:\/\//.test(x[1] || ''))) errors.push(`italyNow ${n}: sources must be [label, https:// URL]`);
   }
