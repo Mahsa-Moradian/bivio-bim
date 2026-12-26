@@ -510,7 +510,6 @@ Cost and language as shown on the official page on the date checked; prices can 
 - BIM ISO 19650 Pro: CDE & Information ManagementUdemy (Amir Karami) · Paid · English · Length: 3 h 30 m
 - Learn Forma Data Management in 90 minutesAutodesk Learning · Cost not verified · English · Length: 1 h 30 m · By a software company. The course may also show its own product.
 - Master BIM e CDE Manager, BIM Coordinator, BIM SpecialistUniversità di Pisa · Paid · Italian
-- Percorso formativo per la certificazione di CDE ManagerANCE Macerata · Paid · Italian · Length: 12 h
 ### Sources
 - TeamSystem: BIM obligation and ACDat
 - CNI: certifiable BIM roles

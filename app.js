@@ -778,6 +778,48 @@ const MID_TEXT = {
       o:["a script that checks a whole folder of exports with ten rules and writes a report for each discipline", "uno script che controlla un’intera cartella di export con dieci regole e scrive un report per ogni disciplina"],
       t:["find and correct an error in your script from its message, and explain the report to a colleague", "trovare e correggere un errore dello script dal suo messaggio, e spiegare il report a un collega"]}}
 };
+// The test of a senior step, when its exercise is not the junior one: by discipline or role, or for all. SENIOR_TEXT comes first
+const SENIOR_TEST = {
+  iso19650: {
+    all: ["show which steps of the ISO 19650-2 process one of your projects skips, and what each gap can cost", "indicare quali passi del processo ISO 19650-2 mancano in un tuo progetto e che cosa può costare ogni mancanza"]},
+  qaqc: {
+    arc: ["show that your 3 automatic checks find the same errors in rooms, doors and walls as a check by hand", "dimostrare che i tuoi 3 controlli automatici trovano gli stessi errori di un controllo a mano su locali, porte e muri"],
+    str: ["show that your 3 automatic checks find the same errors in materials, levels and marks as a check by hand", "dimostrare che i tuoi 3 controlli automatici trovano gli stessi errori di un controllo a mano su materiali, livelli e marche"],
+    mep: ["show that your 3 automatic checks find the same errors in connectors, systems and equipment data as a check by hand", "dimostrare che i tuoi 3 controlli automatici trovano gli stessi errori di un controllo a mano su connettori, sistemi e dati delle apparecchiature"],
+    spec: ["show that your 3 automatic checks find the same errors as a check by hand, and explain each rule to the teams", "dimostrare che i tuoi 3 controlli automatici trovano gli stessi errori di un controllo a mano, e spiegare ogni regola ai team"],
+    coord: ["show with one month of numbers whether your entry check reduces the errors that reach coordination", "mostrare con i numeri di un mese se il tuo controllo in ingresso riduce gli errori che arrivano al coordinamento"],
+    mgr: ["explain which company rule you changed after the audit, and how you will know that it works", "spiegare quale regola aziendale hai cambiato dopo l’audit e come capirai se funziona"],
+    cde: ["show with numbers which rule caused most refused files, and what happened after you changed it", "mostrare con i numeri quale regola causava più file respinti e che cosa è successo dopo la modifica"],
+    dm: ["explain a change in the monthly quality measure, and say which team must act and why", "spiegare una variazione nella misura mensile della qualità, e dire quale team deve intervenire e perché"]},
+  clash: {
+    spec: ["say which tests matter for your models, with which tolerance, and who solves each type of clash by when", "dire quali test contano per i tuoi modelli, con quale tolleranza, e chi risolve ogni tipo di interferenza ed entro quando"],
+    arc: ["say for any clash with facades, stairs or ceilings which tolerance applies, who solves it and by when", "dire per ogni interferenza con facciate, scale o controsoffitti quale tolleranza vale, chi la risolve ed entro quando"],
+    str: ["follow one hole in a beam from the request to the engineer’s answer, and show where each step is recorded", "seguire un foro in una trave dalla richiesta alla risposta dell’ingegnere, e mostrare dove è registrato ogni passo"],
+    mep: ["explain the order of priority between the systems, and justify one exception to it", "spiegare l’ordine di priorità tra gli impianti e giustificare un’eccezione"],
+    coord: ["show from the weekly numbers whether the project is improving, and change a test or a priority that does not work", "mostrare dai numeri settimanali se il progetto migliora, e cambiare un test o una priorità che non funziona"]},
+  ifc43: {
+    arc: ["get the same rooms, walls and door properties in the other team’s program on two projects, without corrections by hand", "ritrovare gli stessi locali, muri e proprietà delle porte nel programma dell’altro team su due progetti, senza correzioni a mano"],
+    str: ["get the same classes, sections and marks in the receiver’s program on two projects, without corrections by hand", "ritrovare le stesse classi, sezioni e marche nel programma di chi riceve su due progetti, senza correzioni a mano"],
+    spec: ["let a colleague export a model with your settings, and prove that every mapped property arrives", "far esportare un modello a un collega con le tue impostazioni, e dimostrare che ogni proprietà mappata arriva"],
+    coord: ["show that two teams using your settings deliver models that line up and contain the required data", "dimostrare che due team che usano le tue impostazioni consegnano modelli allineati e con i dati richiesti"]},
+  dynamo: {
+    all: ["let a colleague use your graph with only the guide, on a project where you have not tried it", "far usare il tuo grafo a un collega con la sola guida, su un progetto dove non l’hai provato"]},
+  powerbi: {
+    mgr: ["say which decision each number on the page is for, and take out one that nobody uses", "dire a quale decisione serve ogni numero della pagina, e togliere quello che nessuno usa"]},
+  infoplans: {
+    coord: ["use your template on a second capitolato informativo, and show where each coordination request is answered", "usare il tuo modello di oGI su un secondo capitolato informativo, e mostrare dove trova risposta ogni richiesta sul coordinamento"],
+    spec: ["say for each modelling request of the capitolato informativo how you meet it, or what you offer instead", "dire per ogni richiesta di modellazione del capitolato informativo come la soddisfi, o che cosa proponi in alternativa"],
+    mgr: ["use your template on a second capitolato informativo, and explain which parts you had to change", "usare il tuo modello di oGI su un secondo capitolato informativo, e spiegare quali parti hai dovuto cambiare"],
+    cde: ["use your CDE section on a second capitolato informativo, and say which rules your platform cannot follow", "usare la tua sezione sull’ACDat per un secondo capitolato informativo, e dire quali regole la tua piattaforma non può seguire"],
+    dm: ["show which data requests the models meet today, which they do not, and what the next pGI must say", "mostrare quali richieste di dati i modelli soddisfano oggi, quali no e che cosa deve dire il prossimo pGI"]},
+  cde: {
+    coord: ["say which of the 5 gaps is the biggest risk for coordination, and show that the agreed fix is used", "dire quale delle 5 lacune è il rischio maggiore per il coordinamento, e mostrare che la soluzione concordata è usata"],
+    mgr: ["explain the common set-up to a project that asks for an exception, and give a written decision with reasons", "spiegare l’impostazione comune a un progetto che chiede un’eccezione, e dare una decisione scritta e motivata"],
+    cde: ["prove each of the 5 gaps with files from the project, and explain to its owner how to close it", "dimostrare ognuna delle 5 lacune con file del progetto, e spiegare al responsabile come chiuderla"],
+    dm: ["show the share of files with complete metadata, and explain what you will do about the others", "mostrare la quota di file con metadati completi, e spiegare che cosa farai per gli altri"]},
+  accadmin: {
+    all: ["let a colleague create a project from your template, and prove that the permissions are right without corrections", "far creare a un collega un progetto dal tuo modello standard, e dimostrare che i permessi sono giusti senza correzioni"]}
+};
 const ownRole = st => st.role.startsWith('mod-') ? 'mod' : st.role;
 const seniorText = (t, st) => { const e = st.level === 'senior' && SENIOR_TEXT[t.id], r = ownRole(st); return e && ((r === stepGroup(st) && e[0].includes(r)) || e[0].includes(workDisc(st))) ? e[1] : null; };
 const midText = (t, st) => { const e = st.level === 'mid' && MID_TEXT[t.id], r = ownRole(st); return e ? e[workDisc(st)] || (r === stepGroup(st) && e[r]) || null : null; };
@@ -793,7 +835,8 @@ function ownText(t, st, k, cv){
   return e[k] ? say(e[k]) : null;
 }
 const mepSys = st => { const s = st || state(); return s.role === 'mod-mep' ? MEP_SYS[s.sys] || null : null; };
-const testFor = t => { const own = ownText(t, state(), 't'); if (own) return own; const m = mepSys(), rd = t.id === 'revit' && revitDisc(state()); return tr(...(rd ? rd.test : t.id === 'revit' && state().level !== 'junior' ? KNOW_REVIT : t.id === 'revitmep' && m ? m.test : t.id === 'mepparams' && m ? m.ptest : KNOW[t.id] || ['',''])); };
+const seniorTest = (t, st) => { const e = st.level === 'senior' && !(seniorText(t, st) || {}).t && SENIOR_TEST[t.id], x = e && (e[workDisc(st)] || e[stepGroup(st)] || e.all); return x ? tr(...x) : null; };
+const testFor = t => { const up = seniorTest(t, state()); if (up) return up; const own = ownText(t, state(), 't'); if (own) return own; const m = mepSys(), rd = t.id === 'revit' && revitDisc(state()); return tr(...(rd ? rd.test : t.id === 'revit' && state().level !== 'junior' ? KNOW_REVIT : t.id === 'revitmep' && m ? m.test : t.id === 'mepparams' && m ? m.ptest : KNOW[t.id] || ['',''])); };
 function cvFor(t){
   { const st = state(), own = CV_HEAD[t.id] && ownText(t, st, 'o', true);
     if (own) return tr(...CV_HEAD[t.id]) + ': ' + own + (seniorText(t, st) || (st.level === 'senior' && t.nextSenior) || (midText(t, st) || {}).work ? '' : tr(' (practice project)',' (progetto di esercitazione)')); }
@@ -2056,10 +2099,8 @@ function reviewDates(){
 }
 function renderWeek(){
   const ch = DATA.changes, last = DATA.lastReview;
-  const thisWeek = ch.filter(c => c.date === last);
-  const real = thisWeek.filter(c => c.kind !== 'Correction');
-  const nc = thisWeek.length - real.length;
-  $('#weekText').textContent = tr(`Review of ${fmtDate(last)}: ` + (real.length ? `${real.length} ${real.length === 1 ? 'change' : 'changes'}.` : 'no relevant changes since the previous review.') + (nc ? ` ${nc} ${nc === 1 ? 'correction' : 'corrections'} to older facts.` : '') + ' Older changes are at the end.', `Revisione del ${fmtDate(last)}: ` + (real.length ? `${real.length} ${real.length === 1 ? 'modifica' : 'modifiche'}.` : 'nessuna modifica rilevante rispetto alla revisione precedente.') + (nc ? ` ${nc} ${nc === 1 ? 'correzione' : 'correzioni'} a dati precedenti.` : '') + ' Le modifiche precedenti sono in fondo.');
+  const since = ch.filter(c => c.date > last).length;
+  $('#weekText').textContent = tr(`Last full review: ${fmtDate(last)}. ` + (since ? `${since} ${since === 1 ? 'change' : 'changes'} since then. ` : '') + 'The newest are first.', `Ultima revisione completa: ${fmtDate(last)}. ` + (since ? (since === 1 ? 'Da allora 1 modifica. ' : `Da allora ${since} modifiche. `) : '') + 'Le più recenti sono in alto.');
   const NEWEST = 8, item = c => `<div class="change"><span class="d">${esc(fmtDate(c.date))}</span><div><b>${esc(tr(c.kind, {New:'Novità', Update:'Aggiornamento', Correction:'Correzione', 'New topic':'Nuovo argomento', 'Method change':'Modifica del metodo', Sources:'Fonti', 'New courses':'Nuovi corsi', Baseline:'Versione iniziale'}[c.kind] || c.kind))} · ${esc(itOf(c, 'topic'))}</b><br>${esc(itOf(c, 'text'))} <span class="muted">(${esc(itOf(c, 'effect'))})</span>${c.source ? ` <a href="${esc(safeUrl(c.source[1]))}" target="_blank" rel="noopener">${esc(c.source[0])}</a>` : ''}</div></div>`;
   $('#changes').innerHTML = ch.slice(0, NEWEST).map(item).join('') + (ch.length > NEWEST ? `<details class="fold"><summary>${tr(`Older changes (${ch.length - NEWEST})`,`Modifiche precedenti (${ch.length - NEWEST})`)}</summary><div class="fbody">${ch.slice(NEWEST).map(item).join('')}</div></details>` : '');
 }

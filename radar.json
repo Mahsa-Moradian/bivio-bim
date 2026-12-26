@@ -1878,6 +1878,20 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "Senior steps have their own test",
+   "kind": "Correction",
+   "text": "Many senior steps had a senior exercise but still asked the junior question under “You know it when you can”. They now have a test of their own. A CDE manager course announced for September 2026, with no later date found, is marked as ended.",
+   "effect": "Texts and one course, no scores",
+   "topics": [],
+   "it": {
+    "src": "5342482a469d",
+    "topic": "I passi senior hanno una prova propria",
+    "text": "Molti passi senior avevano un esercizio da senior, ma la prova “La conosci quando sai” era ancora quella junior. Ora hanno una prova propria. Un corso per CDE manager annunciato per settembre 2026, senza date successive, è segnato come terminato.",
+    "effect": "Testi e un corso, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "A larger study on the job-advert page",
    "kind": "New",
    "text": "The page on what employers ask for now also cites a 2025 study of 261 LinkedIn adverts, most of its authors at Politecnico di Milano. Most of those adverts did not match any UNI 11337-7 role, so read the tasks and not only the title.",
@@ -3415,15 +3429,16 @@
    "url": "https://macerata.ance.it/2026/08/05/bim-e-appalti-pubblici-al-via-il-percorso-per-diventare-cde-manager-certificato/?print=pdf",
    "cost": "Up to €600",
    "lang": "IT",
-   "notes": "12 h on demand plus Accredia certification exam. Announced for ANCE Macerata member companies; eligibility not confirmed.",
-   "checked": "2026-12-21",
+   "notes": "12 h on demand plus Accredia certification exam. Announced for ANCE Macerata member companies, to start in the second half of September 2026. On 26 Dec 2026 we found no calendar and no later edition, so it is marked as ended.",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "it": {
-    "src": "cacf9aad3928",
-    "notes": "12 h on demand più l’esame di certificazione accreditato Accredia. Annunciato per le imprese associate ad ANCE Macerata; requisiti di accesso non confermati."
-   }
+    "src": "b2235a6e2221",
+    "notes": "12 h on demand più l’esame di certificazione accreditato Accredia. Annunciato per le imprese associate ad ANCE Macerata, con inizio nella seconda metà di settembre 2026. Il 26 dic 2026 non abbiamo trovato né un calendario né un’edizione successiva: è quindi segnato come terminato."
+   },
+   "until": "2026-09-30"
   },
   {
    "topics": [
