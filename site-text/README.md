@@ -18,7 +18,7 @@ More detail, each a plain-text page:
 Bivio BIM: what to learn next in BIM (Italy)
 Skip to the content
 # Work in architecture, engineering or construction? See what to learn next for your role
- Teams share 3D models full of information. This is called BIM. Get a free plan for your career in Italy: six skills in order, where to learn them and how to practise.
+ Teams share 3D models full of information. This is called BIM. Get a free step-by-step plan for your career in Italy.
  What is BIM? See a simple example
  Your role
  BIM modeler – Architecture
