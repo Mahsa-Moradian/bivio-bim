@@ -18,6 +18,8 @@ for (const {k, st, list, ids, needs, first} of plans){
   if (own && level === 'junior' && (goal === 'grow' || goal === 'next') && ids.slice(0, 3).join() !== ['revit', ...own].join()) errors.push(`${k}: the skills of the discipline must come first`);
   if (ids.includes('autocad')) errors.push(`${k}: AutoCAD is a side skill, not a step of the plan`);
   for (const id of ids) if (!first[id]) errors.push(`${k}: ${id} has no course or guide to start with`);
+  // the CDE manager checks files, not models: the quality step must not start with a model checker
+  if (role === 'cde' && goal === 'grow' && ids.includes('qaqc') && !(first.qaqc.startForRole || {}).cde) errors.push(`${k}: the quality step starts with a course on checking models`);
   if (level === 'senior') for (const id of ids) if (first[id] && (first[id].juniorStart || /^(Entry|Basics|Level 1)/.test(first[id].level || ''))) errors.push(`${k}: ${id} starts from an entry-level course`);
   const now = list.filter(t => t.v === 'Learn now');
   if (ids.length !== 6 || new Set(ids).size !== 6) errors.push(`${k}: the roadmap needs 6 different skills`);

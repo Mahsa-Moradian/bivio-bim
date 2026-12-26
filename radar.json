@@ -1878,6 +1878,22 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "CDE manager, exam fee and CV lines",
+   "kind": "Correction",
+   "text": "The quality step of the CDE manager now starts with a course on files, versions and reviews, not on checking models. The buildingSMART Foundation exam in Italy costs from €125 plus VAT with a recognised course and €200 plus VAT alone: the certificate page gave €125 without VAT. CV lines about real projects no longer say “practice project”.",
+   "effect": "Course, fee and texts, no scores",
+   "topics": [
+    "qaqc"
+   ],
+   "it": {
+    "src": "2f689cb4188d",
+    "topic": "CDE manager, costo di un esame e righe per il CV",
+    "text": "Il passo sulla qualità del CDE manager ora inizia con un corso su file, versioni e revisioni, non sul controllo dei modelli. L’esame buildingSMART Foundation in Italia costa da 125 € più IVA con un corso riconosciuto e 200 € più IVA da solo: la pagina sulle certificazioni indicava 125 € senza IVA. Le righe per il CV su progetti reali non dicono più “progetto di esercitazione”.",
+    "effect": "Corso, costo e testi, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "Videos checked again, one by one",
    "kind": "Correction",
    "text": "Ten weak videos are gone: product adverts, clips of a minute or two, and talks on rules that have changed. Twenty-two new ones take their place, chosen from their YouTube pages and, for many, parts of the transcript. Every video now says what it teaches, how long it is, and when a seller made it. The step on openings between MEP and structure still has no good free video.",
@@ -3155,16 +3171,17 @@
    "name": "buildingSMART Professional Certification – Foundation",
    "provider": "buildingSMART International",
    "url": "https://education.buildingsmart.org/foundation/",
-   "cost": "Exam fee (amount not published on the official page)",
+   "cost": "From €125 + VAT with a recognised course, €200 + VAT for the exam alone (IBIMI, Italy)",
    "lang": "EN",
-   "notes": "5 modules: BIM basics, ISO 19650, openBIM and IFC. Training and exam through registered training providers. The step after Entry level.",
-   "checked": "2026-12-22",
+   "notes": "5 modules: BIM basics, ISO 19650, openBIM and IFC. Training and exam through registered training providers. The step after Entry level. Exam fees read on the page of IBIMI, the Italian chapter; other countries differ.",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "certification",
    "it": {
-    "src": "ebeb4a55a355",
-    "notes": "5 moduli: basi del BIM, ISO 19650, openBIM e IFC. Formazione ed esame presso enti di formazione registrati. È il passo dopo l’Entry Level."
+    "cost": "Da 125 € + IVA con un corso riconosciuto, 200 € + IVA per il solo esame (IBIMI, Italia)",
+    "src": "ed1484618901",
+    "notes": "5 moduli: basi del BIM, ISO 19650, openBIM e IFC. Formazione ed esame presso enti di formazione registrati. È il passo dopo l’Entry Level. Costi dell’esame letti sulla pagina di IBIMI, il capitolo italiano; in altri Paesi sono diversi."
    }
   },
   {
@@ -5162,7 +5179,16 @@
    "it": {
     "src": "9e8872680a9d",
     "notes": "1 h 30 m di video, più esercizi, quiz e un progetto finale. Struttura delle cartelle, permessi, versioni, issue, revisioni, trasmissioni e report sullo stato. Attestato di completamento dopo un test finale (75% per superarlo). Insegna il software, non le regole della ISO 19650. Costo non indicato; per esercitarti ti serve l’accesso al software."
-   }
+   },
+   "startForRole": {
+    "cde": [
+     "qaqc"
+    ]
+   },
+   "gap": [
+    "It covers versions, reviews and permissions. Its page does not mention file names or metadata: for those, use the rules of your project.",
+    "Copre versioni, revisioni e permessi. La sua pagina non cita la codifica dei file né i metadati: per questi usa le regole del tuo progetto."
+   ]
   },
   {
    "topics": [

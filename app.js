@@ -655,6 +655,7 @@ const SENIOR_TEXT = {
 };
 // The same for the mid level (3-6 years): by discipline (arc, str, mep) or by the visitor's own role. The skills that are missing here are new also at mid level,
 // or ask everybody the same (laws, certification), so they keep the general exercise on purpose: see SAME_MID in scripts/check-plans.js
+// work: true = the exercise is done on a real project with other people, so its CV line is not called a practice project
 const MID_TEXT = {
   qaqc: {
     arc: {n:["Check an architectural model that a colleague made: rooms, doors, wall types and levels. Correct it together, then save the five most frequent errors as schedules or filters that the next project can reuse.", "Controlla un modello architettonico fatto da un collega: locali, porte, tipi di muro e livelli. Correggetelo insieme, poi salva i cinque errori più frequenti come abachi o filtri da riusare nel prossimo progetto."],
@@ -675,7 +676,7 @@ const MID_TEXT = {
     mgr: {n:["Apply the quality rule to one whole project: agree with the project manager which checks are made at each delivery, who signs them and how many hours they take.", "Applica la regola di qualità a un intero progetto: concorda con il project manager quali controlli si fanno a ogni consegna, chi li firma e quante ore richiedono."],
       o:["a quality plan for one project, with checks, signatures and hours for each delivery", "un piano della qualità per un progetto, con controlli, firme e ore per ogni consegna"],
       t:["explain to a project manager what the checks cost and which mistakes they avoid", "spiegare a un project manager quanto costano i controlli e quali errori evitano"]},
-    cde: {n:["Make the checks part of the approval workflow: a checklist that every file must pass before it is shared. Try it with two teams for two weeks and count the files that come back.", "Inserisci i controlli nel flusso di approvazione: una checklist che ogni file deve superare prima della condivisione. Provala con due team per due settimane e conta i file respinti."],
+    cde: {work: true, n:["Make the checks part of the approval workflow: a checklist that every file must pass before it is shared. Try it with two teams for two weeks and count the files that come back.", "Inserisci i controlli nel flusso di approvazione: una checklist che ogni file deve superare prima della condivisione. Provala con due team per due settimane e conta i file respinti."],
       o:["a checklist inside the approval workflow, tried by two teams for two weeks, with the files sent back", "una checklist nel flusso di approvazione, provata da due team per due settimane, con i file respinti"],
       t:["show where a file with a wrong name or missing metadata is stopped, and by whom", "mostrare dove viene fermato un file con codifica sbagliata o metadati mancanti, e da chi"]},
     dm: {n:["Run your data rules on two versions of the same models and measure what got better or worse. Put the errors in order of importance and agree with the BIM coordinator who corrects them.", "Applica le tue regole sui dati a due versioni degli stessi modelli e misura cosa è migliorato o peggiorato. Ordina gli errori per importanza e concorda con il BIM coordinator chi li corregge."],
@@ -710,7 +711,7 @@ const MID_TEXT = {
     spec: {n:["Take ten properties that a client asks for and map each one to the right IFC property set. Export, check them in a viewer and correct the mapping until all ten arrive.", "Prendi dieci proprietà richieste da un committente e associa ognuna al giusto set di proprietà IFC. Esporta, controllale in un visualizzatore e correggi la mappatura finché arrivano tutte e dieci."],
       o:["a mapping of ten requested properties to IFC, checked in a viewer", "una mappatura di dieci proprietà richieste verso IFC, verificata in un visualizzatore"],
       t:["say where a requested property ends up in the IFC, and correct it when it is missing", "dire dove finisce nell’IFC una proprietà richiesta, e correggerla quando manca"]},
-    coord: {n:["Write the IFC exchange rules of one project: IFC version, shared origin, what each team exports and when. Test them with all the teams before the first real delivery.", "Scrivi le regole di scambio IFC di un progetto: versione IFC, origine condivisa, cosa esporta ogni team e quando. Provale con tutti i team prima della prima consegna reale."],
+    coord: {work: true, n:["Write the IFC exchange rules of one project: IFC version, shared origin, what each team exports and when. Test them with all the teams before the first real delivery.", "Scrivi le regole di scambio IFC di un progetto: versione IFC, origine condivisa, cosa esporta ogni team e quando. Provale con tutti i team prima della prima consegna reale."],
       o:["one page of IFC exchange rules, tested with all the teams of one project", "una pagina di regole di scambio IFC, provata con tutti i team di un progetto"],
       t:["say before the first delivery which team’s export will cause problems, and why", "dire prima della prima consegna quale export darà problemi, e perché"]},
     dm: {n:["Follow ten properties of one project from the model to the IFC and to your report. Note where a value is lost or changes its name, and write the mapping that corrects it.", "Segui dieci proprietà di un progetto dal modello all’IFC e al tuo report. Annota dove un valore si perde o cambia nome, e scrivi la mappatura che lo corregge."],
@@ -753,7 +754,7 @@ const MID_TEXT = {
       o:["a test project that follows the CDE rules of a real capitolato informativo, with alternatives for what is not possible", "un progetto di prova che segue le regole sull’ACDat di un vero capitolato informativo, con alternative per ciò che non è possibile"],
       t:["show where each CDE rule of the client is in your platform, or what you offer instead", "mostrare dove si trova nella piattaforma ogni regola del committente, o cosa offri al suo posto"]}},
   bimorg: {
-    mgr: {n:["Write the company standard for one topic that causes errors, such as file names or model exchange: the rule, an example and who checks it. Try it with two teams and correct it with their comments.", "Scrivi lo standard aziendale per un tema che causa errori, come la codifica dei file o lo scambio dei modelli: la regola, un esempio e chi controlla. Provalo con due team e correggilo con i loro commenti."],
+    mgr: {work: true, n:["Write the company standard for one topic that causes errors, such as file names or model exchange: the rule, an example and who checks it. Try it with two teams and correct it with their comments.", "Scrivi lo standard aziendale per un tema che causa errori, come la codifica dei file o lo scambio dei modelli: la regola, un esempio e chi controlla. Provalo con due team e correggilo con i loro commenti."],
       o:["one company BIM standard, tried by two teams and corrected", "uno standard BIM aziendale, provato da due team e corretto"],
       t:["introduce a new rule, get two teams to follow it, and change it when their comments are right", "introdurre una nuova regola, farla seguire a due team, e cambiarla quando i loro commenti sono giusti"]}},
   cde: {
@@ -761,11 +762,11 @@ const MID_TEXT = {
       o:["a project set up in the CDE and tested with one user from each team", "un progetto impostato nell’ACDat e provato con un utente di ogni team"],
       t:["set up a new project without copying an old one, and explain the reason for each permission", "impostare un nuovo progetto senza copiarne uno vecchio, e spiegare il motivo di ogni permesso"]}},
   accadmin: {
-    cde: {n:["Manage one real project in ACC for a month: members by company and role, folder permissions and reviews. Check the permissions with a test user and write a short guide for the teams.", "Gestisci per un mese un progetto reale in ACC: membri per azienda e ruolo, permessi delle cartelle e revisioni. Controlla i permessi con un utente di prova e scrivi una breve guida per i team."],
+    cde: {work: true, n:["Manage one real project in ACC for a month: members by company and role, folder permissions and reviews. Check the permissions with a test user and write a short guide for the teams.", "Gestisci per un mese un progetto reale in ACC: membri per azienda e ruolo, permessi delle cartelle e revisioni. Controlla i permessi con un utente di prova e scrivi una breve guida per i team."],
       o:["one real project managed in ACC for a month, with checked permissions and a short guide for the teams", "un progetto reale gestito in ACC per un mese, con permessi verificati e una breve guida per i team"],
       t:["add a new company to a running project so that it sees only what it should", "aggiungere una nuova azienda a un progetto in corso in modo che veda solo ciò che deve"]}},
   ids: {
-    dm: {n:["Write one IDS with at least ten requirements for a real delivery: classes, properties and allowed values. Run it on two versions of the model and explain what changed.", "Scrivi un IDS con almeno dieci requisiti per una consegna reale: classi, proprietà e valori ammessi. Applicalo a due versioni del modello e spiega cosa è cambiato."],
+    dm: {work: true, n:["Write one IDS with at least ten requirements for a real delivery: classes, properties and allowed values. Run it on two versions of the model and explain what changed.", "Scrivi un IDS con almeno dieci requisiti per una consegna reale: classi, proprietà e valori ammessi. Applicalo a due versioni del modello e spiega cosa è cambiato."],
       o:["one IDS with ten requirements for a real delivery, run on two versions of the model", "un IDS con dieci requisiti per una consegna reale, applicato a due versioni del modello"],
       t:["turn a sentence of the client into a requirement that a program can check, and explain a failed result", "trasformare una frase del committente in un requisito controllabile da un programma, e spiegare un esito negativo"]}},
   sql: {
@@ -795,7 +796,7 @@ const mepSys = st => { const s = st || state(); return s.role === 'mod-mep' ? ME
 const testFor = t => { const own = ownText(t, state(), 't'); if (own) return own; const m = mepSys(), rd = t.id === 'revit' && revitDisc(state()); return tr(...(rd ? rd.test : t.id === 'revit' && state().level !== 'junior' ? KNOW_REVIT : t.id === 'revitmep' && m ? m.test : t.id === 'mepparams' && m ? m.ptest : KNOW[t.id] || ['',''])); };
 function cvFor(t){
   { const st = state(), own = CV_HEAD[t.id] && ownText(t, st, 'o', true);
-    if (own) return tr(...CV_HEAD[t.id]) + ': ' + own + (seniorText(t, st) || (st.level === 'senior' && t.nextSenior) ? '' : tr(' (practice project)',' (progetto di esercitazione)')); }
+    if (own) return tr(...CV_HEAD[t.id]) + ': ' + own + (seniorText(t, st) || (st.level === 'senior' && t.nextSenior) || (midText(t, st) || {}).work ? '' : tr(' (practice project)',' (progetto di esercitazione)')); }
   const senior = seniorStep(t, state(), stepGroup(state())) && CV_SENIOR[t.id], m = t.id === 'revitmep' && mepSys();
   const rd = t.id === 'revit' && revitDisc(state());
   const base = senior ? tr(...CV_SENIOR[t.id]) : rd ? tr(...rd.cv) : t.id === 'revit' && state().level !== 'junior' ? tr(...CV_REVIT) : tr(RESULT[t.id][0], RESULT[t.id][1]);
@@ -1429,7 +1430,7 @@ const brandBadge = (s, withLogo) => { const [name, rest] = splitName(s); const b
 const productLogo = t => /^Autodesk/.test(t.vendor) ? (/Revit/.test(t.vendor) ? 'autodeskrevit' : 'autodesk') : /^Trimble/.test(t.vendor) ? 'trimble' : null;
 const cidx = c => (DATA.courses || []).indexOf(c);
 const costChip = c => { const k = costKind(c); return `<span class="cchip ${k}">${ic({free:'fit', paid:'cost', unknown:'info'}[k])}${esc({free:tr('Free','Gratuito'), paid:tr('Paid','A pagamento'), unknown:tr('Cost not verified','Costo non verificato')}[k])}</span>`; };
-const costDetail = c => ['Free','Paid','_'].includes(c.cost) ? '' : /^(Up to )?[£€$]/.test(c.cost) ? tr('Fee: ','Costo: ') + COST(c.cost) : COST(c.cost);
+const costDetail = c => ['Free','Paid','_'].includes(c.cost) ? '' : /^(Up to )?[£€$]/.test(c.cost) ? tr('Fee: ','Costo: ') + COST(c.cost) : LANG === 'it' && c.it && c.it.cost ? c.it.cost : COST(c.cost);
 // Phones: the same content, but shorter. Details open with one tap; from 641 px the page is unchanged.
 const PHONE = matchMedia('(max-width:640px)');
 const folded = (title, html) => `<details class="fold"><summary>${esc(title)}</summary><div class="fbody">${html}</div></details>`;
@@ -1481,7 +1482,7 @@ function renderCourses(){
     const cd = costDetail(c), cdLong = PHONE.matches && cd.length > 26, noPrev = !c.preview && c.cost !== 'Free';
     return `
     <article class="ccard"${own ? ` id="course-${cidx(c)}"` : ''}${later(c) ? ' hidden' : ''} tabindex="-1" aria-label="${esc(c.name)}">
-      ${start && c.topics.some(id => plan[id] && bestCourse(id, st) === c) ? `<span class="inplan">${ic('fit')}${tr('Start with this one','Inizia da questo')}</span>` : ''}${inPlan && !byPlan ? `<span class="inplan">${ic('fit')}${tr('In your roadmap: phase','Nella tua roadmap: fase')} ${inPlan.phase}</span>` : ''}${ended(c) ? `<span class="inplan ended">${ic('info')}${tr('Ended: no later dates found','Terminato: nessuna data successiva trovata')}</span>` : ''}
+      ${start && Object.keys(plan).some(id => bestCourse(id, st) === c) ? `<span class="inplan">${ic('fit')}${tr('Start with this one','Inizia da questo')}</span>` : ''}${inPlan && !byPlan ? `<span class="inplan">${ic('fit')}${tr('In your roadmap: phase','Nella tua roadmap: fase')} ${inPlan.phase}</span>` : ''}${ended(c) ? `<span class="inplan ended">${ic('info')}${tr('Ended: no later dates found','Terminato: nessuna data successiva trovata')}</span>` : ''}
       <a class="cname" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}<span class="sr">${tr(' (official page, opens in a new tab)',' (pagina ufficiale, si apre in una nuova scheda)')}</span></a>
       <span class="prov">${brandBadge(c.provider, true)}</span>${swNote(c) ? `<p class="small muted swnote">${ic('info')}${esc(swNote(c))}</p>` : ''}${c.certNote ? `<p class="small muted swnote">${ic('info')}${esc(tr(c.certNote, c.certNote.replace(/^The certificate is (.+?)’s own, not an official (.+?) certification\.$/, 'Il certificato è di $1, non è una certificazione ufficiale $2.')))}</p>` : ''}
       <ul class="cfacts">
@@ -1779,8 +1780,11 @@ const examOk = st => st.goal === 'cert' && !(st.level === 'junior' && CERT_REQ[s
 // (a course, or a free guide when no course fits better); then the first free course, otherwise the first of the list.
 // Courses that need another skill first (notFirst) are chosen only when there is no other.
 // Seniors do not start from an entry-level course when there is something else (startForSenior marks a better start).
+// startForRole: the first course for one role only, when the usual one teaches another job (the CDE manager checks files, not models)
+const roleStart = (id, st) => (DATA.courses || []).find(c => !ended(c) && ((c.startForRole || {})[stepGroup(st)] || []).includes(id));
 const isIntro = c => !!c.juniorStart || /^(Entry|Basics|Level 1)/.test(c.level || '');
 const bestCourse = (id, st) => {
+  const own = roleStart(id, st); if (own) return own;
   const senior = st.level === 'senior', all = coursesFor(id, st), exam = all.find(c => c.examPrep); if (exam && examOk(st) && st.level !== 'junior') return exam;
   const cs0 = all.filter(c => !c.examPrep), items = cs0.concat(guidesFor(id)), marked = k => items.find(c => (c[k] || []).includes(id)), mark = (senior && marked('startForSenior')) || (st.level === 'mid' && marked('startForMid')) || marked('startFor'); if (mark) return mark;
   const easy = cs0.filter(c => !c.notFirst), fit = senior ? easy.filter(c => !isIntro(c)) : easy, cs = fit.length ? fit : easy.length ? easy : cs0; return cs.find(c => costKind(c) === 'free') || cs[0]; };
@@ -1792,7 +1796,7 @@ const startLink = c => isGuide(c) ? `<a href="${esc(safeUrl(c.url))}" target="_b
 const startMeta = c => [esc(splitName(c.provider)[0]), costKind(c) === 'free' ? tr(isGuide(c) ? 'free guide' : 'free', isGuide(c) ? 'guida gratuita' : 'gratuito') : costKind(c) === 'paid' ? tr('paid','a pagamento') : tr('cost not verified','costo non verificato'), c.lang === 'IT' && LANG !== 'it' ? 'in Italian' : c.lang === 'EN' && LANG === 'it' ? 'in inglese' : ''].filter(Boolean).join(', ');
 // Advanced Revit has three parts and no course found covers all of them: worksharing gets its own short source
 const WORKSHARE = /enabling-worksharing/;
-const extra = (id, st) => { const g = id === 'revit' && st.level !== 'junior' && guidesFor(id).find(c => WORKSHARE.test(c.url)); return g ? ` ${tr('For worksharing, add','Per il worksharing, aggiungi')} ${startLink(g)} (${esc(splitName(g.provider)[0])}, ${esc(g.length)}).` : ''; };
+const extra = (id, st) => { const r = roleStart(id, st); if (r && r.gap) return ` ${tr(...r.gap)}`; const g = id === 'revit' && st.level !== 'junior' && guidesFor(id).find(c => WORKSHARE.test(c.url)); return g ? ` ${tr('For worksharing, add','Per il worksharing, aggiungi')} ${startLink(g)} (${esc(splitName(g.provider)[0])}, ${esc(g.length)}).` : ''; };
 // The course to start with, the same as on the first page, and a way to the other courses
 function firstLine(id, st){
   const cs = otherCourses(id, st), c = bestCourse(id, st), card = `<a href="#skill/${esc(id)}">${tr('skill card','scheda della competenza')}</a>`, long = COURSES().some(x => x.long && !ended(x) && x.topics.includes(id));
