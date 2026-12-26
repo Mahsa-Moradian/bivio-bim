@@ -157,21 +157,11 @@ How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, se
 
 ## 5. Videos
 - [Normativa BIM: la nuova UNI 11337 Parte 0, un supporto al nuovo Codice dei contratti pubblici](https://www.youtube.com/watch?v=F5RPhkVb0P4), ASSOBIM, IT. For: UNI 11337 series and role certification, BIM obligation in Italian public works (D.Lgs. 36/2023, art. 43). 
-- [La figura del BIM Specialist alla luce della nuova UNI 11337-7](https://www.youtube.com/watch?v=TLiNxUSBmRE), Graitec Italia, IT. For: UNI 11337 series and role certification. 
-- [Obbligatorietà BIM 2025](https://www.youtube.com/watch?v=Q0mq0_vdfQM), BIMportale, IT. For: BIM obligation in Italian public works (D.Lgs. 36/2023, art. 43). 
-- [Approfondimento regole BIM dal 2025 - Avv. Barutta](https://www.youtube.com/watch?v=gZosbg7L5dE), Copernico Centro Studi, IT. For: BIM obligation in Italian public works (D.Lgs. 36/2023, art. 43). 
-- [Implementing IFC 4.3 in the Infrastructure Domain - Challenges and Opportunities](https://www.youtube.com/watch?v=DoG_9BbB5z8), buildingSMART International, EN. For: IFC and openBIM exchange. 
 - [Visualize Revit models in Power BI with Speckle](https://www.youtube.com/watch?v=5lzMUsai7vU), Speckle, EN. For: Power BI for BIM dashboards, Speckle. 
-- [BS EN ISO 19650-3:2020 launch, the UK BIM Framework & the National Digital Twin Programme](https://www.youtube.com/watch?v=Gw2dOtJAoew), BSI Group, EN. For: Asset information for operations (ISO 19650-3, AIR, handover), Digital twins (BIM to operations, IoT). BSI is the UK national standards body that publishes BS EN ISO 19650.
+- [BS EN ISO 19650-3:2020 launch, the UK BIM Framework & the National Digital Twin Programme](https://www.youtube.com/watch?v=Gw2dOtJAoew), BSI Group, EN. For: Asset information for operations (ISO 19650-3, AIR, handover), Digital twins (BIM to operations, IoT). 
 - [buildingSMART Data Dictionary (bSDD) session at InfraBIM Open 2023](https://www.youtube.com/watch?v=gie0ryGD3NQ), buildingSMART International, EN. For: bSDD (buildingSMART Data Dictionary). 
-- [Il buildingSMART Data Dictionary per i tuoi modelli BIM IFC](https://www.youtube.com/watch?v=95czAkmoIYw), ACCA software, IT. For: bSDD (buildingSMART Data Dictionary). 
 - [AEC Data Model API: Latest Features, Delta Queries & Roadmap](https://www.youtube.com/watch?v=zYV-jznr2Fs), Autodesk Developer, EN. For: Autodesk AEC Data Model API (APS). 
-- [Welcome to Speckle: The open data layer for AEC](https://www.youtube.com/watch?v=9YidTm0KExs), Speckle, EN. For: Speckle. 
-- [Autodesk Tandem 2024 Overview](https://www.youtube.com/watch?v=tZupdzQhliI), Autodesk Tandem, EN. For: Digital twins (BIM to operations, IoT), Asset information for operations (ISO 19650-3, AIR, handover). The title says 2024: newer Tandem features are not shown.
 - [Driving IFC 5 Alpha Forward with usBIM ifc5 - a Living Testbed for Next Gen openBIM](https://www.youtube.com/watch?v=lLT7l89-gDE), buildingSMART International, EN. For: IFC5. 
-- [Il principio "DNSH" e i Criteri Ambientali Minimi (CAM) nel settore delle costruzioni](https://www.youtube.com/watch?v=sQlxm-gUKlg), anceveneto, IT. For: CAM edilizia (Italian minimum environmental criteria, DM 24 Nov 2025). Publish date not verified. The building CAM were replaced by the DM of 24 Nov 2025: check that the video covers the current rules.
-- [What's New in ReCap Pro 2026: Scan to Mesh Workflow](https://www.youtube.com/watch?v=bxYAks4OUUs), Autodesk Building Solutions, EN. For: Point clouds and scan-to-BIM. 
-- [Checking models with Solibri](https://www.youtube.com/watch?v=Z7xYO7WqfNQ), Solibri Inc., EN. For: Rule-based model checking (Solibri), Data governance and model quality (QA/QC). 
 - [The Complete Revit Course for Architectural Design](https://www.youtube.com/watch?v=pQLrIcVxTy4), Archgyan Academy, EN. For: Revit modelling for your discipline (families, views, sheets, worksharing), Architectural families in Revit (doors, windows, facades). 
 - [Primo progetto in Revit - corso completo | adp workshop ✏️📐](https://www.youtube.com/watch?v=EywRwwE4HoQ), adp workshop, IT. For: Revit modelling for your discipline (families, views, sheets, worksharing). 
 - [Navisworks Clash Detection: Step-by-Step BIM Coordination Workflow](https://www.youtube.com/watch?v=2xcZ10rnW94), Bonro, EN. For: Clash detection and model coordination (Navisworks). 
@@ -180,6 +170,28 @@ How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, se
 - [AutoCAD for Beginners - Full University Course](https://www.youtube.com/watch?v=VtLXKU1PpRU), freeCodeCamp.org, EN. For: AutoCAD drawings and DWG exchange with Revit. 
 - [SQL Tutorial - Full Database Course for Beginners](https://www.youtube.com/watch?v=HXV3zeQKqGY), freeCodeCamp.org, EN. For: SQL and relational data modelling. 
 - [Python Tutorial for Beginners (with mini-projects)](https://www.youtube.com/watch?v=qwAFL1597eM), freeCodeCamp.org, EN. For: Python for BIM data. 
+- [BIM Conference 2025 | Normativa BIM e Codice degli Appalti con Barbara Salomone](https://www.youtube.com/watch?v=htm0uFxOO-g), NTI Italy, IT. For: BIM obligation in Italian public works (D.Lgs. 36/2023, art. 43). 
+- [Certificazione BIM: quali norme UNI 11337 devi conoscere per superare l’esame](https://www.youtube.com/watch?v=kY_ooKQYbMs), Adara Architettura - Centro di Formazione, IT. For: UNI 11337 series and role certification. 
+- [Nuovi CAM Edilizia: cosa cambia davvero? Le novità spiegate da Sergio Saporetti (MASE)](https://www.youtube.com/watch?v=FPl5obfCGg4), INGENIOvideo, IT. For: CAM edilizia (Italian minimum environmental criteria, DM 24 Nov 2025). 
+- [Export any Revit property to IFC using custom Property Sets](https://www.youtube.com/watch?v=SswHKtcM3mI), BIM me up!, EN. For: IFC and openBIM exchange. 
+- [#01 Scan to BIM Tutorial: Point Cloud to Revit Workflow](https://www.youtube.com/watch?v=SSF_sq2Ao74), BIM For Construction, EN. For: Point clouds and scan-to-BIM. 
+- [Creating Ruleset / Rules | Solibri Tutorials](https://www.youtube.com/watch?v=f06GNu1LkWE), Solibri Inc., EN. For: Rule-based model checking (Solibri). 
+- [Webinar | Come verificare i modelli BIM in modo rapido, affidabile e senza errori con Solibri](https://www.youtube.com/watch?v=O54jCHM_HaY), Harpaceas, IT. For: Rule-based model checking (Solibri), Data governance and model quality (QA/QC). 
+- [Getting Started with Quality Assurance using Autodesk Revit Model Checker](https://www.youtube.com/watch?v=lqMld9sJAWc), Man and Machine Limited, EN. For: Data governance and model quality (QA/QC). 
+- [Capitolato Informativo, Offerta Gestione e Piano Gestione Informativa](https://www.youtube.com/watch?v=6cmJBteWY5c), ASSOBIM, IT. For: Information requirements and plans (capitolato informativo, oGI, pGI). 
+- [Ambiente di Condivisione Dati — ACDat o CDE: configurazione e responsabilità del CDE Manager](https://www.youtube.com/watch?v=fHzoyavNyyk), Blumatica, IT. For: CDE management (ACDat). 
+- [What is a CDE? | ISO 19650 Common Data Environment Explained](https://www.youtube.com/watch?v=BNIIeABrGrs), BIMViktor, EN. For: CDE management (ACDat). 
+- [Dynamo Tutorial - Creating Your First Script](https://www.youtube.com/watch?v=kAxnquwYnyM), BIM Pure, EN. For: Dynamo. 
+- [Revit MEP Tutorial: The Only Guide You Need to Start](https://www.youtube.com/watch?v=gO0tjfUKDPU), SourceCAD, EN. For: Revit MEP systems and connectors (duct, pipe, electrical). 
+- [Revit MEP Impianto idraulico](https://www.youtube.com/watch?v=4D1eTaTkOtk), Biagio Zarbano, IT. For: Revit MEP systems and connectors (duct, pipe, electrical). 
+- [Shared Parameters in Revit: How and why you should use them](https://www.youtube.com/watch?v=AkDEGc5ATMY), The Electrical Department, EN. For: MEP parameters, families and schedules. 
+- [How to create an IDS (buildingSMART Information Delivery Specification)](https://www.youtube.com/watch?v=ZYwtz841XEU), Plannerly - The BIM Management Platform, EN. For: IDS 1.0 (Information Delivery Specification). 
+- [How to Detail Rebar in Revit (Beginner Tutorial)](https://www.youtube.com/watch?v=u1gUyW8aZBc), Nagash Architecture, EN. For: Reinforcement and structural drawings in Revit. 
+- [Understanding Sheets & Views in Revit 2024: A Step-by-Step Tutorial](https://www.youtube.com/watch?v=wYbIuzBYlaY), VERB Workshop, EN. For: Architectural drawings and schedules from the model. 
+- [Manage Project Members, Choose Access Levels, and Set Permissions | Autodesk Docs](https://www.youtube.com/watch?v=DT0E9LxRIco), Hagerman & Company, EN. For: Autodesk Forma / ACC hub and project administration. 
+- [Tekla Structures for Steel and Miscellaneous Detailing](https://www.youtube.com/watch?v=IeJvrAiJEq8), Tekla Software, EN. For: Tekla Structures (steel and concrete models). 
+- [Developing a Pro Revit Template | Revit Pure Live #057](https://www.youtube.com/watch?v=jOp9_aQnPjs), BIM Pure, EN. For: BIM organisation and company standards. 
+- [(AIR) How to create AIR Asset Information Requirements (for ISO 19650 Compliance)](https://www.youtube.com/watch?v=D66OzHpIxLA), Plannerly - The BIM Management Platform, EN. For: Asset information for operations (ISO 19650-3, AIR, handover). 
 
 
 ## 6. Tools and plugins
