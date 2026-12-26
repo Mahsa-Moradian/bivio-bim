@@ -204,6 +204,10 @@ An advert with several cities counts in each region.
 - Trentino-Alto Adige2 of 53
 - Tuscany2 of 53
 One advert each: Abruzzo, All Italy / remote, Campania, Sicily.
+### A larger study to compare
+Researchers, most of them at Politecnico di Milano, compared 261 LinkedIn adverts found with the word “BIM” in Milan, Rome and Naples with the four roles of UNI 11337-7. 187 of the 261 did not use enough of the standard’s terms to match any role. So read the tasks in an advert, not only its title.
+Adverts from November 2024. The study counts words, with a threshold set by its authors, so its numbers cannot be compared with the counts on this page. Source: Gatto et al., Buildings, 2025: https://www.mdpi.com/2075-5309/15/13/2323
+
 ### How the count works
 - An AI assistant finds and reads the adverts and fills in the table, so a reading mistake is possible. If you see one, tell me with the feedback form.
 - Each advert was open, or looked open, when it was read. 11 more could not be confirmed as open and are left out, with 6 that had closed.

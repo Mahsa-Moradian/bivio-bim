@@ -1878,6 +1878,20 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "A larger study on the job-advert page",
+   "kind": "New",
+   "text": "The page on what employers ask for now also cites a 2025 study of 261 LinkedIn adverts, most of its authors at Politecnico di Milano. Most of those adverts did not match any UNI 11337-7 role, so read the tasks and not only the title.",
+   "effect": "Text, no scores",
+   "topics": [],
+   "it": {
+    "src": "306815ad08e4",
+    "topic": "Uno studio più ampio nella pagina degli annunci",
+    "text": "La pagina su cosa chiedono gli annunci ora cita anche uno studio del 2025 su 261 annunci LinkedIn, con autori in gran parte del Politecnico di Milano. La maggior parte di quegli annunci non corrispondeva a nessun ruolo della UNI 11337-7: leggi quindi i compiti e non solo il titolo.",
+    "effect": "Testo, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "One source for job adverts, and roles as reference profiles",
    "kind": "Correction",
    "text": "Three older samples from LinkedIn and Indeed are gone from Italy now: the page with 53 public adverts leaves those two sites out, so the two together were confusing. Each plan now also says that companies use the same job title for different work.",
