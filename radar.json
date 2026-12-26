@@ -1878,6 +1878,34 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "Courses checked, free starts for three skills",
+   "kind": "New courses",
+   "text": "Company BIM standards and building operation data now start from a free source instead of a paid course. The Autodesk Forma step has a new first course, because the page of the old one said it was not available. New Italian material for information plans and IDS. Three weak or closed courses are gone.",
+   "effect": "Courses, no scores",
+   "topics": [
+    "bimorg",
+    "assetinfo",
+    "accadmin",
+    "infoplans",
+    "ids",
+    "cde",
+    "arcdocs",
+    "arcfam",
+    "clash",
+    "scan2bim",
+    "qaqc",
+    "iso7817",
+    "autocad"
+   ],
+   "it": {
+    "src": "2c48867c9231",
+    "topic": "Corsi controllati, inizio gratuito per tre competenze",
+    "text": "Gli standard BIM aziendali e i dati per la gestione dell’edificio ora partono da una fonte gratuita invece che da un corso a pagamento. Il passo su Autodesk Forma ha un nuovo primo corso, perché la pagina del precedente lo indicava come non disponibile. Nuovo materiale in italiano per i piani informativi e per l’IDS. Tre corsi deboli o chiusi sono stati tolti.",
+    "effect": "Corsi, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "A larger study on the job-advert page",
    "kind": "New",
    "text": "The page on what employers ask for now also cites a 2025 study of 261 LinkedIn adverts, most of its authors at Politecnico di Milano. Most of those adverts did not match any UNI 11337-7 role, so read the tasks and not only the title.",
@@ -3311,7 +3339,7 @@
    "cost": "Free",
    "lang": "EN",
    "notes": "4 h, certificate after 3 exams. Needs a BIMcollab ID and a BIMcollab Zoom licence or trial.",
-   "checked": "2026-12-21",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -3319,7 +3347,8 @@
    "it": {
     "src": "8b6f455697b1",
     "notes": "4 h, certificato dopo 3 esami. Servono un BIMcollab ID e una licenza o una prova di BIMcollab Zoom."
-   }
+   },
+   "level": "Expert (as stated by BIMcollab)"
   },
   {
    "topics": [
@@ -3352,7 +3381,7 @@
    "cost": "€180 + VAT",
    "lang": "IT",
    "notes": "8 h live online in two mornings or afternoons: 21 and 22 January 2027 (9:00–13:00) or 23 and 24 March 2027 (14:00–18:00). For the four UNI 11337-7 roles: how the exam works, theory review and a mock exam. For people who already know BIM. The exam is separate and not included. The provider is also a certification body; the page says that the course does not guarantee passing.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -3374,7 +3403,7 @@
    "cost": "€1,700",
    "lang": "IT",
    "notes": "Fully online, 60 CFU, one year. Started 12 Nov 2026; late applications 9 Nov 2026 – 19 Feb 2027.",
-   "checked": "2026-12-21",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "long": true,
@@ -3404,25 +3433,6 @@
    "it": {
     "src": "041e3daa909b",
     "notes": "12 mesi, Milano. Le iscrizioni 2026–27 si sono chiuse il 12 ott 2026; tieni d’occhio la prossima edizione. Durata: 12 mesi (edizione ott 2026 – ott 2027). Quota: non verificata, è nel bando ufficiale."
-   }
-  },
-  {
-   "topics": [
-    "cde"
-   ],
-   "name": "Percorso formativo per la certificazione di CDE Manager",
-   "provider": "ANCE Macerata",
-   "url": "https://macerata.ance.it/2026/08/05/bim-e-appalti-pubblici-al-via-il-percorso-per-diventare-cde-manager-certificato/?print=pdf",
-   "cost": "Up to €600",
-   "lang": "IT",
-   "notes": "12 h on demand plus Accredia certification exam. Announced for ANCE Macerata member companies; eligibility not confirmed.",
-   "checked": "2026-12-21",
-   "rating": null,
-   "ratingCount": null,
-   "kind": "course",
-   "it": {
-    "src": "cacf9aad3928",
-    "notes": "12 h on demand più l’esame di certificazione accreditato Accredia. Annunciato per le imprese associate ad ANCE Macerata; requisiti di accesso non confermati."
    }
   },
   {
@@ -3694,7 +3704,6 @@
   {
    "topics": [
     "iso19650",
-    "cde",
     "qaqc"
    ],
    "name": "Building Smarter: BIM in Practice (specialization)",
@@ -4049,17 +4058,17 @@
    "name": "Identify and resolve clash and constructability issues between Revit and Navisworks",
    "provider": "Autodesk Learning",
    "url": "https://www.autodesk.com/learn/ondemand/course/identify-and-resolve-clash-and-constructability-issues-between-revit-and",
-   "cost": "_",
+   "cost": "Free",
    "lang": "EN",
-   "notes": "Revit and Navisworks Manage. Length, cost and course language are not stated on the page.",
+   "notes": "A short path in Revit and Navisworks Manage: combine the models, run a clash test, report the conflict as an Issue, then correct it in Revit and close it. Length and course language not stated; it may show an older version. Autodesk's learning page says its skill-builder courses are free; the course page itself does not state the cost.",
    "checked": "2026-12-22",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "softwareCo": "vendor",
    "it": {
-    "src": "c7dc948ac7c9",
-    "notes": "Revit e Navisworks Manage. Durata, costo e lingua del corso non sono indicati nella pagina."
+    "src": "eac35de91aeb",
+    "notes": "Un percorso breve in Revit e Navisworks Manage: unire i modelli, eseguire un clash test, segnalare il conflitto come Issue, poi correggerlo in Revit e chiuderlo. Durata e lingua del corso non indicate; potrebbe mostrare una versione meno recente. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo."
    }
   },
   {
@@ -4079,26 +4088,6 @@
    "it": {
     "src": "b199a9eb7f5f",
     "notes": "2 h 24 m, livello intermedio. Uscito l’11 mag 2020. Il link porta alla pagina di Lynda.com, oggi parte di LinkedIn Learning."
-   }
-  },
-  {
-   "topics": [
-    "accadmin"
-   ],
-   "name": "Project Administration (Autodesk Construction Cloud Learning Center)",
-   "provider": "Autodesk Construction Cloud Learning Center",
-   "url": "https://learnacc.autodesk.com/administration-project-administration",
-   "cost": "_",
-   "lang": "EN",
-   "notes": "29 min in 9 lessons: creating and setting up projects, members, roles, company affiliations and permissions. Registration required; cost not stated.",
-   "checked": "2026-12-22",
-   "rating": null,
-   "ratingCount": null,
-   "kind": "course",
-   "softwareCo": "vendor",
-   "it": {
-    "src": "ef5953a4250e",
-    "notes": "29 min in 9 lezioni: creare e configurare i progetti, membri, ruoli, aziende e permessi. Serve la registrazione; costo non indicato."
    }
   },
   {
@@ -4167,17 +4156,17 @@
    "name": "Introduction to ReCap Professional",
    "provider": "Autodesk Learning",
    "url": "https://www.autodesk.com/learn/ondemand/course/introduction-to-recap-professional",
-   "cost": "_",
+   "cost": "Free",
    "lang": "EN",
-   "notes": "Importing laser scans, registering them into point clouds, navigating, measuring and scan regions. Covers the point-cloud half of scan-to-BIM only: the page does not mention modelling in Revit. Level, length and cost not stated.",
+   "notes": "Importing laser scans, registering them into point clouds, navigating, measuring and scan regions. Covers the point-cloud half of scan-to-BIM only: the page does not mention modelling in Revit. Level and length not stated. Autodesk's learning page says its skill-builder courses are free; the course page itself does not state the cost.",
    "checked": "2026-12-22",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "softwareCo": "vendor",
    "it": {
-    "src": "6f2cbe23ea8a",
-    "notes": "Importare scansioni laser, registrarle in nuvole di punti, navigazione, misure e regioni di scansione. Copre solo la parte dello scan-to-BIM sulla nuvola di punti: la pagina non cita la modellazione in Revit. Livello, durata e costo non indicati."
+    "src": "3213c4ec1c54",
+    "notes": "Importare scansioni laser, registrarle in nuvole di punti, navigazione, misure e regioni di scansione. Copre solo la parte dello scan-to-BIM sulla nuvola di punti: la pagina non cita la modellazione in Revit. Livello e durata non indicati. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo."
    }
   },
   {
@@ -4390,7 +4379,7 @@
    "level": "Entry (little or no BIM experience)",
    "length": "30 min",
    "notes": "30 min on-demand video course, self-paced. Free online exam on the buildingSMART International platform: 10 questions in 10 minutes, up to 3 attempts (24 h apart). Passing gives the buildingSMART Entry Level badge: a digital badge, not a certificate. No expiry, no prerequisites. Course and exam are free. Course language not stated; the IBIMI page is in Italian. The next step is the Foundation certification.",
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "juniorStart": true,
@@ -4413,7 +4402,7 @@
    "level": "Basics (for construction professionals)",
    "length": "14 h",
    "notes": "14 h e-learning, modules in order. Prepares for the buildingSMART Foundation exam (the page says it prepares for the professional certification exam \"Foundation\" and follows the buildingSMART Learning Outcome Framework). Covers BIM history, Italian rules, technical specifications, the roles (BIM Manager, CDE Manager, BIM Coordinator, BIM Specialist) and openBIM. Course page, programme and CFP credits are Italian; a course language is not stated separately. Listed by IBIMI buildingSMART Italia as a recognised training body for \"BIM Fondamenti\".",
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "softwareCo": "vendor",
@@ -4436,7 +4425,7 @@
    "level": "Basics (no requirements)",
    "length": "12 h",
    "notes": "12 h: 6 h of on-demand video in 3 modules plus 6 h of self-study, access for 12 months. Prepares for the buildingSMART individual qualification exam (\"Qualificazione Individuale\"; IBIMI lists this course under \"BIM Fondamenti\"). Exam alone: €150, paid to buildingSMART International; a second attempt costs €100 more. Covers openBIM, IFC, MVD, IDM, BCF and the BIM roles. The page gives 12 CFP for architects in one place and 20 CFP in another. Course page in Italian; a course language is not stated separately.",
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "softwareCo": "vendor",
@@ -4550,7 +4539,7 @@
    }
   },
   {
-   "checked": "2026-12-23",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4573,7 +4562,7 @@
    }
   },
   {
-   "checked": "2026-12-23",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4639,7 +4628,7 @@
    "cost": "Paid",
    "lang": "IT",
    "notes": "19 h on demand, access for 6 months, with guided exercises and a final exam. Architectural basics: levels and grids, walls, floors, roofs, stairs, families, schedules, views and sheets. 19 CFP listed. Revit version not stated; software not included. The page is in Italian; it does not state the course language separately.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4652,7 +4641,9 @@
   },
   {
    "topics": [
-    "revit"
+    "revit",
+    "arcdocs",
+    "arcfam"
    ],
    "name": "Revit 2027 pacchetto completo (basic + advanced)",
    "provider": "LavoriPubblici.it (Grafill)",
@@ -4660,7 +4651,7 @@
    "cost": "Paid",
    "lang": "IT",
    "notes": "46 h of on-demand video in 20 lessons; 6 months of access for each of the two levels. Basic: project set-up, building elements, families, schedules and sheets. Advanced: phases, complex roofs, structure, terrain and parametric families. The page does not mention worksharing. Software not included. The page is in Italian; it does not state the course language separately.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4699,7 +4690,7 @@
    "cost": "Paid",
    "lang": "IT",
    "notes": "24 h on demand in 6 modules, with exercises. Parametric geometry, Revit data, Excel link and Dynamo Player. For people who already use Revit well; Revit needed. Dynamo version not stated.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4738,7 +4729,7 @@
    "cost": "Paid",
    "lang": "IT",
    "notes": "About 4 h of on-demand video, access for 6 months, version 2026. Model review, clash detection, 4D with TimeLiner and quantities. The page says \"Italian / English\" without saying which is the audio. It is not clear whether the official Autodesk exam is included: ask before buying.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4758,7 +4749,7 @@
    "cost": "€290 + VAT",
    "lang": "IT",
    "notes": "8 h live online: 26 and 27 February 2027, 9:00–13:00. The company management system for digital processes: scope, leadership, operations, ACDat, evaluation and improvement. Counts as the 8 h yearly update for BIM Manager certification, says the page. The page is in Italian; it does not state the course language separately.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4779,7 +4770,7 @@
    "cost": "Paid",
    "lang": "IT",
    "notes": "18 h of video lessons, access for 6 months. Company BIM: internal standards, quality control and change management, with UNI 11337, ISO 19650 and D.Lgs. 36/2023. The page is in Italian; it does not state the course language separately.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -4851,23 +4842,28 @@
   },
   {
    "topics": [
-    "clash"
+    "clash",
+    "cde",
+    "ids"
    ],
    "name": "BIM Coordination with ISO 19650: Clash Detection and IFC",
    "provider": "EDWartens UK",
    "url": "https://edwartens.co.uk/free/bim-coordination-iso-19650-clash-detection",
    "cost": "Free",
    "lang": "EN",
-   "notes": "About 7 h, self-paced, 14 modules, updated Oct 2026. Federated models, clash tests and tolerances, clash matrix, BCF issues and reports, in Navisworks or the free Bonsai. Optional certificate: £19 including VAT; it is the provider’s own. The Navisworks videos are by other authors.",
-   "checked": "2026-12-25",
+   "notes": "About 7 h, self-paced, 14 modules, updated Oct 2026. Federated models, clash tests and tolerances, clash matrix, BCF issues and reports, in Navisworks or the free Bonsai. Optional certificate: £19 including VAT; it is the provider’s own. The Navisworks videos are by other authors. One module is on the CDE (states, status codes, revisions, naming) and one on IDS: checking IFC models with the free Bonsai and IfcTester.",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "length": "7 h",
    "it": {
-    "src": "62736c0aa2c0",
-    "notes": "Circa 7 h, studio autonomo, 14 moduli, aggiornato ott 2026. Modelli federati, test delle interferenze e tolleranze, matrice delle interferenze, issue BCF e report, in Navisworks o nel gratuito Bonsai. Certificato facoltativo: 19 £ IVA inclusa; è rilasciato dall’ente stesso. I video su Navisworks sono di altri autori."
-   }
+    "src": "6cb2e6f8f1ab",
+    "notes": "Circa 7 h, studio autonomo, 14 moduli, aggiornato ott 2026. Modelli federati, test delle interferenze e tolleranze, matrice delle interferenze, issue BCF e report, in Navisworks o nel gratuito Bonsai. Certificato facoltativo: 19 £ IVA inclusa; è rilasciato dall’ente stesso. I video su Navisworks sono di altri autori. Un modulo è sull’ACDat (stati, codici di stato, revisioni, codifica) e uno sull’IDS: controllo di modelli IFC con i gratuiti Bonsai e IfcTester."
+   },
+   "startFor": [
+    "clash"
+   ]
   },
   {
    "topics": [
@@ -4891,6 +4887,7 @@
   },
   {
    "topics": [
+    "assetinfo",
     "iso7817"
    ],
    "name": "Guidance Part D: Developing information requirements (Edition 2)",
@@ -4898,15 +4895,18 @@
    "url": "https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-D_Developing-information-requirements_Edition-2.pdf",
    "cost": "Free",
    "lang": "EN",
-   "notes": "PDF guide, February 2021. Section 2 explains the level of information need and Annex A has worked examples of information requirements. It cites BS EN 17412-1, the standard that ISO 7817-1 replaced, and UK practice, not Italian rules.",
-   "checked": "2026-12-24",
+   "notes": "PDF guide, February 2021. Section 2 explains the level of information need and Annex A has worked examples of information requirements. It cites BS EN 17412-1, the standard that ISO 7817-1 replaced, and UK practice, not Italian rules. Sections 1.3 and 1.4 explain the requirements of the organisation (OIR) and of the asset (AIR): what they are for, who writes them, when. One worked example is on maintenance and repairs.",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "guide",
    "it": {
-    "src": "63cc4bbf0be4",
-    "notes": "Guida in PDF, febbraio 2021. La sezione 2 spiega il livello di fabbisogno informativo e l’Allegato A contiene esempi svolti di requisiti informativi. Cita la BS EN 17412-1, la norma sostituita dalla ISO 7817-1, e la pratica britannica, non le norme italiane."
-   }
+    "src": "c1a424a35737",
+    "notes": "Guida in PDF, febbraio 2021. La sezione 2 spiega il livello di fabbisogno informativo e l’Allegato A contiene esempi svolti di requisiti informativi. Cita la BS EN 17412-1, la norma sostituita dalla ISO 7817-1, e la pratica britannica, non le norme italiane. Le sezioni 1.3 e 1.4 spiegano i requisiti dell’organizzazione (OIR) e dell’asset (AIR): a che cosa servono, chi li scrive, quando. Un esempio svolto riguarda manutenzione e riparazioni."
+   },
+   "startFor": [
+    "assetinfo"
+   ]
   },
   {
    "topics": [
@@ -4949,26 +4949,6 @@
    "it": {
     "src": "1b8a3c24cd39",
     "notes": "On demand, 12 mesi di accesso, 12 moduli da zero: disegno, layer, blocchi, stampa, 3D e tre progetti guidati. La pagina non dice se l’IVA è inclusa, né la versione di AutoCAD. L’esame Autodesk non è incluso."
-   }
-  },
-  {
-   "topics": [
-    "autocad"
-   ],
-   "name": "AutoCAD 2D",
-   "provider": "Sin Tesi Forma (on LavoriPubblici.it)",
-   "url": "https://www.lavoripubblici.it/prodotti/AutoCAD-2D/740",
-   "cost": "_",
-   "lang": "IT",
-   "notes": "5 h video course in 12 lessons, from the interface to a printed PDF sheet; 5 CFP for architects and engineers according to the page. AutoCAD version and date not stated; the exercise files are in an old format, so it may be an older course.",
-   "checked": "2026-12-25",
-   "rating": null,
-   "ratingCount": null,
-   "kind": "course",
-   "length": "5 h",
-   "it": {
-    "src": "6a2543df591a",
-    "notes": "Videocorso di 5 h in 12 lezioni, dall’interfaccia a una tavola stampata in PDF; 5 CFP per architetti e ingegneri secondo la pagina. Versione di AutoCAD e data non indicate; i file di esercizio sono in un formato vecchio, quindi può essere un corso meno recente."
    }
   },
   {
@@ -5042,7 +5022,7 @@
    "cost": "Free",
    "lang": "EN",
    "notes": "4 h, self-paced, for beginners; certificate after an exam. Validate models with smart views and assign issues, in the free version of BIMcollab Zoom. Needs a BIMcollab ID. Clash detection is not in the free version.",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
@@ -5081,9 +5061,9 @@
    "name": "Check standards compliance on building projects using Revit",
    "provider": "Autodesk",
    "url": "https://www.autodesk.com/learn/ondemand/module/check-standards-compliance-on-building-projects-using-revit",
-   "cost": "_",
+   "cost": "Free",
    "lang": "EN",
-   "notes": "30 min module with a practice file: set up and run Autodesk Model Checker for Revit, read the report and approve a model for handover. The practice file is for Revit 2021 or later. For people who already use Revit.",
+   "notes": "30 min module with a practice file: set up and run Autodesk Model Checker for Revit, read the report and approve a model for handover. The practice file is for Revit 2021 or later. For people who already use Revit. Autodesk's learning page says its skill-builder courses are free; the course page itself does not state the cost.",
    "checked": "2026-12-20",
    "rating": null,
    "ratingCount": null,
@@ -5095,8 +5075,8 @@
     "qaqc"
    ],
    "it": {
-    "src": "dac8a0d7d32a",
-    "notes": "Modulo di 30 min con un file di esercizio: configurare ed eseguire Autodesk Model Checker per Revit, leggere il report e approvare un modello per la consegna. Il file di esercizio è per Revit 2021 o successivo. Per chi usa già Revit."
+    "src": "7bc56cf54da1",
+    "notes": "Modulo di 30 min con un file di esercizio: configurare ed eseguire Autodesk Model Checker per Revit, leggere il report e approvare un modello per la consegna. Il file di esercizio è per Revit 2021 o successivo. Per chi usa già Revit. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo."
    }
   },
   {
@@ -5196,9 +5176,9 @@
    "name": "Learn Forma Data Management in 90 minutes",
    "provider": "Autodesk Learning",
    "url": "https://www.autodesk.com/learn/ondemand/course/learn-forma-data-management-in-90-minutes",
-   "cost": "_",
+   "cost": "Free",
    "lang": "EN",
-   "notes": "1 h 30 m of video, plus exercises, quizzes and a final project. Folder structure, permissions, versions, issues, reviews, transmittals and status reports. A completion certificate after a final test (75% to pass). It teaches the software, not the ISO 19650 rules. Cost not stated; to practise you need access to the software.",
+   "notes": "1 h 30 m of video, plus exercises, quizzes and a final project. Folder structure, permissions, versions, issues, reviews, transmittals and status reports. A completion certificate after a final test (75% to pass). It teaches the software, not the ISO 19650 rules. Autodesk's learning page says its skill-builder courses are free; the course page itself does not state the cost. To practise you need access to the software.",
    "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
@@ -5206,8 +5186,8 @@
    "length": "1 h 30 m",
    "softwareCo": "vendor",
    "it": {
-    "src": "9e8872680a9d",
-    "notes": "1 h 30 m di video, più esercizi, quiz e un progetto finale. Struttura delle cartelle, permessi, versioni, issue, revisioni, trasmissioni e report sullo stato. Attestato di completamento dopo un test finale (75% per superarlo). Insegna il software, non le regole della ISO 19650. Costo non indicato; per esercitarti ti serve l’accesso al software."
+    "src": "019e4527560c",
+    "notes": "1 h 30 m di video, più esercizi, quiz e un progetto finale. Struttura delle cartelle, permessi, versioni, issue, revisioni, trasmissioni e report sullo stato. Attestato di completamento dopo un test finale (75% per superarlo). Insegna il software, non le regole della ISO 19650. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo. Per esercitarti ti serve l’accesso al software."
    },
    "startForRole": {
     "cde": [
@@ -5395,6 +5375,127 @@
    "it": {
     "src": "ec72584f5b92",
     "notes": "Cinque articoli passo dopo passo, aggiornati ad aprile 2026: la prima regola di interferenza nel Ruleset Manager, aggiungere regole, ruoli e perfezionare due ruleset. Usano i modelli di esempio installati con Solibri. Lettura gratuita; per modificare le regole serve Solibri Advanced o Premium."
+   }
+  },
+  {
+   "topics": [
+    "bimorg"
+   ],
+   "name": "Corporate standards and documentation (BIM Management certification prep)",
+   "provider": "Autodesk Learning",
+   "url": "https://www.autodesk.com/learn/ondemand/course/bim-management-for-building-design-cert-prep/module/3jTsg8V1fomuB9hTrQ7EAf",
+   "cost": "Free",
+   "lang": "EN",
+   "notes": "1 h module: company BIM standards, project and content templates, templates for the BIM Execution Plan, best practices, training paths, and an exercise on the health check of a model. Part of a course that prepares for an Autodesk exam; the exam is paid and not needed here. It does not follow UNI 11337. Autodesk's learning page says its certification prep courses are free; this page itself does not state the cost.",
+   "checked": "2026-12-10",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "course",
+   "length": "1 h",
+   "softwareCo": "vendor",
+   "it": {
+    "src": "99f6dc157a0d",
+    "notes": "Modulo di 1 h: standard BIM aziendali, template di progetto e di contenuti, template per il BIM Execution Plan, buone pratiche, percorsi di formazione e un esercizio sul controllo dello stato di un modello. Fa parte di un corso che prepara a un esame Autodesk; l’esame è a pagamento e qui non serve. Non segue la UNI 11337. La pagina di formazione di Autodesk dice che i suoi corsi di preparazione alla certificazione sono gratuiti; questa pagina non indica il costo."
+   }
+  },
+  {
+   "topics": [
+    "bimorg",
+    "assetinfo"
+   ],
+   "name": "BIM Planning for Facility Owners",
+   "provider": "Penn State University (CIC Research Program)",
+   "url": "https://psu.pb.unizin.org/bimplanningforowners/?p=28",
+   "cost": "Free",
+   "lang": "EN",
+   "notes": "Open online book, 2019. How an organisation plans BIM: strategy, then processes, information needs, tools and training. Chapter 3 helps an owner decide which building data to record. Written for US owners: it cites US standards, not ISO 19650 or UNI 11337.",
+   "checked": "2026-12-26",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "guide",
+   "it": {
+    "src": "88c191cdd326",
+    "notes": "Libro online aperto, 2019. Come un’organizzazione pianifica il BIM: strategia, poi processi, fabbisogni informativi, strumenti e formazione. Il capitolo 3 aiuta un proprietario a decidere quali dati dell’edificio registrare. Scritto per proprietari statunitensi: cita norme USA, non la ISO 19650 o la UNI 11337."
+   }
+  },
+  {
+   "topics": [
+    "arcdocs"
+   ],
+   "name": "Documentation for architectural design (Revit certification prep)",
+   "provider": "Autodesk Learning",
+   "url": "https://www.autodesk.com/learn/ondemand/course/revit-architectural-design-cert-prep/module/5jub3hSHLcoNaBemUti6j0",
+   "cost": "Free",
+   "lang": "EN",
+   "notes": "2 h 35 m module in 19 parts, with exercises and practice files: view templates, filters, crop and plan regions, revisions, legends, detail and drafting views. The step after the basics. First recorded in Revit 2023, with some videos updated to Revit 2027. Autodesk's learning page says its certification prep courses are free; this page itself does not state the cost.",
+   "checked": "2026-12-26",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "course",
+   "length": "2 h 35 m",
+   "softwareCo": "vendor",
+   "notFirst": true,
+   "it": {
+    "src": "1af34dc3f12c",
+    "notes": "Modulo di 2 h 35 m in 19 parti, con esercizi e file di pratica: modelli di vista, filtri, ritagli e regioni di pianta, revisioni, legende, viste di dettaglio e di disegno. Il passo dopo le basi. Registrato in origine con Revit 2023, con alcuni video aggiornati a Revit 2027. La pagina di formazione di Autodesk dice che i suoi corsi di preparazione alla certificazione sono gratuiti; questa pagina non indica il costo."
+   }
+  },
+  {
+   "topics": [
+    "cde"
+   ],
+   "name": "Guidance Part C: Facilitating the common data environment",
+   "provider": "UK BIM Framework",
+   "url": "https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-C_Facilitating-the-common-data-environment-workflow-and-technical-solutions_Edition-1.pdf",
+   "cost": "Free",
+   "lang": "EN",
+   "notes": "PDF guide of about 30 pages, September 2020. Container states, status codes, revisions and metadata, with an 18-step example that follows one drawing from work in progress to published. The status codes are those of the UK annex to ISO 19650-2, not Italian rules.",
+   "checked": "2026-12-26",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "guide",
+   "it": {
+    "src": "6e3c6e1c9199",
+    "notes": "Guida in PDF di circa 30 pagine, settembre 2020. Stati dei contenitori, codici di stato, revisioni e metadati, con un esempio in 18 passaggi che segue un elaborato dalla lavorazione alla pubblicazione. I codici di stato sono quelli dell’allegato britannico alla ISO 19650-2, non regole italiane."
+   }
+  },
+  {
+   "topics": [
+    "infoplans"
+   ],
+   "name": "FAQ GIS BIM: gestione informativa digitale delle costruzioni",
+   "provider": "PNRR Task force digitalizzazione (Regione Siciliana website)",
+   "url": "https://www.regione.sicilia.it/sites/default/files/2025-12/GESTIONE%20INFORMATIVA%20DIGITALE%20DELLE%20COSTRUZIONI%20-%20FAQ%20e%20matrice%20per%20fasi.pdf",
+   "cost": "Free",
+   "lang": "IT",
+   "notes": "PDF in questions and answers, November 2025: what the capitolato informativo, the oGI and the pGI must contain, who writes them and when, and a table by project phase. It follows D.Lgs. 36/2023 with the D.Lgs. 209/2024 changes. Older than the ministry's guidelines of February 2026; it is reading, without exercises.",
+   "checked": "2026-12-26",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "guide",
+   "it": {
+    "src": "23bbc4ed61d9",
+    "notes": "PDF a domande e risposte, novembre 2025: che cosa devono contenere il capitolato informativo, l’oGI e il pGI, chi li scrive e quando, con una tabella per fasi del progetto. Segue il D.Lgs. 36/2023 con le modifiche del D.Lgs. 209/2024. È precedente alle linee guida del ministero di febbraio 2026; è una lettura, senza esercizi."
+   }
+  },
+  {
+   "topics": [
+    "ids"
+   ],
+   "name": "IDS: cos’è, a cosa serve e come funziona",
+   "provider": "BibLus (ACCA software)",
+   "url": "https://biblus.acca.it/ids-cose-e-a-cosa-serve/",
+   "cost": "Free",
+   "lang": "IT",
+   "notes": "Article, May 2026, on IDS 1.0: how an IDS is built, examples of requirements (such as fire resistance on every wall) and what an IDS cannot check. It has no step-by-step exercise, and it presents ACCA's own software.",
+   "checked": "2026-11-12",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "guide",
+   "softwareCo": "vendor",
+   "it": {
+    "src": "f09ada744a4c",
+    "notes": "Articolo, maggio 2026, su IDS 1.0: come è fatto un IDS, esempi di requisiti (come la resistenza al fuoco su ogni muro) e che cosa un IDS non può controllare. Non ha un esercizio passo per passo e presenta il software di ACCA."
    }
   }
  ],

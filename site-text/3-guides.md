@@ -122,6 +122,7 @@ Sources
 - BRE: ISO 19650 certification for individuals
 - buildingSMART: professional certification programme
 - IBIMI: buildingSMART Entry Level badge
+- IBIMI: buildingSMART Foundation exam
 - BSI: ISO 19650 Part 1 Fundamentals, on demand
 - Plannerly: ISO 19650 Expert
 - Autodesk: Certified Professional in Revit for Electrical Design
@@ -206,8 +207,7 @@ An advert with several cities counts in each region.
 One advert each: Abruzzo, All Italy / remote, Campania, Sicily.
 ### A larger study to compare
 Researchers, most of them at Politecnico di Milano, compared 261 LinkedIn adverts found with the word “BIM” in Milan, Rome and Naples with the four roles of UNI 11337-7. 187 of the 261 did not use enough of the standard’s terms to match any role. So read the tasks in an advert, not only its title.
-Adverts from November 2024. The study counts words, with a threshold set by its authors, so its numbers cannot be compared with the counts on this page. Source: Gatto et al., Buildings, 2025: https://www.mdpi.com/2075-5309/15/13/2323
-
+Adverts from November 2024. The study counts words, with a threshold set by its authors, so its numbers cannot be compared with the counts on this page. Source: Gatto et al., Buildings, 2025
 ### How the count works
 - An AI assistant finds and reads the adverts and fills in the table, so a reading mistake is possible. If you see one, tell me with the feedback form.
 - Each advert was open, or looked open, when it was read. 11 more could not be confirmed as open and are left out, with 6 that had closed.
@@ -506,11 +506,10 @@ Why:
 - Named in 17 of 53 public Italian BIM job ads (a sample from 25 December 2026, not market statistics).
 ### Courses
 Cost and language as shown on the official page on the date checked; prices can change.
-- Building Smarter: BIM in Practice (specialization)Coursera (L&T EduTech) · Paid · English
 - BIM ISO 19650 Pro: CDE & Information ManagementUdemy (Amir Karami) · Paid · English · Length: 3 h 30 m
-- Learn Forma Data Management in 90 minutesAutodesk Learning · Cost not verified · English · Length: 1 h 30 m · By a software company. The course may also show its own product.
+- BIM Coordination with ISO 19650: Clash Detection and IFCEDWartens UK · Free · English
+- Learn Forma Data Management in 90 minutesAutodesk Learning · Free · English · Length: 1 h 30 m · By a software company. The course may also show its own product.
 - Master BIM e CDE Manager, BIM Coordinator, BIM SpecialistUniversità di Pisa · Paid · Italian
-- Percorso formativo per la certificazione di CDE ManagerANCE Macerata · Paid · Italian · Length: 12 h
 ### Sources
 - TeamSystem: BIM obligation and ACDat
 - CNI: certifiable BIM roles
@@ -589,7 +588,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 - Corso online per IFC openBIM expertACCA software · Paid · Italian · Length: 12 h · By a software company. The course may also show its own product.
 - Fondamenti BIM (e-learning)Blumatica · Paid · Italian · Length: 14 h · By a software company. The course may also show its own product.
 - Guida pratica all’utilizzo di SolibriHarpaceas · Paid · Italian · Length: 5 h · By a software reseller.
-- Identify and resolve clash and constructability issues between Revit and NavisworksAutodesk Learning · Cost not verified · English · By a software company. The course may also show its own product.
+- Identify and resolve clash and constructability issues between Revit and NavisworksAutodesk Learning · Free · English · By a software company. The course may also show its own product.
 - IFC-101: free IFC crash course with PythonSigma Dimensions (via OSArch) · Free · English
 - ISO 19650 ExpertPlannerly · Free · Language not stated · By a software company. The course may also show its own product.
 - Navisworks: Clash DetectionLinkedIn Learning (Brian Myers) · Paid · English · Length: 2 h 24 m
