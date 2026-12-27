@@ -11,7 +11,7 @@ More detail, each a plain-text page:
 - [Part 3: the guide pages](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/claude/project-thread-p86uys/site-text/3-guides.md)
 
 ## In numbers
-39 skills, 123 plans, 111 courses, certifications and guides, 36 videos, 45 tools, 20 work problems.
+39 skills, 123 plans, 109 courses, certifications and guides, 36 videos, 45 tools, 20 work problems.
 
 ## 8. First page and method (text in the HTML)
 
@@ -285,5 +285,3 @@ This site summarises and links; it does not replace the official texts, accredit
 - [FAQ GIS BIM: gestione informativa digitale delle costruzioni](https://www.regione.sicilia.it/sites/default/files/2025-12/GESTIONE%20INFORMATIVA%20DIGITALE%20DELLE%20COSTRUZIONI%20-%20FAQ%20e%20matrice%20per%20fasi.pdf), PNRR Task force digitalizzazione (Regione Siciliana website), guide, Free, IT. For: Information requirements and plans (capitolato informativo, oGI, pGI)
 - [IDS: cos’è, a cosa serve e come funziona](https://biblus.acca.it/ids-cose-e-a-cosa-serve/), BibLus (ACCA software), guide, Free, IT. For: IDS 1.0 (Information Delivery Specification)
 - [Workflow per il coordinamento delle forometrie nei modelli BIM](https://www.ingenio-web.it/articoli/workflow-per-il-coordinamento-delle-forometrie-nei-modelli-bim/), Ingenio (Davide Siani), guide, Free, IT. For: Openings coordination between MEP and structure (forometrie)
-- [Corso Autodesk Revit MEP – Aprile 2022](https://www.learn4work.it/courses/aec/corso-autodesk-revit-mep-aprile-2022/), Learn4work (NTI Italy), course, Paid, IT. For: Revit MEP systems and connectors (duct, pipe, electrical), MEP parameters, families and schedules
-- [Corso Autodesk Revit STRUCTURE – Aprile 2022](https://www.learn4work.it/courses/aec/corso-autodesk-revit-structure-aprile-2022/), Learn4work (NTI Italy), course, Paid, IT. For: Revit modelling for your discipline (families, views, sheets, worksharing), Reinforcement and structural drawings in Revit
