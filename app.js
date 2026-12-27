@@ -2058,7 +2058,7 @@ async function roadClick(e){
   render(); route(true); window.scrollTo(0, y);
   $('#v-mine h1').focus({preventScroll: true});
 }
-$('#v-plan [data-sub=road]').addEventListener('click', roadClick); $('#v-mine').addEventListener('click', roadClick);
+$('#v-plan').addEventListener('click', roadClick); $('#v-mine').addEventListener('click', roadClick);
 // One practice question at a time, from the skills already started; the hint is the test of the same skill
 function askQuestion(id){
   const d = $('#knowDlg'); if (!d || typeof d.showModal !== 'function') return;
