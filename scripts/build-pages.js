@@ -161,10 +161,10 @@ function shell({lang, page, title, desc, h1, lead, body, modified, planCard = tr
 <meta property="og:url" content="${url}">
 <meta property="og:site_name" content="Bivio BIM">
 <meta property="og:locale" content="${lang === 'it' ? 'it_IT' : 'en_GB'}">
-<meta property="og:image" content="${BASE}og-image.png">
+<meta property="og:image" content="${BASE}${lang === 'it' ? 'og-image-it.png' : 'og-image.png'}?v=2026-12-27">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Bivio BIM: what to learn next in BIM, for Italy">
+<meta property="og:image:alt" content="${lang === 'it' ? 'Bivio BIM: cosa imparare adesso nel BIM, per l’Italia' : 'Bivio BIM: what to learn next in BIM, for Italy'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${up}icon.svg" type="image/svg+xml">
 <link rel="icon" href="${up}icon-32.png" type="image/png" sizes="32x32">
