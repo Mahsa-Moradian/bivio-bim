@@ -1105,7 +1105,7 @@ function drawRadar(list){
   P.sort((a, b) => small ? rmIds.has(a.t.id) - rmIds.has(b.t.id) : 0).forEach(({t, x: X, y: Y}) => {
       const x = X.toFixed(1), y = Y.toFixed(1);
       const inR = rmIds.has(t.id);
-      g += `<g class="dot${inR ? ' inr' : ''}" data-id="${esc(t.id)}" tabindex="0" role="button" aria-label="${t.n}. ${esc(t.topic)}: ${esc(VL(t.v))}${inR ? ', ' + tr('in your roadmap','nella tua roadmap') : ''}"><title>${t.n}. ${esc(t.topic)} — ${esc(VL(t.v))}</title>${small ? `<circle cx="${x}" cy="${y}" r="24" fill="transparent"/>` : inR ? `<circle class="halo" cx="${x}" cy="${y}" r="19"/>` : ''}<circle class="core" cx="${x}" cy="${y}" r="${!small ? 13 : inR ? 20 : 7}" fill="${colorOf(t.v)}" stroke="var(--panel)" stroke-width="2"/>${small && !inR ? '' : `<text class="dn${t.v === 'Ignore' ? ' dk' : ''}" x="${x}" y="${(+y + (small ? 7.5 : 5)).toFixed(1)}" text-anchor="middle">${t.n}</text>`}</g>`;
+      g += `<g class="dot${inR ? ' inr' : ''}" data-id="${esc(t.id)}" tabindex="0" role="button" aria-label="${t.n}. ${esc(t.topic)}: ${esc(VL(t.v))}${inR ? ', ' + tr('in your roadmap','nella tua roadmap') : ''}"><title>${t.n}. ${esc(t.topic)} — ${esc(VL(t.v))}</title>${small ? `<circle cx="${x}" cy="${y}" r="24" fill="transparent"/>` : inR ? `<circle class="halo" cx="${x}" cy="${y}" r="19"/>` : ''}<circle class="core" cx="${x}" cy="${y}" r="${!small ? 13 : inR ? 20 : 7}" fill="${colorOf(t.v)}" stroke="var(${small && t.v === 'Ignore' ? '--soft' : '--panel'})" stroke-width="2"/>${small && !inR ? '' : `<text class="dn${t.v === 'Ignore' ? ' dk' : ''}" x="${x}" y="${(+y + (small ? 7.5 : 5)).toFixed(1)}" text-anchor="middle">${t.n}</text>`}</g>`;
   });
   svg.innerHTML = g;
   // key: skills grouped by verdict, as buttons that select a dot
