@@ -1,9 +1,9 @@
 # Bivio BIM: full text of the site, for reading without a browser
 
-Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026.
+Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026, partly corrected on 27 December.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps for 9 months (170-310 hours in total, 4.5-8 hours a week). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total, by our estimate; the visitor chooses 3, 5 or 8 hours a week and sees the length in months). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
 
 ## 9. Guide pages
 
@@ -94,7 +94,7 @@ If your Italian is not strong yet: the UNI pages we read do not say whether the 
 ### The four families, side by side
 Certificate | What it shows | Exam language | Cost | 
 UNI 11337-7Certifies you as a person | That you can do one BIM role in Italy | Not stated on the pages we read | From about €450 to €1,000, then a yearly fee | 
-ISO 19650Usually proof of a finished course | That you know how information is managed in a project | BRE and BSI pages are in English | Free to £799 for a course; ask for the price of a certification | 
+ISO 19650Usually proof of a finished course | That you know how information is managed in a project | BRE and BSI pages are in English | Free to about £600 for a course; ask for the price of a certification | 
 buildingSMARTFoundation: certifies you as a personEntry Level: a badge | That you know the basics of openBIM, such as IFC. Foundation is a personal certificate; Entry Level is a free badge | Entry: Italian, English and others. Foundation: ask the course provider (source) | Entry: free. Foundation exam at IBIMI: from €125 + VAT with a recognised course, €200 + VAT alone; the course is extra | 
 Autodesk (Revit)The software maker’s certificate, in your name | That you use the software well. Valid 3 years | English only (source) | $200 list price | 
 Fees and languages read on 25 December 2026; they can change.
@@ -108,7 +108,7 @@ More on UNI 11337
 ### ISO 19650
 - What you get: usually proof that you finished a course. Only a few bodies, such as BRE, certify you as a person.
 - Good for: coordinating, managing or working with international teams. For a role in Italy, UNI is the closer proof.
-- Cost: start free with ISO 19650 Expert by Plannerly. BSI Part 1 Fundamentals is £799 plus VAT (seen in November 2026). BRE gives its price on request.
+- Cost: start free with ISO 19650 Expert by Plannerly. BSI Part 1 Fundamentals is £600 plus VAT (seen on 27 December 2026, during an offer; £799 in November). BRE gives its price on request.
 What ISO 19650 says, in plain words
 ### Before you pay
 - Not every job needs one: 14 of 54 Italian BIM adverts in our small sample name a BIM certificate. See the counts

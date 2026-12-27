@@ -389,7 +389,7 @@ const REASON = {
   revit: {mod:['it is the core work of your discipline, and every later step builds on it.','è il lavoro di base della tua disciplina, e ogni passo successivo si appoggia a questo.'], all:['you need to know a model from the inside before you check it or coordinate it.','devi conoscere un modello dall’interno prima di controllarlo o coordinarlo.']},
   arcfam: {all:['doors, windows and facades change with every project, so a ready-made library is not enough.','porte, finestre e facciate cambiano a ogni progetto, quindi una libreria pronta non basta.']},
   arcdocs: {all:['a model is useful when correct plans, sections and schedules come out of it.','un modello serve quando ne escono piante, sezioni e abachi corretti.']},
-  strdocs: {all:['formwork and reinforcement drawings are what the site and the structural engineer need from your model.','le tavole di carpenteria e di armatura sono ciò che servono al cantiere e allo strutturista.']},
+  strdocs: {all:['formwork and reinforcement drawings are what the site and the structural engineer need from your model.','le tavole di carpenteria e di armatura servono al cantiere e allo strutturista.']},
   tekla: {all:['it takes you deeper into steel and concrete, down to connections and fabrication drawings.','ti porta più a fondo in acciaio e calcestruzzo, fino ai collegamenti e ai disegni di officina.']},
   revitmep: {all:['it is the core work of your discipline: systems that are really connected.','è il lavoro di base della tua disciplina: impianti davvero collegati.']},
   mepparams: {all:['a MEP model is used for its data: sizes, flows and equipment lists.','un modello impiantistico serve per i suoi dati: dimensioni, portate ed elenchi delle apparecchiature.']},
@@ -1521,7 +1521,8 @@ function showCourse(i){
   if (!$('#course-' + i)) { cfilter = 'all'; renderCourses(); }
   if ($('#course-' + i) && $('#course-' + i).hidden) { cshow = true; renderCourses(); }
   const el = $('#course-' + i); if (!el) return;
-  el.scrollIntoView({block:'start'}); el.focus({preventScroll:true});
+  const g = el.closest('.cgroup'); // the name of the step stays in sight above its first course
+  (g && g.querySelector('.ccard') === el ? g : el).scrollIntoView({block:'start'}); el.focus({preventScroll:true});
   el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600);
 }
 document.addEventListener('click', e => { if (!e.target.closest('[data-more-courses]')) return; const n = $('#courseList .ccard[hidden]'); cshow = true; renderCourses(); const el = n && document.getElementById(n.id); if (el) el.focus({preventScroll:true}); });
@@ -1542,8 +1543,9 @@ function renderCourses(){
   const platform = c => c.provider.replace(/\s*\(.*$/,'');
   const rate = c => c.rating == null && c.providerRating != null ? `${c.providerRating.toFixed(2)} (${c.providerRatingCount.toLocaleString(LANG === 'it' ? 'it-IT' : 'en-US')} ${tr('ratings','valutazioni')}) · ${tr('rating from the provider’s own site; not used for the order','valutazione dal sito del fornitore stesso; non usata per l’ordine')}` : c.rating == null ? tr('No rating on the page','Nessuna valutazione sulla pagina') : `${c.rating.toFixed(1)} (${c.ratingCount.toLocaleString(LANG === 'it' ? 'it-IT' : 'en-US')} ${tr('ratings','valutazioni')}) · ${esc(platform(c))}`;
   const langL = l => l === 'EN' ? tr('English','Inglese') : l === 'IT' ? tr('Italian','Italiano') : tr('Language not stated','Lingua non indicata');
-  // course length: only when the checked notes start with a stated duration (e.g. "4 h 31 m", "129 min", "12 months"); never estimated
-  const clen = c => { const m = /^((?:\d+\s*×\s*)?\d+ h(?: \d+ m)?|\d+ min|\d+ (?:months|weeks))\b/.exec(c.notes || ''); return m ? (LANG === 'it' ? m[1].replace('months','mesi').replace('weeks','settimane') : m[1]) : ''; };
+  // course length: the length field, otherwise a duration that opens the checked notes (e.g. "4 h 31 m", "129 min", "12 months"); never estimated
+  const clen = c => { const m = /^((?:\d+\s*×\s*)?\d+ h(?: \d+ m)?|\d+ min|\d+ (?:months|weeks))\b/.exec(c.notes || ''), x = c.length && c.length !== 'not stated' ? c.length : m ? m[1] : '';
+    return LANG === 'it' ? x.replace(/^about /, 'circa ').replace(/^short lessons, (\d+) to (\d+ min) each$/, 'lezioni brevi, da $1 a $2').replace('months','mesi').replace('weeks','settimane') : x; };
   const step = c => Math.min(...c.topics.map(id => order.includes(id) ? order.indexOf(id) : 99)); // the order of the plan comes before the ratings
   const shown = byPlan ? [] : all.filter(ofType).sort((a, b) => step(a) - step(b) || byScore(a, b));
   const later = c => short && shown.indexOf(c) > 5;
@@ -1928,6 +1930,11 @@ function renderPlan(list, st){
   document.querySelectorAll('.psub a[data-s=saved]').forEach(a => { a.textContent = ROAD ? tr('Saved plan','Piano salvato') : tr('Save plan','Salva piano'); a.setAttribute('href', ROAD && here ? '#mine' : '#plan/saved'); });
   const tab = $('.tabs a[data-v=plan]'); if (tab) tab.setAttribute('href', ROAD ? '#mine' : '#plan');
 }
+// The browser inside LinkedIn, Instagram or Facebook keeps its own storage: a list saved there is not in Safari or Chrome. Say so where the list is saved
+const IN_APP = (/LinkedInApp|Instagram|FBAN|FBAV/.exec(navigator.userAgent) || [''])[0].replace('LinkedInApp','LinkedIn').replace(/^FB.*/, 'Facebook');
+const savedLine = () => { const copy = `<button type="button" class="linkbtn" data-road="copy">${tr('Copy my link','Copia il mio link')}</button>`;
+  return IN_APP && linkState() !== 'ok' ? `<span class="inapp"><b>${tr(`Saved only inside the ${IN_APP} app,`, `Salvato solo dentro l’app ${IN_APP},`)}</b> ${tr('not in Safari or Chrome. To open it there:','non in Safari o Chrome. Per aprirlo lì:')} ${copy}</span>`
+    : `<span>${ic('fit')}${tr('Saved in this browser','Salvato in questo browser')} · ${copy}</span>`; };
 // The personal to-do list: one tick per skill, by period. How to learn, practise and check a skill is behind a tap
 function renderMine(){
   if (!ROAD || !$('#todoList')) return;
@@ -1940,7 +1947,7 @@ function renderMine(){
       return `<li class="todoitem${done ? ' done' : ''}"><input type="checkbox" id="td-${esc(id)}" data-sid="${esc(id)}"${done ? ' checked' : ''}><div><label for="td-${esc(id)}">${esc(t.topic)}<span class="rd">${esc(shortOf(t))}</span></label>
         <details data-skill="${esc(id)}"${open.has(id) ? ' open' : ''}><summary>${done ? tr('What you can use now','Cosa puoi usare adesso') : tr('How to do it','Come si fa')}<span class="sr">: ${esc(t.topic)}</span></summary>${done ? gives(t) : how(t)}</details>${done ? '' : `<button type="button" class="linkbtn" data-road="known" data-id="${esc(id)}">${tr('I already know this','La so già')}<span class="sr">: ${esc(t.topic)}</span></button>`}</div></li>`; };
     $('#mineProfile').innerHTML = `${esc(profileL(ROAD))} · <a href="#start">${tr('Change','Cambia')}</a>`;
-    $('#roadBar').innerHTML = `<progress max="${ids.length}" value="${ids.filter(id => stepOf(id) === 3).length}" aria-label="${esc(tr('Progress on your list','Avanzamento della lista'))}"></progress><p class="small rsaved"><b>${esc(roadCount())}</b>${roadSaves ? `<span>${ic('fit')}${tr('Saved in this browser','Salvato in questo browser')} · <button type="button" class="linkbtn" data-road="copy">${tr('Copy my link','Copia il mio link')}</button></span>` : ''}</p><p class="small muted">${planLength(groups)} <a href="#plan/road">${tr('Change the hours','Cambia le ore')}</a></p>`;
+    $('#roadBar').innerHTML = `<progress max="${ids.length}" value="${ids.filter(id => stepOf(id) === 3).length}" aria-label="${esc(tr('Progress on your list','Avanzamento della lista'))}"></progress><p class="small rsaved"><b>${esc(roadCount())}</b>${roadSaves ? savedLine() : ''}</p><p class="small muted">${planLength(groups)} <a href="#plan/road">${tr('Change the hours','Cambia le ore')}</a></p>`;
     $('#todoList').innerHTML = roadPhases().map((p, i) => { const d = p.filter(id => stepOf(id) === 3).length;
       return `<li class="${d === p.length ? 'ok' : 'todo'}"><div class="ph"><h3>${phaseL(i, len[i])}</h3><span class="small muted">${d === p.length ? tr('done','fatto') : tr(`${d} of ${p.length} done`, `${d} su ${p.length}`)}</span></div><ul>${p.map(row).join('')}</ul></li>`; }).join('');
     const extra = Object.keys(sc).filter(id => stepOf(id) === 3 && !ids.includes(id)), known = Object.keys(sc).filter(id => knownSet().has(id) && !ids.includes(id) && !extra.includes(id));
