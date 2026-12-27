@@ -49,8 +49,21 @@ const CASES = [
     no: ['The first cabinet came out backwards, and the second had shelves through its back panel.', 'Il primo mobile è uscito al contrario, e nel secondo i ripiani attraversavano lo schienale.']}
 ];
 
+// The picture is in an open-source project whose licence (MIT, copy in pictures/) covers it. Pictures of the other cases have no such licence: link to them, never copy them.
+const PIC_SOURCE = 'https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python';
+// “shows” comes from the video's own page or its publisher's page
+const VIDEOS = [
+  {id: 'wB7iZSM1cX8', title: 'Revit + AI Tutorial | Generate & Extract Area Information', by: ['BIM Pure', 'BIM Pure'],
+    shows: ['Claude works out apartment data, writes it into Revit parameters and exports it to Excel.', 'Claude ricava i dati degli appartamenti, li scrive nei parametri di Revit e li esporta in Excel.']},
+  {id: '2og_dFJNxS4', title: 'AI Builds Your Dynamo Graphs Inside Revit (Dynamo 4.2 + Revit 2027.3)', by: ['personal channel of John, who works at Autodesk', 'canale personale di John, che lavora in Autodesk'],
+    shows: ['Autodesk Assistant builds, explains and tidies up Dynamo graphs.', 'Autodesk Assistant crea, spiega e riordina grafi Dynamo.']},
+  {id: '8mIP3pTtjCA', title: 'Introducing Autodesk Assistant in Revit (Tech Preview)', by: ['Autodesk, official channel', 'Autodesk, canale ufficiale'],
+    shows: ['The maker’s own presentation of the assistant.', 'La presentazione dell’assistente fatta da chi lo produce.']}
+];
+
 const CSS = `
 .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.cases>div{border:1px solid var(--line);border-radius:12px;padding:16px}.cases>div:nth-child(3):last-child{grid-column:1/-1}.cases h3{font-size:17px;margin:0 0 4px}.cases p{margin:0 0 8px;font-size:15px}.cases p:last-child{margin:0}
+.shot{margin:12px 0 0}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.shot figcaption{margin-top:6px}.vids{font-size:17px;margin:18px 0 4px}
 .kind{display:inline-block;font-size:13px;padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
 ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
 .go{display:inline-flex;align-items:center;min-height:44px}
@@ -58,7 +71,7 @@ ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
 .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.stack tr{display:block;border-top:1px solid var(--line);padding:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:600}}`;
 
 function aiTopicPage({page, lang, l, shell, changed, esc}){
-  const {tr} = l, i = lang === 'it' ? 1 : 0;
+  const {tr} = l, i = lang === 'it' ? 1 : 0, up = lang === 'it' ? '../../' : '../';
   const src = (k, text) => `<a href="${esc(S[k][1])}" rel="noopener">${text}</a>`;
   const KIND = {study: tr('Published study','Studio pubblicato'), own: tr('Their own account','Racconto personale'), sells: tr('Their own account, sells related services','Racconto personale, vende servizi collegati')};
   const colCheck = tr('You still check','Tu controlli'), colDo = tr('What AI can do','Che cosa può fare l’AI');
@@ -100,8 +113,11 @@ ${row(tr('A long list of clashes','Un lungo elenco di clash'), tr('Put similar c
 
 <div class="card"><h2>${tr('What others did','Che cosa hanno fatto gli altri')}</h2>
 <p>${tr('Real people with a public source, also with what went wrong. The results are theirs: we did not repeat the tests.','Persone reali con una fonte pubblica, anche con ciò che è andato storto. I risultati sono loro: non abbiamo ripetuto le prove.')}</p>
+<figure class="shot"><a href="${up}pictures/claude-reads-revit-plan.jpg"><img src="${up}pictures/claude-reads-revit-plan.jpg" width="1500" height="884" loading="lazy" alt="${tr('Two windows side by side: in the chat a person asks Claude for the L2 floor plan and gets its picture with a list of areas; Revit shows the same plan.','Due finestre affiancate: nella chat una persona chiede a Claude la pianta L2 e riceve la sua immagine con un elenco di aree; Revit mostra la stessa pianta.')}"></a>
+<figcaption class="small muted">${tr('Claude reads a floor plan of an Autodesk sample project. An early example, from the pyRevit connector by','Claude legge una pianta di un progetto di esempio Autodesk. È uno dei primi esempi, dal connettore pyRevit di')} <a href="${PIC_SOURCE}" rel="noopener">Juan Rodriguez</a> (${tr('MIT licence','licenza MIT')}).</figcaption></figure>
 <div class="cases">${CASES.slice(0, 3).map(caseCard).join('')}</div>
-<details style="margin-top:14px"><summary>${tr('Three more cases: Dynamo scripts, pyRevit buttons, families','Altri tre casi: script Dynamo, pulsanti pyRevit, famiglie')}</summary><div class="cases">${CASES.slice(3).map(caseCard).join('')}</div></details></div>
+<details style="margin-top:14px"><summary>${tr('Three more cases: Dynamo scripts, pyRevit buttons, families','Altri tre casi: script Dynamo, pulsanti pyRevit, famiglie')}</summary><div class="cases">${CASES.slice(3).map(caseCard).join('')}</div></details>
+<h3 class="vids">${tr('See it on video','Guardalo in video')}</h3><ul class="courses">${VIDEOS.map(v => `<li><a href="https://www.youtube.com/watch?v=${v.id}" rel="noopener">${esc(v.title)}</a><span class="m">YouTube · ${esc(v.by[i])} · ${esc(l.lang('EN'))}</span><span class="m">${esc(v.shows[i])}</span></li>`).join('')}</ul></div>
 
 <div class="card"><h2>${tr('How to connect it','Come si collega')}</h2>
 <p>${tr('The connection is often called MCP: a common way for an AI app to use another program.','Il collegamento si chiama spesso MCP: un modo comune con cui un’app di AI usa un altro programma.')}</p><ul class="facts">
