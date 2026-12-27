@@ -25,7 +25,10 @@ const verdict = s => s >= 18 ? 'Learn now' : s >= 13 ? 'Learn later' : s >= 7 ? 
 const colorOf = v => v === 'Known' ? 'var(--soft)' : 'var(' + VERDICTS.find(x => x[0] === v)[1] + ')';
 // ---- language ----
 let LANG = 'en';
-const tr = (en, it) => LANG === 'it' ? it : en;
+// Phones and tablets open other websites in the same tab, so the back button returns here (a new tab, or the browser inside another app, has nothing to go back to)
+const SAME_TAB = matchMedia('(hover:none) and (pointer:coarse)').matches;
+const noTab = s => SAME_TAB && typeof s === 'string' ? s.replace(/ \((?:opens in a new tab|si apre in una nuova scheda)\)|, (?:opens in a new tab|si apre in una nuova scheda)(?=\))| in (?:a new tab|una nuova scheda)/g, '') : s;
+const tr = (en, it) => noTab(LANG === 'it' ? it : en);
 const VL = v => v === 'Known' ? tr('You know it','La conosci') : v === 'Check' ? tr('Check what changed','Controlla le novità') : tr(v, {'Learn now':'Da imparare ora','Learn later':'Più avanti','Watch':'Da seguire','Ignore':'Da ignorare'}[v]);
 const RL = r => LANG === 'it' ? ({'mod-arc':'Modellatore BIM – Architettura','mod-str':'Modellatore BIM – Strutture','mod-mep':'Modellatore BIM – Impianti (MEP)'}[r] || ROLES[r].label) : ROLES[r].label;
 const CAT_IT = {'BIM management':'Gestione del BIM','Modelling & coordination':'Modellazione e coordinamento','Standards & methods':'Standard e metodi','Regulation':'Normativa','openBIM':'openBIM','Data management':'Gestione dei dati','Data & analytics':'Dati e analisi','Automation & coding':'Automazione e codice','Cloud data platforms':'Piattaforme dati cloud','AI & digital twins':'AI e digital twin'};
@@ -2242,6 +2245,24 @@ function route(keepScroll){
   const p = location.pathname + '#' + v + (s ? '/' + s : '');
   if (p !== lastPath) { lastPath = p; gcCount({path: p, title: 'Bivio BIM – ' + v + (s ? ' / ' + s : '')}); }
 }
+// Coming back from another website or a guide: the browser may load the page again, so the place, the open parts and the course list are kept for this tab
+if (SAME_TAB) document.addEventListener('click', e => { const a = e.target.closest('a[target=_blank]'); if (a) a.removeAttribute('target'); }, true);
+const LEFT = 'aecLeft', leftAt = () => location.pathname + location.hash;
+const openParts = () => { const n = {}; return [...document.querySelectorAll('main details')].map(d => {
+  const box = d.closest('.panel, .view'), inside = d.closest('article[id]'), k = [box ? box.dataset.sub || box.id : '', inside ? inside.id : '', d.id || Object.values(d.dataset)[0] || (d.querySelector('summary') || d).textContent.trim()].join('|');
+  n[k] = (n[k] || 0) + 1; return [d, k + '|' + n[k]]; }); };
+window.addEventListener('pagehide', () => { if (!DATA) return; try { sessionStorage.setItem(LEFT, JSON.stringify({at: leftAt(), y: scrollY, open: openParts().filter(x => x[0].open).map(x => x[1]), groups: [...cOpen], cfilter, cshow, places})); } catch(e) {} });
+// returns the height to go back to, or null when the visitor did not come back
+function comeBack(){
+  let x = null;
+  try { const n = performance.getEntriesByType('navigation')[0]; if (n && n.type === 'back_forward') x = JSON.parse(sessionStorage.getItem(LEFT)); } catch(e) {}
+  if (!x || x.at !== leftAt()) return null;
+  Object.assign(places, x.places); showBack();
+  cfilter = x.cfilter; cshow = x.cshow; x.groups.forEach(id => cOpen.add(id)); renderCourses();
+  openParts().forEach(([d, k]) => { d.open = x.open.includes(k); });
+  window.scrollTo({top: x.y, behavior: 'instant'});
+  return x.y;
+}
 window.addEventListener('hashchange', () => { if (DATA && location.hash.startsWith('#plan/road?')) { openRoadLink(); render(); } route(); setTitle(); });
 route();
 
@@ -2304,7 +2325,8 @@ document.querySelector('.lang').addEventListener('click', e => { const b = e.tar
 fetch(ROOT + 'radar.json', {cache:'no-cache'}).then(r => r.json()).then(d => {
   DATA = d; $('#lastReview').textContent = reviewDates();
   nameTopics(); restore(); presetForm(); loadRoad(); openRoadLink(); startVisit(); render(); renderWeek(); renderCourses(); renderSaved(); route(true);
+  const y = comeBack();
   // the job-advert counts are an extra: the page works without them
-  fetch(ROOT + 'jobs.json', {cache:'no-cache'}).then(r => r.json()).then(j => { JOBS = j; visitJobs(); render(); }).catch(() => {});
+  fetch(ROOT + 'jobs.json', {cache:'no-cache'}).then(r => r.json()).then(j => { JOBS = j; const same = y !== null && Math.abs(scrollY - y) < 40; visitJobs(); render(); if (same) comeBack(); }).catch(() => {});
 }).catch(() => { $('#startErr').hidden = false; $('#sumText').textContent = $('#startSum').textContent = $('#startErr').textContent = tr('The data could not be loaded. Please reload the page.', 'Non è stato possibile caricare i dati. Ricarica la pagina.'); });
 }
