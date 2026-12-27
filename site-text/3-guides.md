@@ -3,7 +3,7 @@
 Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps for 9 months (170-310 hours in total, 4.5-8 hours a week). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (about 170-310 hours in total). The visitor chooses 3, 5 or 8 hours a week and each phase shows its length: about 8-14 months in all at 5 hours a week. Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
 
 ## 9. Guide pages
 
@@ -274,7 +274,7 @@ The 56 adverts counted36 named employers; 5 adverts without the employer’s nam
 - BIM Specialist, architectureEmployer not named · Lazio
 - Surveyor / BIM Technician, Scan-to-BIMEmployer not named · Lombardy
 ### Get a plan for your role
-Choose your role, level and goal on Bivio BIM to get a scored list of skills, a 9-month roadmap and courses. Free, no sign-up.
+Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
 New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?
@@ -323,7 +323,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 - European Commission: EU works threshold EUR 5,404,000 from 1 Jan 2026 (C(2025) 7085)
 - Regione Veneto: EU thresholds from 1 Jan 2026
 ### Get a plan for your role
-Choose your role, level and goal on Bivio BIM to get a scored list of skills, a 9-month roadmap and courses. Free, no sign-up.
+Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
 New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
@@ -401,7 +401,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 - ISO 19650-1:2018
 - Certifico: UNI EN ISO 19650-1 and -2
 ### Get a plan for your role
-Choose your role, level and goal on Bivio BIM to get a scored list of skills, a 9-month roadmap and courses. Free, no sign-up.
+Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
 New to BIM?UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
@@ -458,7 +458,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 - IBIMI: what is not decided yet for people already certified
 - BibLus: draft UNI 11337-14 in final public inquiry, 17 Dec 2026 to 15 Feb 2027
 ### Get a plan for your role
-Choose your role, level and goal on Bivio BIM to get a scored list of skills, a 9-month roadmap and courses. Free, no sign-up.
+Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
 New to BIM?ISO 19650CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
@@ -519,7 +519,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 - CNI: certifiable BIM roles
 - ISO 19650-1:2018
 ### Get a plan for your role
-Choose your role, level and goal on Bivio BIM to get a scored list of skills, a 9-month roadmap and courses. Free, no sign-up.
+Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
 New to BIM?ISO 19650UNI 11337BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
@@ -599,7 +599,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 - Navisworks: corso on demandProfessional A-Sapiens · Paid · Italian
 - Solibri Desktop Core Skills Training (Q4 2026)Solibri · Paid · English · Length: 6 h · By a software company. The course may also show its own product.
 ### Get a plan for your role
-Choose your role, level and goal on Bivio BIM to get a scored list of skills, a 9-month roadmap and courses. Free, no sign-up.
+Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
 New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
