@@ -1877,6 +1877,20 @@
  ],
  "changes": [
   {
+   "date": "2026-12-27",
+   "topic": "The length of the plan follows your hours a week",
+   "kind": "Method change",
+   "text": "Every plan said nine months, although some need almost twice the study hours of others. Now you choose 3, 5 or 8 hours a week at the top of My plan, and each of the three phases shows its own length. The skills and their order are the same.",
+   "effect": "Scores and plans unchanged",
+   "topics": [],
+   "it": {
+    "src": "846d81d7d1ad",
+    "topic": "La durata del piano segue le tue ore a settimana",
+    "text": "Ogni piano diceva nove mesi, anche se alcuni richiedono quasi il doppio delle ore di altri. Ora scegli 3, 5 o 8 ore a settimana in alto nel piano, e ognuna delle tre fasi mostra la sua durata. Le competenze e il loro ordine non cambiano.",
+    "effect": "Punteggi e piani invariati"
+   }
+  },
+  {
    "date": "2026-12-26",
    "topic": "A free first guide for openings",
    "kind": "New courses",

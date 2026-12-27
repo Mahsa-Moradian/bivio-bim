@@ -66,11 +66,12 @@ for (const lang of ['en','it']) for (const [role, sys] of [['mod-arc','all'],['m
 { const seen = new Set();
   for (const lang of ['en','it']) for (const {k, st} of plans) for (const t of textsFor(st.role, st.level, st.goal, st.sys, lang))
     if ((lang === 'en' ? /\b(you|your)\b/i : /\b(tuo|tua|tuoi|tue)\b/i).test(t.cv) && !seen.has(t.cv)){ seen.add(t.cv); errors.push(`${k}: the CV line of ${t.id} says "your" (${lang}): ${t.cv}`); } }
-// The study hours in the method text must match the plans (39 weeks)
-{ const H = {Low: 15, Medium: 43, High: 70}, page = require('fs').readFileSync(require('path').join(__dirname, '../index.html'), 'utf8');
+// The study hours and the months in the method text (English and Italian) must match the plans
+{ const H = {Low: 15, Medium: 43, High: 70}, read = f => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8');
   const h = plans.map(p => p.ids.reduce((s, id) => s + H[p.list.find(t => t.id === id).effort], 0)), lo = Math.min(...h), hi = Math.max(...h);
-  const txt = `about ${Math.round(lo / 10) * 10}–${Math.round(hi / 10) * 10} hours in 9 months (39 weeks): ${Math.round(lo / 39 * 2) / 2}–${Math.round(hi / 39 * 2) / 2} hours a week`;
-  if (!page.includes(txt)) errors.push(`index.html: the study hours should say "${txt}" (and the Italian text in app.js the same numbers)`); }
+  const mo = (x, w) => Math.round(x / w / (52 / 12)), ten = x => Math.round(x / 10) * 10, at = w => `${mo(lo, w)}–${mo(hi, w)}`;
+  for (const [file, txt] of [['index.html', `about ${ten(lo)}–${ten(hi)} hours in all, by my estimates: about ${at(5)} months at 5 hours a week, ${at(8)} months at 8`], ['app.js', `circa ${ten(lo)}–${ten(hi)} ore, secondo le mie stime: circa ${at(5)} mesi con 5 ore a settimana, ${at(8)} mesi con 8`]])
+    if (!read(file).includes(txt)) errors.push(`${file}: the study time should say "${txt}"`); }
 // a senior step with an exercise of its own also needs a test of its own (SENIOR_TEST or SENIOR_TEXT in app.js)
 for (const {st, ids, k} of plans) if (st.level === 'senior') for (const id of ids) {
   if (id === 'uni11337') continue; // the requirements of the certificate are the same at every level
