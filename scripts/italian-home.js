@@ -72,7 +72,7 @@ function italianHome({html, appJs, base, texts}){
   html = once(html, /<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${a(title)}">`, 'og:title');
   html = once(html, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${a(ogDesc)}">`, 'og:description');
   html = once(html, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${base}it/">\n<meta property="og:locale" content="it_IT">`, 'og:url');
-  html = once(html, /<meta property="og:image" [^>]*>/, `<meta property="og:image" content="${base}og-image-it.png?v=2026-12-27">`, 'og:image');
+  html = once(html, /<meta property="og:image" [^>]*>/, `<meta property="og:image" content="${base}og-image-it.png?v=2026-12-27b">`, 'og:image');
   html = once(html, /<meta property="og:image:alt"[^>]*>/, `<meta property="og:image:alt" content="${a(ogAlt)}">`, 'og:image:alt');
   const ld = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/, found = ld.exec(html);
   if (!found) throw new Error('index.html: could not find the JSON-LD block');
