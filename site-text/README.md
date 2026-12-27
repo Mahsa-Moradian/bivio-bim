@@ -1,14 +1,14 @@
 # Bivio BIM: full text of the site, for reading without a browser
 
-Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026.
+Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026, partly corrected on 27 December.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps for 9 months (170-310 hours in total, 4.5-8 hours a week). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total, by our estimate; the visitor chooses 3, 5 or 8 hours a week and sees the length in months). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
 
 More detail, each a plain-text page:
-- [Part 1: all plans and every step in detail](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/claude/project-thread-p86uys/site-text/1-plans.md)
-- [Part 2: skills, courses, videos, tools, problems](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/claude/project-thread-p86uys/site-text/2-courses-skills-tools.md)
-- [Part 3: the guide pages](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/claude/project-thread-p86uys/site-text/3-guides.md)
+- [Part 1: all plans and every step in detail](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/main/site-text/1-plans.md)
+- [Part 2: skills, courses, videos, tools, problems](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/main/site-text/2-courses-skills-tools.md)
+- [Part 3: the guide pages](https://raw.githubusercontent.com/Mahsa-Moradian/bivio-bim/main/site-text/3-guides.md)
 
 ## In numbers
 39 skills, 123 plans, 109 courses, certifications and guides, 36 videos, 45 tools, 20 work problems.
@@ -176,7 +176,7 @@ This site summarises and links; it does not replace the official texts, accredit
 - BIM data manager, senior: 1. Data governance and model quality (QA/QC) [Check standards compliance on building projects using Revit]; 2. IDS 1.0 (Information Delivery Specification) [IDS course]; 3. SQL and relational data modelling [Query and modify data with Transact-SQL (learning path)]; 4. Python for BIM data [Python for Revit: Building Custom Tools]; 5. IfcOpenShell (Python) and Bonsai [IFC-101: free IFC crash course with Python]; 6. Asset information for operations (ISO 19650-3, AIR, handover) [Guidance Part D: Developing information requirements (Edition 2)]
 
 ## Courses, certifications and guides (short list; the notes are in part 2)
-- [BSI – ISO 19650 Part 1 Fundamentals (on demand)](https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/), BSI Academy, course, £799 + VAT, EN. For: ISO 19650 series (information management)
+- [BSI – ISO 19650 Part 1 Fundamentals (on demand)](https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/), BSI Academy, course, £600 + VAT, EN. For: ISO 19650 series (information management)
 - [BIM 101: ISO 19650 Demystified](https://www.udemy.com/course/bim-101-iso-19650-demystified), Udemy (BimEnable Training), course, Paid, EN. For: ISO 19650 series (information management)
 - [buildingSMART Professional Certification – Foundation](https://education.buildingsmart.org/foundation/), buildingSMART International, certification, From €125 + VAT with a recognised course, €200 + VAT for the exam alone (IBIMI, Italy), EN. For: ISO 19650 series (information management), IFC and openBIM exchange
 - [buildingSMART – openBIM Practitioner](https://education.buildingsmart.org/openbim-practitioner/), buildingSMART International, certification, Exam fee (amount not published on the official page), EN. For: IFC and openBIM exchange, IDS 1.0 (Information Delivery Specification)

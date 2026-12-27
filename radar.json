@@ -1878,6 +1878,20 @@
  "changes": [
   {
    "date": "2026-12-27",
+   "topic": "Course lengths, a price and the saved list",
+   "kind": "Correction",
+   "text": "The length of a course now shows whenever we know it: before, it was missing on 14 courses. The BSI course on ISO 19650 Part 1 is £600 plus VAT on its page, no longer £799. If you save your plan inside the LinkedIn, Instagram or Facebook app, the list tells you to copy your link.",
+   "effect": "Scores and plans unchanged",
+   "topics": [],
+   "it": {
+    "src": "f88721a71e21",
+    "topic": "Durata dei corsi, un prezzo e la lista salvata",
+    "text": "La durata di un corso ora compare sempre quando la conosciamo: prima mancava in 14 corsi. Il corso BSI sulla ISO 19650 Parte 1 costa 600 £ più IVA sulla sua pagina, non più 799 £. Se salvi il piano dentro l’app di LinkedIn, Instagram o Facebook, la lista ti dice di copiare il tuo link.",
+    "effect": "Punteggi e piani invariati"
+   }
+  },
+  {
+   "date": "2026-12-27",
    "topic": "Each course appears once in a plan",
    "kind": "Correction",
    "text": "A course that teaches two or three skills of the same plan had its full card more than once. Now the card stands in the step that starts with it. In the other steps one line points to it and, where the course page shows it, names the part to do. The MEP plans also name the chosen system in the line under two skills.",
@@ -3258,16 +3272,16 @@
    "name": "BSI – ISO 19650 Part 1 Fundamentals (on demand)",
    "provider": "BSI Academy",
    "url": "https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/",
-   "cost": "£799 + VAT",
+   "cost": "£600 + VAT",
    "lang": "EN",
-   "notes": "8 h, self-paced, BSI certificate. Price as shown on the page on 6 Nov 2026.",
-   "checked": "2026-12-21",
+   "notes": "8 h, self-paced, BSI certificate. The page showed £799 on 6 Nov 2026 and £600 on 27 Dec 2026, with a December offer on eLearning: check the price there before you book.",
+   "checked": "2026-12-27",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "it": {
-    "src": "a3e8b3f735f7",
-    "notes": "8 h, studio autonomo, certificato BSI. Prezzo indicato nella pagina il 6 nov 2026."
+    "src": "4ec3ad8f2606",
+    "notes": "8 h, studio autonomo, certificato BSI. La pagina indicava 799 £ il 6 nov 2026 e 600 £ il 27 dic 2026, con un’offerta di dicembre sull’eLearning: controlla il prezzo prima di prenotare."
    }
   },
   {
