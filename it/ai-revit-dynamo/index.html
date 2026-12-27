@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI in Revit e Dynamo: che cosa aiuta davvero | Bivio BIM</title>
+<meta name="description" content="Che cosa fa davvero oggi l’AI in Revit e Dynamo: i compiti in cui aiuta, sei casi reali con i loro limiti, consigli per ogni ruolo BIM e un esercizio sicuro.">
+<link rel="canonical" href="https://biviobim.com/it/ai-revit-dynamo/">
+<link rel="alternate" hreflang="it" href="https://biviobim.com/it/ai-revit-dynamo/">
+<link rel="alternate" hreflang="en" href="https://biviobim.com/ai-revit-dynamo/">
+<link rel="alternate" hreflang="x-default" href="https://biviobim.com/ai-revit-dynamo/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI in Revit e Dynamo: che cosa aiuta davvero | Bivio BIM">
+<meta property="og:description" content="Che cosa fa davvero oggi l’AI in Revit e Dynamo: i compiti in cui aiuta, sei casi reali con i loro limiti, consigli per ogni ruolo BIM e un esercizio sicuro.">
+<meta property="og:url" content="https://biviobim.com/it/ai-revit-dynamo/">
+<meta property="og:site_name" content="Bivio BIM">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://biviobim.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bivio BIM: what to learn next in BIM, for Italy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link href="../../fonts/fonts.css?v=2026-12-24a" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--panel:light-dark(#ffffff,#0c3141);--ink:light-dark(#06222e,#e4f3f8);--soft:light-dark(#3d5a66,#9fbcc8);--line:light-dark(#b9dbe7,#1d4a5c);--accent:light-dark(#c0104f,#ff6b9f);--a2:light-dark(#ffe0ec,#4a1530);--now:light-dark(#d8125f,#ff4f8f);--later:light-dark(#0a6f8f,#4fc3e8);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);--on:light-dark(#ffffff,#06222e)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--accent)}h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.15}
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}[id]{scroll-margin-top:70px}.top .in,.wrap{max-width:900px;margin:0 auto;padding:12px 16px}
+.top .in{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.brand img{width:28px;height:28px;border-radius:6px}.lang{font-size:14px;font-weight:600;display:inline-flex;align-items:center;min-height:40px}
+.tabs{display:flex;gap:2px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 11px;border-radius:20px;color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap}.tabs a[aria-current]{background:var(--ink);color:var(--bg)}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
+.backto{margin:6px 0 -14px}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.backto a:hover{text-decoration:underline}
+@media(max-width:860px){.top{top:-46px}.top .in{gap:0 12px;padding-block:6px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:380px){.tabs a{padding:0 7px;font-size:13px}}
+h1{font-size:clamp(28px,5vw,40px);margin:28px 0 10px}.lead{font-size:18px;color:var(--soft);margin:0 0 20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:16px 0}
+.card h2{font-size:20px;margin:0 0 8px}.card p{margin:6px 0}
+.muted{color:var(--soft)}.small{font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.v{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;color:var(--on)}
+.v.now{background:var(--now)}.v.later{background:var(--later)}.v.watch{background:var(--watch)}.v.ignore{background:var(--ignore);color:var(--ink)}
+ul.facts,ul.courses,ul.src,ul.skills{padding-left:20px;margin:6px 0}ul.courses li,ul.src li,ul.skills li{margin:6px 0}
+ul.bars{list-style:none;margin:8px 0;padding:0;display:grid;gap:12px}ul.bars .r{display:flex;justify-content:space-between;gap:12px;font-size:15px}ul.bars .r b{white-space:nowrap}
+.bar{display:block;height:10px;margin-top:4px;background:var(--a2);border-radius:0 4px 4px 0}.bar i{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0}
+.note{border-left:4px solid var(--accent)}summary{cursor:pointer;font-weight:600}
+ul.courses .m{display:block;font-size:14px;color:var(--soft)}
+.cta{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;margin:6px 0}
+.guides{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:28px}footer .wrap{font-size:14px;color:var(--soft)}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI in Revit e Dynamo: che cosa aiuta davvero oggi?","description":"Che cosa fa davvero oggi l’AI in Revit e Dynamo: i compiti in cui aiuta, sei casi reali con i loro limiti, consigli per ogni ruolo BIM e un esercizio sicuro.","inLanguage":"it","dateModified":"2026-12-27","url":"https://biviobim.com/it/ai-revit-dynamo/","author":{"@type":"Person","name":"Mahsa Moradian"},"publisher":{"@type":"Person","name":"Mahsa Moradian"},"isPartOf":{"@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="in"><a class="brand" href="../"><img src="../../icon.svg" alt="" width="28" height="28">Bivio BIM</a><nav class="tabs" aria-label="Principale"><a href="../#start"><span class="lg">Inizia qui</span><span class="sm">Inizio</span></a><a href="../#plan"><span class="lg">Il mio piano</span><span class="sm">Piano</span></a><a href="../#new" aria-current="true"><span class="lg">Al lavoro</span><span class="sm">Lavoro</span></a><a href="../#ref"><span class="lg">Approfondimenti</span><span class="sm">Dettagli</span></a><a href="../#about"><span class="lg">Chi sono</span><span class="sm">Chi sono</span></a></nav><a class="lang" href="https://biviobim.com/ai-revit-dynamo/" hreflang="en" lang="en">English</a></div></header>
+<main class="wrap" id="main" tabindex="-1">
+<p class="backto"><a href="../#new/problems">‹ Al lavoro</a></p>
+<h1>AI in Revit e Dynamo: che cosa aiuta davvero oggi?</h1>
+<p class="lead">L’AI sa già leggere il modello, scrivere piccoli strumenti e fare modifiche ripetitive. Non può prendersi la responsabilità del risultato.</p>
+
+<style>
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.cases>div{border:1px solid var(--line);border-radius:12px;padding:16px}.cases>div:nth-child(3):last-child{grid-column:1/-1}.cases h3{font-size:17px;margin:0 0 4px}.cases p{margin:0 0 8px;font-size:15px}.cases p:last-child{margin:0}
+.shot{margin:12px 0 0}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.shot figcaption{margin-top:6px}.vids{font-size:17px;margin:18px 0 4px}
+.kind{display:inline-block;font-size:13px;padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
+ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
+.go{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:700px){.cases{grid-template-columns:minmax(0,1fr)}
+.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.stack tr{display:block;border-top:1px solid var(--line);padding:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:600}}</style>
+<div class="card note"><h2>La risposta breve</h2><ul class="facts">
+<li><b>Utile oggi:</b> domande sul modello, piccoli script e una modifica semplice su molti elementi.</li>
+<li><b>Non ancora pronta:</b> modellare un edificio intero, scale, costi e qualsiasi scelta di progetto.</li>
+<li><b>Prima condizione:</b> devi conoscere Revit abbastanza da accorgerti quando la risposta è sbagliata.</li>
+<li><b>Sempre:</b> controlla il risultato con il progettista prima di usarlo in un progetto.</li></ul></div>
+
+<div class="card"><h2>Quale problema risolve al lavoro?</h2>
+<table class="stack"><thead><tr><th>Il compito</th><th>Che cosa può fare l’AI</th><th>Tu controlli</th></tr></thead><tbody>
+<tr><td>Controllare il modello</td><td data-l="Che cosa può fare l’AI">Contare, filtrare ed elencare elementi, o trovare parametri vuoti.</td><td data-l="Tu controlli">Un numero, con un abaco di Revit.</td></tr>
+<tr><td>Compilare i parametri dalle schede prodotto</td><td data-l="Che cosa può fare l’AI">Leggere il PDF e proporre i valori.</td><td data-l="Tu controlli">Codice prodotto, unità di misura e riga della tabella, prima di scrivere qualsiasi valore.</td></tr>
+<tr><td>Capire una scheda tecnica o una norma in italiano</td><td data-l="Che cosa può fare l’AI">Tradurla, spiegarla e indicare dove cercare.</td><td data-l="Tu controlli">Il testo ufficiale. Una risposta dell’AI non dimostra mai che il modello rispetta una norma.</td></tr>
+<tr><td>Un clic ripetuto</td><td data-l="Che cosa può fare l’AI">Scrivere un pulsante pyRevit o il codice Python per un nodo Dynamo.</td><td data-l="Tu controlli">Che cosa modifica lo script, su una copia.</td></tr>
+<tr><td>Un grafo Dynamo</td><td data-l="Che cosa può fare l’AI">Inserire e collegare nodi, eseguire il grafo o spiegare un grafo fatto da altri (<a href="https://dynamobim.org/dynamo-4-2-in-revit-2027-3-autodesk-assistant-dynamo-mcp/" rel="noopener">blog di Dynamo</a>).</td><td data-l="Tu controlli">Gli elementi che entrano nel grafo.</td></tr>
+<tr><td>Un lungo elenco di clash</td><td data-l="Che cosa può fare l’AI">Raggruppare i clash simili e proporre un ordine.</td><td data-l="Tu controlli">La soluzione: resta al coordinator e ai progettisti.</td></tr>
+</tbody></table></div>
+
+<div class="card"><h2>Io l’ho provata</h2>
+<p>Ho collegato Claude, ChatGPT e Codex a Revit tramite pyRevit. Con questi strumenti ho:</p><ul class="facts">
+<li>scritto i miei plugin e preparato template;</li>
+<li>compilato i parametri a partire dalle schede PDF dei prodotti, per esempio le lampade;</li>
+<li>controllato il mio modello, esaminato i clash e confrontato una famiglia con il modello della sua scheda tecnica, per vedere se corrispondono;</li>
+<li>chiesto come costruire una famiglia che non riuscivo a capire e quanto dettaglio serve per il PFTE;</li>
+<li>cercato le norme italiane sulle costruzioni che riguardano il mio modello.</li></ul>
+<p>Leggere una scheda tecnica in una seconda lingua, prima di poter iniziare a modellare, richiede tempo. Qui l’AI è stata di grande aiuto.</p>
+<p class="small muted">Mahsa Moradian</p></div>
+
+<div class="card"><h2>Che cosa hanno fatto gli altri</h2>
+<p>Persone reali con una fonte pubblica, anche con ciò che è andato storto. I risultati sono loro: non abbiamo ripetuto le prove.</p>
+<figure class="shot"><a href="../../pictures/claude-reads-revit-plan.jpg"><img src="../../pictures/claude-reads-revit-plan.jpg" width="1500" height="884" loading="lazy" alt="Due finestre affiancate: nella chat una persona chiede a Claude la pianta L2 e riceve la sua immagine con un elenco di aree; Revit mostra la stessa pianta."></a>
+<figcaption class="small muted">Claude legge una pianta di un progetto di esempio Autodesk. È uno dei primi esempi, dal connettore pyRevit di <a href="https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python" rel="noopener">Juan Rodriguez</a> (licenza MIT).</figcaption></figure>
+<div class="cases"><div><h3>Ha fatto domande al modello in linguaggio naturale</h3><p class="small muted">Abdul Rehman<br><span class="kind">Racconto personale</span></p><p>Ha collegato Claude a Revit 2026 su un progetto di esempio Autodesk.</p><p><b>Risultato:</b> Ha contato le 35 porte di un livello per blocco e tipo e ha letto le aree dal modello.</p><p><b>Limite:</b> Due stime di costo dello stesso piano differivano di un fattore due, e uno script su 1.128 muri ha interrotto la connessione.</p><p><a class="go" href="https://github.com/meet-rehman/revit-mcp-case-study" rel="noopener" aria-label="Leggi la fonte: Abdul Rehman">Leggi la fonte</a></p></div><div><h3>Ha lasciato che l’AI modificasse il modello, non solo che lo leggesse</h3><p class="small muted">Chun-Lin Peng · progettista architettonico<br><span class="kind">Racconto personale</span></p><p>Ha collegato Claude a Revit tramite pyRevit, con il permesso di scrivere.</p><p><b>Risultato:</b> Controsoffitti locale per locale, tipi di muro e pavimento, filtri e viste di pianta.</p><p><b>Limite:</b> Una casa intera ricostruita dai disegni era riconoscibile, ma non consegnabile. Le scale sono state difficili.</p><p><a class="go" href="https://aecmag.com/bim/giving-ai-actual-write-access-in-revit/" rel="noopener" aria-label="Leggi la fonte: Chun-Lin Peng">Leggi la fonte</a></p></div><div><h3>Hanno raggruppato i clash per un coordinator</h3><p class="small muted">Farias de Medeiros, Pasdiora, Scheer · Università federale del Paraná, Brasile<br><span class="kind">Studio pubblicato</span></p><p>Hanno collegato un assistente AI ai risultati dei clash di Navisworks, su un progetto residenziale reale.</p><p><b>Risultato:</b> Ha trasformato 45 clash in 20 gruppi in ordine di priorità.</p><p><b>Limite:</b> Ha mescolato la soluzione giusta con altre non adottate, e il tempo non è stato misurato. Abbiamo letto il riassunto, non l’articolo completo.</p><p><a class="go" href="https://doi.org/10.1108/ci-05-2026-0181" rel="noopener" aria-label="Leggi la fonte: Farias de Medeiros, Pasdiora, Scheer">Leggi la fonte</a></p></div></div>
+<details style="margin-top:14px"><summary>Altri tre casi: script Dynamo, pulsanti pyRevit, famiglie</summary><div class="cases"><div><h3>Ha scritto script Dynamo con l’AI per elaborati MEP</h3><p class="small muted">Amer Agha · Artificial Modelling<br><span class="kind">Racconto personale, vende servizi collegati</span></p><p>Claude ha scritto il Python dentro Dynamo; una persona ha definito le regole e lanciato ogni script.</p><p><b>Risultato:</b> Uno script ha preparato 1.028 viste e tavole, dopo cinque versioni.</p><p><b>Limite:</b> Un livello di riferimento sbagliato ha spostato gli elementi di circa 1,5 m, e uno script non ha mai scritto nulla nel modello.</p><p><a class="go" href="https://www.artificialmodelling.com/blog/ai-dynamo-scripts-revit/" rel="noopener" aria-label="Leggi la fonte: Amer Agha">Leggi la fonte</a></p></div><div><h3>Ha creato una propria serie di pulsanti pyRevit</h3><p class="small muted">Parthiban Gopalakrishnan · BIM coordinator<br><span class="kind">Racconto personale</span></p><p>Ha descritto ogni strumento; Claude ha scritto il codice.</p><p><b>Risultato:</b> Dichiara di aver eliminato quasi metà del lavoro quotidiano. L’articolo non riporta misure.</p><p><b>Limite:</b> Ogni strumento ha richiesto prima diversi giri di errori su un progetto di prova.</p><p><a class="go" href="https://bimminds.com/how-i-built-my-own-pyrevit-tools-with-claude-ai-and-cut-my-daily-bim-workload-in-half/" rel="noopener" aria-label="Leggi la fonte: Parthiban Gopalakrishnan">Leggi la fonte</a></p></div><div><h3>Ha insegnato all’AI a creare famiglie Revit</h3><p class="small muted">Kyle Bruxvoort · Fetch, famiglie Revit<br><span class="kind">Racconto personale, vende servizi collegati</span></p><p>Ha scritto più di 800 righe di istruzioni su come una persona costruisce una famiglia.</p><p><b>Risultato:</b> Paragona il risultato a quello di un junior per una parte del lavoro.</p><p><b>Limite:</b> Il primo mobile è uscito al contrario, e nel secondo i ripiani attraversavano lo schienale.</p><p><a class="go" href="https://blog.fetchbim.com/i-onboarded-claude-as-a-revit-family-creator" rel="noopener" aria-label="Leggi la fonte: Kyle Bruxvoort">Leggi la fonte</a></p></div></div></details>
+<h3 class="vids">Guardalo in video</h3><ul class="courses"><li><a href="https://www.youtube.com/watch?v=wB7iZSM1cX8" rel="noopener">Revit + AI Tutorial | Generate &amp; Extract Area Information</a><span class="m">YouTube · BIM Pure · Inglese</span><span class="m">Claude ricava i dati degli appartamenti, li scrive nei parametri di Revit e li esporta in Excel.</span></li><li><a href="https://www.youtube.com/watch?v=2og_dFJNxS4" rel="noopener">AI Builds Your Dynamo Graphs Inside Revit (Dynamo 4.2 + Revit 2027.3)</a><span class="m">YouTube · canale personale di John, che lavora in Autodesk · Inglese</span><span class="m">Autodesk Assistant crea, spiega e riordina grafi Dynamo.</span></li><li><a href="https://www.youtube.com/watch?v=8mIP3pTtjCA" rel="noopener">Introducing Autodesk Assistant in Revit (Tech Preview)</a><span class="m">YouTube · Autodesk, canale ufficiale · Inglese</span><span class="m">La presentazione dell’assistente fatta da chi lo produce.</span></li></ul></div>
+
+<div class="card"><h2>Come si collega</h2>
+<p>Il collegamento si chiama spesso MCP: un modo comune con cui un’app di AI usa un altro programma.</p><ul class="facts">
+<li><b>Autodesk Assistant</b> è dentro Revit 2027. Dalla 2027.3 crea anche grafi Dynamo (<a href="https://www.autodesk.com/blogs/aec/2026/11/10/whats-new-in-revit-2027-3-and-2027-4/" rel="noopener">Autodesk</a>). Anteprima.</li>
+<li><b>Il server MCP di Autodesk</b> collega app come Claude Desktop o Cursor. È un componente separato; al 1° dicembre 2026 l’unica versione supportata riportata era Revit 2027.2 (<a href="https://www.revit.news/2026/12/revit-mcp-server-read-write-experimental/" rel="noopener">revit.news</a>). Anteprima.</li>
+<li><b>Tramite pyRevit</b>, con connettori open source creati dagli utenti. Alcuni possono eseguire qualsiasi codice nel modello. L’intervista all’autore consiglia di usarli solo su un file di prova finché non li capisci (<a href="https://learnrevitapi.com/podcast/14-juan-david-rodriguez/" rel="noopener">LearnRevitAPI</a>).</li></ul>
+<p><b>Prima di collegare un modello aziendale, chiedi.</b> Di solito ciò che l’AI legge arriva all’azienda che la gestisce, fuori dal tuo studio.</p></div>
+
+<div class="card"><h2>Quanto è utile per il tuo ruolo?</h2>
+<table class="stack"><thead><tr><th>Ruolo</th><th>Da dove iniziare</th></tr></thead><tbody>
+<tr><td>Modellatore, architettura</td><td>Parametri di locali, porte e finestre. Prima modella a mano: devi saper vedere gli errori.</td></tr>
+<tr><td>Modellatore, strutture</td><td>Elenchi di travi e pilastri senza contrassegno o materiale. Mai dimensioni o armature.</td></tr>
+<tr><td>Modellatore, impianti (MEP)</td><td>Dati di prodotto per lampade, ventilatori e altre apparecchiature, ed elementi senza sistema.</td></tr>
+<tr><td>BIM specialist</td><td>È il ruolo a cui serve di più: piccoli strumenti pyRevit e Dynamo per il team.</td></tr>
+<tr><td>BIM coordinator</td><td>Domande veloci prima di una riunione e gruppi di clash simili.</td></tr>
+<tr><td>BIM manager</td><td>Le regole: quale strumento, su quali file e chi controlla.</td></tr>
+<tr><td>CDE manager</td><td>Poco dentro Revit. Decidi quali file si possono condividere con un servizio di AI.</td></tr>
+<tr><td>BIM data manager</td><td>Parametri vuoti, sbagliati o incoerenti in un modello, esportati in una tabella.</td></tr>
+</tbody></table><p class="small muted">È un giudizio dell’autrice, non una misura.</p></div>
+
+<div class="card"><h2>Un esercizio sicuro</h2><ol class="steps">
+<li>Apri un progetto di esempio Autodesk o una copia scollegata di un tuo modello. Mai un file aziendale senza permesso.</li>
+<li>Chiedi: «Quante porte ci sono in ogni livello?» Confronta la risposta con un abaco delle porte.</li>
+<li>Chiedi l’elenco delle porte con il contrassegno vuoto. Aprine tre e controlla.</li>
+<li>Solo adesso lascia che scriva: un parametro di testo, su dieci porte. Chiedi di mostrarti i valori prima di scriverli.</li>
+<li>Controlla di nuovo l’abaco, poi usa Annulla. Scrivi che cosa era sbagliato e quanto tempo hai impiegato.</li></ol>
+<p>Per capire gli script che scrive, parti dal <a href="https://learnrevitapi.com/fast-track/" rel="noopener">corso gratuito di pyRevit per principianti</a> di LearnRevitAPI (in inglese, richiede un indirizzo email).</p></div>
+
+<div class="card"><details><summary>Fonti</summary><ul class="src"><li><a href="https://www.autodesk.com/blogs/aec/2026/11/10/whats-new-in-revit-2027-3-and-2027-4/" rel="noopener">Autodesk: Revit 2027.3 and 2027.4</a></li><li><a href="https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/" rel="noopener">Autodesk: Revit Public MCP Server</a></li><li><a href="https://www.revit.news/2026/12/revit-mcp-server-read-write-experimental/" rel="noopener">revit.news: supported version, read, write and experimental tools</a></li><li><a href="https://dynamobim.org/dynamo-4-2-in-revit-2027-3-autodesk-assistant-dynamo-mcp/" rel="noopener">Dynamo blog: Dynamo 4.2, Autodesk Assistant and Dynamo MCP</a></li><li><a href="https://learnrevitapi.com/podcast/14-juan-david-rodriguez/" rel="noopener">LearnRevitAPI: the creator of pyRevit MCP on its limits</a></li><li><a href="https://learnrevitapi.com/fast-track/" rel="noopener">LearnRevitAPI: free pyRevit course for beginners</a></li><li><a href="https://github.com/meet-rehman/revit-mcp-case-study" rel="noopener">Abdul Rehman: Ha fatto domande al modello in linguaggio naturale</a></li><li><a href="https://aecmag.com/bim/giving-ai-actual-write-access-in-revit/" rel="noopener">Chun-Lin Peng: Ha lasciato che l’AI modificasse il modello, non solo che lo leggesse</a></li><li><a href="https://doi.org/10.1108/ci-05-2026-0181" rel="noopener">Farias de Medeiros, Pasdiora, Scheer: Hanno raggruppato i clash per un coordinator</a></li><li><a href="https://www.artificialmodelling.com/blog/ai-dynamo-scripts-revit/" rel="noopener">Amer Agha: Ha scritto script Dynamo con l’AI per elaborati MEP</a></li><li><a href="https://bimminds.com/how-i-built-my-own-pyrevit-tools-with-claude-ai-and-cut-my-daily-bim-workload-in-half/" rel="noopener">Parthiban Gopalakrishnan: Ha creato una propria serie di pulsanti pyRevit</a></li><li><a href="https://blog.fetchbim.com/i-onboarded-claude-as-a-revit-family-creator" rel="noopener">Kyle Bruxvoort: Ha insegnato all’AI a creare famiglie Revit</a></li></ul></details>
+<p class="small muted">Controllato il 27 dicembre 2026. Questi strumenti cambiano ogni poche settimane: guarda la data prima di fidarti di un dettaglio.</p></div>
+<div class="card"><h2>Ottieni un piano per il tuo ruolo</h2><p>Scegli ruolo, livello e obiettivo su Bivio BIM per avere un elenco di competenze con giudizio, una roadmap in tre fasi e i corsi. Gratuito, senza registrazione.</p><p><a class="cta" href="../">Crea il mio piano di studio</a></p></div>
+<div class="card"><h2>Altre guide</h2><div class="guides"><a href="../../it/cos-e-il-bim/">Cos’è il BIM</a><a href="../../it/iso-19650/">ISO 19650</a><a href="../../it/uni-11337/">UNI 11337</a><a href="../../it/acdat-cde/">ACDat (CDE)</a><a href="../../it/obbligo-bim/">Obbligo BIM</a><a href="../../it/bim-coordinator/">BIM coordinator in Italia</a><a href="../../it/consulente-bim/">Consulente BIM</a><a href="../../it/quale-certificazione-bim/">Quale certificazione BIM?</a><a href="../../it/lavoro-bim/">Cosa chiedono gli annunci BIM</a></div></div>
+</main>
+<footer><div class="wrap">Bivio BIM · di Mahsa Moradian · ultima revisione 23 dicembre 2026 · ultima correzione 27 dicembre 2026 · <a href="../#about">chi sono</a> · <a href="../#about/privacy">privacy</a><br>I giudizi sono valutazioni dell’autrice secondo un metodo pubblicato; i fatti rimandano alle fonti, e ciò che non è stato possibile verificare è indicato come “non verificato”. <a href="../#ref/method">Come si decidono i giudizi</a></div></footer>
+<script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
