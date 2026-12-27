@@ -1878,6 +1878,20 @@
  "changes": [
   {
    "date": "2026-12-27",
+   "topic": "New page: AI in Revit and Dynamo",
+   "kind": "New",
+   "text": "At work now opens with a page on what AI really does in Revit and Dynamo: tasks it helps with, what the author tried, six public cases with their limits, advice for each role and a safe exercise.",
+   "effect": "New page, scores and plans unchanged",
+   "topics": [],
+   "it": {
+    "src": "84cad50d8448",
+    "topic": "Nuova pagina: l’AI in Revit e Dynamo",
+    "text": "La sezione Al lavoro ora si apre con una pagina su che cosa fa davvero l’AI in Revit e Dynamo: i compiti in cui aiuta, che cosa ha provato l’autrice, sei casi pubblici con i loro limiti, un consiglio per ogni ruolo e un esercizio sicuro.",
+    "effect": "Nuova pagina, punteggi e piani invariati"
+   }
+  },
+  {
+   "date": "2026-12-27",
    "topic": "Course lengths, a price and the saved list",
    "kind": "Correction",
    "text": "The length of a course now shows whenever we know it: before, it was missing on 14 courses. The BSI course on ISO 19650 Part 1 is £600 plus VAT on its page, no longer £799. If you save your plan inside the LinkedIn, Instagram or Facebook app, the list tells you to copy your link.",
