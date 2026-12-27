@@ -90,7 +90,7 @@ const clen = c => { const m = /^((?:\d+\s*×\s*)?\d+ h(?: \d+ m)?|\d+ min|\d+ mo
 const costKind = c => c.cost === 'Free' ? 'free' : c.cost === '_' ? 'unknown' : 'paid';   // same as app.js
 
 function courseList(ids, l){
-  const cs = (data.courses || []).filter(c => c.kind === 'course' && !(c.until && new Date().toISOString().slice(0,10) > c.until) && c.topics.some(id => ids.includes(id)))
+  const cs = (data.courses || []).filter(c => c.kind === 'course' && (!c.itOnly || l.it) && !(c.until && new Date().toISOString().slice(0,10) > c.until) && c.topics.some(id => ids.includes(id)))
     .sort((a,b) => (b.rating || 0) - (a.rating || 0) || a.name.localeCompare(b.name));   // only independent-platform ratings are in c.rating; providerRating is never used for the order
   if (!cs.length) return '';
   return `<ul class="courses">${cs.map(c => {

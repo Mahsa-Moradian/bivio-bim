@@ -1880,7 +1880,7 @@
    "date": "2026-12-27",
    "topic": "Italian courses for Revit MEP and Revit Structure",
    "kind": "New courses",
-   "text": "We read the course list of NTI Italy, a company that sells Autodesk software and training. Two of its courses fill a gap: Revit MEP and Revit Structure in Italian, 21 hours each. They were recorded in 2022, so they are a second choice and not the course to start with. Its course on BIM 360 Docs is not listed, because it teaches an older product.",
+   "text": "We read the course list of NTI Italy, a company that sells Autodesk software and training. Two of its courses fill a gap: Revit MEP and Revit Structure in Italian, 21 hours each. They were recorded in 2022, so they are older than the three years we normally accept. They appear only in the Italian version of the site, as a second choice, because we found no newer Italian course. Its course on BIM 360 Docs is not listed, because it teaches an older product.",
    "effect": "Courses",
    "topics": [
     "revitmep",
@@ -1888,9 +1888,9 @@
     "strdocs"
    ],
    "it": {
-    "src": "a30b7b53041b",
+    "src": "b9240b0c0fb0",
     "topic": "Corsi in italiano per Revit MEP e Revit Structure",
-    "text": "Abbiamo letto l’elenco dei corsi di NTI Italy, un’azienda che vende software Autodesk e formazione. Due corsi colmano una lacuna: Revit MEP e Revit Structure in italiano, 21 ore ciascuno. Sono stati registrati nel 2022, quindi sono una seconda scelta e non il corso da cui iniziare. Il suo corso su BIM 360 Docs non è in elenco, perché insegna un prodotto meno recente.",
+    "text": "Abbiamo letto l’elenco dei corsi di NTI Italy, un’azienda che vende software Autodesk e formazione. Due corsi colmano una lacuna: Revit MEP e Revit Structure in italiano, 21 ore ciascuno. Sono stati registrati nel 2022, quindi superano i tre anni che di solito accettiamo. Compaiono solo nella versione italiana del sito, come seconda scelta, perché non abbiamo trovato corsi in italiano più recenti. Il suo corso su BIM 360 Docs non è in elenco, perché insegna un prodotto meno recente.",
     "effect": "Corsi"
    }
   },
@@ -5739,11 +5739,11 @@
    "it": {
     "src": "4efaca3132c8",
     "notes": "21 h di lezioni registrate, accesso per 6 mesi. Elettrico: quadri, circuiti, passerelle. Meccanico: canali di mandata e ripresa, accessori, dimensionamento. Idraulico: tubazioni con pendenze e sistemi. Famiglie, parametri personalizzati, abachi, tavole ed esportazione IFC. Registrato ad aprile e maggio 2022: alcuni comandi sono diversi nelle versioni più recenti di Revit. La pagina non indica la versione di Revit e non mostra valutazioni."
-   }
+   },
+   "itOnly": true
   },
   {
    "topics": [
-    "revit",
     "strdocs"
    ],
    "name": "Corso Autodesk Revit STRUCTURE – Aprile 2022",
@@ -5757,19 +5757,14 @@
    "ratingCount": null,
    "kind": "course",
    "softwareCo": "reseller",
-   "parts": {
-    "strdocs": [
-     "lessons 3, 6 and 7, on tags, rebar and printing",
-     "le lezioni 3, 6 e 7, su etichette, armature e stampa"
-    ]
-   },
    "it": {
     "src": "97206ddf5081",
     "notes": "21 h di lezioni registrate, accesso per 6 mesi. Pilastri, travi, solai, muri, fondazioni e nodi in acciaio; armature, etichette e quote, viste di dettaglio, abachi, tavole ed esportazione IFC. Autodesk Certificate of Completion: un attestato di frequenza, non una certificazione professionale. Registrato ad aprile e maggio 2022: alcuni comandi sono diversi nelle versioni più recenti di Revit. La pagina non indica la versione di Revit e non mostra valutazioni."
    },
    "only": [
     "mod-str"
-   ]
+   ],
+   "itOnly": true
   }
  ],
  "tools": [

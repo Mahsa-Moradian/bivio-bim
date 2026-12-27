@@ -1502,7 +1502,8 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const ended = c => !!c.until && TODAY > c.until;
 const COURSES = () => { const r = stNow(), ids = new Set(DATA.topics.filter(t => visible(t, r)).map(t => t.id)); const jun = (() => { try { return state().level === 'junior'; } catch(e) { return true; } })();
   // "for": beginner courses are for juniors only, advanced ones for mid and senior level
-  return (DATA.courses || []).filter(c => !isCert(c) && !isGuide(c) && c.topics.some(id => ids.has(id)) && (!c.for || (c.for === 'junior') === jun) && forMe(c.only, r)); };
+  // itOnly: an older Italian course that only fills a gap for readers of Italian
+  return (DATA.courses || []).filter(c => !isCert(c) && !isGuide(c) && (!c.itOnly || LANG === 'it') && c.topics.some(id => ids.has(id)) && (!c.for || (c.for === 'junior') === jun) && forMe(c.only, r)); };
 const certsFor = id => (DATA.courses || []).filter(c => isCert(c) && !c.accreditor && c.topics.includes(id));
 const accreditorsFor = id => (DATA.courses || []).filter(c => isCert(c) && c.accreditor && c.topics.includes(id));
 // What a guide does not give, in one sentence (limit in radar.json): a guide has no card with details, so it stands beside the link
