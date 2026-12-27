@@ -1,9 +1,9 @@
 # Bivio BIM: full text of the site, for reading without a browser
 
-Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026, partly corrected on 27 December.
+Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 26 December 2026.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total, by our estimate; the visitor chooses 3, 5 or 8 hours a week and sees the length in months). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps for 9 months (170-310 hours in total, 4.5-8 hours a week). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, Courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now) and Reference (skills, certificates, guides, method, latest review).
 
 ## 9. Guide pages
 
@@ -66,7 +66,7 @@ Sources
 - Autodesk: education access for students
 The steps and the first roles are the author’s advice, not a rule.
 ### Other guides
-ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
+ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/which-bim-certificate/
 
@@ -129,7 +129,7 @@ Sources
 - Edilportale, 17 November 2026: draft of the new UNI 11337-7
 The advice is the author’s judgement. Years of experience follow the NQA Italia rules; other bodies can differ.
 ### Other guides
-New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhat Italian BIM employers ask for
+New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyAI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/bim-jobs-italy/
 
@@ -277,7 +277,7 @@ The 56 adverts counted36 named employers; 5 adverts without the employer’s nam
 Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
-New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?
+New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and Dynamo
 
 https://biviobim.com/bim-mandatory-italy/
 
@@ -293,14 +293,14 @@ Since 1 Jan 2025 BIM is mandatory for new works and for work on existing buildin
 Latest source: 13 April 2026 · reviewed 23 December 2026
 ### Three roles a public client must appoint
 A contracting authority that adopts BIM must appoint these people (Annex I.9, art. 1, c. 3). For you they are possible jobs on the client’s side.
-- Manager of the common data environment (gestore dell’ACDat) | How many: One for the authority | What they do: Sets up the CDE, access rights and approval flows | Closest role on this site: CDE manager |
-- Manager of digital processes (gestore dei processi digitali) | How many: At least one for the authority | What they do: Keeps the authority’s BIM standards, procedures and tender templates | Closest role on this site: BIM manager |
-- Coordinator of information flows (coordinatore dei flussi informativi) | How many: One for each project | What they do: Prepares the capitolato informativo, checks the pGI and follows the deliveries | Closest role on this site: BIM coordinator |
+Role in the law | How many | What they do | Closest role on this site | 
+Manager of the common data environment(gestore dell’ACDat) | One for the authority | Sets up the CDE, access rights and approval flows | CDE manager | 
+Manager of digital processes(gestore dei processi digitali) | At least one for the authority | Keeps the authority’s BIM standards, procedures and tender templates | BIM manager | 
+Coordinator of information flows(coordinatore dei flussi informativi) | One for each project | Prepares the capitolato informativo, checks the pGI and follows the deliveries | BIM coordinator | 
 #### How people get there
 - The law prefers the authority’s own employees, also on fixed-term contracts. If nobody inside is suitable, the authority gives the work to someone outside.
 - You need documented experience or a training course completed successfully. The MIT guidelines say the code does not ask for a specific degree or certification; a single authority or tender may still ask for one.
 Tasks and matching roles from the MIT guidelines, sections 2.4.1 to 2.4.3, read on 27 December 2026. How many of these jobs are open was not measured.
-
 ### Next step
 Read art. 43 and Allegato I.9; skim the MIT guidelines.
 ### Verdict by role
@@ -336,7 +336,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
-New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
+New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/iso-19650/
 
@@ -414,7 +414,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
-New to BIM?UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
+New to BIM?UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/uni-11337/
 
@@ -471,7 +471,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
-New to BIM?ISO 19650CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
+New to BIM?ISO 19650CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/cde-acdat/
 
@@ -485,17 +485,17 @@ A common data environment (CDE; in Italian ACDat, ambiente di condivisione dati)
 ### How it works: the process first
 A CDE is a set of rules before it is a product. The rules are the same on every platform: each file has a state, and it changes state only after a check by a named person.
 #### 1. States, approvals and who is responsible
-- Work in progress | Who can use the file: Only the team that is making it | Check before the next state: The team checks and approves its own file | Italian state (UNI 11337-4): L0 |
-- Shared | Who can use the file: The other teams, for coordination | Check before the next state: The lead designer or contractor authorises it, then the client accepts it | Italian state (UNI 11337-4): L1 |
-- Published | Who can use the file: Everyone, for the use it was approved for | Check before the next state: A new version starts again from work in progress | Italian state (UNI 11337-4): L2 |
-- Archive | Who can use the file: Kept as a record of what was shared and published | Check before the next state: None | Italian state (UNI 11337-4): L3 |
+State | Who can use the file | Check before the next state | Italian state (UNI 11337-4) | 
+Work in progress | Only the team that is making it | The team checks and approves its own file | L0 | 
+Shared | The other teams, for coordination | The lead designer or contractor authorises it, then the client accepts it | L1 | 
+Published | Everyone, for the use it was approved for | A new version starts again from work in progress | L2 | 
+Archive | Kept as a record of what was shared and published | None | L3 | 
 UNI 11337-4 also gives each file an approval state: A0 to be approved, A1 approved, A2 approved with comments, A3 not approved.
 #### 2. Metadata
 Every file needs a unique name and three labels: the revision (which version it is), the status (what it may be used for) and the classification (what it is about).
 #### 3. Who looks after it
 The CDE manager sets up access, states and approval flows. The BIM coordinator uses them every day: takes only shared models, and publishes the results of coordination. A public client must appoint a manager for its CDE: see the three roles in the law.
 States, checks and metadata from the UK BIM Framework guidance on ISO 19650-2; Italian states from BibLus. The texts of the standards themselves were not read, and matching the two sets of states is the author’s reading.
-
 ### Autodesk Forma (ACC): why can’t I see the clashes?
 Two things decide what you can do: the product your company pays for, and the permission the project administrator gives you. In March 2026 Autodesk Construction Cloud (ACC) became Autodesk Forma, so you will meet both names.
 #### 1. The product
@@ -546,7 +546,7 @@ Cost and language as shown on the official page on the date checked; prices can 
 Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
-New to BIM?ISO 19650UNI 11337BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
+New to BIM?ISO 19650UNI 11337BIM obligation in ItalyBIM coordinator in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/bim-coordinator-italy/
 
@@ -592,6 +592,7 @@ All 32 skills on the radar, judged for a mid-level BIM coordinator in the Italia
 - Digital twins (BIM to operations, IoT)
 - IFC5
 “Learn now” are the first four steps of the learning path for this role, set by the author from the work of a coordinator. The other verdicts combine value for the role (counts three times), job demand in Italy, legal weight, how settled the skill is, and the time to reach a working level.
+This role also exists on the client’s side: the roles a public client must appoint.
 ### Certification in Italy
 UNI 11337-7 defines 4 roles: BIM Specialist, BIM Coordinator, BIM Manager, CDE Manager, certified under UNI/PdR 78:2020. Part 7 is being revised: a draft (UNI1613830) was open for public comments until 28 Nov 2026. It lists 6 roles, adding BIMGIS Specialist and BIM Tendering Specialist, and asks for more experience for some roles. It is not in force and can still change; the 2018 text still applies. UNI 11337-8:2026 (BIM management systems of organisations) published 9 Apr 2026, replacing UNI/PdR 74:2019; Accredia transition deadline 8 Jan 2027. UNI 11337-11:2026 (e-Permit) published 8 Sep 2026.
 - Find an accredited body for BIM role certification (UNI/PdR 78) · Accredia (accreditation body; it accredits the certification bodies and does not certify people)
@@ -606,7 +607,6 @@ Cost and language as shown on the official page on the date checked; prices can 
 - BIM ISO 19650 Pro: CDE & Information ManagementUdemy (Amir Karami) · Paid · English · Length: 3 h 30 m
 - Introduction to ISO Global BIM StandardsLinkedIn Learning (Fanny Angeles) · Paid · English · Length: 50 min
 - BIM Coordinator Pro: ISO 19650, Revit & NavisworksUdemy (Ghasem Ariyani) · Paid · English · Length: 2 h 32 m
-- Model Checking for BIM with SolibriUdemy (Stefan Boeykens) · Paid · English · Length: 3 h 26 m
 - BIM 101: ISO 19650 DemystifiedUdemy (BimEnable Training) · Paid · English · Length: 5 h 53 m
 - Advanced BIM WorkflowsPlannerly · Free · Language not stated · Length: 1 h 3 m · By a software company. The course may also show its own product.
 - BIM Coordination with ISO 19650: Clash Detection and IFCEDWartens UK · Free · English
@@ -615,18 +615,18 @@ Cost and language as shown on the official page on the date checked; prices can 
 - buildingSMART Entry Level: free course, exam and badgebuildingSMART International (via IBIMI buildingSMART Italia) · Free · Language not stated · Length: 30 min
 - Corso online per IFC openBIM expertACCA software · Paid · Italian · Length: 12 h · By a software company. The course may also show its own product.
 - Fondamenti BIM (e-learning)Blumatica · Paid · Italian · Length: 14 h · By a software company. The course may also show its own product.
-- Guida pratica all’utilizzo di SolibriHarpaceas · Paid · Italian · Length: 5 h · By a software reseller.
 - Identify and resolve clash and constructability issues between Revit and NavisworksAutodesk Learning · Free · English · By a software company. The course may also show its own product.
 - IFC-101: free IFC crash course with PythonSigma Dimensions (via OSArch) · Free · English
 - ISO 19650 ExpertPlannerly · Free · Language not stated · By a software company. The course may also show its own product.
+- Learn Forma Data Management in 90 minutesAutodesk Learning · Free · English · Length: 1 h 30 m · By a software company. The course may also show its own product.
+- Master BIM e CDE Manager, BIM Coordinator, BIM SpecialistUniversità di Pisa · Paid · Italian
 - Navisworks: Clash DetectionLinkedIn Learning (Brian Myers) · Paid · English · Length: 2 h 24 m
 - Navisworks: corso on demandProfessional A-Sapiens · Paid · Italian
-- Solibri Desktop Core Skills Training (Q4 2026)Solibri · Paid · English · Length: 6 h · By a software company. The course may also show its own product.
 ### Get a plan for your role
 Choose your role, level and goal on Bivio BIM to get a scored list of skills, a roadmap in three phases and courses. Free, no sign-up.
 Make my learning plan
 ### Other guides
-New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM consultant in ItalyWhich BIM certificate?What Italian BIM employers ask for
+New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM consultant in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
 
 https://biviobim.com/bim-consultant-italy/
 
@@ -689,4 +689,4 @@ Sources
 - Fraunhofer Italia: BIM in private companies and public authorities
 The ways in and the exercises are the author’s advice, not a rule.
 ### Other guides
-New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyWhich BIM certificate?What Italian BIM employers ask for
+New to BIM?ISO 19650UNI 11337CDE (ACDat)BIM obligation in ItalyBIM coordinator in ItalyWhich BIM certificate?AI in Revit and DynamoWhat Italian BIM employers ask for
