@@ -291,6 +291,16 @@ Article 43 of Italy’s public contracts code (D.Lgs. 36/2023), with its Annex I
 ### Current status
 Since 1 Jan 2025 BIM is mandatory for new works and for work on existing buildings with estimated cost above EUR 2 million (threshold set by D.Lgs. 209/2024). For protected heritage buildings (art. 10, c. 1, D.Lgs. 42/2004) the threshold is instead the EU works threshold of art. 14, c. 1, let. a): EUR 5,404,000 from 1 Jan 2026. Not for ordinary or extraordinary maintenance unless the asset was built with BIM. MIT guidelines on art. 43 published in 2026. OICE 9th report (reported 13 Apr 2026): 638 BIM tenders in 2025 worth EUR 1,496 million; 27% of engineering/architecture service tenders (13.2% in 2024); 35% included a capitolato informativo.
 Latest source: 13 April 2026 · reviewed 23 December 2026
+### Three roles a public client must appoint
+A contracting authority that adopts BIM must appoint these people (Annex I.9, art. 1, c. 3). For you they are possible jobs on the client’s side.
+- Manager of the common data environment (gestore dell’ACDat) | How many: One for the authority | What they do: Sets up the CDE, access rights and approval flows | Closest role on this site: CDE manager |
+- Manager of digital processes (gestore dei processi digitali) | How many: At least one for the authority | What they do: Keeps the authority’s BIM standards, procedures and tender templates | Closest role on this site: BIM manager |
+- Coordinator of information flows (coordinatore dei flussi informativi) | How many: One for each project | What they do: Prepares the capitolato informativo, checks the pGI and follows the deliveries | Closest role on this site: BIM coordinator |
+#### How people get there
+- The law prefers the authority’s own employees, also on fixed-term contracts. If nobody inside is suitable, the authority gives the work to someone outside.
+- You need documented experience or a training course completed successfully. The MIT guidelines say the code does not ask for a specific degree or certification; a single authority or tender may still ask for one.
+Tasks and matching roles from the MIT guidelines, sections 2.4.1 to 2.4.3, read on 27 December 2026. How many of these jobs are open was not measured.
+
 ### Next step
 Read art. 43 and Allegato I.9; skim the MIT guidelines.
 ### Verdict by role
@@ -469,9 +479,23 @@ CDE (ACDat) management in Italy: what to learn and for which roles | Bivio BIM
 Skip to the content
 ‹ All guides
 # CDE (ACDat) management in Italy: what to learn and for which roles
-CDE management (ACDat), judged for the Italian BIM market. For a BIM specialist the verdict is “Learn later”; for a BIM coordinator it is “Learn later”.
+CDE management (ACDat), judged for the Italian BIM market. For a BIM specialist the verdict is “Learn later”; for a BIM coordinator it is “Learn now”.
 ### What it is
 A common data environment (CDE; in Italian ACDat, ambiente di condivisione dati) is the agreed single source of information for a project: a platform plus rules where every model and document is stored with a status, such as work in progress, shared, published or archived, and with its metadata. ISO 19650 and UNI 11337 define it, and Italian contracting authorities that use BIM must have one.
+### How it works: the process first
+A CDE is a set of rules before it is a product. The rules are the same on every platform: each file has a state, and it changes state only after a check by a named person.
+#### 1. States, approvals and who is responsible
+- Work in progress | Who can use the file: Only the team that is making it | Check before the next state: The team checks and approves its own file | Italian state (UNI 11337-4): L0 |
+- Shared | Who can use the file: The other teams, for coordination | Check before the next state: The lead designer or contractor authorises it, then the client accepts it | Italian state (UNI 11337-4): L1 |
+- Published | Who can use the file: Everyone, for the use it was approved for | Check before the next state: A new version starts again from work in progress | Italian state (UNI 11337-4): L2 |
+- Archive | Who can use the file: Kept as a record of what was shared and published | Check before the next state: None | Italian state (UNI 11337-4): L3 |
+UNI 11337-4 also gives each file an approval state: A0 to be approved, A1 approved, A2 approved with comments, A3 not approved.
+#### 2. Metadata
+Every file needs a unique name and three labels: the revision (which version it is), the status (what it may be used for) and the classification (what it is about).
+#### 3. Who looks after it
+The CDE manager sets up access, states and approval flows. The BIM coordinator uses them every day: takes only shared models, and publishes the results of coordination. A public client must appoint a manager for its CDE: see the three roles in the law.
+States, checks and metadata from the UK BIM Framework guidance on ISO 19650-2; Italian states from BibLus. The texts of the standards themselves were not read, and matching the two sets of states is the author’s reading.
+
 ### Autodesk Forma (ACC): why can’t I see the clashes?
 Two things decide what you can do: the product your company pays for, and the permission the project administrator gives you. In March 2026 Autodesk Construction Cloud (ACC) became Autodesk Forma, so you will meet both names.
 #### 1. The product
@@ -497,7 +521,7 @@ BIM modeler – Architecture | Learn later |
 BIM modeler – Structure | Learn later | 
 BIM modeler – MEP | Learn later | 
 BIM specialist | Learn later | 
-BIM coordinator | Learn later | 
+BIM coordinator | Learn now | 
 BIM manager | Learn later | 
 CDE manager | Learn now | 
 BIM data manager | Learn later | 
@@ -534,12 +558,12 @@ All 32 skills on the radar, judged for a mid-level BIM coordinator in the Italia
 ### Skills by verdict
 #### Learn now (4)
 - Clash detection and model coordination (Navisworks)
-- Rule-based model checking (Solibri)
 - IFC and openBIM exchange
 - ISO 19650 series (information management)
-#### Learn later (18)
-- Information requirements and plans (capitolato informativo, oGI, pGI)
 - CDE management (ACDat)
+#### Learn later (18)
+- Rule-based model checking (Solibri)
+- Information requirements and plans (capitolato informativo, oGI, pGI)
 - UNI 11337 series and role certification
 - Data governance and model quality (QA/QC)
 - BCF (BIM Collaboration Format)
