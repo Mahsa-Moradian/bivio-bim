@@ -299,7 +299,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .kgrp h4 .ic{color:var(--c)}
 #radarKey{display:block}
 .onlyphone{display:none}
-/* phones: the drawing shows the six skills of the plan with large numbers and the others as small dots; the names are in the list */
+/* phones: the drawing shows four groups of skills, the six steps of the plan with large numbers and the others as small dots; the names are in the list */
 @media(max-width:640px){.onlyphone{display:block;margin:0 0 6px}.notphone{display:none}.panel[data-sub=radar]:not([hidden]){display:flex;flex-direction:column;gap:18px}.panel[data-sub=radar] .grid2,.panel[data-sub=radar] .grid2>div:last-child{display:contents}#radarPhone{order:1}.panel[data-sub=radar] .grid2>div:first-child{order:2}#rcard{order:3}#radarKey{order:4;margin-top:0}#radarKey .kchips{grid-template-columns:1fr}#radarKey button{min-height:44px;font-size:14px;padding:6px 14px}#radarKey .kn{display:none}#radarKey .kn.pl{display:grid;font-size:12px}.legend .lg-rm{display:none}}
 .kgrp+.kgrp{margin-top:20px}
 .kchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px 12px}
@@ -315,7 +315,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 #radar .dn{font:800 13px Inter,sans-serif;fill:#fff;pointer-events:none}
 #radar .dn.dk{fill:var(--ink)}
 #radar .ring{font:800 21px Inter,sans-serif!important}
-@media(max-width:640px){#radar .ring{font-size:19px!important;letter-spacing:.02em}#radar .dn{font-size:22px}}
+@media(max-width:640px){#radar .ring{font-size:19px!important;letter-spacing:.02em}#radar .dn{font-size:22px}#radar .cat{font-size:20px}}
 .kchips .kn{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 4px;border-radius:999px;background:var(--c);color:var(--on);font-size:12px;font-weight:800;margin-right:6px;flex:none}.kchips .kn.dark{color:var(--onIgnore)}
 .knownbtn[aria-pressed="true"]{background:var(--a2);border-color:var(--accent)}
 .linkbtn{background:none;border:0;padding:0;font:inherit;font-size:14px;color:var(--accent);text-decoration:underline;cursor:pointer}
@@ -903,8 +903,8 @@ main .band{padding-top:16px}
           </div>
         </div>
         <div>
-          <p class="small muted onlyphone" id="radarPhone">Closer to the centre = more worth learning now. The numbers are the six steps of your plan. Tap a dot or a name to see why.</p>
-          <p class="small muted notphone" style="margin:0">Closer to the centre = more worth learning now. Each slice is a type of skill. Tap a dot or a name to see why it got its verdict. Numbers 1 to 6 follow the order of your roadmap; the others only match a dot to its name.</p>
+          <p class="small muted onlyphone" id="radarPhone">The ring says when to learn a skill, the direction says what it is about. The numbers are the six steps of your plan. Tap a dot or a name to see why.</p>
+          <p class="small muted notphone" style="margin:0">The ring says when to learn a skill, the slice says what it is about. Tap a dot or a name to see why it got its verdict. Numbers 1 to 6 follow the order of your roadmap; the others only match a dot to its name.</p>
           <div class="rcard" id="rcard" aria-live="polite"></div>
         </div>
       </div>
@@ -1133,7 +1133,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-27c"></script>
+<script src="app.js?v=2026-12-27d"></script>
 <script src="game.js?v=2026-12-25b"></script>
 </body>
 </html>
