@@ -145,9 +145,9 @@ const PATHS = {
     mid: {grow:'revit qaqc ifc43 clash infoplans dynamo', next:'clash solibri ifc43 iso19650 infoplans uni11337', cert:'uni11337 iso19650 infoplans qaqc ifc43 clash', data:'dynamo qaqc ifc43 powerbi python sql'},
     senior: {grow:'revit qaqc ifc43 infoplans dynamo python', next:'clash solibri infoplans cde uni11337 bimorg', cert:'uni11337 iso19650 infoplans qaqc clash cde', data:'dynamo qaqc powerbi python sql ids'}},
   coord: {
-    junior: {grow:'revit clash qaqc ifc43 solibri iso19650', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 dynamo powerbi python sql'},
-    mid: {grow:'clash solibri ifc43 iso19650 infoplans cde', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
-    senior: {grow:'clash solibri infoplans qaqc cde ifc43', next:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans clash qaqc cde', data:'qaqc ids powerbi python cde assetinfo'}},
+    junior: {grow:'revit clash qaqc ifc43 iso19650 cde', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 dynamo powerbi python sql'},
+    mid: {grow:'clash ifc43 iso19650 cde solibri infoplans', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
+    senior: {grow:'clash solibri infoplans cde qaqc ifc43', next:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans clash qaqc cde', data:'qaqc ids powerbi python cde assetinfo'}},
   mgr: {
     junior: {grow:'iso19650 uni11337 infoplans cde qaqc bimorg', cert:'uni11337 iso19650 art43 infoplans cde qaqc', data:'iso19650 qaqc cde powerbi assetinfo sql'},
     mid: {grow:'iso19650 uni11337 art43 infoplans bimorg qaqc', cert:'uni11337 iso19650 art43 infoplans bimorg cde', data:'qaqc powerbi cde assetinfo sql python'},
@@ -784,6 +784,9 @@ const MID_TEXT = {
       o:["one company BIM standard, tried by two teams and corrected", "uno standard BIM aziendale, provato da due team e corretto"],
       t:["introduce a new rule, get two teams to follow it, and change it when their comments are right", "introdurre una nuova regola, farla seguire a due team, e cambiarla quando i loro commenti sono giusti"]}},
   cde: {
+    coord: {n:["On one project, write the coordination part of the CDE rules: the check a model must pass before it is shared, who approves it, and where the federated model and the issues are published. Use it for two coordination cycles and record every model that arrived with the wrong status or revision.", "Per un progetto, scrivi la parte delle regole dell’ACDat che riguarda il coordinamento: il controllo che un modello deve superare prima della condivisione, chi lo approva, e dove si pubblicano il modello federato e le segnalazioni. Usala per due cicli di coordinamento e annota ogni modello arrivato con stato o revisione sbagliati."],
+      o:["the CDE rules for coordination on one project, used for two cycles, with a record of the wrong statuses", "le regole dell’ACDat per il coordinamento di un progetto, usate per due cicli, con un registro degli stati sbagliati"],
+      t:["explain why a model with the wrong status or revision must not enter the federated model, and who has to correct it", "spiegare perché un modello con stato o revisione sbagliati non deve entrare nel modello federato, e chi deve correggerlo"]},
     cde: {n:["Set up one project in your CDE from an empty page: states, metadata, naming, permissions and approval workflow. Test it with one user from each team before the project starts.", "Imposta un progetto nel tuo ACDat partendo da zero: stati, metadati, codifica, permessi e flusso di approvazione. Provalo con un utente di ogni team prima dell’avvio del progetto."],
       o:["a project set up in the CDE and tested with one user from each team", "un progetto impostato nell’ACDat e provato con un utente di ogni team"],
       t:["set up a new project without copying an old one, and explain the reason for each permission", "impostare un nuovo progetto senza copiarne uno vecchio, e spiegare il motivo di ogni permesso"]}},
