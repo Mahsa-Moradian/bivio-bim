@@ -1878,6 +1878,20 @@
  "changes": [
   {
    "date": "2026-12-27",
+   "topic": "Each course appears once in a plan",
+   "kind": "Correction",
+   "text": "A course that teaches two or three skills of the same plan had its full card more than once. Now the card stands in the step that starts with it. In the other steps one line points to it and, where the course page shows it, names the part to do. The MEP plans also name the chosen system in the line under two skills.",
+   "effect": "Scores and plans unchanged",
+   "topics": [],
+   "it": {
+    "src": "5bb680456fd4",
+    "topic": "Ogni corso compare una volta sola nel piano",
+    "text": "Un corso che insegna due o tre competenze dello stesso piano aveva la scheda completa più di una volta. Ora la scheda è nel passo che inizia con quel corso. Negli altri passi una riga rimanda alla scheda e, quando la pagina del corso lo permette, indica la parte da seguire. I piani MEP nominano anche l’impianto scelto nella riga sotto due competenze.",
+    "effect": "Punteggi e piani invariati"
+   }
+  },
+  {
+   "date": "2026-12-27",
    "topic": "The length of the plan follows your hours a week",
    "kind": "Method change",
    "text": "Every plan said nine months, although some need almost twice the study hours of others. Now you choose 3, 5 or 8 hours a week at the top of My plan, and each of the three phases shows its own length. The skills and their order are the same.",
@@ -4039,6 +4053,12 @@
    "it": {
     "src": "b516d2dd6404",
     "notes": "63 lezioni, aggiornato giugno 2024: edifici in calcestruzzo e in acciaio, tavole, abachi, connessioni in acciaio e armature del calcestruzzo con una distinta dei ferri. Richiede qualche conoscenza di progettazione strutturale."
+   },
+   "parts": {
+    "strdocs": [
+     "the parts on sheets, schedules and rebar",
+     "le parti su tavole, abachi e armature"
+    ]
    }
   },
   {
@@ -4535,6 +4555,16 @@
    "it": {
     "src": "04a77b0c73a2",
     "notes": "21 h 42 m, aggiornato nov 2026. HVAC, impianti idraulici, antincendio ed elettrici; abachi, clash detection e forometrie nei muri (con Dynamo). Circa 2.000 valutazioni."
+   },
+   "parts": {
+    "mepparams": [
+     "the section “Schedules and Material Take-Off Reports”",
+     "la sezione “Schedules and Material Take-Off Reports”"
+    ],
+    "mepopenings": [
+     "the section “MEP Coordination”, which covers openings",
+     "la sezione “MEP Coordination”, che tratta le forometrie"
+    ]
    }
   },
   {
@@ -4922,7 +4952,17 @@
    },
    "startFor": [
     "clash"
-   ]
+   ],
+   "parts": {
+    "cde": [
+     "the module on the CDE",
+     "il modulo sull’ACDat"
+    ],
+    "ids": [
+     "the module on IDS",
+     "il modulo sull’IDS"
+    ]
+   }
   },
   {
    "topics": [
@@ -5260,7 +5300,13 @@
    "gap": [
     "It covers versions, reviews and permissions. Its page does not mention file names or metadata: for those, use the rules of your project.",
     "Copre versioni, revisioni e permessi. La sua pagina non cita la codifica dei file né i metadati: per questi usa le regole del tuo progetto."
-   ]
+   ],
+   "parts": {
+    "qaqc": [
+     "the parts on versions, issues and reviews",
+     "le parti su versioni, issue e revisioni"
+    ]
+   }
   },
   {
    "topics": [

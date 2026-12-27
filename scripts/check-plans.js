@@ -7,7 +7,7 @@ for (const t of data.topics) if (!DEF_SHORT[t.id] || DEF_SHORT[t.id].length !== 
 for (const t of data.topics) if (!KNOW[t.id] || KNOW[t.id].length !== 2 || KNOW[t.id].some(x => !x)) errors.push(`${t.id}: a practical test in English and Italian is needed (KNOW in app.js)`);
 for (const t of data.topics) if (!RESULT[t.id] || RESULT[t.id].length !== 4 || RESULT[t.id].some(x => !x)) errors.push(`${t.id}: a CV line and a practice question in English and Italian are needed (RESULT in app.js)`);
 for (const id of Object.keys(OUTPUT_SENIOR)) if (!CV_SENIOR[id] || CV_SENIOR[id].length !== 2) errors.push(`${id}: the senior exercise needs its own CV line (CV_SENIOR in app.js)`);
-for (const [k, s] of Object.entries(MEP_SYS)) for (const f of ['l','next','out','test','par','ope']) if (!s[f] || s[f].length !== 2 || s[f].some(x => !x)) errors.push(`MEP system ${k}: ${f} is needed in English and Italian`);
+for (const [k, s] of Object.entries(MEP_SYS)) for (const f of ['l','b','bope','next','out','test','par','ope']) if (!s[f] || s[f].length !== 2 || s[f].some(x => !x)) errors.push(`MEP system ${k}: ${f} is needed in English and Italian`);
 for (const {k, st, list, ids, needs, first} of plans){
   // the first course must suit the visitor, and the daily work of the role must be in the plan
   const {role, level, goal} = st, f = first.uni11337;
