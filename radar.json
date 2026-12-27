@@ -1878,6 +1878,24 @@
  "changes": [
   {
    "date": "2026-12-27",
+   "topic": "Italian courses for Revit MEP and Revit Structure",
+   "kind": "New courses",
+   "text": "We read the course list of NTI Italy, a company that sells Autodesk software and training. Two of its courses fill a gap: Revit MEP and Revit Structure in Italian, 21 hours each. They were recorded in 2022, so they are a second choice and not the course to start with. Its course on BIM 360 Docs is not listed, because it teaches an older product.",
+   "effect": "Courses",
+   "topics": [
+    "revitmep",
+    "mepparams",
+    "strdocs"
+   ],
+   "it": {
+    "src": "a30b7b53041b",
+    "topic": "Corsi in italiano per Revit MEP e Revit Structure",
+    "text": "Abbiamo letto l’elenco dei corsi di NTI Italy, un’azienda che vende software Autodesk e formazione. Due corsi colmano una lacuna: Revit MEP e Revit Structure in italiano, 21 ore ciascuno. Sono stati registrati nel 2022, quindi sono una seconda scelta e non il corso da cui iniziare. Il suo corso su BIM 360 Docs non è in elenco, perché insegna un prodotto meno recente.",
+    "effect": "Corsi"
+   }
+  },
+  {
+   "date": "2026-12-27",
    "topic": "CDE (ACDat): the process first, and an earlier place for coordinators",
    "kind": "Correction",
    "text": "The CDE guide now explains states, approvals, responsibilities and metadata before the Autodesk products. In the coordinator plans for the current role, the CDE is now a “Learn now” skill at mid and senior level, and it enters the junior plan. The guide on the BIM obligation shows the three roles that a public client must appoint.",
@@ -5694,6 +5712,63 @@
    "limit": [
     "It shows how to model the openings in Revit. The part on recording their status needs a registration.",
     "Mostra come modellare le forometrie in Revit. La parte sulla registrazione dello stato richiede la registrazione al sito."
+   ]
+  },
+  {
+   "topics": [
+    "revitmep",
+    "mepparams"
+   ],
+   "name": "Corso Autodesk Revit MEP – Aprile 2022",
+   "provider": "Learn4work (NTI Italy)",
+   "url": "https://www.learn4work.it/courses/aec/corso-autodesk-revit-mep-aprile-2022/",
+   "cost": "Paid",
+   "lang": "IT",
+   "notes": "21 h of recorded lessons, access for 6 months. Electrical: panels, circuits, cable trays. Mechanical: supply and return ducts, accessories, sizing. Plumbing: pipes with slopes and systems. Families, custom parameters, schedules, sheets and IFC export. Recorded in April and May 2022: some commands look different in newer Revit versions. The page does not state the Revit version, and shows no rating.",
+   "checked": "2026-12-27",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "course",
+   "softwareCo": "reseller",
+   "parts": {
+    "mepparams": [
+     "lessons 5 and 6, on families and custom parameters",
+     "le lezioni 5 e 6, su famiglie e parametri personalizzati"
+    ]
+   },
+   "it": {
+    "src": "4efaca3132c8",
+    "notes": "21 h di lezioni registrate, accesso per 6 mesi. Elettrico: quadri, circuiti, passerelle. Meccanico: canali di mandata e ripresa, accessori, dimensionamento. Idraulico: tubazioni con pendenze e sistemi. Famiglie, parametri personalizzati, abachi, tavole ed esportazione IFC. Registrato ad aprile e maggio 2022: alcuni comandi sono diversi nelle versioni più recenti di Revit. La pagina non indica la versione di Revit e non mostra valutazioni."
+   }
+  },
+  {
+   "topics": [
+    "revit",
+    "strdocs"
+   ],
+   "name": "Corso Autodesk Revit STRUCTURE – Aprile 2022",
+   "provider": "Learn4work (NTI Italy)",
+   "url": "https://www.learn4work.it/courses/aec/corso-autodesk-revit-structure-aprile-2022/",
+   "cost": "Paid",
+   "lang": "IT",
+   "notes": "21 h of recorded lessons, access for 6 months. Columns, beams, floors, walls, foundations and steel connections; rebar, tags and dimensions, detail views, schedules, sheets and IFC export. Autodesk Certificate of Completion: a certificate of attendance, not a professional certification. Recorded in April and May 2022: some commands look different in newer Revit versions. The page does not state the Revit version, and shows no rating.",
+   "checked": "2026-12-27",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "course",
+   "softwareCo": "reseller",
+   "parts": {
+    "strdocs": [
+     "lessons 3, 6 and 7, on tags, rebar and printing",
+     "le lezioni 3, 6 e 7, su etichette, armature e stampa"
+    ]
+   },
+   "it": {
+    "src": "97206ddf5081",
+    "notes": "21 h di lezioni registrate, accesso per 6 mesi. Pilastri, travi, solai, muri, fondazioni e nodi in acciaio; armature, etichette e quote, viste di dettaglio, abachi, tavole ed esportazione IFC. Autodesk Certificate of Completion: un attestato di frequenza, non una certificazione professionale. Registrato ad aprile e maggio 2022: alcuni comandi sono diversi nelle versioni più recenti di Revit. La pagina non indica la versione di Revit e non mostra valutazioni."
+   },
+   "only": [
+    "mod-str"
    ]
   }
  ],
