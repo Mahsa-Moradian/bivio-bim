@@ -1878,6 +1878,25 @@
  "changes": [
   {
    "date": "2026-12-27",
+   "topic": "CDE (ACDat): the process first, and an earlier place for coordinators",
+   "kind": "Correction",
+   "text": "The CDE guide now explains states, approvals, responsibilities and metadata before the Autodesk products. In the coordinator plans for the current role, the CDE is now a “Learn now” skill at mid and senior level, and it enters the junior plan. The guide on the BIM obligation shows the three roles that a public client must appoint.",
+   "effect": "Coordinator plans changed (goal: current role), scores unchanged",
+   "topics": [
+    "cde"
+   ],
+   "roles": [
+    "coord"
+   ],
+   "it": {
+    "src": "a0535f5546f4",
+    "topic": "ACDat (CDE): prima il processo, e prima nel piano dei coordinator",
+    "text": "La guida sull’ACDat ora spiega stati, approvazioni, responsabilità e metadati prima dei prodotti Autodesk. Nei piani del coordinator per il ruolo attuale, l’ACDat è ora “Da imparare ora” ai livelli intermedio e senior, ed entra nel piano junior. La guida sull’obbligo BIM mostra i tre ruoli che la stazione appaltante deve nominare.",
+    "effect": "Piani del coordinator cambiati (obiettivo: ruolo attuale), punteggi invariati"
+   }
+  },
+  {
+   "date": "2026-12-27",
    "topic": "New page: AI in Revit and Dynamo",
    "kind": "New",
    "text": "At work now opens with a page on what AI really does in Revit and Dynamo: tasks it helps with, what the author tried, six public cases with their limits, advice for each role and a safe exercise.",
@@ -5823,22 +5842,26 @@
     [
      "DiRoots: DiRootsOne",
      "https://diroots.com/revit-plugins/dirootsone/"
+    ],
+    [
+     "DiRoots: part of the NTI Group (18 June 2026)",
+     "https://diroots.com/diroots-nti-group/"
     ]
    ],
    "checked": "2026-12-21",
    "dateNote": "v2.11.0",
    "it": {
-    "src": "f93ff9ebbcf5",
+    "src": "201b610d8e1d",
     "name": "DiRootsOne (versione gratuita)",
     "status": "Disponibile (v2.11.0)",
     "cost": "Gratuito (Premium €100/utente/anno)",
     "what": "Strumenti gratuiti per operazioni in serie: ParaManager (parametri con Excel), SheetGen (molte tavole insieme), ViewManager, OneFilter, ReOrdering (rinumerazione), FamilyReviser. Revit 2018–2027.",
     "instead": "Creare tavole, modificare parametri e rinumerare un elemento alla volta.",
     "dateNote": "v2.11.0",
-    "basis": "Prodotto da DiRoots, che pubblica le versioni di Revit supportate e aggiornamenti regolari."
+    "basis": "Prodotto da DiRoots, che pubblica le versioni di Revit supportate e aggiornamenti regolari. Da giugno 2026 DiRoots fa parte del gruppo NTI, che vende anche software Autodesk."
    },
    "price": "free",
-   "basis": "Made by DiRoots, which publishes the supported Revit versions and regular updates.",
+   "basis": "Made by DiRoots, which publishes the supported Revit versions and regular updates. DiRoots has been part of the NTI Group, which also sells Autodesk software, since June 2026.",
    "roles": [
     "spec",
     "mgr",
@@ -7183,22 +7206,26 @@
    "cost": "Paid: €200 to €300 per user per year",
    "what": "Nine tools for Civil 3D, among them automatic annotation, grading, earthworks and pipe networks, plus tools to manage styles, layers and templates.",
    "instead": "Annotating alignments and correcting styles and layers drawing by drawing.",
-   "basis": "Made by DiRoots, the maker of DiRootsOne. Supports Civil 3D 2022 to 2027.",
+   "basis": "Made by DiRoots, the maker of DiRootsOne. Supports Civil 3D 2022 to 2027. DiRoots has been part of the NTI Group, which also sells Autodesk software, since June 2026.",
    "sources": [
     [
      "DiRoots: DiCivil",
      "https://diroots.com/civil3d-plugins/dicivil/"
+    ],
+    [
+     "DiRoots: part of the NTI Group (18 June 2026)",
+     "https://diroots.com/diroots-nti-group/"
     ]
    ],
    "checked": "2026-12-25",
    "dateNote": "v0.11.0; date not stated",
    "it": {
-    "src": "c59962e68c15",
+    "src": "7b4e85e7a45e",
     "status": "Disponibile (v0.11.0)",
     "cost": "A pagamento: da 200 a 300 € per utente all’anno",
     "what": "Nove strumenti per Civil 3D, tra cui annotazione automatica, livellamenti, movimenti terra e reti di tubazioni, più strumenti per gestire stili, layer e modelli.",
     "instead": "Annotare i tracciati e correggere stili e layer disegno per disegno.",
-    "basis": "Prodotto da DiRoots, l’azienda di DiRootsOne. Supporta Civil 3D dal 2022 al 2027.",
+    "basis": "Prodotto da DiRoots, l’azienda di DiRootsOne. Supporta Civil 3D dal 2022 al 2027. Da giugno 2026 DiRoots fa parte del gruppo NTI, che vende anche software Autodesk.",
     "dateNote": "v0.11.0; data non indicata"
    },
    "kind": "plugin"
