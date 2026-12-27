@@ -8370,6 +8370,36 @@
    },
    {
     "kind": "rule",
+    "date": "2026-08-18",
+    "status": "Draft, second vote expected",
+    "title": "ISO 19650 is being revised: an Italian article on what may change",
+    "text": "Marco Esposito of NTI Italy, a company that sells Autodesk software and BIM training, explains the proposals in Italian: one process of nine steps for delivery and operation, a clear difference between managing and producing information, and an “information production plan” that may replace the BIM Execution Plan (BEP). The article is from June 2026. On 18 August 2026 ISO moved the draft of Part 1 to stage 40.93, “decision for new DIS ballot”.",
+    "why": "BEP, roles and procedures may get new names. Learn the current ISO 19650 and do not change your templates yet: the draft can still change.",
+    "note": "The publication date. The article expected late 2026 or early 2027, before the ISO decision of August; ISO gives no date.",
+    "topics": [
+     "iso19650"
+    ],
+    "sources": [
+     [
+      "“Le revisioni della norma ISO 19650: cosa cambia per il BIM e l’Information Management”, Marco Esposito, NTI Italy",
+      "https://www.nti-group.com/it/blog/it/2026/revisioni-norma-iso-19650/"
+     ],
+     [
+      "ISO: ISO/DIS 19650-1 stage",
+      "https://www.iso.org/standard/89703.html"
+     ]
+    ],
+    "it": {
+     "src": "6e9eccbf9c4b",
+     "status": "Bozza, attesa una seconda votazione",
+     "title": "La ISO 19650 è in revisione: un articolo su cosa può cambiare",
+     "text": "Marco Esposito di NTI Italy, azienda che vende software Autodesk e formazione BIM, spiega le proposte in italiano: un solo processo in nove fasi per consegna ed esercizio, una distinzione chiara tra gestire e produrre le informazioni, e un “Information Production Plan” che potrebbe sostituire il BIM Execution Plan (BEP). L’articolo è di giugno 2026. Il 18 agosto 2026 ISO ha portato la bozza della Parte 1 allo stadio 40.93, “decision for new DIS ballot” (decisione per una nuova votazione).",
+     "why": "BEP, ruoli e procedure potrebbero cambiare nome. Studia la ISO 19650 in vigore e non modificare ancora i tuoi modelli di documento: la bozza può cambiare.",
+     "note": "La data di pubblicazione. L’articolo la prevedeva tra fine 2026 e inizio 2027, prima della decisione ISO di agosto; ISO non indica una data."
+    }
+   },
+   {
+    "kind": "rule",
     "date": "2026-02-23",
     "status": "Guidelines · older",
     "title": "MIT guidelines on digital information management for contracting authorities",
