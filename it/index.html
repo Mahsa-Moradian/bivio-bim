@@ -28,10 +28,10 @@
 <link href="../fonts/fonts.css?v=2026-12-24a" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#dff1f7,#06222e);--panel:light-dark(#ffffff,#0c3141);--ink:light-dark(#06222e,#e4f3f8);--soft:light-dark(#3d5a66,#9fbcc8);
---line:light-dark(#b9dbe7,#1d4a5c);--accent:light-dark(#c0104f,#ff6b9f);--a2:light-dark(#ffe0ec,#4a1530);
---now:light-dark(#d8125f,#ff4f8f);--later:light-dark(#0a6f8f,#4fc3e8);--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
---on:light-dark(#ffffff,#06222e);--onIgnore:light-dark(#06222e,#e4f3f8)}
+--bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
+--line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);
+--now:light-dark(#1a56a8,#7fb2f5);--later:light-dark(#0b7a75,#5cc8c1);--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
+--on:light-dark(#ffffff,#0b1f2a);--onIgnore:light-dark(#0b1f2a,#ffffff)}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -359,6 +359,8 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .sitem .sbtns{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
 @media(max-width:520px){.sitem{grid-template-columns:minmax(0,1fr)}.sitem .sbtns{flex-direction:row;align-items:center;flex-wrap:wrap}}
 .simport{background:var(--a2);border-radius:14px;padding:12px 14px;margin:8px 0 16px;display:grid;gap:8px}
+.simport[hidden]{display:none}
+#otherSkill p{margin:0}
 .promocard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;color:#fff;border:12px solid transparent;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' shape-rendering='crispEdges'%3E%3Cpath fill='%230b1f2a' d='M2 1h3v1H2zM1 2h5v3H1zM2 5h3v1H2z'/%3E%3Cpath fill='%237fb2f5' d='M2 0h3v1H2zM2 6h3v1H2zM0 2h1v3H0zM6 2h1v3H6zM1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1zM5 5h1v1H5z'/%3E%3C/svg%3E") 3 fill/12px/0 stretch;padding:6px 8px;margin:32px 0 8px}
 .promocard h2,.pmhead h2,.pmlv b,.pmlead,#pm-end h3,.pmmsg,.pmplay,.pmbtn,.pmx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Courier New",monospace;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
 .promocard h2{margin:0 0 6px;font-size:22px;color:#fff}
@@ -879,6 +881,7 @@ main .band{padding-top:16px}
     </div>
 
     <div class="panel" data-sub="radar" hidden>
+      <div class="simport" id="otherSkill" hidden></div>
       <div class="grid2">
         <div>
           <svg id="radar" viewBox="-50 20 740 600" role="group" aria-label="Radar of skills by verdict"></svg>
@@ -1062,7 +1065,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-27k"></script>
+<script src="../app.js?v=2026-12-27l"></script>
 <script src="../game.js?v=2026-12-25b"></script>
 </body>
 </html>

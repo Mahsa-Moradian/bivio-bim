@@ -1112,11 +1112,20 @@ function drawRadar(list){
   $('#radarKey').innerHTML = VERDICTS.map(([v]) => [v]).concat([['Known']]).map(([v]) => { const ts = list.filter(t => t.v === v); return ts.length ? `<div class="kgrp"><h4 style="--c:${colorOf(v)}">${ic(VICON[v])}${esc(VL(v))} <span class="muted">(${ts.length})</span></h4><div class="kchips">${ts.map(t => `<button type="button" data-id="${esc(t.id)}" aria-pressed="false">${t.n ? `<span class="kn${rmIds.has(t.id) ? ' pl' : ''}${v === 'Ignore' ? ' dark' : ''}" style="--c:${colorOf(v)}">${t.n}</span>` : `<span class="kd" style="--c:${colorOf(v)}"></span>`}${esc(t.topic)}${rmIds.has(t.id) ? `<span class="kr" title="${tr('In your roadmap','Nella tua roadmap')}">${ic('map')}<span class="sr">${tr(' (in your roadmap)',' (nella tua roadmap)')}</span></span>` : ''}</button>`).join('')}</div></div>` : ''; }).join('');
   { const k = document.querySelector('.lg-chk'); if (k) k.hidden = !list.some(t => t.v === 'Check'); }
   radarList = list; radarPlan = plan;
+  otherSkill(list);
   selectSkill(radarSel && list.some(t => t.id === radarSel) ? radarSel : (list.find(t => !t.known) || list[0]).id, false);
 }
 
 // Selected skill on the radar: highlight its dot and show its reasons in the side card
 let radarSel = null, radarList = [], radarPlan = {};
+// A shared link can open a skill of another discipline ("only" in radar.json): say so and offer its role, instead of silently showing another card
+let linkSkill = null;
+function otherSkill(list){
+  const el = $('#otherSkill'), t = linkSkill && DATA.topics.find(x => x.id === linkSkill && x.only), r = t && !list.some(x => x.id === t.id) && t.only[0];
+  el.hidden = !r;
+  el.innerHTML = r ? `<p>${tr(`Your link opens “${esc(t.topic)}”. This skill is only for: ${esc(t.only.map(RL).join(', '))}.`, `Il tuo link apre “${esc(t.topic)}”. Questa competenza è solo per: ${esc(t.only.map(RL).join(', '))}.`)}</p><div><button type="button" class="savebtn" data-other="${esc(r)}">${tr('See it for','Vedila per')} ${esc(RL(r))}</button></div>` : '';
+}
+$('#otherSkill').addEventListener('click', e => { const b = e.target.closest('[data-other]'); if (!b) return; const id = linkSkill; $('#role').value = b.dataset.other; syncGoals(); save(); radarSel = id; render(); $('#rcard h3').focus(); });
 function selectSkill(id, focusCard){
   const t = radarList.find(x => x.id === id); if (!t) return;
   radarSel = id;
@@ -2281,7 +2290,7 @@ $('#backTo').addEventListener('click', e => { if (e.target.closest('[data-back]'
 function route(keepScroll){
   let h = location.hash.slice(1);
   if (OLD[h]) { h = OLD[h]; history.replaceState(null, '', '#' + h); }
-  if (h.startsWith('skill/')) { let id = h.slice(6); try { id = decodeURIComponent(id); } catch(e) {} radarSel = id; h = 'plan/radar'; history.replaceState(null, '', '#plan/radar'); if (DATA) drawRadar(scored(state().target)); }
+  if (h.startsWith('skill/')) { let id = h.slice(6); try { id = decodeURIComponent(id); } catch(e) {} radarSel = linkSkill = id; h = 'plan/radar'; history.replaceState(null, '', '#plan/radar'); if (DATA) drawRadar(scored(state().target)); }
   let [v, s] = h.split('?')[0].split('/');
   // a private link (#plan/road?r=…) opens the saved list; without a saved plan the list's address opens the plan
   if (h.startsWith('plan/road?r=') && (!DATA || readRoadLink('#' + h))) v = 'mine';
