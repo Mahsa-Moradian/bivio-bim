@@ -1878,6 +1878,23 @@
  "changes": [
   {
    "date": "2026-12-26",
+   "topic": "A free first guide for openings",
+   "kind": "New courses",
+   "text": "The step on openings between MEP and structure now starts from a free Italian guide for Revit; before, it had only one paid course. The price of the BSI course on ISO 19650 Part 3 now shows the two amounts seen on its page.",
+   "effect": "Courses, no scores",
+   "topics": [
+    "mepopenings",
+    "assetinfo"
+   ],
+   "it": {
+    "src": "c5509c5477a0",
+    "topic": "Una prima guida gratuita per le forometrie",
+    "text": "Il passo sulle forometrie tra impianti e strutture ora parte da una guida gratuita in italiano per Revit; prima aveva solo un corso a pagamento. Il prezzo del corso BSI sulla ISO 19650 Parte 3 ora mostra i due importi visti sulla sua pagina.",
+    "effect": "Corsi, nessun punteggio"
+   }
+  },
+  {
+   "date": "2026-12-26",
    "topic": "Courses checked, free starts for three skills",
    "kind": "New courses",
    "text": "Company BIM standards and building operation data now start from a free source instead of a paid course. The Autodesk Forma step has a new first course, because the page of the old one said it was not available. New Italian material for information plans and IDS. Three weak or closed courses are gone.",
@@ -4284,16 +4301,16 @@
    "name": "ISO 19650 Part 3: BIM in the operational phase",
    "provider": "BSI Training Academy (Italy)",
    "url": "https://www.bsigroup.com/it-IT/training-courses/bim-iso-19650-3-information-management-in-the-operational-phase-training-course/",
-   "cost": "€600 + VAT",
+   "cost": "€570 to €600 + VAT",
    "lang": "EN",
-   "notes": "1 day, remote, specialist level. The page is in Italian; course materials are in English. Needs basic BIM knowledge. Covers asset information requirements, information delivery, the CDE for asset management and the asset information model.",
+   "notes": "1 day, remote, specialist level. The page is in Italian; course materials are in English. Needs basic BIM knowledge. Covers asset information requirements, information delivery, the CDE for asset management and the asset information model. The official page has shown both €570 and €600 + VAT, and we could not open its booking page: check the price there before you book.",
    "checked": "2026-12-22",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "it": {
-    "src": "d282af0412e5",
-    "notes": "1 giorno, da remoto, livello specialistico. La pagina è in italiano; i materiali del corso sono in inglese. Serve una conoscenza di base del BIM. Tratta i requisiti informativi dell’asset, la consegna delle informazioni, il CDE per la gestione dell’asset e il modello informativo dell’asset (AIM)."
+    "src": "348e029c7751",
+    "notes": "1 giorno, da remoto, livello specialistico. La pagina è in italiano; i materiali del corso sono in inglese. Serve una conoscenza di base del BIM. Tratta i requisiti informativi dell’asset, la consegna delle informazioni, il CDE per la gestione dell’asset e il modello informativo dell’asset (AIM). La pagina ufficiale ha mostrato sia 570 € sia 600 € + IVA e non siamo riusciti ad aprire la pagina di prenotazione: verifica lì il prezzo prima di iscriverti."
    }
   },
   {
@@ -4934,6 +4951,10 @@
    },
    "startFor": [
     "assetinfo"
+   ],
+   "limit": [
+    "It follows UK practice, not Italian rules.",
+    "Segue la pratica britannica, non le regole italiane."
    ]
   },
   {
@@ -5444,7 +5465,11 @@
    "it": {
     "src": "88c191cdd326",
     "notes": "Libro online aperto, 2019. Come un’organizzazione pianifica il BIM: strategia, poi processi, fabbisogni informativi, strumenti e formazione. Il capitolo 3 aiuta un proprietario a decidere quali dati dell’edificio registrare. Scritto per proprietari statunitensi: cita norme USA, non la ISO 19650 o la UNI 11337."
-   }
+   },
+   "limit": [
+    "It is written for owners in the USA and cites US standards.",
+    "È scritta per proprietari statunitensi e cita norme USA."
+   ]
   },
   {
    "topics": [
@@ -5485,7 +5510,11 @@
    "it": {
     "src": "6e3c6e1c9199",
     "notes": "Guida in PDF di circa 30 pagine, settembre 2020. Stati dei contenitori, codici di stato, revisioni e metadati, con un esempio in 18 passaggi che segue un elaborato dalla lavorazione alla pubblicazione. I codici di stato sono quelli dell’allegato britannico alla ISO 19650-2, non regole italiane."
-   }
+   },
+   "limit": [
+    "Its status codes are the UK ones, not Italian rules.",
+    "I codici di stato sono quelli britannici, non regole italiane."
+   ]
   },
   {
    "topics": [
@@ -5504,7 +5533,11 @@
    "it": {
     "src": "23bbc4ed61d9",
     "notes": "PDF a domande e risposte, novembre 2025: che cosa devono contenere il capitolato informativo, l’oGI e il pGI, chi li scrive e quando, con una tabella per fasi del progetto. Segue il D.Lgs. 36/2023 con le modifiche del D.Lgs. 209/2024. È precedente alle linee guida del ministero di febbraio 2026; è una lettura, senza esercizi."
-   }
+   },
+   "limit": [
+    "It is older than the ministry’s guidelines of February 2026.",
+    "È precedente alle linee guida del ministero di febbraio 2026."
+   ]
   },
   {
    "topics": [
@@ -5524,7 +5557,37 @@
    "it": {
     "src": "f09ada744a4c",
     "notes": "Articolo, maggio 2026, su IDS 1.0: come è fatto un IDS, esempi di requisiti (come la resistenza al fuoco su ogni muro) e che cosa un IDS non può controllare. Non ha un esercizio passo per passo e presenta il software di ACCA."
-   }
+   },
+   "limit": [
+    "It has no exercise and presents ACCA’s own software.",
+    "Non ha esercizi e presenta il software di ACCA."
+   ]
+  },
+  {
+   "topics": [
+    "mepopenings"
+   ],
+   "name": "Workflow per il coordinamento delle forometrie nei modelli BIM",
+   "provider": "Ingenio (Davide Siani)",
+   "url": "https://www.ingenio-web.it/articoli/workflow-per-il-coordinamento-delle-forometrie-nei-modelli-bim/",
+   "cost": "Free",
+   "lang": "IT",
+   "notes": "Article by a BIM consultant and civil engineer, November 2023, about 8 min. In Revit, without a paid plugin: build the opening as a family with its size, place it on the wall or slab, show its height and list the openings in a schedule. Copying in batches and recording the status are only in the full version, after a registration that we did not check. How the structural side approves an opening is mentioned, not explained.",
+   "checked": "2026-12-26",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "guide",
+   "startFor": [
+    "mepopenings"
+   ],
+   "it": {
+    "src": "8bd7079a52e2",
+    "notes": "Articolo di un consulente BIM e ingegnere civile, novembre 2023, circa 8 min. In Revit, senza plugin a pagamento: creare la forometria come famiglia con le sue dimensioni, posizionarla su parete o solaio, mostrarne la quota ed elencare le forometrie in un abaco. La copia in serie e la registrazione dello stato sono solo nella versione completa, dopo una registrazione che non abbiamo verificato. L’approvazione da parte dello strutturista è citata, non spiegata."
+   },
+   "limit": [
+    "It shows how to model the openings in Revit. The part on recording their status needs a registration.",
+    "Mostra come modellare le forometrie in Revit. La parte sulla registrazione dello stato richiede la registrazione al sito."
+   ]
   }
  ],
  "tools": [
