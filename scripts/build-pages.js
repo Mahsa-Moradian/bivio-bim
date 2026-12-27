@@ -11,6 +11,7 @@ const {italianHome} = require('./italian-home.js');
 const {beginnerPage} = require('./beginner-page.js');
 const {consultingPage} = require('./consulting-page.js');
 const {certificatePage} = require('./certificate-page.js');
+const {aiTopicPage} = require('./ai-topic-page.js');
 const {questionCard} = require('./question-cards');
 
 const root = path.resolve(__dirname, '..');
@@ -58,6 +59,7 @@ const PAGES = [
   {key:'coord', type:'role', role:'coord', en:'bim-coordinator-italy', it:'it/bim-coordinator', short:{en:'BIM coordinator in Italy', it:'BIM coordinator in Italia'}},
   {key:'consulting', type:'consulting', en:'bim-consultant-italy', it:'it/consulente-bim', short:{en:'BIM consultant in Italy', it:'Consulente BIM'}},
   {key:'cert', type:'cert', en:'which-bim-certificate', it:'it/quale-certificazione-bim', short:{en:'Which BIM certificate?', it:'Quale certificazione BIM?'}},
+  {key:'aitopic', type:'aitopic', en:'ai-revit-dynamo', it:'it/ai-revit-dynamo', short:{en:'AI in Revit and Dynamo', it:'AI in Revit e Dynamo'}},
   {key:'jobs', type:'jobs', en:'bim-jobs-italy', it:'it/lavoro-bim', short:{en:'What Italian BIM employers ask for', it:'Cosa chiedono gli annunci BIM'}}
 ];
 const pageFor = id => PAGES.find(p => p.type === 'topic' && p.id === id);
@@ -126,6 +128,7 @@ footer{border-top:1px solid var(--line);margin-top:28px}footer .wrap{font-size:1
 
 // the menu of the site on every guide, and a link to the place the guide belongs to: it also works for visitors who arrive from a search or from LinkedIn
 const placeOf = page => page.key === 'jobs' ? {tab: 'new', to: 'new/italy', name: l => l.tr('At work: Italy now','Al lavoro: Italia adesso')}
+  : page.type === 'aitopic' ? {tab: 'new', to: 'new/problems', name: l => l.tr('At work','Al lavoro')}
   : page.type === 'beginner' ? {tab: 'start', to: 'start', name: l => l.tr('Start here','Inizia qui')}
   : {tab: 'ref', to: 'ref/guides', name: l => l.tr('All guides','Tutte le guide')};
 const menu = (l, home, page) => `<nav class="tabs" aria-label="${l.tr('Main','Principale')}">${[['start',['Start here','Start'],['Inizia qui','Inizio']],['plan',['My plan','Plan'],['Il mio piano','Piano']],['new',['At work','Work'],['Al lavoro','Lavoro']],['ref',['Reference','Reference'],['Approfondimenti','Dettagli']],['about',['About','About'],['Chi sono','Chi sono']]]
@@ -295,6 +298,9 @@ const consultPage = (page, lang) => consultingPage({page, lang, l: L(lang), jobs
 // which certificate to take
 const certPage = (page, lang) => certificatePage({page, lang, l: L(lang), jobs: JOBS, fees: data.certFees, problems, shell, changed, esc});
 
+// the topic of the card at the top of At work
+const aiPage = (page, lang) => aiTopicPage({page, lang, l: L(lang), shell, changed, esc});
+
 // ---- consistency with app.js (Italian topic names) ----
 const appJs = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
 const m = /const TOPIC_IT = (\{[^\n]*?\});/.exec(appJs);
@@ -303,7 +309,7 @@ else if (JSON.stringify(JSON.parse(m[1])) !== JSON.stringify(IT.topicNames)) pro
 
 // ---- build ----
 const out = {};
-for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage})[p.type](p, lang);
+for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage})[p.type](p, lang);
 // the review date is also in the HTML itself, for readers without JavaScript (search engines, AI tools); same text as reviewDates() in app.js
 const MON = {en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], it: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']};
 const shortDate = (d, lang) => { const [y, m, day] = d.split('-'); return `${+day} ${MON[lang][m - 1]} ${y}`; };

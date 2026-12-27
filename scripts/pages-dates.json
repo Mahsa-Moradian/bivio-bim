@@ -62,5 +62,13 @@
  "it/quale-certificazione-bim": {
   "hash": "b86ea3c7b975ac0d",
   "date": "2026-12-26"
+ },
+ "ai-revit-dynamo": {
+  "hash": "ae0ca668acf49d89",
+  "date": "2026-12-27"
+ },
+ "it/ai-revit-dynamo": {
+  "hash": "01d05c356e731a45",
+  "date": "2026-12-27"
  }
 }
