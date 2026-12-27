@@ -127,3 +127,7 @@ Rules: never invent news, dates, versions or figures; write "not verified" when 
 ## Data check
 
 `scripts/validate-radar.js` checks `radar.json` before it goes live: required fields, allowed values, role weights from 1 to 5, https sources, dates, course topics and tool fields. It warns about topics with only one source or weak evidence. GitHub Actions runs it on every commit (`.github/workflows/check.yml`) and publishes `main` only if every check passes. This needs Settings → Pages → Source set to “GitHub Actions”; with “Deploy from a branch”, GitHub publishes without waiting for the checks. `npm run check` also fails if the guide pages are out of date. Locally: `npm run check` (Node.js 20 or newer).
+
+## Italy now: articles
+
+Items of `italyNow` with `kind: "article"` are a few good articles or interviews, from any country, on where BIM and information management are going. Each needs a named author, something new to say and one sentence on what the reader learns (`why`). Say in `text` when the author's company sells something, and in `note` when a forecast is only an opinion. The summary is in our own words, with no copied paragraphs or pictures; the source link gives the exact title, the author and the publisher (Italian copyright law 633/1941, art. 70), and it never goes around a paywall. Read the whole page before adding it. Keep at most five: a better one replaces an older one.
