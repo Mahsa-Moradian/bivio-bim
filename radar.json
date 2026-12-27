@@ -8399,6 +8399,88 @@
     }
    },
    {
+    "kind": "article",
+    "date": "2026-06-29",
+    "status": "Article, in English",
+    "title": "A new role: the BIM data specialist",
+    "text": "On the blog of Autodesk, which sells BIM software, Eddy Krygiel writes that building owners have plenty of BIM data but struggle to use it, so some now hire a person who checks the data in the model, connects it to other systems and explains it to people who do not use BIM.",
+    "why": "The value moves from the 3D model to the data behind it. Data quality and clear explanations are skills you can start practising as a modeler.",
+    "note": "How common this role is in Italy.",
+    "topics": [
+     "qaqc",
+     "assetinfo",
+     "powerbi"
+    ],
+    "sources": [
+     [
+      "Autodesk, Eddy Krygiel: why owners are hiring BIM data specialists",
+      "https://www.autodesk.com/blogs/aec/2026/06/29/bim-data-specialists/"
+     ]
+    ],
+    "it": {
+     "src": "d0967222f174",
+     "status": "Articolo, in inglese",
+     "title": "Un nuovo ruolo: lo specialista dei dati BIM",
+     "text": "Sul blog di Autodesk, che vende software BIM, Eddy Krygiel scrive che i proprietari degli edifici hanno molti dati BIM ma faticano a usarli. Per questo alcuni assumono una persona che controlla i dati del modello, li collega ad altri sistemi e li spiega a chi non usa il BIM.",
+     "why": "Il valore si sposta dal modello 3D ai dati che contiene. Qualità dei dati e spiegazioni chiare sono competenze che puoi allenare già da modellatore.",
+     "note": "Quanto è diffuso questo ruolo in Italia."
+    }
+   },
+   {
+    "kind": "article",
+    "date": "2026-03-10",
+    "status": "Interview, in Italian",
+    "title": "The project becomes an information system",
+    "text": "Sandro Catta, responsible for BIM in Italy’s National Council of Engineers, talks to Nicola Furcolo about the ministry’s guidelines. For Catta a project is no longer a series of drawings but structured information. Everyone needs the basics; only some become specialists who manage models and data.",
+    "why": "You do not have to become a BIM modeler to work with BIM, but you need to understand how information is organised and shared.",
+    "topics": [
+     "infoplans",
+     "art43",
+     "iso19650"
+    ],
+    "sources": [
+     [
+      "Ingenio: interview with Sandro Catta (in Italian)",
+      "https://www.ingenio-web.it/articoli/linee-guida-bim-come-la-gestione-informativa-sta-cambiando-la-natura-del-progetto-l-intervista-a-sandro-catta/"
+     ]
+    ],
+    "it": {
+     "src": "ebabcf66dfcf",
+     "status": "Intervista, in italiano",
+     "title": "Il progetto diventa un sistema informativo",
+     "text": "Sandro Catta, che segue il BIM nel Consiglio Nazionale degli Ingegneri, parla con Nicola Furcolo delle linee guida del MIT. Per Catta il progetto non è più una serie di elaborati, ma un insieme strutturato di informazioni. Le basi servono a tutti; solo alcuni diventano specialisti che gestiscono modelli e dati.",
+     "why": "Per lavorare con il BIM non devi per forza diventare modellatore, ma devi capire come si organizzano e si condividono le informazioni."
+    }
+   },
+   {
+    "kind": "article",
+    "date": "2026-03-07",
+    "status": "Opinion, in English",
+    "title": "What AI agents may change in BIM",
+    "text": "Martyn Day of AEC Magazine expects AI agents to take over much of the manual modelling, first in structure and MEP and later in architecture. People set the limits, check the result and stay responsible for it. HP and NVIDIA support the magazine’s AI articles; it says they do not decide the content.",
+    "why": "Checking and judging a model may become worth more than drawing it. Learn why a solution is right, not only which button to press.",
+    "note": "The forecasts: they are the author’s opinion.",
+    "topics": [
+     "mcp",
+     "dynamo",
+     "qaqc"
+    ],
+    "sources": [
+     [
+      "AEC Magazine, Martyn Day: the agentic future of BIM",
+      "https://aecmag.com/bim/the-agentic-future-of-bim/"
+     ]
+    ],
+    "it": {
+     "src": "b4815d2d9202",
+     "status": "Opinione, in inglese",
+     "title": "Che cosa possono cambiare gli agenti AI nel BIM",
+     "text": "Martyn Day di AEC Magazine prevede che gli agenti AI faranno gran parte della modellazione manuale, prima nelle strutture e negli impianti, più tardi in architettura. Le persone fissano i limiti, controllano il risultato e ne restano responsabili. HP e NVIDIA sostengono gli articoli sull’AI della rivista, che dichiara di decidere da sola i contenuti.",
+     "why": "Controllare e giudicare un modello potrebbe valere più che disegnarlo. Impara perché una soluzione è giusta, non solo quale pulsante premere.",
+     "note": "Le previsioni: sono l’opinione dell’autore."
+    }
+   },
+   {
     "kind": "event",
     "date": "2027-10-21",
     "end": "2027-10-23",
