@@ -15,7 +15,8 @@ const S = {
   bs1: ['BSI: ISO 19650 Part 1 Fundamentals, on demand', 'https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/'],
   pla: ['Plannerly: ISO 19650 Expert', 'https://plannerly.com/courses/expert/'],
   acp: ['Autodesk: Certified Professional in Revit for Electrical Design', 'https://www.autodesk.com/certification/all-certifications/revit-electrical-design-professional'],
-  rev: ['Edilportale, 17 November 2026: draft of the new UNI 11337-7', 'https://www.edilportale.com/news/2026/11/bim-news/uni-11337-7-le-nuove-figure-bim-in-inchiesta-pubblica_112765_75.html']
+  rev: ['Edilportale, 17 November 2026: draft of the new UNI 11337-7', 'https://www.edilportale.com/news/2026/11/bim-news/uni-11337-7-le-nuove-figure-bim-in-inchiesta-pubblica_112765_75.html'],
+  riz: ['Chiara Rizzarda, 18 November 2026: opinion on the draft of the new UNI 11337-7', 'https://www.shelidon.it/new-uni-11337-7/']
 };
 const CSS = `
 .kind{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:600;color:var(--soft)}.kind.person{border-color:var(--accent);color:var(--accent)}.kind+br{display:none}
@@ -75,7 +76,7 @@ ${row('Autodesk (Revit)', kind(1, tr('The software maker’s certificate, in you
 <li><b>${tr('Good for:','Utile per:')}</b> ${tr('showing an Italian employer that an outside body has tested you. It is voluntary, and you need work experience first.','mostrare a un’azienda italiana che un ente esterno ti ha esaminato. È volontaria e prima serve esperienza di lavoro.')}</li>
 <li><b>${tr('Cost:','Costo:')}</b> ${tr(`at ${src('gce','GCERTI')}, ${eur(fees.spec[0])} for BIM Specialist, ${eur(fees.coord[0])} for Coordinator, ${eur(fees.mgr[0])} for Manager and ${eur(fees.cde[0])} for CDE Manager, then €${fees.spec[1]}–${fees.cde[1]} a year. VAT is extra (read on ${l.date(DETAIL)}) and other bodies differ: ask for two quotes.`,`da ${src('gce','GCERTI')}, ${eur(fees.spec[0])} per BIM Specialist, ${eur(fees.coord[0])} per Coordinator, ${eur(fees.mgr[0])} per Manager e ${eur(fees.cde[0])} per CDE Manager, poi ${fees.spec[1]}–${fees.cde[1]} € all’anno. IVA esclusa (tariffe lette il ${l.date(DETAIL)}); altri enti hanno tariffe diverse: chiedi due preventivi.`)}</li>
 <li><b>${tr('Exam:','Esame:')}</b> ${tr(`30 written questions, a case study and an oral (${src('nqa','NQA Italia rules')}).`,`30 domande scritte, un caso di studio e un orale (${src('nqa','regole di NQA Italia')}).`)}</li>
-<li><b>${tr('The rules are changing.','Le regole stanno cambiando.')}</b> ${tr(`A ${src('rev','draft')} asks for more experience. It is not in force: ask which rules apply on your exam date.`,`Una ${src('rev','bozza')} chiede più esperienza. Non è in vigore: chiedi quali regole valgono alla data del tuo esame.`)}</li></ul>
+<li><b>${tr('The rules are changing.','Le regole stanno cambiando.')}</b> ${tr(`A ${src('rev','draft')} asks for more experience. It is not in force: ask which rules apply on your exam date. One expert view: ${src('riz','Chiara Rizzarda')} argues that fixed years of experience can shut beginners out.`,`Una ${src('rev','bozza')} chiede più esperienza. Non è in vigore: chiedi quali regole valgono alla data del tuo esame. Il parere di un’esperta: secondo ${src('riz','Chiara Rizzarda')} (in inglese), gli anni di esperienza obbligatori possono chiudere la porta a chi inizia.`)}</li></ul>
 <p>${link('uni-11337','it/uni-11337',tr('More on UNI 11337','Altro sulla UNI 11337'))}</p></div>
 
 <div class="card" id="iso"><h2>ISO 19650</h2>
