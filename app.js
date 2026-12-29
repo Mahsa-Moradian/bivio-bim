@@ -1578,7 +1578,6 @@ const cidx = c => (DATA.courses || []).indexOf(c);
 const costChip = c => { const k = costKind(c); return `<span class="cchip ${k}">${ic({free:'fit', paid:'cost', unknown:'info'}[k])}${esc({free:tr('Free','Gratuito'), paid:tr('Paid','A pagamento'), unknown:tr('Cost not verified','Costo non verificato')}[k])}</span>`; };
 // signup in the data: 'none' (the content opens without an account), 'account' (an account is needed), or absent when it was not verified
 const signText = c => c.signup === 'none' ? tr('no sign-up','senza registrazione') : c.signup === 'account' ? tr('account needed','serve un account') : '';
-const signChip = c => { const t = signText(c); return t ? `<span class="schip">${ic(c.signup === 'none' ? 'fit' : 'info')}${esc(t[0].toUpperCase() + t.slice(1))}</span>` : ''; };
 // A checked video for the skill, offered beside a main course that needs an account (or was not verified): never in its place
 const freeVideo = (id, c) => !c || c.signup === 'none' ? null : (DATA.videos || []).filter(v => v.topics[0] === id || v.topics.includes(id)).sort((a, b) => ((b.lang === LANG.toUpperCase()) - (a.lang === LANG.toUpperCase())) || ((b.topics[0] === id) - (a.topics[0] === id)) || ((b.official || 0) - (a.official || 0)))[0] || null;
 // Level: the word of the course page, without the explanation in brackets; "Not stated" when the page does not say
@@ -2001,11 +2000,6 @@ function firstLine(id, st){
   if (!c && seen) return noMore(id, COURSES().some(x => x.long && !ended(x) && !isWatched(x) && x.topics.includes(id)));
   if (c) return `${seen ? tr('Next:','Poi:') : tr('Start with','Inizia con')} ${startLink(c)} (${startMeta(c)})${cs.length ? tr(', or choose another course',', oppure scegli un altro corso') : ''}.${guideLimit(c)}${extra(id, st)}`;
   return long ? `${tr('Use the sources on the','Usa le fonti nella')} ${card}. ${tr('The <a href="#plan/courses">courses</a> list has only long programmes for this skill.','Nella lista dei <a href="#plan/courses">corsi</a> ci sono solo percorsi lunghi per questa competenza.')}` : `${tr('No checked course yet: use the sources on the','Nessun corso verificato per ora: usa le fonti nella')} ${card}.`;
-}
-// the first step of a plan also has a button to its course
-function firstButton(id, st){
-  const c = bestCourse(id, st); if (!c) return '';
-  return isGuide(c) ? `<a class="btn cbtn" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${(watchedFor(id).length ? tr('Open the next guide','Apri la prossima guida') : tr('Open the first guide','Apri la prima guida'))}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>` : `<a class="btn cbtn" href="#${courseHash(c)}" data-course="${cidx(c)}">${(watchedFor(id).length ? tr('See the next course','Vedi il prossimo corso') : tr('See the first course','Vedi il primo corso'))}</a>`;
 }
 // "At 5 hours a week: about 11 months in all": one sentence, used by My plan, the roadmap and the to-do list
 const planLength = groups => tr(`At ${pace} hours a week: ${monthsL(phaseMonths(groups).reduce((a, b) => a + b, 0))} in all`, `Con ${pace} ore a settimana: ${monthsL(phaseMonths(groups).reduce((a, b) => a + b, 0))} in tutto`) + tr(` (rough estimate, ${Math.round(hoursOf(groups.flat()) / 10) * 10} hours).`, ` (stima approssimativa, ${Math.round(hoursOf(groups.flat()) / 10) * 10} ore).`);
