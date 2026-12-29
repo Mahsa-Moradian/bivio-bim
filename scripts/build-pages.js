@@ -11,6 +11,7 @@ const {italianHome} = require('./italian-home.js');
 const {beginnerPage} = require('./beginner-page.js');
 const {consultingPage} = require('./consulting-page.js');
 const {certificatePage} = require('./certificate-page.js');
+const {infodocsPage} = require('./infodocs-page.js');
 const {aiTopicPage} = require('./ai-topic-page.js');
 const {questionCard} = require('./question-cards');
 
@@ -56,13 +57,14 @@ const PAGES = [
    h1:{en:'CDE (ACDat) management in Italy: what to learn and for which roles', it:'ACDat (CDE): cosa studiare e per quali ruoli BIM'}},
   {key:'art43', type:'topic', id:'art43', en:'bim-mandatory-italy', it:'it/obbligo-bim', short:{en:'BIM obligation in Italy', it:'Obbligo BIM'},
    h1:{en:'BIM obligation in Italian public works (art. 43): what to know', it:'Obbligo BIM negli appalti pubblici (art. 43): cosa sapere'}},
+  {key:'infodocs', type:'infodocs', id:'infoplans', en:'capitolato-informativo', it:'it/capitolato-informativo', short:{en:'Capitolato informativo, oGI, pGI', it:'Capitolato informativo, oGI, pGI'}},
   {key:'coord', type:'role', role:'coord', en:'bim-coordinator-italy', it:'it/bim-coordinator', short:{en:'BIM coordinator in Italy', it:'BIM coordinator in Italia'}},
   {key:'consulting', type:'consulting', en:'bim-consultant-italy', it:'it/consulente-bim', short:{en:'BIM consultant in Italy', it:'Consulente BIM'}},
   {key:'cert', type:'cert', en:'which-bim-certificate', it:'it/quale-certificazione-bim', short:{en:'Which BIM certificate?', it:'Quale certificazione BIM?'}},
   {key:'aitopic', type:'aitopic', en:'ai-revit-dynamo', it:'it/ai-revit-dynamo', short:{en:'AI in Revit and Dynamo', it:'AI in Revit e Dynamo'}},
   {key:'jobs', type:'jobs', en:'bim-jobs-italy', it:'it/lavoro-bim', short:{en:'What Italian BIM employers ask for', it:'Cosa chiedono gli annunci BIM'}}
 ];
-const pageFor = id => PAGES.find(p => p.type === 'topic' && p.id === id);
+const pageFor = id => PAGES.find(p => p.id === id);
 
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//.test(u) ? u : '#';
@@ -276,8 +278,8 @@ function jobsPage(page, lang){
   const bars = g => `<ul class="bars">${shown.filter(s => s.group === g).map(s => row(s[lang], s.n, s.of)).join('')}</ul>`;
   const li = J.ads.map(a => `<li>${a.url ? `<a href="${esc(safeUrl(a.url))}" rel="noopener nofollow">${esc(a.role)}</a>` : esc(a.role)}<span class="m">${esc(a.company || l.tr('Employer not named','Azienda non indicata'))} · ${esc(a.regions.map(regionName).join(', '))}</span></li>`).join('');
   const body = `
-<div class="card note"><h2>${l.tr('Read this first','Da leggere prima')}</h2><p>${l.tr(`This is a small sample of adverts found with a search engine on public pages, not a complete list and not market statistics.${n < 25 ? ' With fewer than 25 adverts, small differences mean nothing.' : ''} LinkedIn and Indeed are not included. Differences between two updates are not a trend.${someOf ? ' For some entries one or two adverts could not be checked, so their total is lower than ' + n + '.' : ''}`,
-    `È un piccolo campione di annunci trovati con un motore di ricerca su pagine pubbliche, non un elenco completo né una statistica di mercato.${n < 25 ? ' Con meno di 25 annunci, le piccole differenze non significano nulla.' : ''} LinkedIn e Indeed non sono inclusi. Le differenze tra due aggiornamenti non sono una tendenza.${someOf ? ' Per alcune voci uno o due annunci non si sono potuti controllare: il loro totale è quindi inferiore a ' + n + '.' : ''}`)}</p></div>
+<div class="card note"><h2>${l.tr('Read this first','Da leggere prima')}</h2><p>${l.tr(`This is a small sample of adverts found with a search engine on public pages, not a complete list and not market statistics.${n < 25 ? ' With fewer than 25 adverts, small differences mean nothing.' : ''} LinkedIn and Indeed are not included. Differences between two updates are not a trend.${someOf ? ' For some entries a few adverts could not be checked, so their total is lower than ' + n + '.' : ''}`,
+    `È un piccolo campione di annunci trovati con un motore di ricerca su pagine pubbliche, non un elenco completo né una statistica di mercato.${n < 25 ? ' Con meno di 25 annunci, le piccole differenze non significano nulla.' : ''} LinkedIn e Indeed non sono inclusi. Le differenze tra due aggiornamenti non sono una tendenza.${someOf ? ' Per alcune voci alcuni annunci non si sono potuti controllare: il loro totale è quindi inferiore a ' + n + '.' : ''}`)}</p></div>
 <div class="card"><h2>${l.tr('Software','Software')}</h2><p class="small muted">${l.tr(`Adverts that name each one, out of those checked for it.`,`Annunci che citano ciascun software, su quelli controllati per quella voce.`)}</p>${bars('software')}</div>
 <div class="card"><h2>${l.tr('Standards, documents and data environment','Norme, documenti e ambiente dati')}</h2><p class="small muted">${l.tr(`Adverts that name each one, out of those checked for it.`,`Annunci che citano ciascuna voce, su quelli controllati per quella voce.`)}</p>${bars('method')}</div>
 <div class="card"><h2>${langs ? l.tr('Experience and languages','Esperienza e lingue') : l.tr('Experience asked','Esperienza richiesta')}</h2><p>${l.tr(`${stated} of ${n} adverts state a minimum: ${Y['1-2']} ask for 1–2 years, ${Y['3-4']} for 3–4 years and ${Y['5+']} for 5 or more. The other ${Y.none} give no number, which does not mean that they accept beginners.`,`${stated} annunci su ${n} indicano un minimo: ${Y['1-2']} chiedono 1–2 anni, ${Y['3-4']} chiedono 3–4 anni e ${Y['5+']} ne chiedono 5 o più. Gli altri ${Y.none} non danno un numero, ma questo non significa che accettino chi è alle prime armi.`)}</p>${langs}</div>
@@ -298,6 +300,9 @@ const consultPage = (page, lang) => consultingPage({page, lang, l: L(lang), jobs
 // which certificate to take
 const certPage = (page, lang) => certificatePage({page, lang, l: L(lang), jobs: JOBS, fees: data.certFees, problems, shell, changed, esc});
 
+// the three information documents of a public project in BIM
+const docsPage = (page, lang) => infodocsPage({page, lang, l: L(lang), jobs: JOBS, topics: T, problems, shell, changed, esc});
+
 // the topic of the card at the top of At work
 const aiPage = (page, lang) => aiTopicPage({page, lang, l: L(lang), shell, changed, esc});
 
@@ -309,7 +314,7 @@ else if (JSON.stringify(JSON.parse(m[1])) !== JSON.stringify(IT.topicNames)) pro
 
 // ---- build ----
 const out = {};
-for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage})[p.type](p, lang);
+for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage, infodocs: docsPage})[p.type](p, lang);
 // the review date is also in the HTML itself, for readers without JavaScript (search engines, AI tools); same text as reviewDates() in app.js
 const MON = {en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], it: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']};
 const shortDate = (d, lang) => { const [y, m, day] = d.split('-'); return `${+day} ${MON[lang][m - 1]} ${y}`; };

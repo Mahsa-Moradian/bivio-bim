@@ -4,7 +4,7 @@
 // infoplans and bimorg statuses in radar.json they were compared with: when that part changes, the build stops until they are read again.
 // The steps, the ways in and the exercises are the author's advice. Companies are examples from public pages, never recommendations.
 const crypto = require('node:crypto');
-const LAW_CHECKED = 'a3d3639eb2d5';
+const LAW_CHECKED = 'f0d01ef86393';
 
 const EY_AD = 'https://careers.ey.com/ey/job/Milano-Senior-Consultant-BIM%2C-Digital-Twin-ed-Infrastructure-Roma-Milano-20123/1458124733/';
 const S = {

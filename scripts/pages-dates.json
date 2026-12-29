@@ -1,19 +1,19 @@
 {
  "what-is-bim": {
-  "hash": "f3a1f12d987b29e1",
-  "date": "2026-12-26"
+  "hash": "9fcb39c639fbd0fe",
+  "date": "2026-12-29"
  },
  "it/cos-e-il-bim": {
-  "hash": "4bc80df8f26a89b2",
-  "date": "2026-12-26"
+  "hash": "8f678c8ef0fbbd23",
+  "date": "2026-12-29"
  },
  "iso-19650": {
-  "hash": "cbadb55a6e6438c8",
-  "date": "2026-12-26"
+  "hash": "52496bceef129687",
+  "date": "2026-12-29"
  },
  "it/iso-19650": {
-  "hash": "2c776239c8e44ac5",
-  "date": "2026-12-26"
+  "hash": "de9cc6a73bddcbf8",
+  "date": "2026-12-29"
  },
  "uni-11337": {
   "hash": "b435d2f444ef1879",
@@ -24,44 +24,52 @@
   "date": "2026-12-26"
  },
  "cde-acdat": {
-  "hash": "c1f641a14a36aec4",
-  "date": "2026-12-27"
+  "hash": "f640a35ddf5f8757",
+  "date": "2026-12-29"
  },
  "it/acdat-cde": {
-  "hash": "f4185e9828b01edd",
-  "date": "2026-12-27"
+  "hash": "218e1d3d973ed02c",
+  "date": "2026-12-29"
  },
  "bim-mandatory-italy": {
-  "hash": "0db6e4ee23d1d217",
-  "date": "2026-12-27"
+  "hash": "e50a579e27e2499e",
+  "date": "2026-12-29"
  },
  "it/obbligo-bim": {
-  "hash": "d37f732ab48ac7ed",
-  "date": "2026-12-27"
+  "hash": "28b6cab73d61a364",
+  "date": "2026-12-29"
+ },
+ "capitolato-informativo": {
+  "hash": "19df10b47c63a472",
+  "date": "2026-12-29"
+ },
+ "it/capitolato-informativo": {
+  "hash": "2fcd085a48addc16",
+  "date": "2026-12-29"
  },
  "bim-coordinator-italy": {
-  "hash": "f4033364f3627c3b",
-  "date": "2026-12-27"
+  "hash": "4ab91ff6a51a0ad1",
+  "date": "2026-12-29"
  },
  "it/bim-coordinator": {
-  "hash": "d80234b69f82998c",
-  "date": "2026-12-27"
+  "hash": "535ead4ae11aa27c",
+  "date": "2026-12-29"
  },
  "bim-consultant-italy": {
-  "hash": "a97f41a3b6cb1fec",
-  "date": "2026-12-26"
+  "hash": "a235c20ade517987",
+  "date": "2026-12-29"
  },
  "it/consulente-bim": {
-  "hash": "4a2147d2287b6f7c",
-  "date": "2026-12-26"
+  "hash": "c2d148c1acfa50b1",
+  "date": "2026-12-29"
  },
  "which-bim-certificate": {
-  "hash": "bdedbc205674673d",
-  "date": "2026-12-27"
+  "hash": "b1ae934d260f91db",
+  "date": "2026-12-29"
  },
  "it/quale-certificazione-bim": {
-  "hash": "1795ffe605f9caf1",
-  "date": "2026-12-27"
+  "hash": "2e9f12bb0ac42c25",
+  "date": "2026-12-29"
  },
  "ai-revit-dynamo": {
   "hash": "1e9998794214fd00",
