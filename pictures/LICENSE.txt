@@ -1,3 +1,9 @@
+plan-floors.webp: made for this site (rendered in Blender, floors pulled apart, own colours) from the sample model "Office Building" (AC20-Institute-Var-2.ifc)
+by the Institute for Automation and Applied Informatics (IAI) / Karlsruhe Institute of Technology (KIT). Terms on the source page: "unrestricted use", with this source named in publications.
+Source: https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples (checked 29 Dec 2026).
+
+----
+
 claude-reads-revit-plan.jpg: images/get_view_tool.png from https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python, made smaller.
 
 MIT License
