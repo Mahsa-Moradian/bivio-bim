@@ -271,7 +271,8 @@ const DEF_SHORT = {"arcfam": ["doors, windows and facades you can adjust", "port
   "tekla": ["detailed steel and concrete models", "modelli dettagliati di acciaio e calcestruzzo"]};
 // For a MEP modeler with one main system, the meaning names that system
 const mepShort = t => { const m = mepSys(), x = m && {revitmep: m.b, mepopenings: m.bope}[t.id]; return x ? tr(...x) : null; };
-const shortOf = t => (mepShort(t) || ownText(t, state(), 'b') || tr(...(DEF_SHORT[t.id] || ['','']))).replace(/^./, c => c.toUpperCase());
+// Juniors start by modelling: the short line about templates and teamwork is for mid and senior level
+const shortOf = t => (mepShort(t) || (t.id === 'revit' && state().level === 'junior' ? tr('Your first complete Revit model','Il tuo primo modello Revit completo') : '') || ownText(t, state(), 'b') || tr(...(DEF_SHORT[t.id] || ['','']))).replace(/^./, c => c.toUpperCase());
 // Rough study hours from the learning times on the cards: a few weeks = 15 h, 1–3 months = 43 h, 3 months or more = 70 h (about 5 h a week)
 const HOURS = {Low: 15, Medium: 43, High: 70};
 const hoursOf = ts => ts.reduce((s, t) => s + HOURS[t.effort], 0);
