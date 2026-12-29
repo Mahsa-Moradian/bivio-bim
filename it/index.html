@@ -654,6 +654,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .ld{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.ld path{fill:none;stroke:var(--soft);stroke-width:1;opacity:0}.xo .ld path{opacity:.8}.xo.pk .ld g:not(.sel) path{opacity:.25}
 .lb{position:absolute;left:0;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:650 var(--f0)/var(--h0) "Source Sans 3",sans-serif;cursor:pointer;visibility:hidden;opacity:0}.xo .lb{visibility:visible;opacity:1;transition:opacity .2s .25s}.xo.pk .lb:not(.sel){opacity:.75}
 .lay{position:absolute;right:0;bottom:0;width:44px;height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--btn2);color:var(--ink);cursor:pointer}.xo .lay{background:var(--ink);color:#fff}
+.b3d{margin:6px 0 0!important}.b3d+.bcap{margin-top:0!important}
 .bcap{margin-top:12px!important;font-size:14px;line-height:20px;color:var(--soft);text-wrap:balance}.bcap a{white-space:nowrap;color:inherit}
 :is(.lb,.lay,.row button,.o>button,.kt button,.go3,.fbk):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* a returning visitor: the way back to the list. A new visitor sees this block only without JavaScript, as an example plan */
@@ -703,7 +704,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 :is(.lead,.bcap,.nlmore p,.hiw li,.credit,#startSum,#usefulThanks) a{padding-block:12px}
 @media(max-width:1000px){.hero>.wrap{gap:28px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}}
 @media(max-width:700px){:root{--f1:17px;--h1:26px;--f0:15px;--h0:22px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
-.hero{padding:14px 0 6px}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:14px}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
+.hero{padding:14px 0 6px}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:24px}#topics{margin-top:10px;padding-top:5px;border-top:1px solid var(--line)}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
 .pick{gap:8px;margin-top:14px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:54px}
 .bld{--sc:.78;--gap:.33;--tx:13%}
 .row{justify-content:space-between;gap:0;margin:0 -10px}.row button{flex-direction:column;gap:6px;min-height:0;padding:10px;font-size:15px;line-height:22px}.li{width:40px;height:40px}
@@ -865,6 +866,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
     </div>
     <div>
       <div class="bld" id="heroPic"><div class="box"><img class="full" src="../pictures/clinic-layers-full.webp" srcset="../pictures/clinic-layers-full-820.webp 820w, ../pictures/clinic-layers-full.webp 1600w" sizes="(max-width:700px) calc(100vw - 40px), 560px" width="1600" height="1006" fetchpriority="high" alt="Modello 3D di una clinica a due piani, tagliato per mostrare struttura, canali, tubi e luci"><img class="ly arc" data-n="arc" alt=""><img class="ly str" data-n="str" alt=""><img class="ly mep" data-n="mep" alt=""></div><svg class="ld" aria-hidden="true" focusable="false"></svg><button type="button" class="lb" data-n="mep" aria-pressed="false" tabindex="-1">Impianti</button><button type="button" class="lb" data-n="str" aria-pressed="false" tabindex="-1">Struttura</button><button type="button" class="lb" data-n="arc" aria-pressed="false" tabindex="-1">Architettura</button><button type="button" class="lay" aria-expanded="false" aria-label="Mostra l’edificio a strati" title="Mostra l’edificio a strati"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 4.500-9 4.500-9-4.500z"/><path d="M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500"/></svg></button></div>
+      <p class="b3d" id="open3d"><a class="go3" href="model/">Apri il modello in 3D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p>
       <p class="bcap" id="heroCap">Modello IFC: <a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Clinic</a>, buildingSMART, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modificato</p>
     </div>
   </div></div>
@@ -1133,7 +1135,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-30g"></script>
+<script src="../app.js?v=2026-12-30h"></script>
 <script src="../game.js?v=2026-12-29a"></script>
 </body>
 </html>

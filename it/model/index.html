@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Una clinica in 3D: un modello IFC nel browser | Bivio BIM</title>
+<meta name="description" content="Ruota un vero modello IFC di edificio nel browser: architettura, struttura e impianti di una clinica. Tocca un elemento per vedere tipo, classe IFC, livello, materiale e misura.">
+<link rel="canonical" href="https://biviobim.com/it/model/">
+<link rel="alternate" hreflang="en" href="https://biviobim.com/model/">
+<link rel="alternate" hreflang="it" href="https://biviobim.com/it/model/">
+<link rel="alternate" hreflang="x-default" href="https://biviobim.com/model/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bivio BIM">
+<meta property="og:title" content="Una clinica in 3D: un modello IFC nel browser | Bivio BIM">
+<meta property="og:description" content="Ruota un vero modello IFC di edificio nel browser: architettura, struttura e impianti di una clinica. Tocca un elemento per vedere tipo, classe IFC, livello, materiale e misura.">
+<meta property="og:url" content="https://biviobim.com/it/model/">
+<meta property="og:image" content="https://biviobim.com/og-image-it.png?v=2026-12-27b">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="only light">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../model/model.css?v=2026-12-29">
+</head><body>
+<header><a class="brand" href="../"><img src="../../icon.svg" alt="" width="30" height="30"><span id="back">Torna al sito</span></a><h1 id="title">Modello</h1><div class="lang" role="group" aria-label="Language / Lingua"><button data-l="en" lang="en">EN</button><button data-l="it" lang="it">IT</button></div></header>
+<h2 id="intro">Questo è il BIM: ogni elemento contiene dati</h2>
+<main id="app">
+<section id="stage"><canvas id="c" tabindex="0"></canvas><p id="wait" role="status"></p><button id="credit"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.500"/><path d="M10 9.200v4.600M10 6.200v.6"/></svg></button></section>
+<div id="tools"><button class="chip" data-v="a" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lid" d="M2 12c3-5 6.500-7 10-7s7 2 10 7c-3 5-6.500 7-10 7s-7-2-10-7z"/><circle class="on" cx="12" cy="12" r="3.300"/><path class="off" d="M4 20L20 4"/></svg><span></span></button><button class="chip" data-v="s" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lid" d="M2 12c3-5 6.500-7 10-7s7 2 10 7c-3 5-6.500 7-10 7s-7-2-10-7z"/><circle class="on" cx="12" cy="12" r="3.300"/><path class="off" d="M4 20L20 4"/></svg><span></span></button><button class="chip" data-v="m" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lid" d="M2 12c3-5 6.500-7 10-7s7 2 10 7c-3 5-6.500 7-10 7s-7-2-10-7z"/><circle class="on" cx="12" cy="12" r="3.300"/><path class="off" d="M4 20L20 4"/></svg><span></span></button><button class="ico" id="list-on" data-p="tree" aria-controls="tree" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h9M3 10h5M3 15h5"/><circle cx="13" cy="12" r="3.300"/><path d="M15.500 14.500L18 17"/></svg></button><button class="ico" id="fit"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg></button></div>
+<div id="bar" hidden><button data-b="back"><svg viewBox="0 0 14 20" aria-hidden="true"><path d="M4 5l5 5-5 5"/></svg><span></span></button><span id="cat"></span><button data-b="all"><span></span></button></div>
+<section id="tree" class="side" aria-labelledby="t-tree"><h2 id="t-tree"></h2><label class="find"><span id="t-find"></span><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label><div id="list"></div></section>
+<div id="hint"><p id="how">Tocca un muro, una trave o un tubo per vedere i suoi dati.</p><a id="next" href="../#start">Scopri cosa imparare per il tuo ruolo</a></div>
+<div id="card" role="region" aria-live="polite" hidden></div>
+</main>
+<dialog id="about"></dialog>
+<noscript><p id="nojs">Questa pagina ha bisogno di JavaScript per mostrare il modello.</p></noscript>
+<script src="../../model/three.js?v=0.188.0"></script>
+<script src="../../model/model.js?v=2026-12-29"></script>
+<script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
