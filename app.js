@@ -155,24 +155,24 @@ const ADV_REVIT = () => ({topic: tr('Advanced Revit (templates, shared families,
 // Basis: the tasks of UNI 11337-7 for specialist, coordinator, manager and CDE manager; the order, the modelers and the data manager are the author's judgement.
 const PATHS = {
   'mod-arc': {
-    junior: {grow:'revit arcfam arcdocs qaqc clash scan2bim', next:'revit arcfam arcdocs qaqc clash iso19650', cert:'revit arcdocs uni11337 iso19650 arcfam qaqc', data:'revit arcdocs dynamo qaqc powerbi python'},
+    junior: {grow:'revit arcdocs arcfam qaqc clash scan2bim', next:'revit arcdocs arcfam qaqc clash iso19650', cert:'revit arcdocs uni11337 iso19650 arcfam qaqc', data:'revit arcdocs dynamo qaqc powerbi python'},
     mid: {grow:'revit qaqc ifc43 clash dynamo scan2bim', next:'revit qaqc clash ifc43 iso19650 scan2bim', cert:'uni11337 iso19650 revit qaqc clash ifc43', data:'dynamo qaqc powerbi ifc43 python sql'},
     senior: {grow:'revit qaqc dynamo scan2bim ifc43 cde', next:'qaqc clash ifc43 iso19650 cde dynamo', cert:'uni11337 iso19650 qaqc clash ifc43 cde', data:'dynamo qaqc python ifc43 ids powerbi'}},
   'mod-str': {
-    junior: {grow:'revit strdocs tekla ifc43 qaqc clash', next:'revit strdocs tekla ifc43 qaqc iso19650', cert:'revit strdocs uni11337 iso19650 tekla qaqc', data:'revit strdocs dynamo qaqc powerbi python'},
-    mid: {grow:'revit strdocs tekla ifc43 qaqc dynamo', next:'strdocs tekla ifc43 qaqc clash iso19650', cert:'uni11337 iso19650 strdocs tekla ifc43 qaqc', data:'dynamo qaqc powerbi ifc43 python sql'},
+    junior: {grow:'revit strdocs tekla qaqc ifc43 clash', next:'revit strdocs tekla qaqc ifc43 iso19650', cert:'revit strdocs uni11337 iso19650 tekla qaqc', data:'revit strdocs dynamo qaqc powerbi python'},
+    mid: {grow:'revit strdocs tekla qaqc ifc43 dynamo', next:'strdocs tekla qaqc ifc43 clash iso19650', cert:'uni11337 iso19650 strdocs tekla ifc43 qaqc', data:'dynamo qaqc powerbi ifc43 python sql'},
     senior: {grow:'revit tekla ifc43 qaqc dynamo cde', next:'tekla qaqc clash ifc43 iso19650 cde', cert:'uni11337 iso19650 tekla ifc43 qaqc clash', data:'dynamo qaqc python ifc43 ids powerbi'}},
   'mod-mep': {
     junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepparams mepopenings clash iso19650', cert:'revit revitmep uni11337 iso19650 mepparams mepopenings', data:'revit revitmep mepparams dynamo powerbi python'},
-    mid: {grow:'mepparams mepopenings clash revit qaqc dynamo', next:'mepparams mepopenings clash qaqc ifc43 iso19650', cert:'uni11337 iso19650 mepparams mepopenings clash qaqc', data:'mepparams dynamo qaqc powerbi python sql'},
+    mid: {grow:'revit mepparams mepopenings qaqc clash dynamo', next:'mepparams mepopenings clash qaqc ifc43 iso19650', cert:'uni11337 iso19650 mepparams mepopenings clash qaqc', data:'mepparams dynamo qaqc powerbi python sql'},
     senior: {grow:'revit mepparams mepopenings qaqc dynamo cde', next:'mepopenings clash qaqc ifc43 iso19650 cde', cert:'uni11337 iso19650 mepopenings clash qaqc cde', data:'mepparams dynamo qaqc python ids powerbi'}},
   spec: {
     junior: {grow:'revit qaqc ifc43 clash iso19650 dynamo', next:'revit clash qaqc ifc43 solibri iso19650', cert:'revit qaqc uni11337 iso19650 ifc43 clash', data:'revit qaqc dynamo ifc43 powerbi python'},
     mid: {grow:'revit qaqc ifc43 clash infoplans dynamo', next:'clash solibri ifc43 iso19650 infoplans uni11337', cert:'uni11337 iso19650 infoplans qaqc ifc43 clash', data:'dynamo qaqc ifc43 powerbi python sql'},
     senior: {grow:'revit qaqc ifc43 infoplans dynamo python', next:'clash solibri infoplans cde uni11337 bimorg', cert:'uni11337 iso19650 infoplans qaqc clash cde', data:'dynamo qaqc powerbi python sql ids'}},
   coord: {
-    junior: {grow:'revit clash qaqc ifc43 iso19650 cde', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 ids powerbi python sql'},
-    mid: {grow:'clash qaqc ifc43 iso19650 cde infoplans', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
+    junior: {grow:'revit qaqc clash ifc43 iso19650 cde', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 ids powerbi python sql'},
+    mid: {grow:'qaqc clash ifc43 iso19650 cde infoplans', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
     senior: {grow:'clash solibri infoplans cde qaqc ifc43', next:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans clash qaqc cde', data:'qaqc ids powerbi python cde assetinfo'}},
   mgr: {
     junior: {grow:'iso19650 uni11337 infoplans cde qaqc bimorg', cert:'uni11337 iso19650 art43 infoplans cde qaqc', data:'iso19650 qaqc cde powerbi assetinfo sql'},
@@ -189,7 +189,7 @@ const PATHS = {
 };
 // A BIM specialist who names a discipline gets the skills of that discipline too (UNI 11337-7 describes the specialist as working in one discipline)
 const SPEC_PATHS = {
-  arc: {junior: {grow:'revit arcfam arcdocs qaqc ifc43 clash', next:'revit arcfam qaqc clash ifc43 solibri', cert:'revit arcdocs uni11337 iso19650 qaqc ifc43'}, mid: {grow:'revit scan2bim qaqc ifc43 clash infoplans'}, senior: {grow:'revit scan2bim qaqc ifc43 infoplans dynamo'}},
+  arc: {junior: {grow:'revit arcdocs arcfam qaqc ifc43 clash', next:'revit arcfam qaqc clash ifc43 solibri', cert:'revit arcdocs uni11337 iso19650 qaqc ifc43'}, mid: {grow:'revit qaqc ifc43 clash infoplans scan2bim'}, senior: {grow:'revit scan2bim qaqc ifc43 infoplans dynamo'}},
   str: {junior: {grow:'revit strdocs tekla qaqc ifc43 clash', next:'revit strdocs qaqc clash ifc43 solibri', cert:'revit strdocs uni11337 iso19650 qaqc ifc43'}, mid: {grow:'revit tekla qaqc ifc43 clash infoplans'}, senior: {grow:'revit tekla qaqc ifc43 infoplans dynamo'}},
   mep: {junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepopenings qaqc clash solibri', cert:'revit revitmep uni11337 iso19650 mepparams qaqc', data:'revit revitmep mepparams dynamo powerbi python'}, mid: {grow:'mepparams mepopenings qaqc clash ifc43 infoplans', data:'mepparams dynamo qaqc powerbi python sql'}, senior: {grow:'revit mepparams mepopenings qaqc infoplans dynamo', data:'mepparams dynamo qaqc powerbi python ids'}}
 };
