@@ -15,7 +15,7 @@ const pi=JSON.parse(fs.readFileSync(path.join(root,'scripts/pages-it.json'),'utf
 const totals=new Set([jobs.n,...jobs.skills.map(s=>s.of)]);
 // the skill cards use a dated copy of the count (radar.json): two counts at once confuse visitors
 if(d.jobSample.date!==jobs.updated)say('two advert counts',`skill cards ${d.jobSample.date}, job-advert page ${jobs.updated}`);
-const sites=fs.readFileSync(path.join(root,'index.html'),'utf8')+app+JSON.stringify(d.topics);for(const m of sites.matchAll(/(?:sample of|campione di|of|su) (\d\d) (?:public|annunci|ads|adverts)/g))if(!totals.has(+m[1]))say('advert total',m[0]);
+const sites=fs.readFileSync(path.join(root,'index.html'),'utf8')+app+JSON.stringify(d.topics);for(const m of sites.matchAll(/(?:sample of|campione di|of|su) (\d{2,3}) (?:public|annunci|ads|adverts)/g))if(!totals.has(+m[1]))say('advert total',m[0]);
 // rules (prices are checked by validate-radar.js)
 const all=JSON.stringify(d);for(const m of all.matchAll(/.{40}(?:we|I) (?:have )?(?:tested|installed|watched) .{40}/g))if(!/not/.test(m[0]))say('claims a test',m[0]);
 for(const c of d.courses){if(/[?&](ref|aff|affiliate|coupon|couponCode|deal_code|ranMID)=/i.test(c.url))say('affiliate or coupon link',c.url)}

@@ -1,16 +1,16 @@
 {
  "updated": "2026-12-29",
  "windowDays": 90,
- "n": 67,
+ "n": 107,
  "firstRead": "2026-12-24",
  "lastRead": "2026-12-29",
- "employers": 44,
- "unnamed": 6,
+ "employers": 67,
+ "unnamed": 8,
  "left": {
-  "unconfirmed": 20,
+  "unconfirmed": 35,
   "old": 0,
   "stale": 1,
-  "closed": 13
+  "closed": 16
  },
  "skills": [
   {
@@ -18,136 +18,152 @@
    "en": "Revit",
    "it": "Revit",
    "group": "software",
-   "n": 58,
-   "of": 67
-  },
-  {
-   "id": "navisworks",
-   "en": "Navisworks",
-   "it": "Navisworks",
-   "group": "software",
-   "n": 25,
-   "of": 67
+   "n": 92,
+   "of": 107
   },
   {
    "id": "autocad",
    "en": "AutoCAD",
    "it": "AutoCAD",
    "group": "software",
-   "n": 24,
-   "of": 67
+   "n": 37,
+   "of": 107
   },
   {
-   "id": "clash",
-   "en": "Clash detection",
-   "it": "Clash detection (interferenze)",
-   "group": "method",
-   "n": 22,
-   "of": 66
-  },
-  {
-   "id": "qaqc",
-   "en": "Model checking and quality control",
-   "it": "Verifica e controllo qualità dei modelli",
-   "group": "method",
-   "n": 21,
-   "of": 66
-  },
-  {
-   "id": "cde",
-   "en": "Common data environment (CDE)",
-   "it": "Ambiente di condivisione dati (ACDat)",
-   "group": "method",
-   "n": 20,
-   "of": 67
+   "id": "navisworks",
+   "en": "Navisworks",
+   "it": "Navisworks",
+   "group": "software",
+   "n": 36,
+   "of": 107
   },
   {
    "id": "dynamo",
    "en": "Dynamo",
    "it": "Dynamo",
    "group": "software",
-   "n": 20,
-   "of": 67
+   "n": 34,
+   "of": 107
+  },
+  {
+   "id": "clash",
+   "en": "Clash detection",
+   "it": "Clash detection (interferenze)",
+   "group": "method",
+   "n": 32,
+   "of": 106
+  },
+  {
+   "id": "qaqc",
+   "en": "Model checking and quality control",
+   "it": "Verifica e controllo qualità dei modelli",
+   "group": "method",
+   "n": 25,
+   "of": 106
+  },
+  {
+   "id": "cde",
+   "en": "Common data environment (CDE)",
+   "it": "Ambiente di condivisione dati (ACDat)",
+   "group": "method",
+   "n": 25,
+   "of": 107
   },
   {
    "id": "bimorg",
    "en": "Writing or updating company BIM standards",
    "it": "Definire o aggiornare gli standard BIM aziendali",
    "group": "method",
-   "n": 17,
-   "of": 66
+   "n": 21,
+   "of": 106
   },
   {
    "id": "certificate",
    "en": "BIM certificate",
    "it": "Certificazione BIM",
    "group": "method",
-   "n": 16,
-   "of": 65
+   "n": 20,
+   "of": 105
   },
   {
    "id": "infodocs",
    "en": "Information documents (EIR, BEP, oGI, pGI)",
    "it": "Documenti informativi (capitolato informativo, BEP, oGI, pGI)",
    "group": "method",
-   "n": 13,
-   "of": 67
-  },
-  {
-   "id": "acc",
-   "en": "Autodesk Construction Cloud / BIM 360",
-   "it": "Autodesk Construction Cloud / BIM 360",
-   "group": "software",
-   "n": 12,
-   "of": 67
+   "n": 19,
+   "of": 107
   },
   {
    "id": "uni11337",
    "en": "UNI 11337",
    "it": "UNI 11337",
    "group": "method",
-   "n": 12,
-   "of": 67
+   "n": 17,
+   "of": 107
   },
   {
    "id": "ifc",
    "en": "IFC or openBIM",
    "it": "IFC o openBIM",
    "group": "method",
-   "n": 11,
-   "of": 66
+   "n": 16,
+   "of": 106
   },
   {
-   "id": "solibri",
-   "en": "Solibri",
-   "it": "Solibri",
+   "id": "acc",
+   "en": "Autodesk Construction Cloud / BIM 360",
+   "it": "Autodesk Construction Cloud / BIM 360",
    "group": "software",
-   "n": 9,
-   "of": 67
-  },
-  {
-   "id": "python",
-   "en": "Python",
-   "it": "Python",
-   "group": "software",
-   "n": 8,
-   "of": 67
+   "n": 16,
+   "of": 107
   },
   {
    "id": "civil3d",
    "en": "Civil 3D",
    "it": "Civil 3D",
    "group": "software",
-   "n": 7,
-   "of": 67
+   "n": 13,
+   "of": 107
+  },
+  {
+   "id": "solibri",
+   "en": "Solibri",
+   "it": "Solibri",
+   "group": "software",
+   "n": 12,
+   "of": 107
   },
   {
    "id": "iso19650",
    "en": "ISO 19650",
    "it": "ISO 19650",
    "group": "method",
+   "n": 11,
+   "of": 107
+  },
+  {
+   "id": "python",
+   "en": "Python",
+   "it": "Python",
+   "group": "software",
+   "n": 10,
+   "of": 107
+  },
+  {
+   "id": "tekla",
+   "en": "Tekla",
+   "it": "Tekla",
+   "group": "software",
+   "n": 10,
+   "of": 107
+  },
+  {
+   "id": "scan2bim",
+   "en": "Point clouds and laser scanning",
+   "it": "Nuvole di punti e laser scanner",
+   "group": "method",
    "n": 7,
-   "of": 67
+   "of": 106
   },
   {
    "id": "pyrevit",
@@ -155,39 +171,23 @@
    "it": "C# o API di Revit",
    "group": "software",
    "n": 6,
-   "of": 66
-  },
-  {
-   "id": "scan2bim",
-   "en": "Point clouds and laser scanning",
-   "it": "Nuvole di punti e laser scanner",
-   "group": "method",
-   "n": 6,
-   "of": 66
-  },
-  {
-   "id": "tekla",
-   "en": "Tekla",
-   "it": "Tekla",
-   "group": "software",
-   "n": 6,
-   "of": 67
+   "of": 106
   },
   {
    "id": "loin",
    "en": "Level of detail or information need (LOD, LOIN)",
    "it": "Livello di dettaglio o di fabbisogno informativo (LOD, LOIN)",
    "group": "method",
-   "n": 4,
-   "of": 66
+   "n": 5,
+   "of": 106
   },
   {
    "id": "law",
    "en": "Public-works law (D.Lgs. 36/2023)",
    "it": "Codice dei contratti pubblici (D.Lgs. 36/2023)",
    "group": "method",
-   "n": 3,
-   "of": 64
+   "n": 4,
+   "of": 104
   },
   {
    "id": "cobie",
@@ -195,7 +195,15 @@
    "it": "COBie",
    "group": "method",
    "n": 2,
-   "of": 66
+   "of": 106
+  },
+  {
+   "id": "twins",
+   "en": "Digital twin",
+   "it": "Digital twin",
+   "group": "method",
+   "n": 2,
+   "of": 106
   },
   {
    "id": "powerbi",
@@ -203,7 +211,15 @@
    "it": "Power BI",
    "group": "software",
    "n": 2,
-   "of": 66
+   "of": 106
+  },
+  {
+   "id": "cam",
+   "en": "CAM (environmental criteria)",
+   "it": "CAM (criteri ambientali minimi)",
+   "group": "method",
+   "n": 1,
+   "of": 101
   },
   {
    "id": "bcf",
@@ -211,23 +227,7 @@
    "it": "BCF",
    "group": "method",
    "n": 1,
-   "of": 66
-  },
-  {
-   "id": "twins",
-   "en": "Digital twin",
-   "it": "Digital twin",
-   "group": "method",
-   "n": 1,
-   "of": 66
-  },
-  {
-   "id": "cam",
-   "en": "CAM (environmental criteria)",
-   "it": "CAM (criteri ambientali minimi)",
-   "group": "method",
-   "n": 0,
-   "of": 61
+   "of": 106
   },
   {
    "id": "ids",
@@ -235,7 +235,7 @@
    "it": "IDS",
    "group": "method",
    "n": 0,
-   "of": 63
+   "of": 103
   },
   {
    "id": "sql",
@@ -243,44 +243,44 @@
    "it": "SQL",
    "group": "software",
    "n": 0,
-   "of": 63
+   "of": 103
   }
  ],
  "disciplines": [
   {
    "en": "Architecture",
    "it": "Architettura",
-   "n": 22
-  },
-  {
-   "en": "MEP",
-   "it": "Impianti (MEP)",
-   "n": 10
-  },
-  {
-   "en": "Multidisciplinary",
-   "it": "Multidisciplinare",
-   "n": 9
+   "n": 36
   },
   {
    "en": "Other / not stated",
    "it": "Altro o non indicata",
-   "n": 8
+   "n": 17
+  },
+  {
+   "en": "MEP",
+   "it": "Impianti (MEP)",
+   "n": 16
+  },
+  {
+   "en": "Multidisciplinary",
+   "it": "Multidisciplinare",
+   "n": 13
   },
   {
    "en": "Structures",
    "it": "Strutture",
+   "n": 10
+  },
+  {
+   "en": "Infrastructure",
+   "it": "Infrastrutture",
    "n": 7
   },
   {
    "en": "Construction",
    "it": "Costruzione e cantiere",
-   "n": 4
-  },
-  {
-   "en": "Infrastructure",
-   "it": "Infrastrutture",
-   "n": 4
+   "n": 5
   },
   {
    "en": "Information management",
@@ -292,12 +292,12 @@
   {
    "en": "Specialist / modeller",
    "it": "Specialist o modellatore",
-   "n": 45
+   "n": 80
   },
   {
    "en": "Coordinator",
    "it": "Coordinator",
-   "n": 14
+   "n": 18
   },
   {
    "en": "Manager / lead",
@@ -305,13 +305,13 @@
    "n": 6
   },
   {
-   "en": "Consultant",
-   "it": "Consulente",
-   "n": 1
-  },
-  {
    "en": "Internship",
    "it": "Tirocinio",
+   "n": 2
+  },
+  {
+   "en": "Consultant",
+   "it": "Consulente",
    "n": 1
   }
  ],
@@ -319,51 +319,66 @@
   {
    "en": "Lombardy",
    "it": "Lombardia",
-   "n": 29
-  },
-  {
-   "en": "Lazio",
-   "it": "Lazio",
-   "n": 12
+   "n": 39
   },
   {
    "en": "Not stated",
    "it": "Non indicata",
-   "n": 7
+   "n": 16
+  },
+  {
+   "en": "Lazio",
+   "it": "Lazio",
+   "n": 15
   },
   {
    "en": "Piedmont",
    "it": "Piemonte",
-   "n": 7
-  },
-  {
-   "en": "Veneto",
-   "it": "Veneto",
-   "n": 7
-  },
-  {
-   "en": "Liguria",
-   "it": "Liguria",
-   "n": 5
+   "n": 8
   },
   {
    "en": "Tuscany",
    "it": "Toscana",
-   "n": 5
+   "n": 8
   },
   {
-   "en": "Emilia-Romagna",
-   "it": "Emilia-Romagna",
-   "n": 3
-  },
-  {
-   "en": "Abruzzo",
-   "it": "Abruzzo",
-   "n": 2
+   "en": "Veneto",
+   "it": "Veneto",
+   "n": 8
   },
   {
    "en": "Apulia",
    "it": "Puglia",
+   "n": 6
+  },
+  {
+   "en": "Emilia-Romagna",
+   "it": "Emilia-Romagna",
+   "n": 6
+  },
+  {
+   "en": "Liguria",
+   "it": "Liguria",
+   "n": 6
+  },
+  {
+   "en": "All Italy / remote",
+   "it": "Tutta Italia o da remoto",
+   "n": 4
+  },
+  {
+   "en": "Abruzzo",
+   "it": "Abruzzo",
+   "n": 3
+  },
+  {
+   "en": "Calabria",
+   "it": "Calabria",
+   "n": 2
+  },
+  {
+   "en": "Sicily",
+   "it": "Sicilia",
    "n": 2
   },
   {
@@ -372,36 +387,26 @@
    "n": 2
   },
   {
-   "en": "All Italy / remote",
-   "it": "Tutta Italia o da remoto",
-   "n": 1
-  },
-  {
-   "en": "Calabria",
-   "it": "Calabria",
-   "n": 1
-  },
-  {
    "en": "Campania",
    "it": "Campania",
    "n": 1
   },
   {
-   "en": "Sicily",
-   "it": "Sicilia",
+   "en": "Friuli-Venezia Giulia",
+   "it": "Friuli-Venezia Giulia",
    "n": 1
   }
  ],
  "years": {
-  "1-2": 19,
-  "3-4": 15,
-  "5+": 4,
-  "none": 29
+  "1-2": 28,
+  "3-4": 19,
+  "5+": 6,
+  "none": 54
  },
  "languages": {
-  "of": 66,
-  "english": 34,
-  "englishNoItalian": 9
+  "of": 106,
+  "english": 49,
+  "englishNoItalian": 15
  },
  "ads": [
   {
@@ -429,6 +434,14 @@
    "url": "https://acpvarchitects.com/join-acpv/"
   },
   {
+   "company": "ALL Ingegneria",
+   "role": "BIM Specialist, engineer",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://www.allingegneria.it/annuncio-lavoro/"
+  },
+  {
    "company": "Archea Associati",
    "role": "BIM Coordinator",
    "regions": [
@@ -449,6 +462,23 @@
     "Liguria"
    ],
    "url": "https://archea.it/en/bim-specialist"
+  },
+  {
+   "company": "Archipassport",
+   "role": "BIM Intern",
+   "regions": [
+    "Apulia"
+   ],
+   "url": "https://archipassport.com/careers/bim-intern/"
+  },
+  {
+   "company": "Archipassport",
+   "role": "Revit BIM Specialist, BIM objects",
+   "regions": [
+    "Apulia",
+    "All Italy / remote"
+   ],
+   "url": "https://archipassport.com/careers/revit-bim-specialist/"
   },
   {
    "company": "Archistart Studio",
@@ -475,6 +505,55 @@
    "url": "https://jobs.arup.com/jobs/infrastructure-bim-modeller-37987"
   },
   {
+   "company": "Astra Engineering",
+   "role": "BIM Coordinator, architect",
+   "regions": [
+    "Apulia"
+   ],
+   "url": "https://impieghi.astraengineering.com/jobs/architetto-bim-coordinator-1e2cde03-287e-4a1a-981d-22435f62c2f7"
+  },
+  {
+   "company": "Astra Engineering",
+   "role": "BIM Specialist / Modeler",
+   "regions": [
+    "Lombardy",
+    "Apulia"
+   ],
+   "url": "https://impieghi.astraengineering.com/jobs/bim-specialist-modeler"
+  },
+  {
+   "company": "Astra Engineering",
+   "role": "BIM Specialist, structures, roads or hydraulics",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://impieghi.astraengineering.com/jobs/ingegnere-ambientale-26a37d17-f269-496a-926c-2aa989397884"
+  },
+  {
+   "company": "ATI Project",
+   "role": "Architectural BIM Designer",
+   "regions": [
+    "Tuscany"
+   ],
+   "url": "https://atiproject.com/en/careers/open-positions/?single=architectural-bim-designer"
+  },
+  {
+   "company": "ATI Project",
+   "role": "BIM Electrical Engineer",
+   "regions": [
+    "Tuscany"
+   ],
+   "url": "https://atiproject.com/en/careers/open-positions/?single=bim-electrical-engineer"
+  },
+  {
+   "company": "ATI Project",
+   "role": "Structural BIM Modeler",
+   "regions": [
+    "Tuscany"
+   ],
+   "url": "https://atiproject.com/en/careers/open-positions/?single=structural-bim-modeler"
+  },
+  {
    "company": "B&B Progetti",
    "role": "Engineer or Architect with BIM experience (BIM Specialist)",
    "regions": [
@@ -483,6 +562,22 @@
     "Abruzzo"
    ],
    "url": "https://www.bbprogettimilano.it/carriere/carriere-architetto-ingegnere-bim-milano-torino-pescara/"
+  },
+  {
+   "company": "B1P Group",
+   "role": "Civil 3D Specialist, BIM modelling",
+   "regions": [
+    "All Italy / remote"
+   ],
+   "url": "https://www.b1pgroup.com/en/careers/"
+  },
+  {
+   "company": "B1P Group",
+   "role": "Revit BIM Specialist",
+   "regions": [
+    "All Italy / remote"
+   ],
+   "url": "https://www.b1pgroup.com/en/careers/"
   },
   {
    "company": "Barreca & La Varra",
@@ -533,6 +628,30 @@
    "url": "https://www.bimep.it/lavora-con-noi-3/"
   },
   {
+   "company": "BIMLAB Group",
+   "role": "Junior Architect BIM Modeler",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://www.bimlab.it/contact/careers/"
+  },
+  {
+   "company": "BIMLAB Group",
+   "role": "Junior Engineer BIM Modeler",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://www.bimlab.it/contact/careers/"
+  },
+  {
+   "company": "BIMLAB Group",
+   "role": "Senior Engineer or Architect, BIM Specialist",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://www.bimlab.it/contact/careers/"
+  },
+  {
    "company": "BIMON",
    "role": "BIM Coordinator MEP",
    "regions": [
@@ -558,6 +677,22 @@
     "Lombardy"
    ],
    "url": "https://bimon.it/en/careers/bim-specialist-mep"
+  },
+  {
+   "company": "BOLD",
+   "role": "Revit modeller",
+   "regions": [
+    "Friuli-Venezia Giulia"
+   ],
+   "url": null
+  },
+  {
+   "company": "BOLD",
+   "role": "Tekla Structures Steel BIM Specialist",
+   "regions": [
+    "Veneto"
+   ],
+   "url": null
   },
   {
    "company": "Bollinger+Grohmann",
@@ -592,6 +727,22 @@
    "url": "https://jobs.deerns.com/o/bim-coordinator"
   },
   {
+   "company": "Detales",
+   "role": "Mid Architect BIM",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://detales.it/careers/"
+  },
+  {
+   "company": "Duomi",
+   "role": "BIM Coordinator / BIM Specialist",
+   "regions": [
+    "Sicily"
+   ],
+   "url": "https://www.duomi.it/careers/posizione/bim-coordinator-bim-specialist-2/"
+  },
+  {
    "company": "ENG Group",
    "role": "BIM Modeler",
    "regions": [
@@ -617,12 +768,36 @@
    "url": "https://careers.ey.com/ey/job/Milano-Senior-Consultant-BIM%2C-Digital-Twin-ed-Infrastructure-Roma-Milano-20123/1458124733/"
   },
   {
+   "company": "FD Group",
+   "role": "BIM Coordinator / BIM Manager MEP",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://fdgroup.factorial.it/job_posting/bim-coordinator-bim-manager-mep-285066"
+  },
+  {
+   "company": "Frigerio Design Group",
+   "role": "BIM Specialist, architect",
+   "regions": [
+    "Liguria"
+   ],
+   "url": "https://www.frigeriodesign.it/lavora-con-noi/"
+  },
+  {
    "company": "Generale Costruzioni Ferroviarie (GCF)",
    "role": "BIM Manager, railway construction",
    "regions": [
     "Lazio"
    ],
    "url": "https://www.generalecostruzioniferroviarie.com/en/work-with-us/447-bim-manager-railway-construction-company"
+  },
+  {
+   "company": "Gruppo Nove",
+   "role": "Senior BIM Designer, Revit and digital twin",
+   "regions": [
+    "Calabria"
+   ],
+   "url": "https://www.grupponove.com/2026/09/29/progettista-bim-senior-revit-digital-twin/"
   },
   {
    "company": "Hitachi Energy",
@@ -677,6 +852,14 @@
    "url": "https://jobs.smartrecruiters.com/KanadeviaInova/744000161471219-bim-coordinator"
   },
   {
+   "company": "LAP Architettura",
+   "role": "BIM Expert",
+   "regions": [
+    "Abruzzo"
+   ],
+   "url": "https://www.laparchitettura.com/lavora-con-noi/"
+  },
+  {
    "company": "Lissoni & Partners",
    "role": "BIM Expert",
    "regions": [
@@ -715,6 +898,14 @@
     "Veneto"
    ],
    "url": "https://www.mountech.it/lavora-con-noi/"
+  },
+  {
+   "company": "NEXT-A",
+   "role": "Architect or Engineer, BIM Specialist",
+   "regions": [
+    "Lazio"
+   ],
+   "url": "https://www.next-a.it/posizioni/architettoingegnere-bim-specialist/"
   },
   {
    "company": "Nuova PSC",
@@ -758,6 +949,22 @@
    "url": "https://parkassociati.com/en/careers/bim-coordinator"
   },
   {
+   "company": "Polistudio",
+   "role": "BIM Specialist MEP",
+   "regions": [
+    "Emilia-Romagna"
+   ],
+   "url": "https://polistudio.net/lavora-con-noi/"
+  },
+  {
+   "company": "Polistudio",
+   "role": "BIM Specialist, building (architecture and structures)",
+   "regions": [
+    "Emilia-Romagna"
+   ],
+   "url": "https://polistudio.net/lavora-con-noi/"
+  },
+  {
    "company": "Politecna Europa",
    "role": "BIM Specialist, thermal and fluid systems",
    "regions": [
@@ -782,12 +989,44 @@
    "url": "https://www.politecnica.it/en/work-with-us/modellatore-bim-strutture/"
   },
   {
+   "company": "Progettisti Associati",
+   "role": "BIM MEP Designer, junior",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://progettisti-associati.it/careers/"
+  },
+  {
    "company": "Prospettiva",
    "role": "BIM MEP Specialist",
    "regions": [
     "Lombardy"
    ],
    "url": "https://www.prospettiva.eu/en/lavora-con-noi/"
+  },
+  {
+   "company": "Riadatto",
+   "role": "Architect in BIM",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://www.riadatto.it/lavora-con-noi"
+  },
+  {
+   "company": "Riadatto",
+   "role": "Infrastructure engineer in BIM",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://www.riadatto.it/lavora-con-noi"
+  },
+  {
+   "company": "Riadatto",
+   "role": "Structural engineer in BIM",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://www.riadatto.it/lavora-con-noi"
   },
   {
    "company": "SAGI",
@@ -806,6 +1045,46 @@
    "url": "https://sagistudio.it/lavora-con-noi/"
   },
   {
+   "company": "Sangalli",
+   "role": "BIM Specialist",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://sangallispa.it/lavora-con-noi/"
+  },
+  {
+   "company": "SCE Project",
+   "role": "Architect (Revit, BIM), Milan",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://www.sceproject.it/work-with-us/"
+  },
+  {
+   "company": "SCE Project",
+   "role": "Architect (Revit, BIM), Rome",
+   "regions": [
+    "Lazio"
+   ],
+   "url": "https://www.sceproject.it/work-with-us/"
+  },
+  {
+   "company": "SCE Project",
+   "role": "BIM Specialist Senior",
+   "regions": [
+    "Lazio"
+   ],
+   "url": null
+  },
+  {
+   "company": "SCE Project",
+   "role": "Senior Architect (Revit, BIM coordination)",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://www.sceproject.it/work-with-us/"
+  },
+  {
    "company": "Schema 17 Project",
    "role": "BIM Specialist",
    "regions": [
@@ -822,6 +1101,14 @@
    "url": "https://seteco.com/posizioni-aperte/disegnatore-bim-grafica-3d-2d/"
   },
   {
+   "company": "SIMM",
+   "role": "BIM Specialist",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://simming.it/lavora-con-noi"
+  },
+  {
    "company": "Sinelec",
    "role": "BIM Specialist, electrical systems",
    "regions": [
@@ -836,6 +1123,30 @@
     "Veneto"
    ],
    "url": null
+  },
+  {
+   "company": "Sintecna",
+   "role": "BIM Specialist",
+   "regions": [
+    "Piedmont"
+   ],
+   "url": "https://www.sintecna.com/bimspecialist.html"
+  },
+  {
+   "company": "Smart Engineering",
+   "role": "BIM Coordinator",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://www.smart-engineering.it/carriera/"
+  },
+  {
+   "company": "SO.IN.CI.",
+   "role": "BIM designer, engineer or architect",
+   "regions": [
+    "Not stated"
+   ],
+   "url": "https://soinci.it/lavora-con-noi/"
   },
   {
    "company": "Sogen",
@@ -928,6 +1239,14 @@
   },
   {
    "company": null,
+   "role": "BIM Specialist / Revit designer",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": null
+  },
+  {
+   "company": null,
    "role": "BIM Specialist, architect",
    "regions": [
     "All Italy / remote"
@@ -947,6 +1266,14 @@
    "role": "BIM Specialist, digitisation and modelling of existing buildings",
    "regions": [
     "Lombardy"
+   ],
+   "url": null
+  },
+  {
+   "company": null,
+   "role": "MEP designer, Revit",
+   "regions": [
+    "Emilia-Romagna"
    ],
    "url": null
   },
@@ -1268,123 +1595,123 @@
   },
   {
    "date": "2026-12-29",
-   "n": 67,
+   "n": 107,
    "counts": {
     "revit": [
-     58,
-     67
-    ],
-    "navisworks": [
-     25,
-     67
+     92,
+     107
     ],
     "autocad": [
-     24,
-     67
+     37,
+     107
     ],
-    "clash": [
-     22,
-     66
-    ],
-    "qaqc": [
-     21,
-     66
-    ],
-    "cde": [
-     20,
-     67
+    "navisworks": [
+     36,
+     107
     ],
     "dynamo": [
-     20,
-     67
+     34,
+     107
+    ],
+    "clash": [
+     32,
+     106
+    ],
+    "qaqc": [
+     25,
+     106
+    ],
+    "cde": [
+     25,
+     107
     ],
     "bimorg": [
-     17,
-     66
+     21,
+     106
     ],
     "certificate": [
-     16,
-     65
+     20,
+     105
     ],
     "infodocs": [
-     13,
-     67
-    ],
-    "acc": [
-     12,
-     67
+     19,
+     107
     ],
     "uni11337": [
-     12,
-     67
+     17,
+     107
     ],
     "ifc": [
-     11,
-     66
+     16,
+     106
     ],
-    "solibri": [
-     9,
-     67
-    ],
-    "python": [
-     8,
-     67
+    "acc": [
+     16,
+     107
     ],
     "civil3d": [
-     7,
-     67
+     13,
+     107
+    ],
+    "solibri": [
+     12,
+     107
     ],
     "iso19650": [
+     11,
+     107
+    ],
+    "python": [
+     10,
+     107
+    ],
+    "tekla": [
+     10,
+     107
+    ],
+    "scan2bim": [
      7,
-     67
+     106
     ],
     "pyrevit": [
      6,
-     66
-    ],
-    "scan2bim": [
-     6,
-     66
-    ],
-    "tekla": [
-     6,
-     67
+     106
     ],
     "loin": [
-     4,
-     66
+     5,
+     106
     ],
     "law": [
-     3,
-     64
+     4,
+     104
     ],
     "cobie": [
      2,
-     66
+     106
+    ],
+    "twins": [
+     2,
+     106
     ],
     "powerbi": [
      2,
-     66
+     106
+    ],
+    "cam": [
+     1,
+     101
     ],
     "bcf": [
      1,
-     66
-    ],
-    "twins": [
-     1,
-     66
-    ],
-    "cam": [
-     0,
-     61
+     106
     ],
     "ids": [
      0,
-     63
+     103
     ],
     "sql": [
      0,
-     63
+     103
     ]
    }
   }
