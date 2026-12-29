@@ -9,7 +9,7 @@ const {chromium} = require('playwright'), path = require('path'), fs = require('
   const b = await chromium.launch();
   const kinds = [['phone', {viewport: {width: 390, height: 664}, isMobile: true}, 5, 390], ['computer', {viewport: {width: 1280, height: 800}}, 4, 640], ['dark', {viewport: {width: 1280, height: 800}, colorScheme: 'dark'}, 4, 640]];
   await Promise.all(kinds.map(async ([kind, o, per, w]) => {
-    const c = await b.newContext({...o, locale: lang === 'IT' ? 'it-IT' : 'en-GB'}); await c.route(u => !u.href.startsWith(s.base), r => r.abort());
+    const c = await b.newContext({...o, reducedMotion: 'reduce', locale: lang === 'IT' ? 'it-IT' : 'en-GB'}); await c.route(u => !u.href.startsWith(s.base), r => r.abort());
     const shots = [];
     for (const v of views){ const p = await c.newPage(); await p.goto(s.base + h + v); await p.waitForTimeout(400); shots.push([v, (await p.screenshot({fullPage: true, type: 'jpeg', quality: 80})).toString('base64')]); await p.close(); }
     for (let i = 0; i < shots.length; i += per){ const p = await b.newPage({viewport: {width: (w + 16) * per, height: 1100}});

@@ -1,7 +1,14 @@
-building-layers.webp: made for this site (rendered in Blender) from three discipline models of the Medical-Dental Clinic sample: Clinic_Architectural.ifc, Clinic_Structural.ifc, Clinic_HVAC.ifc.
-Source: BSI (2020) "Medical-Dental Test Files," buildingSMART International, https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic (checked 29 Dec 2026).
-Licence stated there: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-Changes: own colours, roofs, ceilings, ramps and the entrance hall left out, walls cut above the second floor, the three layers pulled apart.
+hospital-model.webp, hospital-model-800.webp: made for this site (rendered in Blender) from five discipline models of one building: architecture, structure, mechanical, plumbing, electrical.
+Source: Solihin, W. "West Riverside Hospital IFC Models", OpenIFC Model Repository, University of Auckland, https://openifcmodel.cs.auckland.ac.nz/
+Copy used: https://huggingface.co/datasets/sylvainhellin/ifc-bench (project west_riverside_hospital, IFC 2x3 files, downloaded 29 Dec 2026).
+Licence stated in that copy: Creative Commons Attribution 3.0 (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/
+Changes: own colours; part of the roofs, facade, inner walls and ceilings cut away; furniture left out; pipes and electrical parts drawn thicker; pipes and plumbing fixtures above the roof of one wing left out (an extra storey in the plumbing file).
+
+----
+
+model-review.webp, model-review-800.webp: photo by Evgeniy Surzhan, "Colleagues collaborate while examining computer designs", https://unsplash.com/photos/colleagues-collaborate-while-examining-computer-designs-VFMhqkiL6E4
+Licence: Unsplash License, https://unsplash.com/license
+Changes: cropped, made smaller, brand marks on the monitors painted over.
 
 ----
 

@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Bivio BIM: what to learn next in BIM, for Italy">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/","inLanguage":["en","it"],"description":"Free guide for BIM professionals in Italy: which skills to learn next, in what order, and which courses fit.","author":{"@type":"Person","name":"Mahsa Moradian"}}</script>
-<link href="fonts/fonts.css?v=2026-12-29a" rel="stylesheet">
+<link href="fonts/fonts.css?v=2026-12-29b" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
@@ -37,7 +37,7 @@ h1,h2,h3{font-family:"IBM Plex Sans",sans-serif;font-weight:600;line-height:1.1;
 h1{font-size:clamp(34px,5vw,52px)}.vhead h1,.view>.wrap>h1{font-size:clamp(24px,3vw,32px);margin-bottom:6px}h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}h3{font-size:18px}
 a{color:var(--accent)}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
+.wrap{max-width:1200px;margin:0 auto}
 .alt{background:var(--panel)}
 .muted{color:var(--soft)}.small{font-size:14px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
@@ -47,7 +47,7 @@ a{color:var(--accent)}
 select{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* own arrow: the browser's arrow touches the border on iPhones */
-.pick select{-webkit-appearance:none;appearance:none;padding-inline:10px 28px;text-overflow:ellipsis;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231a56a8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center}
+.pick select{-webkit-appearance:none;appearance:none;padding-inline:10px 28px;text-overflow:ellipsis;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231d63d8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center}
 .pick .full{grid-column:1/-1}
 @media(min-width:641px){.pick{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.pick select{letter-spacing:-.02em}}
 #radar{width:100%;height:auto;display:block}
@@ -129,16 +129,15 @@ details.topic summary::-webkit-details-marker{display:none}
 .prob{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}.prob summary{cursor:pointer;padding:14px 16px;min-height:44px}.prob .pq{font-weight:600;font-size:17px;margin-right:10px}.prob .pbody{padding:0 16px 14px;max-width:820px}.prob .pbody p{margin:8px 0}.prob ol,.prob ul{margin:4px 0;padding-left:22px}.prob li{margin:5px 0}.prob .lbl{font-weight:600;color:var(--soft)}.prob .prule{border-left:3px solid var(--accent);padding-left:12px}.prob .tag{margin:0 4px 0 2px}
 .filters.pf{margin-top:-6px}.filters.pf button{font-size:14px;min-height:40px;padding:0 12px}.tgroup{margin:22px 0 10px;font-size:19px}
 @media(max-width:820px){.toolgrid{grid-template-columns:minmax(0,1fr)}}
-footer{font-size:14px}
 @media(max-width:820px){.hero,.grid2,.phases,.method{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.change{grid-template-columns:minmax(0,1fr);gap:2px}}
 @media(prefers-reduced-motion:no-preference){.fill{transition:width .4s}}
 
 /* tabs */
-.backto{max-width:calc(1240px + 10vw);margin:0 auto;padding:12px max(5vw,16px) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.backto a:hover{text-decoration:underline}
+.backto{max-width:calc(1200px + 10vw);margin:0 auto;padding:12px max(5vw,16px) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.backto a:hover{text-decoration:underline}
 #refGuides ul{list-style:none;margin:0;padding:0}#refGuides li{padding:10px 0;border-bottom:1px solid var(--line);max-width:75ch}#refGuides a{display:flex;align-items:center;min-height:32px;font-weight:600}#refGuides p{margin:0;color:var(--soft)}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.top .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.top .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:calc(1200px + 10vw);margin:0 auto}
 .tagline{font-family:"IBM Plex Sans",sans-serif;font-size:22px;font-weight:600;color:var(--accent);margin:-6px 0 10px}
 .bivio{margin:-12px 0 20px}
 .brand{font-family:"IBM Plex Sans",sans-serif;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none;flex:none;display:inline-flex;align-items:center;gap:8px}.brand img{display:block;border-radius:6px}
@@ -181,12 +180,7 @@ footer{font-size:14px}
 .story .me{float:left;width:140px;height:140px;border-radius:50%;box-shadow:0 0 0 1px var(--line);margin:10px 20px 6px 0}
 .story::after{content:"";display:block;clear:both}
 @media(max-width:420px){.story .me{float:none;display:block;margin:12px 0 4px}}
-.nlbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
-.nlbar>div{flex:1 1 320px;max-width:70ch}
-.nlbar p{margin:6px 0 0}
 #newsletter[hidden],#nlPrivacy[hidden]{display:none}
-.usefulbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
-.usefulbar p{margin:0}
 #usefulBtns{display:flex;gap:8px}
 #usefulBtns button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 #usefulBtns button:hover{border-color:var(--accent)}
@@ -195,7 +189,6 @@ footer{font-size:14px}
 #usefulBtns button[data-v=yes]{--px:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 14'%3E%3Cpath d='M7 0h.88v.88h-.88zM8 0h.88v.88h-.88zM6 1h.88v.88h-.88zM7 1h.88v.88h-.88zM8 1h.88v.88h-.88zM6 2h.88v.88h-.88zM7 2h.88v.88h-.88zM8 2h.88v.88h-.88zM5 3h.88v.88h-.88zM6 3h.88v.88h-.88zM7 3h.88v.88h-.88zM8 3h.88v.88h-.88zM4 4h.88v.88h-.88zM5 4h.88v.88h-.88zM6 4h.88v.88h-.88zM7 4h.88v.88h-.88zM3 5h.88v.88h-.88zM4 5h.88v.88h-.88zM5 5h.88v.88h-.88zM6 5h.88v.88h-.88zM7 5h.88v.88h-.88zM8 5h.88v.88h-.88zM9 5h.88v.88h-.88zM10 5h.88v.88h-.88zM11 5h.88v.88h-.88zM12 5h.88v.88h-.88zM0 6h.88v.88h-.88zM1 6h.88v.88h-.88zM3 6h.88v.88h-.88zM4 6h.88v.88h-.88zM5 6h.88v.88h-.88zM6 6h.88v.88h-.88zM7 6h.88v.88h-.88zM8 6h.88v.88h-.88zM9 6h.88v.88h-.88zM10 6h.88v.88h-.88zM11 6h.88v.88h-.88zM12 6h.88v.88h-.88zM13 6h.88v.88h-.88zM0 7h.88v.88h-.88zM1 7h.88v.88h-.88zM3 7h.88v.88h-.88zM4 7h.88v.88h-.88zM5 7h.88v.88h-.88zM6 7h.88v.88h-.88zM7 7h.88v.88h-.88zM8 7h.88v.88h-.88zM9 7h.88v.88h-.88zM10 7h.88v.88h-.88zM0 8h.88v.88h-.88zM1 8h.88v.88h-.88zM3 8h.88v.88h-.88zM4 8h.88v.88h-.88zM5 8h.88v.88h-.88zM6 8h.88v.88h-.88zM7 8h.88v.88h-.88zM8 8h.88v.88h-.88zM9 8h.88v.88h-.88zM10 8h.88v.88h-.88zM11 8h.88v.88h-.88zM12 8h.88v.88h-.88zM13 8h.88v.88h-.88zM0 9h.88v.88h-.88zM1 9h.88v.88h-.88zM3 9h.88v.88h-.88zM4 9h.88v.88h-.88zM5 9h.88v.88h-.88zM6 9h.88v.88h-.88zM7 9h.88v.88h-.88zM8 9h.88v.88h-.88zM9 9h.88v.88h-.88zM10 9h.88v.88h-.88zM0 10h.88v.88h-.88zM1 10h.88v.88h-.88zM3 10h.88v.88h-.88zM4 10h.88v.88h-.88zM5 10h.88v.88h-.88zM6 10h.88v.88h-.88zM7 10h.88v.88h-.88zM8 10h.88v.88h-.88zM9 10h.88v.88h-.88zM10 10h.88v.88h-.88zM11 10h.88v.88h-.88zM12 10h.88v.88h-.88zM0 11h.88v.88h-.88zM1 11h.88v.88h-.88zM3 11h.88v.88h-.88zM4 11h.88v.88h-.88zM5 11h.88v.88h-.88zM6 11h.88v.88h-.88zM7 11h.88v.88h-.88zM8 11h.88v.88h-.88zM9 11h.88v.88h-.88zM10 11h.88v.88h-.88zM0 12h.88v.88h-.88zM1 12h.88v.88h-.88zM3 12h.88v.88h-.88zM4 12h.88v.88h-.88zM5 12h.88v.88h-.88zM6 12h.88v.88h-.88zM7 12h.88v.88h-.88zM8 12h.88v.88h-.88zM9 12h.88v.88h-.88zM10 12h.88v.88h-.88zM11 12h.88v.88h-.88zM12 12h.88v.88h-.88zM0 13h.88v.88h-.88zM1 13h.88v.88h-.88zM4 13h.88v.88h-.88zM5 13h.88v.88h-.88zM6 13h.88v.88h-.88zM7 13h.88v.88h-.88zM8 13h.88v.88h-.88zM9 13h.88v.88h-.88zM10 13h.88v.88h-.88zM11 13h.88v.88h-.88z'/%3E%3C/svg%3E")}
 #usefulBtns button[data-v=no]{--px:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 14'%3E%3Cpath d='M0 0h.88v.88h-.88zM1 0h.88v.88h-.88zM4 0h.88v.88h-.88zM5 0h.88v.88h-.88zM6 0h.88v.88h-.88zM7 0h.88v.88h-.88zM8 0h.88v.88h-.88zM9 0h.88v.88h-.88zM10 0h.88v.88h-.88zM11 0h.88v.88h-.88zM0 1h.88v.88h-.88zM1 1h.88v.88h-.88zM3 1h.88v.88h-.88zM4 1h.88v.88h-.88zM5 1h.88v.88h-.88zM6 1h.88v.88h-.88zM7 1h.88v.88h-.88zM8 1h.88v.88h-.88zM9 1h.88v.88h-.88zM10 1h.88v.88h-.88zM11 1h.88v.88h-.88zM12 1h.88v.88h-.88zM0 2h.88v.88h-.88zM1 2h.88v.88h-.88zM3 2h.88v.88h-.88zM4 2h.88v.88h-.88zM5 2h.88v.88h-.88zM6 2h.88v.88h-.88zM7 2h.88v.88h-.88zM8 2h.88v.88h-.88zM9 2h.88v.88h-.88zM10 2h.88v.88h-.88zM0 3h.88v.88h-.88zM1 3h.88v.88h-.88zM3 3h.88v.88h-.88zM4 3h.88v.88h-.88zM5 3h.88v.88h-.88zM6 3h.88v.88h-.88zM7 3h.88v.88h-.88zM8 3h.88v.88h-.88zM9 3h.88v.88h-.88zM10 3h.88v.88h-.88zM11 3h.88v.88h-.88zM12 3h.88v.88h-.88zM0 4h.88v.88h-.88zM1 4h.88v.88h-.88zM3 4h.88v.88h-.88zM4 4h.88v.88h-.88zM5 4h.88v.88h-.88zM6 4h.88v.88h-.88zM7 4h.88v.88h-.88zM8 4h.88v.88h-.88zM9 4h.88v.88h-.88zM10 4h.88v.88h-.88zM0 5h.88v.88h-.88zM1 5h.88v.88h-.88zM3 5h.88v.88h-.88zM4 5h.88v.88h-.88zM5 5h.88v.88h-.88zM6 5h.88v.88h-.88zM7 5h.88v.88h-.88zM8 5h.88v.88h-.88zM9 5h.88v.88h-.88zM10 5h.88v.88h-.88zM11 5h.88v.88h-.88zM12 5h.88v.88h-.88zM13 5h.88v.88h-.88zM0 6h.88v.88h-.88zM1 6h.88v.88h-.88zM3 6h.88v.88h-.88zM4 6h.88v.88h-.88zM5 6h.88v.88h-.88zM6 6h.88v.88h-.88zM7 6h.88v.88h-.88zM8 6h.88v.88h-.88zM9 6h.88v.88h-.88zM10 6h.88v.88h-.88zM0 7h.88v.88h-.88zM1 7h.88v.88h-.88zM3 7h.88v.88h-.88zM4 7h.88v.88h-.88zM5 7h.88v.88h-.88zM6 7h.88v.88h-.88zM7 7h.88v.88h-.88zM8 7h.88v.88h-.88zM9 7h.88v.88h-.88zM10 7h.88v.88h-.88zM11 7h.88v.88h-.88zM12 7h.88v.88h-.88zM13 7h.88v.88h-.88zM3 8h.88v.88h-.88zM4 8h.88v.88h-.88zM5 8h.88v.88h-.88zM6 8h.88v.88h-.88zM7 8h.88v.88h-.88zM8 8h.88v.88h-.88zM9 8h.88v.88h-.88zM10 8h.88v.88h-.88zM11 8h.88v.88h-.88zM12 8h.88v.88h-.88zM4 9h.88v.88h-.88zM5 9h.88v.88h-.88zM6 9h.88v.88h-.88zM7 9h.88v.88h-.88zM5 10h.88v.88h-.88zM6 10h.88v.88h-.88zM7 10h.88v.88h-.88zM8 10h.88v.88h-.88zM6 11h.88v.88h-.88zM7 11h.88v.88h-.88zM8 11h.88v.88h-.88zM6 12h.88v.88h-.88zM7 12h.88v.88h-.88zM8 12h.88v.88h-.88zM7 13h.88v.88h-.88zM8 13h.88v.88h-.88z'/%3E%3C/svg%3E")}
 #usefulBtns button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-@media(max-width:640px){#v-start .wrap{display:flex;flex-direction:column}#v-start .startgrid{margin-top:16px}#v-start .howto h2{font-size:19px}#v-start .steps li:not(.key) p{display:none}#v-start .steps{gap:8px}}
 main .band{padding-top:clamp(22px,3vw,40px)}
 
 /* icons, timeline, cards */
@@ -362,21 +355,16 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .simport{background:var(--a2);border-radius:14px;padding:12px 14px;margin:8px 0 16px;display:grid;gap:8px}
 .simport[hidden]{display:none}
 #otherSkill p{margin:0}
-.promocard{background:#0b1f2a padding-box;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;color:#fff;border:12px solid transparent;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' shape-rendering='crispEdges'%3E%3Cpath fill='%230b1f2a' d='M2 1h3v1H2zM1 2h5v3H1zM2 5h3v1H2z'/%3E%3Cpath fill='%237fb2f5' d='M2 0h3v1H2zM2 6h3v1H2zM0 2h1v3H0zM6 2h1v3H6zM1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1zM5 5h1v1H5z'/%3E%3C/svg%3E") 3 fill/12px/0 stretch;padding:6px 8px;margin:32px 0 8px}
-.promocard h2,.pmhead h2,.pmlv b,.pmlead,#pm-end h3,.pmmsg,.pmplay,.pmbtn,.pmx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Courier New",monospace;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
-.promocard h2{margin:0 0 6px;font-size:22px;color:#fff}
-.promocard p{margin:0;color:#fff}
-.pmplay,.pmbtn{font-size:15px;letter-spacing:0;cursor:pointer;border-radius:0;padding:10px 18px;min-height:44px;border:0;background:#7fb2f5;color:#0b1f2a;box-shadow:inset 0 -5px 0 rgba(0,0,0,.35);transition:none}
-.pmplay:hover,.pmbtn:hover{background:#fff}
-.pmplay:active,.pmbtn:active,.pmx:active,.pmpad button:active,.pmpad button.down{transform:translateY(3px);box-shadow:inset 0 -2px 0 rgba(0,0,0,.35)}
+.pmhead h2,.pmlv b,.pmlead,#pm-end h3,.pmmsg,.pmbtn,.pmx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Courier New",monospace;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+.pmbtn{font-size:15px;letter-spacing:0;cursor:pointer;border-radius:0;padding:10px 18px;min-height:44px;border:0;background:#7fb2f5;color:#0b1f2a;box-shadow:inset 0 -5px 0 rgba(0,0,0,.35);transition:none}
+.pmbtn:hover{background:#fff}
+.pmbtn:active,.pmx:active,.pmpad button:active,.pmpad button.down{transform:translateY(3px);box-shadow:inset 0 -2px 0 rgba(0,0,0,.35)}
 .pmbtn.ghost{background:#17303f;color:#fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,.45),inset 0 0 0 2px #fff}
 .pmbtn.ghost:active{box-shadow:inset 0 -2px 0 rgba(0,0,0,.45),inset 0 0 0 2px #fff}
-.pmplay:focus-visible,.pmbtn:focus-visible,.pmx:focus-visible,.pmpad button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pmbtn:focus-visible,.pmx:focus-visible,.pmpad button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .pmart{display:block;image-rendering:pixelated;image-rendering:crisp-edges;width:144px;height:36px;margin:0 auto}
 .pmart.scene{width:264px;height:120px}
 .pxt{display:block;height:21px;width:auto;image-rendering:pixelated;image-rendering:crisp-edges}
-.promocard .pmplay{margin-top:12px}
-@media(max-width:560px),(min-width:821px) and (max-width:1120px){.promocard{grid-template-columns:minmax(0,1fr);gap:14px}.promocard .pmart{margin:0}}
 #pmDlg{width:min(500px,calc(100vw - 16px));max-height:calc(100dvh - 16px);overflow-y:auto;border:12px solid transparent;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7' shape-rendering='crispEdges'%3E%3Cpath fill='%230b1f2a' d='M2 1h3v1H2zM1 2h5v3H1zM2 5h3v1H2z'/%3E%3Cpath fill='%237fb2f5' d='M2 0h3v1H2zM2 6h3v1H2zM0 2h1v3H0zM6 2h1v3H6zM1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1zM5 5h1v1H5z'/%3E%3C/svg%3E") 3 fill/12px/0 stretch;background:transparent;padding:2px 0 4px;color:#fff;overscroll-behavior:contain}
 #pmDlg::backdrop{background:rgba(0,0,0,.85)}
 #pmDlg #pmLive{position:absolute;margin:0}
@@ -436,12 +424,6 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .cf{position:absolute;top:-10px;width:8px;height:8px;animation:cf 1.8s steps(18) forwards;z-index:2}
 @keyframes cf{to{transform:translateY(520px);opacity:.3}}
 @media (prefers-reduced-motion: reduce){.trophy .rays,.tbig,.trophy .pmart,.sp,.cf,#pmDlg.dead .pmboard{animation:none}.sp{opacity:1}}
-.howto h2{margin-top:36px}
-.meintro{display:flex;gap:16px;align-items:center;margin:36px 0 8px;max-width:72ch;}
-.meintro img{flex:none;width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
-@media(max-width:420px){.meintro{align-items:flex-start}.meintro img{width:56px;height:56px}}
-.meintro h2{margin:0 0 4px;font-size:19px}
-.meintro p{margin:4px 0 0}
 #v-about .story{margin-top:0}
 #v-about .story h3{margin:0;font-size:20px}
 .vchip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid var(--accent);color:var(--ink);background:var(--a2);white-space:nowrap}
@@ -515,11 +497,6 @@ html[lang=it]{--pillw:158px}
 /* simpler phone layout, one main button on the first page, 23 Dec 2026 */
 .sm{display:none}
 .getlist li.key,.steps li.key{border:1px solid var(--line);box-shadow:none}
-#v-start .startgrid h2,#v-start .howto h2,#v-start .promocard h2,#v-start .meintro h2{font-size:22px}
-#v-start .steps b{font-size:16px}
-#v-start .getlist .gk,#v-start .steps p{font-size:14px}
-#v-start .pmplay{font-size:16px}
-#v-start .btn{min-height:50px;padding:0 28px;font-size:18px}
 @media(max-width:640px){
 .lg{display:none}.sm{display:inline}
 .top{top:-40px}
@@ -532,7 +509,6 @@ main .band{padding-top:16px}
 .vhead h1{font-size:24px;margin:0}
 .profile{border:0;border-radius:0;padding:0;background:none;color:var(--soft);line-height:1.4;margin:4px 0 0}
 .sub{margin:10px 0 16px}
-#v-start .btn{display:flex;justify-content:center}
 }
 @media(max-width:380px){.tabs a{padding:0 7px;font-size:13px}}
 @media(max-width:860px){.tabs .lg{display:none}.tabs .sm{display:inline}}
@@ -543,42 +519,6 @@ main .band{padding-top:16px}
 .fold p{margin:0}.fold .fbody>h3{display:none}.certbox .fold{border-top:1px solid var(--line);padding-top:6px}.certbox .fold summary{font-size:16px}
 .morebtn{font:inherit;font-weight:600;min-height:48px;border-radius:24px;border:1px solid var(--accent);background:var(--panel);color:var(--accent);cursor:pointer}
 .morebtn:focus-visible,.fold summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-/* simple first page, 23 Dec 2026 */
-#v-start h1{font-size:clamp(30px,4.4vw,46px);max-width:18ch;line-height:1.12}
-#v-start .lead{max-width:46ch;margin:12px 0 0}
-#v-start h1 .hq{display:block;font:600 17px/1.35 "IBM Plex Sans",sans-serif;letter-spacing:0;margin-bottom:8px}@media(max-width:640px){#v-start h1 .hq{font-size:14px;letter-spacing:-.015em;margin-bottom:4px}#v-start .lead{margin-top:8px;font-size:17px;line-height:1.45}}
-#v-start .go{margin:16px 0 0}#v-start .go .btn{display:flex;justify-content:center}
-#v-start .swords{margin:14px 0 0;font-size:14px}
-.trust{margin:26px 0 0}
-.hiw{margin:6px 0 0}.hiw summary{cursor:pointer;font-weight:600;color:var(--accent);padding:8px 0;font-size:14px;width:fit-content}
-.hiw ul{margin:4px 0 0;padding-left:20px;display:grid;gap:8px;max-width:72ch;font-size:14px}
-.extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,60px);align-items:center}
-.extras .promocard,.extras .meintro{margin:0;max-width:none}
-@media(max-width:820px){.extras{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){#v-start h1{max-width:none;font-size:28px}}
-/* first page: one question, one button, the plan beside one building in three layers, 29 Dec 2026 */
-#v-start{padding-top:clamp(14px,3.6vw,52px)}
-#v-start .lead{max-width:34em;font-size:19px;line-height:1.55}
-#v-start .pick{background:none;border:0;padding:0;margin-top:26px;gap:12px;max-width:820px}
-#v-start .pick label{font-size:15px}
-#v-start .pick select{min-height:56px;border-radius:4px;border-color:var(--soft);font-weight:500;letter-spacing:0}
-#v-start .btn{border-radius:4px}#v-start .pick .btn{min-height:56px}
-#v-start .pick .go{margin:0;align-self:end}
-.first{margin:4px 0 0}.first a{font-weight:600}.first a+.small{white-space:nowrap}.first[hidden]{display:none}
-.more summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:44px;display:flex;align-items:center;width:fit-content}.more summary::-webkit-details-marker{display:none}.more summary::before{content:"+";width:18px}.more[open] summary::before{content:"\2212"}
-.more>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;padding-bottom:6px}
-.newto{margin:12px 0 0;font-size:15px}.newto a{font-weight:600;text-underline-offset:3px}
-.floors{margin-top:44px}.floors figure{margin:0;position:relative;padding-right:20%}.floors img{display:block;width:100%;height:auto}
-.floors figcaption span{position:absolute;right:0;width:21%;border-top:2px solid var(--accent);padding-top:4px;font-weight:600;font-size:15px;line-height:1.25}.floors figcaption span:nth-child(1){top:20%}.floors figcaption span:nth-child(2){top:49%}.floors figcaption span:nth-child(3){top:78%}
-.ghead h2{font-size:26px}.floors .route{margin-top:14px}
-.floors .route>li{padding:12px 0 14px;border-top:1px solid var(--line)}.floors .route>.you{border:0;padding:0 0 10px}
-.floors .route>li::before,.floors .route>li::after{display:none}
-.phbtn{display:none}.mcap{margin:8px 0 0;font-size:13px;color:var(--soft)}
-@media(max-width:820px){#v-start .pick>label{grid-column:1/-1}}
-@media(min-width:821px){#v-start h1{font-size:54px;line-height:1.08;max-width:17ch}
-#v-start .pick{grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) auto}#v-start .pick .go{grid-area:1/3}}
-@media(min-width:821px){.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;align-items:center}.floors figure{grid-area:1/2}.glance{grid-area:1/1}}
-#v-start .meintro img{box-shadow:none}
 .route{list-style:none;margin:14px 0 0;padding:0}
 .route>li{position:relative;padding:0 0 13px 32px}
 .route>li::before{content:"";position:absolute;left:3px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--accent)}
@@ -658,15 +598,6 @@ main .band{padding-top:16px}
 #knowBox .btn{border:0;font:inherit;font-weight:600;cursor:pointer}#knowMsg{margin:0 0 10px}#knowMsg:empty{display:none}
 /* phones: the next step comes before the long list */
 @media(max-width:820px){.roadgrid{display:flex;flex-direction:column;align-items:stretch;gap:0}.roadgrid>div{display:contents}.roadgrid>div>*{order:3}#sumTitle,#knowBox,#paceBox,#sumText,#roadBar{order:1}#roadNext{order:2;margin:14px 0 0}#roadKeep{margin-top:20px}}
-.rsum{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
-#v-start .trust{margin-top:22px}
-#newsletter{padding-block:0 clamp(28px,4vw,48px)}
-.nlbar h2{font-size:24px}.nlmore summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent);padding:8px 0;width:fit-content}.nlbar{border-top:1px solid var(--line);padding-top:clamp(22px,3vw,36px)}
-#useful{padding-block:24px;background:none}
-@media(max-width:640px){#v-start .lead{font-size:17px;line-height:1.45}#v-start .pick{margin-top:14px;gap:10px;padding:0}#v-start .pick .go .btn,#v-start .pick select{min-height:50px}#v-start .pick .go{margin-top:4px}
-/* phones: a small picture, and the phases open with one tap, so that the page stays short */
-.floors{margin-top:10px}.floors figure{width:min(100%,340px);margin:0 auto;padding-right:27%}.floors figcaption span{width:26%;font-size:13px}.ghead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;margin-top:4px}#v-start .ghead h2{font-size:18px;margin:0}.floors:has(.glance:not(.open):not(.mine)) .rsum{display:none}.promocard .pmart{width:70%;height:auto}#useful{padding-block:8px}footer.band{padding-block:14px 24px}.ghead p{flex:1 0 100%}.ghead p:empty{display:none}.phbtn{display:inline-flex;align-items:center;min-height:44px}.glance:not(.open) .route,.first .about{display:none}.rsum{margin-top:4px;padding-top:8px}.mcap{margin-top:4px;font-size:12px}
-.needs{margin-top:28px}.needs h2{margin-bottom:8px}.ngrid a{padding:11px 0}.ngrid a>span{display:none}#v-start .trust{margin-top:12px}.hiw{margin-top:0}.extras{margin-top:16px;gap:14px}.nlbar{padding-top:18px;gap:12px}}
 /* simpler My plan: other views under "More detail", one course per skill, a short meaning under each skill, 25 Dec 2026 */
 .starthere{display:block;width:max-content;font:600 12px "IBM Plex Sans",sans-serif;color:var(--accent);margin-bottom:2px}
 .cinfo{margin-top:26px}.plist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.plist b{font-weight:600}#certMine .rbox{max-width:720px}#certMine h3{margin:0}
@@ -676,7 +607,6 @@ main .band{padding-top:16px}
 .route .ds,.road .rd{display:block;font-size:14px;font-weight:400;color:var(--soft)}
 .road details[open] .rd{display:none}
 .route .ds{flex:1 0 100%;line-height:1.35}
-#v-start .route ul{gap:6px}
 .cphase{grid-column:1/-1;margin:14px 0 -4px;font:600 16px/1.4 "IBM Plex Sans",sans-serif;color:var(--accent)}
 :is(#courseList,#videoList).byskill{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
 .cgroup{display:flex;flex-direction:column;gap:10px;scroll-margin-top:84px}.cgroup.open{grid-column:1/-1}
@@ -684,7 +614,6 @@ main .band{padding-top:16px}
 .cgroup:not(.open) .clist{grid-template-columns:minmax(0,1fr)}
 .cgroup>.savebtn{align-self:flex-start}
 .csame{border:1px solid var(--line);border-radius:14px;padding:16px;margin:0}
-.needs{margin-top:clamp(44px,5vw,72px)}.needs h2{font-size:22px;margin:0 0 12px}.ngrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px}.ngrid a{display:block;border-top:1px solid var(--line);padding:18px 0 22px;color:var(--ink);text-decoration:none}.ngrid a:hover b{text-decoration:underline}.ngrid a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.ngrid a>b{display:block;font:600 18px/1.3 "IBM Plex Sans",sans-serif;color:var(--accent)}.ngrid a>b::after{content:" →"}.ngrid span{display:block;margin-top:6px;font-size:15px}@media(max-width:820px){.ngrid{grid-template-columns:minmax(0,1fr);gap:0}.ngrid a{padding:14px 0}}
 #roadNews .sactions{align-items:center}
 @media(max-width:820px){:is(#courseList,#videoList).byskill{grid-template-columns:minmax(0,1fr)}#roadNews{margin:14px 0 0}}
 /* what changed for a returning visitor, 25 Dec 2026 */
@@ -697,9 +626,105 @@ main .band{padding-top:16px}
 .snew{margin:10px 0 4px;padding:10px 14px;border-radius:10px;background:light-dark(#e9f0fa,#0b1f2a)}
 .certreq{margin:0;padding:10px 12px;border-left:4px solid var(--accent,#1a56a8);background:var(--a2);font-size:14px}
 /* dark mode: the arrow of the choice boxes in the light blue of dark mode */
-@media(prefers-color-scheme:dark){.pick select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%237fb2f5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E")}}
+@media(prefers-color-scheme:dark){.pick select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%239cc2ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E")}}
 /* phones: small links that open something are at least 32 px high */
 @media(max-width:640px){.crank>summary,.cdet>summary,#topList details.why summary{padding-block:5px}.linkbtn{padding-block:5px}}
+/* ---------- first page and footer, 29 Dec 2026: bands with one grid of 1200 px, two text sizes, one card style ---------- */
+:root{--text:light-dark(#33414f,#d5deea);--field:light-dark(#5a6775,#8fa1b3);--tint:light-dark(#eaf2fd,#0b1f2a);--card:light-dark(#ffffff,#1b3646);--rail:light-dark(#a9c4ee,#3e617a);--btn2:light-dark(#eaf2fd,#2a4a5e);--btn2t:light-dark(#1650b4,#cfe1ff);
+--shadow:0 1px 2px light-dark(rgba(11,31,42,.06),rgba(0,0,0,.3)),0 8px 24px light-dark(rgba(11,31,42,.08),transparent)}
+.top{background:var(--bg)}.top .in{min-height:64px}.brand{font-size:18px}.lang{border:0;border-radius:0;gap:4px}.lang button{font-size:15px;font-weight:500;min-width:36px;padding:0 6px}.lang button[aria-pressed=true]{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--accent)}
+#v-start,#madeby,#game,footer{color:var(--text);font-size:18px;line-height:28px}
+:where(#v-start,#madeby,#game,footer) :is(h1,h2,h3){color:var(--ink);letter-spacing:-.01em}
+:where(#v-start,#madeby,#game,footer) p{margin:0}
+:where(#v-start,#madeby,#game,footer) a:not(.btn,.btn2){text-underline-offset:4px;text-decoration-thickness:1px}
+.sec{padding:96px max(5vw,20px)}.tint{background:var(--tint)}
+#v-start .sec h2{font-size:36px;line-height:44px;margin:0}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--btn2);color:var(--btn2t);font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;cursor:pointer}.btn2:hover{text-decoration:underline}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero{display:block;background:#0b1f2a;color-scheme:dark;color:#d5deea;padding:64px max(5vw,20px) 72px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero a{color:#fff}
+/* the picture goes past the text grid and stops 40 px before the edge of the window */
+.hpic{margin-right:calc(-1*clamp(0px,(100vw - 1296px)/2,120px))}.hpic img{display:block;width:100%;height:auto}
+#v-start h1{font-size:54px;line-height:58px;letter-spacing:-.025em;margin:0}
+#v-start h1 .hq{display:block;font-size:18px;line-height:28px;font-weight:500;letter-spacing:0;color:#d5deea;margin-bottom:12px}
+#v-start .lead{font-size:20px;line-height:30px;margin:20px 0 0;max-width:none}#v-start .lead a{white-space:nowrap}
+.pane{color-scheme:light dark;background:var(--card);color:var(--text);border:0;border-radius:12px;box-shadow:var(--shadow);margin-top:32px;padding:24px;gap:16px}
+.pane a:not(.btn){color:var(--accent)}.pane .btn{color:var(--on)}.pane label{font-size:16px;line-height:24px;font-weight:500;color:var(--ink);gap:6px}
+.pane select{min-height:56px;border-radius:8px;border-color:var(--field);background-color:var(--card);font-size:18px;letter-spacing:0;padding-inline:14px 32px}
+.pane .go .btn{display:flex;justify-content:center;min-height:56px;border-radius:8px;font-size:18px}
+.pane .small{font-size:16px;line-height:24px}
+.more summary{cursor:pointer;color:var(--accent);font-weight:500;font-size:16px;min-height:32px}
+.more>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;padding-top:8px}
+:is(.more,.st details,.nlmore,.gfold,.hiw)>summary{display:flex;align-items:center;gap:10px;width:fit-content;list-style:none;cursor:pointer}
+:is(.more,.st details,.nlmore,.gfold,.hiw)>summary::-webkit-details-marker{display:none}
+:is(.more,.st details,.nlmore,.gfold,.hiw)>summary::before{content:"";flex:none;width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+:is(.more,.st details,.nlmore,.gfold,.hiw)[open]>summary::before{transform:rotate(45deg)}
+.sprof{font-size:16px;color:var(--soft)}#v-start .ghead p{margin-top:8px}.ghead p:empty{display:none}.snew{font-size:16px;line-height:24px}
+/* the three phases */
+.tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;position:relative}
+.tl::before{content:"";position:absolute;left:24px;width:calc(66.66% + 16px);top:23px;height:2px;background:var(--rail);transform-origin:0 0}
+.st{position:relative;padding-right:16px}
+.st .no{position:relative;width:48px;height:48px;border-radius:50%;background:light-dark(#0b1f2a,#9cc2ff);color:light-dark(#fff,#0b1f2a);font-weight:600;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px var(--bg)}
+.st h3{font-size:22px;line-height:28px;margin:24px 0 0}
+.st .ptime,.sk .d,.sk .n{display:block;font-size:16px;line-height:24px;color:var(--soft)}
+.sk{margin-top:20px}.sk>a{font-weight:500;color:var(--ink);text-decoration:none}.sk>a:hover,.sk>a:focus-visible{text-decoration:underline;color:var(--accent)}.sk .n .ic{color:var(--accent)}
+.st details{margin-top:16px;font-size:16px;line-height:24px}.st summary{color:var(--accent);font-weight:500;min-height:32px}.st details p{margin:8px 0 0 17px!important}.st details b{font-weight:500;color:var(--ink)}
+.fcourse{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:8px 32px;background:var(--btn2);border-radius:12px;padding:16px 28px}
+.fcourse a{font-weight:600}.fcourse .k,.fcourse .k a{font-size:16px;line-height:24px;font-weight:400}.fcourse .k{display:block}.fcourse #startSum{flex:none}.fcourse #startSum:empty{display:none}.glance.mine .fcourse #startSum{flex:1}
+@media(prefers-color-scheme:dark){.fcourse{--soft:#d5deea}}
+/* three questions and the photo */
+.needs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:center}
+.ngrid{display:grid;grid-auto-rows:1fr;gap:16px;margin-top:32px}
+.ngrid a{display:block;background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:24px 28px;color:var(--text);text-decoration:none!important}
+.ngrid b{display:block;font-size:22px;line-height:28px;font-weight:600;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ngrid a>span{display:block;margin-top:6px;max-width:500px}.ngrid span b{display:inline;font-size:inherit;color:inherit;text-decoration:none}
+.ngrid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.photo{display:block;width:100%;height:560px;object-fit:cover;object-position:72% 50%;border-radius:12px}
+/* who makes it, newsletter, game */
+#madeby>.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center}
+:is(.meintro,.onlystart,#newsletter)[hidden]{display:none!important}
+#madeby:has(.meintro[hidden]){padding-block:0 48px}#madeby:has(.meintro[hidden])>.wrap{grid-template-columns:minmax(0,1fr)}#madeby:has(.meintro[hidden]):has(#newsletter[hidden]){padding:0}
+.meintro{display:flex;gap:28px;align-items:center;padding-right:24px}.meintro img{flex:none;width:136px;height:136px;border-radius:50%}
+:is(#madeby,footer) :is(h2,h3){font-size:22px;line-height:28px;margin:0}#madeby p{margin-top:8px}
+.nlcard{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:32px}.nlcard #nlGo{margin-top:16px}
+#madeby:has(.meintro[hidden]) .nlcard{border:1px solid var(--line);box-shadow:none}
+.nlmore{margin-top:12px;font-size:16px;line-height:24px}.nlmore summary{color:var(--accent);font-weight:500;min-height:32px}
+.game{padding-block:0 72px}.promocard{display:flex;align-items:center;justify-content:center;gap:20px}
+#game h2{display:inline;font-size:18px;line-height:28px;letter-spacing:0}#game #pmCardP{display:inline}#game .pmtag{font-size:14px;line-height:20px;font-weight:600;color:var(--soft)}
+.promocard .pmart{width:106px;height:48px;margin:0;border-radius:6px;flex:none}.promocard .btn2{flex:none}
+/* footer */
+footer{background:light-dark(#0b1f2a,#07161e);padding:64px max(5vw,20px)}footer .wrap{color-scheme:dark;color:#d5deea;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;font-size:16px;line-height:24px}
+footer a,footer :is(h2,h3){color:#fff!important}footer .wrap p,footer .wrap details,#usefulBtns{margin-top:16px}
+footer summary{color:#fff;font-weight:500;min-height:32px}footer .gfold>summary{display:none}
+.fguides{list-style:none;margin:0;padding:0;columns:2;column-gap:24px}.fguides li{break-inside:avoid;padding-bottom:8px}
+.hiw ul{margin:8px 0 0;padding-left:20px;display:grid;gap:8px}
+#usefulBtns[hidden]{display:none}#usefulBtns button{border-color:#8fa1b3;background:none;color:#fff;border-radius:8px}
+footer .credit{grid-column:1/-1;max-width:760px;font-size:14px;line-height:22px;border-top:1px solid #35536a;padding-top:24px;margin-top:16px}
+@media(max-width:1200px){#v-start .pick>label{grid-column:1/-1}#v-start h1{font-size:44px;line-height:48px}.hero .wrap{gap:32px}}
+@media(max-width:900px){.hero .wrap,.needs,#madeby>.wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+.sec{padding-block:56px}.game{padding-top:0;padding-bottom:40px}.hpic{margin:0 -8px;max-width:640px}.photo{order:-1;height:180px;object-position:70% 30%}#madeby>.wrap{gap:32px}
+.tl{display:block;margin-top:28px}.tl::before{display:none}.st{padding:0 0 24px 56px}.st:last-child{padding-bottom:0}
+.st:not(:last-child)::before{content:"";position:absolute;left:17px;top:8px;bottom:-8px;width:2px;background:var(--rail);transform-origin:0 0}
+.st .no{position:absolute;left:0;top:0;width:36px;height:36px;font-size:17px;box-shadow:0 0 0 6px var(--bg)}.st h3{margin:0;padding-top:5px}.fcourse{margin-top:28px}}
+@media(max-width:640px){.top .in{min-height:0}#v-start .pick>label{grid-column:1/-1}#v-start,#madeby,#game{font-size:17px;line-height:26px}
+#v-start .sec h2{font-size:27px;line-height:32px}#v-start h1{font-size:33px;line-height:36px}#v-start h1 .hq{font-size:15px;line-height:20px;letter-spacing:-.01em;margin-bottom:4px}#v-start .lead{font-size:17px;line-height:24px;margin-top:8px}
+.hero{padding-block:16px 28px}.hero .wrap{gap:24px}.pane{margin-top:12px;padding:14px 16px;gap:10px}.pane label{line-height:20px;gap:4px}.pane select,.pane .go .btn{min-height:48px;font-size:17px}
+.st h3{font-size:20px;line-height:26px}.sk{margin-top:10px}.sk+.sk{margin-top:6px}.st:not(:has(details[open]),.ok) .sk .d,.glance:not(.mine) .st:not(:has(details[open])) .sk .n{display:none}.st details{margin-top:10px}
+.fcourse{display:block;padding:16px 20px}.fcourse #startSum{margin-top:4px}
+.ngrid{gap:12px;margin-top:20px;grid-auto-rows:auto}.ngrid a{padding:16px 20px}.ngrid b{font-size:20px;line-height:26px}.ngrid a>span{margin-top:4px}
+.meintro{gap:20px;padding:0}.meintro img{width:88px;height:88px}.nlcard{padding:20px}:is(#madeby,footer) :is(h2,h3){font-size:20px;line-height:26px}
+.promocard{gap:14px;justify-content:flex-start}.promocard .pmart{width:88px;height:40px}.promocard .btn2{margin-left:auto;padding:0 18px}#game #pmCardP{display:block;font-size:15px;line-height:20px}
+footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;margin-top:8px}.fguides a{display:inline-flex;min-height:32px;align-items:center}footer .credit{margin-top:0}}
+/* motion: once, under half a second, only opacity and transform; nothing with "reduce motion" */
+@media(prefers-reduced-motion:no-preference){
+.hpic img{animation:fadein .45s ease-out both}@keyframes fadein{from{opacity:0}}
+.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
+.draw::before,.draw .st:not(:last-child)::before{transform:scaleX(0)}.draw.in::before{transform:none;transition:transform .45s ease-out}
+@media(max-width:900px){.draw .st:not(:last-child)::before{transform:scaleY(0)}.draw.in .st:not(:last-child)::before{transform:none;transition:transform .45s ease-out}}
+.ngrid a,.nlcard{transition:transform .2s ease-out,box-shadow .2s ease-out}
+.ngrid a:active{transform:translateY(-2px)}
+@media(hover:hover){.ngrid a:hover,.nlcard:hover{transform:translateY(-3px);box-shadow:0 2px 4px light-dark(rgba(11,31,42,.08),rgba(0,0,0,.3)),0 14px 32px light-dark(rgba(11,31,42,.13),rgba(0,0,0,.25))}}}
+@media print{.rv{opacity:1}}
 </style>
 </head>
 <body>
@@ -755,12 +780,12 @@ main .band{padding-top:16px}
 <main id="main" tabindex="-1">
 <p class="backto" id="backTo" hidden></p>
 <!-- START HERE -->
-<section class="view band" id="v-start">
-  <div class="wrap">
+<section class="view" id="v-start">
+  <div class="hero"><div class="wrap">
+    <div class="htext">
     <h1><span class="hq">Work in architecture, engineering or construction?</span> See what to learn next for your role</h1>
-    <p class="lead">Teams share 3D models full of information. This is called BIM. Get a free step-by-step plan for your career in Italy.</p>
-    <p class="newto" id="newTo"><b>What is BIM?</b> <a href="what-is-bim/">See a simple example</a></p>
-    <form class="pick" id="pick" onsubmit="return false">
+    <p class="lead">Teams share 3D models full of information. This is called BIM. Get a free step-by-step plan for your career in Italy. <a href="what-is-bim/">What is BIM?</a></p>
+    <form class="pick pane" id="pick" onsubmit="return false">
           <label><span id="l-role">Your role</span>
             <select id="role">
               <option value="mod-arc">BIM modeler – Architecture</option>
@@ -786,7 +811,6 @@ main .band{padding-top:16px}
           <noscript><p class="full small" style="margin:0">The plans need JavaScript. The guides linked at the end of the page work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.</p></noscript>
           <p class="go full"><a class="btn" href="#plan">See my plan</a></p>
           <p class="full small muted" id="dmNote" style="margin:0" hidden></p>
-          <p class="full first" id="startFirst" hidden></p>
           <details class="full more" id="more"><summary id="moreSum">Add your goal (optional)</summary><div>
           <label id="sysW" hidden><span id="l-sys">Your main system</span>
             <select id="sys"><option value="all" selected>All / not sure</option><option value="hvac">HVAC</option><option value="plumb">Plumbing and drainage</option><option value="elec">Electrical</option><option value="fire">Fire protection</option></select>
@@ -802,50 +826,27 @@ main .band{padding-top:16px}
           </label>
           </div></details>
     </form>
-    <div class="floors"><div class="fgrid">
-      <figure id="layers"><img src="pictures/building-layers.webp" width="1000" height="1080" alt="One building in three layers: rooms and walls, the steel frame, the air ducts"><figcaption><span>Architecture</span><span>Structure</span><span>MEP systems</span></figcaption></figure>
-      <div class="glance">
-        <div class="ghead"><h2>Your plan at a glance</h2>
-        <p class="snew" id="startNew" hidden></p>
-        <p class="muted sprof" id="startProfile"></p>
-        <button type="button" class="linkbtn phbtn" id="phBtn" aria-expanded="false" aria-controls="startPreview">See the phases</button></div>
-        <ol class="route" id="startPreview"></ol>
-      </div></div>
-      <p class="rsum" id="startSum"></p>
-      <p class="mcap" id="modelCap">Model: BSI (2020) “<a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Test Files</a>”, buildingSMART International, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: colours, roof cut off, layers pulled apart.</p>
     </div>
-    <div class="needs" id="needs">
-      <h2>What else do you need to know?</h2>
+    <div class="hpic" id="heroPic"><img src="pictures/hospital-model.webp" srcset="pictures/hospital-model-800.webp 800w, pictures/hospital-model.webp 1479w" sizes="(max-width:900px) 100vw, 47vw" width="1479" height="890" fetchpriority="high" alt="Cutaway 3D model of a hospital: white walls and floors, blue steel frame, orange air ducts, green pipes, yellow lights"></div>
+  </div></div>
+  <div class="sec"><div class="wrap">
+    <div class="glance">
+      <div class="ghead"><h2>Example plan</h2>
+      <p class="snew" id="startNew" hidden></p>
+      <p class="muted sprof" id="startProfile"></p></div>
+      <ol class="tl" id="startPreview"><li class="st"><span class="no" aria-hidden="true">1</span><h3>Phase 1</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/revit">Advanced Revit</a><span class="d">Revit beyond modelling: templates, families, teamwork</span><span class="n">5 courses, 1 free</span></div><div class="sk"><a href="#skill/qaqc">Data governance and model quality</a><span class="d">Checks that keep model data correct</span><span class="n">4 courses, 2 free</span></div><details><summary>Details and courses<span class="sr">, phase 1</span></summary><p><b>Advanced Revit (templates, shared families, worksharing set-up)</b><br>Start with <a href="#plan/courses">Revit Template Masterclass – For Revit Users and BIM Modelers</a> (Udemy, paid)</p><p><b>Data governance and model quality (QA/QC)</b><br>Start with <a href="#plan/courses">BIMcollab Zoom basic course</a> (BIMcollab Academy, free)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">2</span><h3>Phase 2</h3><p class="ptime">about 3 months</p><div class="sk"><a href="#skill/ifc43">IFC and openBIM exchange</a><span class="d">The open format for exchanging BIM models</span><span class="n">4 courses, 2 free</span></div><div class="sk"><a href="#skill/clash">Clash detection and model coordination</a><span class="d">Finding where building elements collide</span><span class="n">5 courses, 2 free</span></div><details><summary>Details and courses<span class="sr">, phase 2</span></summary><p><b>IFC and openBIM exchange</b><br>Start with <a href="https://autodesk.ifc-manual.com/" target="_blank" rel="noopener">Autodesk Revit IFC Manual<span class="sr"> (opens in a new tab)</span></a> (Autodesk, free guide)</p><p><b>Clash detection and model coordination (Navisworks)</b><br>Start with <a href="#plan/courses">BIM Coordination with ISO 19650: Clash Detection and IFC</a> (EDWartens UK, free)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">3</span><h3>Phase 3</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/infoplans">Information requirements and plans</a><span class="d">What the client asks of your model</span><span class="n">3 courses</span></div><div class="sk"><a href="#skill/dynamo">Dynamo</a><span class="d">Visual programming that automates Revit tasks</span><span class="n">3 courses</span></div><details><summary>Details and courses<span class="sr">, phase 3</span></summary><p><b>Information requirements and plans (capitolato informativo, oGI, pGI)</b><br>Start with <a href="#plan/courses">Gestione Informativa dei Dati: normativa, appalti e processi BIM avanzati</a> (IQUA NQA Italia, paid, in Italian)</p><p><b>Dynamo</b><br>Start with <a href="#plan/courses">BIM Dynamo for Revit – Time-Saving &amp; Automation Workflows</a> (Udemy, paid)</p><p><a href="#plan/road">Open the full plan</a></p></details></li></ol>
+      <div class="fcourse"><p id="startFirst"><span class="k">First course</span> <a href="https://www.udemy.com/course/revit-template-masterclass-for-revit-users-and-bim-modelers/" target="_blank" rel="noopener">Revit Template Masterclass – For Revit Users and BIM Modelers<span class="sr"> (opens in a new tab)</span></a> <span class="k">Udemy, paid · <a href="#plan/courses">About this course</a></span></p><p id="startSum"><a href="#plan/courses">All 23 courses</a></p></div>
+    </div>
+  </div></div>
+  <div class="sec tint"><div class="wrap needs" id="needs">
+      <div class="nq"><h2>What else do you need to know?</h2>
       <div class="ngrid">
         <a href="which-bim-certificate/"><b>Which certificate should I take?</b><span>UNI, ISO 19650, buildingSMART or Autodesk: answer three questions.</span></a>
         <a href="bim-jobs-italy/"><b>What do Italian employers ask for?</b><span id="homeJobsP">Software, standards and experience counted in public job adverts.</span></a>
         <a href="bim-consultant-italy/"><b>Can I work in BIM without modelling all day?</b><span>What a BIM consultant does, and how to get there.</span></a>
-      </div>
-    </div>
-    <p class="small muted trust">By Mahsa Moradian · latest review <span id="lastReview">23 Dec 2026 · last correction 29 Dec 2026</span>. Scores are judgments based on sources, not facts.</p>
-    <details class="hiw">
-      <summary>How it works</summary>
-      <ul>
-        <li><b>Name:</b> <i>Bivio</i> is Italian for a fork in the road.</li>
-        <li><b>Scores:</b> every skill is scored with the same method. <a href="#ref/method">See the method</a></li>
-        <li><b>Sources:</b> facts link to their sources. Anything that could not be checked says “not verified”.</li>
-        <li><b>Only Italy:</b> laws, certifications and job demand are researched for Italy only.</li>
-        <li><b>Updates:</b> the site is reviewed every two weeks. <a href="#ref/week">See the latest review</a></li>
-        <li><b>Saving:</b> your choices, your ticks and what you save with ☆ are saved by themselves, in this browser only. <a href="#mine">My to-do list</a> gives you a link to continue elsewhere.</li>
-      </ul>
-    </details>
-    <div class="extras">
-    <div class="meintro">
-      <img src="mahsa-moradian.jpg" width="56" height="56" alt="Portrait of Mahsa Moradian">
-      <div><h2>Made by Mahsa Moradian</h2><p>The guide I wished I had when I started. <a href="#about">Read my story</a></p></div>
-    </div>
-    <div class="promocard" role="group" aria-label="Optional game">
-      <canvas class="pmart scene" width="88" height="40" data-art="card" aria-hidden="true"></canvas>
-      <div><h2 id="pmCardT">Promoted!</h2><p id="pmCardP">Need a break? Eat pizza. Get promoted.</p>
-      <button type="button" class="pmplay" id="pmCardB" data-open-promo>Play</button></div>
-    </div>
-    </div>
-  </div>
+      </div></div>
+      <img class="photo" src="pictures/model-review.webp" srcset="pictures/model-review-800.webp 800w, pictures/model-review.webp 1400w" sizes="(max-width:900px) 100vw, 490px" width="1400" height="1269" loading="lazy" alt="Two people check a 3D structural model on two screens, one pointing at a detail">
+  </div></div>
 </section>
 
 <!-- MY TO-DO LIST: the saved plan, 26 Dec 2026 -->
@@ -1106,24 +1107,46 @@ main .band{padding-top:16px}
 </section>
 </main>
 
-<section class="band" id="newsletter" aria-label="Newsletter" hidden>
-  <div class="wrap nlbar">
+<section class="sec" id="madeby" aria-label="Bivio BIM"><div class="wrap">
+  <div class="meintro onlystart">
+    <img src="mahsa-moradian.jpg" width="136" height="136" loading="lazy" alt="Portrait of Mahsa Moradian">
+    <div><h2>Made by Mahsa Moradian</h2><p>The guide I wished I had when I started. <a href="#about">Read my story</a></p></div>
+  </div>
+  <div class="nlcard" id="newsletter" role="group" aria-label="Newsletter">
     <div id="nlText"><h2>Get the Bivio BIM newsletter</h2>
       <p>What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian.</p>
       <details class="nlmore"><summary>How often, and your address</summary><p>I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email. Your address is used only for this newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
-    <a class="btn" id="nlBtn" href="#about/privacy" target="_blank" rel="noopener">Subscribe</a>
+    <p id="nlGo"><a class="btn2" id="nlBtn" href="https://f4856fb9.sibforms.com/serve/MUIFAF6I-8JBoQlKUB6zbV30EP0CmjWxNGrwxhHUMm_7NpcIa4GOF6Pvw0e70oG844mYmqafNeQA8VIXm1FXM7HrddrpzP0cn5XUbQ7X0I9tJNj2L0pqYVJxXPwWD0MUVoZ7eB_DptAW4p92M2nHf3SnnV9sazjGLousgrkdHTt1jKVWfz_6mJ_6tJCh6YEU5dgTcUP18CiGy_HP9w==" target="_blank" rel="noopener">Subscribe</a></p>
   </div>
-</section>
+</div></section>
 
-<section class="band alt" id="useful" aria-label="Feedback">
-  <div class="wrap usefulbar">
-    <p id="usefulQ"><b>Was this site useful for you?</b></p>
-    <div id="usefulBtns"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">Not really</button></div>
-    <p id="usefulThanks" class="small" hidden>Thank you. Want to say more? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p>
+<section class="sec game onlystart" id="game" aria-label="Promoted!"><div class="wrap">
+  <div class="promocard" role="group" aria-label="Optional game">
+    <canvas class="pmart scene" width="88" height="40" data-art="card" aria-hidden="true"></canvas>
+    <div><p class="pmtag" id="pmTag">Mini game</p><h2 id="pmCardT">Promoted!</h2> <p id="pmCardP">Need a break? Eat pizza. Get promoted.</p></div>
+    <button type="button" class="btn2 pmopen" id="pmCardB" data-open-promo>Play</button>
   </div>
-</section>
+</div></section>
 
-<footer class="band"><div class="wrap muted">Bivio BIM · by Mahsa Moradian · reviewed every two weeks · <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">give feedback</a> · <a href="#about">about</a> · <a href="#about/privacy">privacy</a> · <a href="#about/policy">editorial policy</a> · <a href="https://github.com/Mahsa-Moradian/bivio-bim">source on GitHub</a><br><span class="fguides">Guides: <a href="iso-19650/">ISO 19650</a> · <a href="uni-11337/">UNI 11337</a> · <a href="cde-acdat/">CDE (ACDat)</a> · <a href="bim-mandatory-italy/">BIM obligation in Italy</a> · <a href="capitolato-informativo/">Capitolato informativo, oGI, pGI</a> · <a href="bim-coordinator-italy/">BIM coordinator in Italy</a> · <a href="bim-consultant-italy/">BIM consultant in Italy</a> · <a href="which-bim-certificate/">Which BIM certificate?</a> · <a href="ai-revit-dynamo/">AI in Revit and Dynamo</a> · <a href="bim-jobs-italy/">What BIM employers ask for</a></span></div></footer>
+<footer><div class="wrap">
+  <div><h3>Guides</h3><details class="gfold" open><summary>The 10 guides</summary><ul class="fguides"><li><a href="iso-19650/">ISO 19650</a></li><li><a href="uni-11337/">UNI 11337</a></li><li><a href="cde-acdat/">CDE (ACDat)</a></li><li><a href="bim-mandatory-italy/">BIM obligation in Italy</a></li><li><a href="capitolato-informativo/">Capitolato informativo, oGI, pGI</a></li><li><a href="bim-coordinator-italy/">BIM coordinator in Italy</a></li><li><a href="bim-consultant-italy/">BIM consultant in Italy</a></li><li><a href="which-bim-certificate/">Which BIM certificate?</a></li><li><a href="ai-revit-dynamo/">AI in Revit and Dynamo</a></li><li><a href="bim-jobs-italy/">What BIM employers ask for</a></li></ul></details></div>
+  <div><h3>About this site</h3><p class="trust">By Mahsa Moradian, reviewed every two weeks.<br>Latest review <span id="lastReview">23 Dec 2026 · last correction 29 Dec 2026</span>.<br>Scores are judgments based on sources, not facts.</p>
+    <details class="hiw">
+      <summary>How it works</summary>
+      <ul>
+        <li><b>Name:</b> <i>Bivio</i> is Italian for a fork in the road.</li>
+        <li><b>Scores:</b> every skill is scored with the same method. <a href="#ref/method">See the method</a></li>
+        <li><b>Sources:</b> facts link to their sources. Anything that could not be checked says “not verified”.</li>
+        <li><b>Only Italy:</b> laws, certifications and job demand are researched for Italy only.</li>
+        <li><b>Updates:</b> the site is reviewed every two weeks. <a href="#ref/week">See the latest review</a></li>
+        <li><b>Saving:</b> your choices, your ticks and what you save with ☆ are saved by themselves, in this browser only. <a href="#mine">My to-do list</a> gives you a link to continue elsewhere.</li>
+      </ul>
+    </details>
+    <p><a href="#about">About</a> · <a href="#about/privacy">Privacy</a> · <a href="#about/policy">Editorial policy</a> · <a href="https://github.com/Mahsa-Moradian/bivio-bim">Source on GitHub</a></p></div>
+  <div id="useful"><h3 id="usefulQ">Was this site useful for you?</h3><div id="usefulBtns"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">Not really</button></div><p id="usefulThanks" hidden>Thank you. Want to say more? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p>
+    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Give feedback</a></p></div>
+  <p class="credit">Building image: made from the West Riverside Hospital IFC models, W. Solihin, <a href="https://openifcmodel.cs.auckland.ac.nz/" target="_blank" rel="noopener">OpenIFC Model Repository</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Changed: colours, parts of the facade, roof and walls removed, some elements left out or drawn thicker. Photo: <a href="https://unsplash.com/photos/colleagues-collaborate-while-examining-computer-designs-VFMhqkiL6E4" target="_blank" rel="noopener">Evgeniy Surzhan</a>, on Unsplash.</p>
+</div></footer>
 
 <script>window.goatcounter = {no_onload: true};</script>
 <script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -1151,7 +1174,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-29i"></script>
-<script src="game.js?v=2026-12-25b"></script>
+<script src="app.js?v=2026-12-29k"></script>
+<script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>
