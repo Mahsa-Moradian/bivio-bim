@@ -1895,9 +1895,9 @@ function profileL(p){
   return [RL(p.role), LV, G].concat(p.role === 'mod-mep' && MEP_SYS[p.sys] ? tr(...MEP_SYS[p.sys].l) : p.role === 'spec' && SPEC_DISC_L[p.sys] ? tr(...SPEC_DISC_L[p.sys]) : [], p.moved ? tr('from another discipline','da un’altra disciplina') : []).join(' · ');
 }
 // The link holds the profile, the skills and their steps, and the saved list; nothing about the person. It is behind the "#", so the browser never sends it to the server.
-function roadLink(){
-  const code = ids => ids.map(id => id + '.' + stepOf(id)).join(','), more = Object.keys(ROAD.steps).filter(id => !ROAD.ids.includes(id)), known = [...knownSet()];
-  return siteBase() + '#plan/road?r=' + [ROAD.role, ROAD.level, ROAD.goal, ROAD.sys].concat(ROAD.moved ? 'from' : []).join('.') + '&s=' + code(ROAD.ids) + (more.length ? '&x=' + code(more) : '') + (known.length ? '&k=' + known.map(encodeURIComponent).join(',') : '')
+function roadLink(r = ROAD){
+  const code = ids => ids.map(id => id + '.' + (r.steps[id] || 0)).join(','), more = Object.keys(r.steps).filter(id => !r.ids.includes(id)), known = [...knownSet()];
+  return siteBase() + '#plan/road?r=' + [r.role, r.level, r.goal, r.sys].concat(r.moved ? 'from' : []).join('.') + '&s=' + code(r.ids) + (more.length ? '&x=' + code(more) : '') + (known.length ? '&k=' + known.map(encodeURIComponent).join(',') : '')
     + (SAVED.skills.length ? '&f=' + SAVED.skills.map(encodeURIComponent).join(',') : '') + (SAVED.courses.length ? '&c=' + SAVED.courses.map(encodeURIComponent).join(',') : '') + (WATCHED.size ? '&w=' + [...WATCHED].map(encodeURIComponent).join(',') : '') + (pace !== PACE ? '&h=' + pace : '');
 }
 function readRoadLink(hash){
@@ -2040,11 +2040,39 @@ function renderPlan(list, st){
   document.querySelectorAll('.psub a[data-s=saved]').forEach(a => { a.textContent = ROAD ? tr('Saved plan','Piano salvato') : tr('Save plan','Salva piano'); a.setAttribute('href', ROAD && here ? '#mine' : '#plan/saved'); });
   const tab = $('.tabs a[data-v=plan]'); if (tab) tab.setAttribute('href', ROAD ? '#mine' : '#plan');
 }
+// "Save / open on another device", at the top of the plan and of the to-do list. The link is made here and goes only where the visitor sends it.
+// A plan that is not saved here gets a link too; only the link of the saved plan is remembered (ROAD.sent), to say when it is out of date
+let sendOpen = false, sendRoad = null, sendMsg = '';
+function renderSend(){
+  const st = state(), here = roadHere(st), ids = here ? ROAD.ids : planIds(scored(st.target), st);
+  const plan = isExample() || !ids.length ? null : here ? ROAD : {role: st.role, level: st.level, goal: st.goal, sys: st.sys, moved: st.moved, ids, steps: {}};
+  const draw = (el, r) => { el.hidden = !r; if (!r) { el.innerHTML = ''; return; }
+    const mine = r === ROAD, ls = mine ? linkState() : 'none', sr = `<span class="sr">${tr(' (opens your email app)',' (apre la tua app di posta)')}</span>`;
+    el.innerHTML = `<button type="button" class="savebtn sendbtn" data-send="open" aria-expanded="${sendOpen}">${ic('link')}<span>${tr('Save / open on another device','Salva / apri su un altro dispositivo')}</span><span class="chev" aria-hidden="true"></span></button>
+      ${ls === 'old' ? `<p class="small sendold">${ic('info')}<span>${tr('Your plan changed after your last link. Send yourself a new one.','Il piano è cambiato dopo il tuo ultimo link. Mandati un link nuovo.')}</span></p>` : ''}
+      <div class="sendin"${sendOpen ? '' : ' hidden'}><p><b>${tr('No sign-up. This link is your plan.','Senza registrazione. Questo link è il tuo piano.')}</b> ${tr('Open it on your other device.','Aprilo sull’altro dispositivo.')}</p>
+      <div class="sactions">${navigator.share ? `<button type="button" class="savebtn main" data-send="share">${tr('Share','Condividi')}</button>` : ''}<button type="button" class="savebtn" data-send="copy">${tr('Copy link','Copia il link')}</button><a class="savebtn" data-send="mail" href="mailto:?subject=${encodeURIComponent(tr('My plan – Bivio BIM','Il mio piano – Bivio BIM'))}&body=${encodeURIComponent(tr('My plan: ','Il mio piano: ') + roadLink(r))}">${tr('Email me the link','Inviami il link via email')}${sr}</a></div>
+      <p class="small">${ls === 'ok' ? tr('Your link is up to date. ','Il tuo link è aggiornato. ') : ''}${tr('The link keeps the ticks you have now. If you tick more steps later, send yourself a new link: devices do not update each other.','Il link conserva le spunte che hai adesso. Se poi spunti altri passi, mandati un link nuovo: i dispositivi non si aggiornano tra loro.')}</p>
+      <p class="small sendmsg" role="status">${esc(sendMsg)}</p></div>`; };
+  sendRoad = plan; if ($('#sendPlan')) draw($('#sendPlan'), plan); if ($('#sendMine')) draw($('#sendMine'), ROAD);
+}
+async function sendClick(e){
+  const b = e.target.closest('[data-send]'); if (!b) return;
+  const act = b.dataset.send, box = b.closest('.sendplan'), r = box.id === 'sendMine' ? ROAD : sendRoad, y = window.scrollY; if (!r) return;
+  // the drawing is made again: the page stays where it is and the same button keeps the focus
+  const again = msg => { sendMsg = msg || ''; if (msg !== undefined && r === ROAD) markSent(); else renderSend(); sendMsg = ''; window.scrollTo(0, y); const f = box.querySelector(`[data-send=${act}]`); if (f) f.focus({preventScroll: true}); };
+  if (act === 'open') { sendOpen = !sendOpen; return again(); }
+  if (act === 'mail') { setTimeout(() => again(tr('Your email app opens with the link. Send it to yourself.','Si apre la tua app di posta con il link. Invialo a te stesso.')), 0); return; }
+  if (act === 'share') { try { await navigator.share({title: tr('My plan – Bivio BIM','Il mio piano – Bivio BIM'), url: roadLink(r)}); return again(tr('Link shared.','Link condiviso.')); } catch(err) { if (err && err.name === 'AbortError') return; } } // closed without sharing: nothing to say; not possible here: copy instead
+  const ok = tr('Link copied. Paste it where you can open it on the other device, for example in a note or a message to yourself.','Link copiato. Incollalo dove puoi aprirlo dall’altro dispositivo, per esempio in una nota o in un messaggio a te stesso.'), m = await copyText(roadLink(r), ok);
+  if (m === ok) return again(ok); const p = box.querySelector('.sendmsg'); if (p) p.textContent = m;
+}
+document.addEventListener('click', sendClick);
 // The browser inside LinkedIn, Instagram or Facebook keeps its own storage: a list saved there is not in Safari or Chrome. Say so where the list is saved
 const IN_APP = (/LinkedInApp|Instagram|FBAN|FBAV/.exec(navigator.userAgent) || [''])[0].replace('LinkedInApp','LinkedIn').replace(/^FB.*/, 'Facebook');
 const savedLine = () => { const copy = `<button type="button" class="linkbtn" data-road="copy">${tr('Copy my link','Copia il mio link')}</button>`;
   return IN_APP && linkState() !== 'ok' ? `<span class="inapp"><b>${tr(`Saved only inside the ${IN_APP} app,`, `Salvato solo dentro l’app ${IN_APP},`)}</b> ${tr('not in Safari or Chrome. To open it there:','non in Safari o Chrome. Per aprirlo lì:')} ${copy}</span>`
-    : `<span>${ic('fit')}${tr('Saved in this browser','Salvato in questo browser')} · ${copy}</span>`; };
+    : `<span>${ic('fit')}${tr('Saved in this browser','Salvato in questo browser')}</span>`; };
 // The personal to-do list: one tick per skill, by period. How to learn, practise and check a skill is behind a tap
 function renderMine(){
   if (!ROAD || !$('#todoList')) return;
@@ -2097,7 +2125,7 @@ function renderMine(){
   $('#roadNote').innerHTML = note;
 }
 function renderRoad(list, st){
-  renderPlan(list, st); renderMine();
+  renderPlan(list, st); renderMine(); renderSend();
   const msg = ROAD && !roadSaves ? tr('Your browser blocks saving here (private mode?). Copy your link before you close the page.','Il browser qui non permette di salvare (modalità privata?). Copia il tuo link prima di chiudere la pagina.') : roadMsg;
   $('#roadMsg').textContent = ROAD ? msg : ''; $('#planMsg').textContent = ROAD ? '' : msg;
   roadMsg = '';

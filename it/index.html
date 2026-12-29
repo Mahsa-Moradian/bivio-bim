@@ -348,6 +348,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .savebtn[aria-pressed="true"] .ic{fill:currentColor}
 .savebtn.ghost{border-color:var(--line);color:var(--ink)}
 .rcbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.sendplan{margin:0 0 18px;max-width:760px}.sendplan[hidden],.sendin[hidden]{display:none}.sendbtn{min-height:48px;padding:8px 16px;font-size:16px}.sendbtn .chev{flex:none;width:9px;height:9px;margin:0 2px 4px 6px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.sendbtn[aria-expanded=true] .chev{transform:rotate(225deg);margin-bottom:-4px}.sendin{background:var(--a2);border-radius:12px;padding:16px;margin-top:8px}.sendin p{margin:0 0 12px}.sendin .sactions{margin:0 0 12px}.sendin .savebtn{min-height:48px;font-size:16px;padding:8px 18px}.sendin .savebtn.main{background:var(--accent);color:var(--on)}.sendin p.small{margin:0}.sendin .sendmsg:empty{display:none}.sendin p.sendmsg{margin-top:8px;font-weight:600}.sendold{display:flex;gap:8px;margin:8px 0 0}.sendold .ic{flex:none;margin-top:3px}@media(max-width:640px){.sendbtn{width:100%;justify-content:center}.sendin .savebtn{flex:1 1 100%;justify-content:center}}
 .sactions{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
 .slist{display:grid;gap:10px;margin:6px 0 18px}
 .sitem{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:start}
@@ -886,6 +887,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
     </nav>
     <div id="roadNote"></div>
     <p class="small" id="roadMsg" role="status" aria-live="polite"></p>
+    <div class="sendplan" id="sendMine" hidden></div>
     <div class="grid2 roadgrid">
       <div>
         <div id="roadBar"></div>
@@ -918,6 +920,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
     <nav class="seg" id="seg" hidden></nav>
 
     <div class="panel" data-sub="road">
+      <div class="sendplan" id="sendPlan" hidden></div>
       <div id="planTop"><div id="stdBox"></div></div>
       <p class="small" id="planMsg" role="status" aria-live="polite"></p>
       <div class="planone">
@@ -1128,7 +1131,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-29r"></script>
+<script src="../app.js?v=2026-12-29s"></script>
 <script src="../game.js?v=2026-12-29a"></script>
 </body>
 </html>
