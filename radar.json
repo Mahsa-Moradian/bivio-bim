@@ -5940,7 +5940,6 @@
     "It shows how to model the openings in Revit. The part on recording their status needs a registration.",
     "Mostra come modellare le forometrie in Revit. La parte sulla registrazione dello stato richiede la registrazione al sito."
    ],
-   "signup": "none",
    "it": {
     "src": "8bd7079a52e2",
     "notes": "Articolo di un consulente BIM e ingegnere civile, novembre 2023, circa 8 min. In Revit, senza plugin a pagamento: creare la forometria come famiglia con le sue dimensioni, posizionarla su parete o solaio, mostrarne la quota ed elencare le forometrie in un abaco. La copia in serie e la registrazione dello stato sono solo nella versione completa, dopo una registrazione che non abbiamo verificato. L’approvazione da parte dello strutturista è citata, non spiegata."
