@@ -24,8 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/","inLanguage":["en","it"],"description":"Free guide for BIM professionals in Italy: which skills to learn next, in what order, and which courses fit.","author":{"@type":"Person","name":"Mahsa Moradian"}}</script>
 <link rel="preload" href="fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/bricolage-grotesque-latin-500-700.woff2" as="font" type="font/woff2" crossorigin>
-<link href="fonts/fonts.css?v=2026-12-29c" rel="stylesheet">
+<link href="fonts/fonts.css?v=2026-12-29d" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
@@ -35,7 +34,7 @@
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1,h2,h3{font-family:"Source Sans 3",sans-serif;font-weight:700;line-height:1.2;margin:0}
 h1{font-size:clamp(34px,5vw,52px)}.vhead h1,.view>.wrap>h1{font-size:clamp(24px,3vw,32px);margin-bottom:6px}h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}h3{font-size:18px}
 a{color:var(--accent)}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
@@ -51,7 +50,7 @@ select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px soli
 /* own arrow: the browser's arrow touches the border on iPhones */
 .pick select{-webkit-appearance:none;appearance:none;padding-inline:10px 28px;text-overflow:ellipsis;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231d63d8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center}
 .pick .full{grid-column:1/-1}
-@media(min-width:641px){.pick{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.pick select{letter-spacing:-.02em}}
+@media(min-width:641px){.pick{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
 #radar{width:100%;height:auto;display:block}
 #radar text{font:600 11px "Source Sans 3",sans-serif;fill:var(--soft)}
 #radar .cat{font:600 17px "Source Sans 3",sans-serif;fill:var(--ink)}
@@ -142,7 +141,7 @@ details.topic summary::-webkit-details-marker{display:none}
 .top .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:calc(1200px + 10vw);margin:0 auto}
 .tagline{font-family:"Source Sans 3",sans-serif;font-size:22px;font-weight:600;color:var(--accent);margin:-6px 0 10px}
 .bivio{margin:-12px 0 20px}
-.brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.02em;font-size:19px;color:var(--ink);text-decoration:none;flex:none;display:inline-flex;align-items:center;gap:8px}.brand img{display:block;border-radius:6px}
+.brand{font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;flex:none;display:inline-flex;align-items:center;gap:8px}.brand img{display:block;border-radius:6px}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .tabs a{flex:none;display:flex;align-items:center;min-height:40px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
 .tabs a:hover{color:var(--accent)}
@@ -494,7 +493,7 @@ html[lang=it]{--pillw:158px}
 .sub a{margin-right:0;padding:7px 11px;font-size:14px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
 .sub a[aria-current]{border-color:var(--accent);color:var(--accent)}
 .pick{padding-inline:12px}
-.pick select{font-weight:500;letter-spacing:-.02em}
+.pick select{font-weight:500}
 }
 @media(max-width:480px){details.topic summary{gap:10px}html[lang=it]{--pillw:140px}html:not([lang=it]){--pillw:108px}}
 /* simpler phone layout, one main button on the first page, 23 Dec 2026 */
@@ -637,18 +636,18 @@ main .band{padding-top:16px}
 --shadow:0 1px 2px light-dark(rgba(11,31,42,.06),rgba(0,0,0,.3)),0 8px 24px light-dark(rgba(11,31,42,.08),transparent)}
 .top{background:var(--bg)}.top .in{min-height:64px}.brand{font-size:21px;gap:10px}.lang{border:0;border-radius:0;gap:4px}.lang button{font-size:17px;font-weight:500;min-width:36px;padding:0 6px}.lang button[aria-pressed=true]{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--accent)}
 #v-start,#madeby,#game,footer{color:var(--text);font-size:19px;line-height:28px}
-:where(#v-start,#madeby,#game,footer) :is(h1,h2,h3){color:var(--ink);letter-spacing:-.01em}
+:where(#v-start,#madeby,#game,footer) :is(h1,h2,h3){color:var(--ink)}
 :where(#v-start,#madeby,#game,footer) p{margin:0}
 :where(#v-start,#madeby,#game,footer) a:not(.btn,.btn2){text-underline-offset:4px;text-decoration-thickness:1px}
 .sec{padding:96px max(5vw,20px)}.tint{background:var(--tint)}
-#v-start .sec h2{font-size:42px;line-height:46px;letter-spacing:-.02em;font-weight:700;margin:0}
+#v-start .sec h2{font-size:42px;line-height:50px;font-weight:700;margin:0}
 .btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--btn2);color:var(--btn2t);font:600 17px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}.btn2:hover{text-decoration:underline}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .hero{display:block;background:#0b1f2a;color-scheme:dark;color:#d5deea;padding:64px max(5vw,20px) 72px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
 .hero a{color:#fff}
 /* the picture goes past the text grid and stops 40 px before the edge of the window */
 .hpic{margin-right:calc(-1*clamp(0px,(100vw - 1296px)/2,120px))}.hpic img{display:block;width:100%;height:auto}
-#v-start h1{font-size:57px;line-height:60px;letter-spacing:-.03em;font-weight:700;margin:0}
+#v-start h1{font-size:54px;line-height:62px;font-weight:700;margin:0}
 #v-start h1 .hq{display:block;font:600 20px/28px "Source Sans 3",sans-serif;letter-spacing:0;color:#d5deea;margin-bottom:12px}
 #v-start .lead{font-size:21px;line-height:30px;margin:20px 0 0;max-width:31em}#v-start .lead a{white-space:nowrap}
 .pane{color-scheme:light dark;background:var(--card);color:var(--text);border:0;border-radius:12px;box-shadow:var(--shadow);margin-top:32px;padding:24px;gap:16px}
@@ -669,8 +668,8 @@ main .band{padding-top:16px}
 .tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;position:relative}
 .tl::before{content:"";position:absolute;left:24px;width:calc(66.66% + 16px);top:22px;height:3px;background:var(--accent);transform-origin:0 0}
 .st{position:relative;padding-right:16px}
-.st .no{position:relative;z-index:1;width:48px;height:48px;font-family:"Bricolage Grotesque",sans-serif;border-radius:50%;background:light-dark(#0b1f2a,#9cc2ff);color:light-dark(#fff,#0b1f2a);font-weight:600;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px var(--bg)}
-.st h3{font-size:24px;line-height:28px;letter-spacing:-.01em;margin:24px 0 0}
+.st .no{position:relative;z-index:1;width:48px;height:48px;font-family:"Source Sans 3",sans-serif;border-radius:50%;background:light-dark(#0b1f2a,#9cc2ff);color:light-dark(#fff,#0b1f2a);font-weight:600;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px var(--bg)}
+.st h3{font-size:24px;line-height:30px;margin:24px 0 0}
 .st .ptime,.sk .d,.sk .n{display:block;font-size:17px;line-height:24px;color:var(--soft)}
 .sk .d{max-width:30em}.sk{margin-top:20px}.sk>a{font-weight:600;color:var(--ink);text-decoration:none}.sk>a:hover,.sk>a:focus-visible{text-decoration:underline;color:var(--accent)}.sk .n .ic{color:var(--accent)}
 .st details{margin-top:16px;font-size:17px;line-height:24px}.st summary{color:var(--accent);font-weight:500;min-height:32px}.st details p{margin:8px 0 0 17px!important}.st details b{font-weight:500;color:var(--ink)}
@@ -684,7 +683,7 @@ main .band{padding-top:16px}
 .needs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:center}
 .ngrid{display:grid;grid-auto-rows:1fr;gap:16px;margin-top:32px}
 .ngrid a{display:block;background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:24px 28px;color:var(--text);text-decoration:none!important}
-.ngrid b{display:block;font:600 24px/28px "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ngrid b{display:block;font:700 24px/30px "Source Sans 3",sans-serif;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .ngrid a>span{display:block;margin-top:6px;max-width:500px}.ngrid span b{display:inline;font:inherit;font-weight:600;letter-spacing:0;color:inherit;text-decoration:none}
 .ngrid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .photo{display:block;width:100%;height:560px;object-fit:cover;object-position:72% 50%;border-radius:12px}
@@ -693,7 +692,7 @@ main .band{padding-top:16px}
 :is(.meintro,.onlystart,#newsletter)[hidden]{display:none!important}
 #madeby:has(.meintro[hidden]){padding-block:0 48px}#madeby:has(.meintro[hidden])>.wrap{grid-template-columns:minmax(0,1fr)}#madeby:has(.meintro[hidden]):has(#newsletter[hidden]){padding:0}
 .meintro{display:flex;gap:28px;align-items:center;padding-right:24px}.meintro img{flex:none;width:136px;height:136px;border-radius:50%}
-:is(#madeby,footer) :is(h2,h3){font-size:24px;line-height:28px;letter-spacing:-.01em;margin:0}#madeby p{margin-top:8px}
+:is(#madeby,footer) :is(h2,h3){font-size:24px;line-height:30px;margin:0}#madeby p{margin-top:8px}
 .nlcard{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:32px}.nlcard #nlGo{margin-top:16px}
 #madeby:has(.meintro[hidden]) .nlcard{border:1px solid var(--line);box-shadow:none}
 .nlmore{margin-top:12px;font-size:17px;line-height:24px}.nlmore summary{color:var(--accent);font-weight:500;min-height:32px}
@@ -708,7 +707,7 @@ footer summary{color:#fff;font-weight:500;min-height:32px}footer .gfold>summary{
 .hiw ul{margin:8px 0 0;padding-left:20px;display:grid;gap:8px}
 #usefulBtns[hidden]{display:none}#usefulBtns button{border-color:#8fa1b3;background:none;color:#fff;border-radius:8px}
 footer .credit{grid-column:1/-1;max-width:760px;font-size:14px;line-height:22px;border-top:1px solid #35536a;padding-top:24px;margin-top:16px}
-@media(max-width:1200px){#v-start .pick>label{grid-column:1/-1}#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}#v-start h1{font-size:46px;line-height:48px}.hero .wrap{gap:32px}}
+@media(max-width:1200px){#v-start .pick>label{grid-column:1/-1}#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}#v-start h1{font-size:44px;line-height:52px}.hero .wrap{gap:32px}}
 @media(max-width:900px){.hero .wrap,.needs,#madeby>.wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
 .sec{padding-block:56px}.game{padding-top:0;padding-bottom:40px}.hpic{margin:0 -8px;max-width:640px}.photo{order:-1;height:180px;object-position:70% 30%}#madeby>.wrap{gap:32px}
 .tl{display:block;margin-top:28px}.tl::before{display:none}.st{padding:0 0 24px 56px}
@@ -716,13 +715,13 @@ footer .credit{grid-column:1/-1;max-width:760px;font-size:14px;line-height:22px;
 .st::before{content:"";position:absolute;left:17px;top:8px;bottom:-8px;width:3px;background:var(--accent);transform-origin:0 0}
 .st .no{position:absolute;left:0;top:0;width:36px;height:36px;font-size:17px;box-shadow:0 0 0 6px var(--bg)}.st h3{margin:0;padding-top:5px}.fcourse{margin-top:14px}}
 @media(max-width:640px){.top .in{min-height:0}#v-start .pick>label{grid-column:1/-1}.brand{font-size:19px}.lang button{font-size:16px}#v-start,#madeby,#game{font-size:18px;line-height:26px}
-#v-start .sec h2{font-size:31px;line-height:34px}#v-start h1{font-size:36px;line-height:37px}#v-start h1 .hq{font-size:16px;line-height:20px;margin-bottom:4px}#v-start .lead{font-size:18px;line-height:24px;margin-top:8px}
+#v-start .sec h2{font-size:30px;line-height:36px}#v-start h1{font-size:34px;line-height:40px}#v-start h1 .hq{display:none}#v-start .lead{font-size:18px;line-height:26px;margin-top:10px}
 .hero{padding-block:16px 28px}.hero .wrap{gap:24px}.pane{margin-top:12px;padding:14px 16px;gap:10px}.pane label{line-height:20px;gap:4px}.pane select,.pane .go .btn{min-height:48px;font-size:18px}
-#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}.pane.three{column-gap:10px}.pane.three #sysW select,.pane.three #levelW select{padding-inline:10px 24px;font-size:17px;letter-spacing:-.02em;background-position:right 9px center}#v-start .pane.three{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.st h3{font-size:22px;line-height:26px}.sk{margin-top:10px}.sk+.sk{margin-top:6px}.st:not(:has(details[open]),.ok) .sk .d,.glance:not(.mine) .st:not(:has(details[open])) .sk .n{display:none}.st details{margin-top:10px}
+#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}.pane.three{column-gap:10px}.pane.three #sysW select,.pane.three #levelW select{padding-inline:10px 24px;font-size:17px;background-position:right 9px center}#v-start .pane.three{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.st h3{font-size:22px;line-height:28px}.sk{margin-top:10px}.sk+.sk{margin-top:6px}.st:not(:has(details[open]),.ok) .sk .d,.glance:not(.mine) .st:not(:has(details[open])) .sk .n{display:none}.st details{margin-top:10px}
 .fcourse{display:block;padding:16px 20px}.fcourse #startSum{margin-top:4px}
-.ngrid{gap:12px;margin-top:20px;grid-auto-rows:auto}.ngrid a{padding:16px 20px}.ngrid b{font-size:22px;line-height:26px}.ngrid a>span{margin-top:4px}
-.meintro{gap:20px;padding:0}.meintro img{width:88px;height:88px}.nlcard{padding:20px}:is(#madeby,footer) :is(h2,h3){font-size:22px;line-height:26px}
+.ngrid{gap:12px;margin-top:20px;grid-auto-rows:auto}.ngrid a{padding:16px 20px}.ngrid b{font-size:22px;line-height:28px}.ngrid a>span{margin-top:4px}
+.meintro{gap:20px;padding:0}.meintro img{width:88px;height:88px}.nlcard{padding:20px}:is(#madeby,footer) :is(h2,h3){font-size:22px;line-height:28px}
 .promocard{gap:14px;justify-content:flex-start}.promocard .pmart{width:88px;height:40px}.promocard .btn2{margin-left:auto;padding:0 18px}#game #pmCardP{display:block;font-size:15px;line-height:20px}
 footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;margin-top:8px}.fguides a{display:inline-flex;min-height:32px;align-items:center}footer .credit{margin-top:0}}
 /* motion: once, under half a second, only opacity and transform; nothing with "reduce motion" */
@@ -735,8 +734,8 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 .ngrid a:active{transform:translateY(-2px)}
 @media(hover:hover){.ngrid a:hover,.nlcard:hover{transform:translateY(-3px);box-shadow:0 2px 4px light-dark(rgba(11,31,42,.08),rgba(0,0,0,.3)),0 14px 32px light-dark(rgba(11,31,42,.13),rgba(0,0,0,.25))}}}
 /* inner pages: the type, corners, shadows and markers of the first page; blocks are told apart by a pale blue, not by a coloured edge */
-.view:not(#v-start) h1{font-size:42px;line-height:46px;letter-spacing:-.02em;font-weight:700}
-.view:not(#v-start) h2:not(.sr),.view:not(#v-start) h3{letter-spacing:-.01em}.view .tabq{font:600 24px/28px "Bricolage Grotesque",sans-serif}
+.view:not(#v-start) h1{font-size:42px;line-height:50px;font-weight:700}
+.view .tabq{font:700 24px/30px "Source Sans 3",sans-serif}
 .view:not(#v-start) .small{font-size:15px;line-height:1.5}.view:not(#v-start) .intro{font-size:17px;max-width:62ch}
 .btn,.savebtn,.filters button,.cact a.cmain,.seg,.pmplay{border-radius:8px}.profile{border-radius:8px;border:0;background:var(--a2);font-size:15px}
 .ccard,.rbox,.icard,.prob,.rcard,.fact,.story,.ptool[open],#knowBox,.simport{border-radius:12px}
@@ -745,7 +744,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary{list-style:none}:is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::-webkit-details-marker{display:none}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)[open]>summary::before{transform:rotate(45deg)}
-@media(max-width:640px){.view:not(#v-start) h1{font-size:31px;line-height:34px}.view .tabq{font-size:22px;line-height:26px}.vhead .profile{background:none;padding:0}.sub:not(.psub):not(.rsub) a{border-radius:8px}}
+@media(max-width:640px){.view:not(#v-start) h1{font-size:30px;line-height:36px}.view .tabq{font-size:22px;line-height:28px}.vhead .profile{background:none;padding:0}.sub:not(.psub):not(.rsub) a{border-radius:8px}}
 @media print{.rv{opacity:1}}
 /* links that stand alone: at least 24 px high, so a finger can hit them */
 .tool ul li a,.ptool ul li a,.ysl,.srcs li a,.ccard .cname{padding-block:3px}.tool ul li a,.ptool ul li a,.srcs li a,.ccard .cname{display:inline-block}
@@ -808,7 +807,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
   <div class="hero"><div class="wrap">
     <div class="htext">
     <h1><span class="hq">Which way next in your construction career?</span> See what to learn next for your role</h1>
-    <p class="lead">Pick your role and get a free plan, with courses, for working in Italy with 3D building models full of data. That is called BIM. <a href="what-is-bim/">What is BIM?</a></p>
+    <p class="lead">A free plan to work in Italy with 3D building models full of data: <a href="what-is-bim/">that is BIM</a>.</p>
     <form class="pick pane three" id="pick" onsubmit="return false">
           <label id="roleW"><span id="l-role">Your role</span>
             <select id="role">
@@ -1122,7 +1121,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
         <div>
           <h3>Privacy</h3>
           <p><b>Visits</b> are counted with <a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>, which states that it uses no cookies and does not track visitors with unique identifiers. It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill or copying a CV line, not your choices. It can also record the site you came from and your browser, screen size, language and country, but it does not store your IP address.</p>
-          <p><b>Fonts</b> (Bricolage Grotesque and Source Sans 3) are served from this site, so opening a page sends no request to Google or other font services.</p>
+          <p><b>The font</b> (Source Sans 3) is served from this site, so opening a page sends no request to Google or other font services.</p>
           <p><b>Your choices in the form (role, level, discipline or main system, goal, the Revit tick), your hours a week, the plan you save and your ticks, the skills you mark as known, the skills and courses you save, whether you closed the newsletter offer, the date of your last visit and which news was already on the site then</b>, are kept only in your own browser, so the site remembers them next time. They are not sent anywhere. A link or email you make from “Saved” contains only the names of the saved items. The link of your list contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.</p>
           <p id="nlPrivacy" hidden><b>Newsletter.</b> If you subscribe, Mahsa Moradian (data controller, <a href="mailto:newsletter@biviobim.com">newsletter@biviobim.com</a>) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)). You are added only after you click the link in a confirmation email. The address, and the date and proof of your consent, are held by <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">Brevo</a>, the service that sends the emails; they are not sold or used for anything else. Brevo counts opens and clicks as totals; I do not track what you, personally, open or click. You can withdraw your consent at any time with the link in every email; your address is then kept only so that you are not emailed again, until you ask me to delete it. You can ask to see, correct, delete or receive your data by writing to the address above, and you can complain to the <a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
           <p><b>Feedback</b> goes through a Google Form. Answers are stored by Google and read only by the author. Your email is optional.</p>
@@ -1201,7 +1200,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-29p"></script>
+<script src="app.js?v=2026-12-29s"></script>
 <script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>
