@@ -105,8 +105,14 @@ function state(){
   if (goal === 'next') target = ROLES[role].next;
   if (goal === 'data') target = 'dm';
   const pick = AS ? AS.sys : $('#sys').value, sys = (SYS_OF[role] || []).includes(pick) ? pick : 'all';
-  return {role, level, goal, target, sys, known: knownSet()};
+  return {role, level, goal, target, sys, moved: level !== 'junior' && !!SWITCH_BASE[role] && movedDisc(), known: knownSet()};
 }
+// Mid and senior modelers who come from another discipline: "I already model in Revit in another discipline". The basics of the new discipline
+// come first, then the usual plan of the level, so their BIM experience still counts. Nothing changes until the visitor ticks the box.
+const SWITCH_BASE = {'mod-arc':'revit arcfam arcdocs', 'mod-str':'revit strdocs tekla', 'mod-mep':'revitmep mepparams mepopenings'};
+const movedDisc = () => { try { return localStorage.getItem('aecMoved') === '1'; } catch(e) { return false; } };
+const movedNow = () => { try { return !!state().moved; } catch(e) { return false; } };
+const setMoved = on => { try { on ? localStorage.setItem('aecMoved', '1') : localStorage.removeItem('aecMoved'); } catch(e) {} };
 // Skills the visitor already knows: kept only in this browser; they leave the plan and the next skill takes their place
 function knownSet(){ try { return new Set(JSON.parse(localStorage.getItem('aecKnown') || '[]')); } catch(e) { return new Set(); } }
 function toggleKnown(id){ const k = knownSet(); k.has(id) ? k.delete(id) : k.add(id); try { localStorage.setItem('aecKnown', JSON.stringify([...k])); } catch(e) {} }
@@ -178,7 +184,7 @@ const SPEC_PATHS = {
   mep: {junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepopenings qaqc clash solibri', cert:'revit revitmep uni11337 iso19650 mepparams qaqc', data:'revit revitmep mepparams dynamo powerbi python'}, mid: {grow:'mepparams mepopenings qaqc clash ifc43 infoplans', data:'mepparams dynamo qaqc powerbi python sql'}, senior: {grow:'revit mepparams mepopenings qaqc infoplans dynamo', data:'mepparams dynamo qaqc powerbi python ids'}}
 };
 const pathsOf = st => ({...PATHS[st.role][st.level], ...(st.role === 'spec' && SPEC_PATHS[st.sys] ? SPEC_PATHS[st.sys][st.level] : {})});
-const pathOf = st => { const r = pathsOf(st); return (r[isGrow(st) ? 'grow' : st.goal] || r.grow).split(' '); };
+const pathOf = st => { const r = pathsOf(st), p = (r[isGrow(st) ? 'grow' : st.goal] || r.grow).split(' '); return st.moved ? [...new Set(SWITCH_BASE[st.role].split(' ').concat(p))].slice(0, 6) : p; };
 // After the path: the other steps of the same role and level, then (modelers) AutoCAD, a side skill. They take the place of a skill marked as known
 const reserveOf = st => Object.values(pathsOf(st)).flatMap(p => p.split(' ')).concat(ROLEGRP(st.role) === 'mod' ? 'autocad' : []);
 // Value for the role: for the data goal, two thirds BIM data manager and one third your current role, so the path starts from what you do now
@@ -272,7 +278,7 @@ const DEF_SHORT = {"arcfam": ["doors, windows and facades you can adjust", "port
 // For a MEP modeler with one main system, the meaning names that system
 const mepShort = t => { const m = mepSys(), x = m && {revitmep: m.b, mepopenings: m.bope}[t.id]; return x ? tr(...x) : null; };
 // Juniors start by modelling: the short line about templates and teamwork is for mid and senior level
-const shortOf = t => (mepShort(t) || (t.id === 'revit' && state().level === 'junior' ? tr('Your first complete Revit model','Il tuo primo modello Revit completo') : '') || ownText(t, state(), 'b') || tr(...(DEF_SHORT[t.id] || ['','']))).replace(/^./, c => c.toUpperCase());
+const shortOf = t => (mepShort(t) || (t.id === 'revit' && state().moved && revitDisc(state()) ? tr('Your first model in this discipline','Il tuo primo modello in questa disciplina') : t.id === 'revit' && state().level === 'junior' ? tr('Your first complete Revit model','Il tuo primo modello Revit completo') : '') || ownText(t, state(), 'b') || tr(...(DEF_SHORT[t.id] || ['','']))).replace(/^./, c => c.toUpperCase());
 // Rough study hours from the learning times on the cards: a few weeks = 15 h, 1–3 months = 43 h, 3 months or more = 70 h (about 5 h a week)
 const HOURS = {Low: 15, Medium: 43, High: 70};
 const hoursOf = ts => ts.reduce((s, t) => s + HOURS[t.effort], 0);
@@ -449,7 +455,7 @@ const REVIT_DISC = {
     test:['model the frame of a small building from a linked architectural model, without a video, with elements that meet at the right level','modellare il telaio di un piccolo edificio da un modello architettonico collegato, senza video, con gli elementi alla quota giusta'],
     cv:['Revit: modelled the concrete frame of a small building on a linked architectural model','Revit: modellato il telaio in calcestruzzo di un piccolo edificio su un modello architettonico collegato']}
 };
-const revitDisc = st => st && st.level === 'junior' ? REVIT_DISC['mod-' + workDisc(st)] || null : null;
+const revitDisc = st => st && (st.level === 'junior' || st.moved) ? REVIT_DISC['mod-' + workDisc(st)] || null : null;
 // Exercise (n), result (o), test (t), interview question (q) and reason (w) by discipline, so that a shared skill is practised on the visitor's own work.
 // "s" holds the senior exercise and result. Modelers always have a discipline; a BIM specialist can choose one. Order, exercises and tests are the author's judgement.
 // b is the short meaning under the name of the skill (62 characters at most)
@@ -870,7 +876,7 @@ const midText = (t, st) => { const e = st.level === 'mid' && MID_TEXT[t.id], r =
 // A result (o) that says “your” has a third and a fourth text for the CV line, where “your” would be wrong
 function ownText(t, st, k, cv){
   const say = x => cv && x[2] ? tr(x[2], x[3]) : tr(x[0], x[1]);
-  if (t.id === 'revit' && st.level === 'junior') return null;
+  if (t.id === 'revit' && (st.level === 'junior' || (st.moved && revitDisc(st)))) return null;
   { const s = seniorText(t, st) || midText(t, st); if (s && s[k]) return say(s[k]); }
   const d = workDisc(st), e = (d && (DISC_TEXT[t.id] || {})[d]) || (ROLE_TEXT[t.id] || {})[stepGroup(st)];
   if (!e) return null;
@@ -1301,7 +1307,7 @@ function render(){
   if (!DATA) return; // a choice made before the data has arrived is used when it does
   syncGoals();
   { const on = $('#role').value === 'mod-mep', w = $('#sysW'); sp = $('#role').value === 'spec'; w.hidden = !on && !sp; $('#l-sys').textContent = sp ? tr('Your discipline','La tua disciplina') : tr('Your main system','Impianto principale');
-const kr = on && $('#level').value === 'junior'; $('#knowRevitW').hidden = !kr; $('#knowRevit').checked = knownSet().has('revit'); $('#l-kr').textContent = tr('I already model in Revit in another discipline','Modello già in Revit in un’altra disciplina'); }
+const jr = $('#level').value === 'junior', kr = jr ? on : !!SWITCH_BASE[$('#role').value]; $('#knowRevitW').hidden = !kr; $('#knowRevit').checked = jr ? knownSet().has('revit') : movedDisc(); $('#l-kr').textContent = tr('I already model in Revit in another discipline','Modello già in Revit in un’altra disciplina'); }
   { const n = $('#dmNote'), on = $('#role').value === 'dm'; n.hidden = !on; n.textContent = on ? tr('BIM data manager is a specialisation, not one of the four roles defined by UNI 11337-7 (BIM specialist, coordinator, manager and CDE manager).' + dmAds(),'Il BIM data manager è una specializzazione, non uno dei quattro ruoli definiti dalla UNI 11337-7 (BIM specialist, coordinator, manager e CDE manager).' + dmAds()) : ''; }
   const st = state(), list = scored(st.target);
   { const n = $('#certNote'), h = certNote(st); n.hidden = !h; n.innerHTML = h; }
@@ -1517,7 +1523,7 @@ const ended = c => !!c.until && TODAY > c.until;
 const COURSES = () => { const r = stNow(), ids = new Set(DATA.topics.filter(t => visible(t, r)).map(t => t.id)); const jun = (() => { try { return state().level === 'junior'; } catch(e) { return true; } })();
   // "for": beginner courses are for juniors only, advanced ones for mid and senior level
   // itOnly: an older Italian course that only fills a gap for readers of Italian
-  return (DATA.courses || []).filter(c => !isCert(c) && !isGuide(c) && (!c.itOnly || LANG === 'it') && c.topics.some(id => ids.has(id)) && (!c.for || (c.for === 'junior') === jun) && forMe(c.only, r)); };
+  return (DATA.courses || []).filter(c => !isCert(c) && !isGuide(c) && (!c.itOnly || LANG === 'it') && c.topics.some(id => ids.has(id)) && (!c.for || (c.for === 'junior') === jun || movedNow()) && forMe(c.only, r)); };
 const certsFor = id => (DATA.courses || []).filter(c => isCert(c) && !c.accreditor && c.topics.includes(id));
 const accreditorsFor = id => (DATA.courses || []).filter(c => isCert(c) && c.accreditor && c.topics.includes(id));
 // What a guide does not give, in one sentence (limit in radar.json): a guide has no card with details, so it stands beside the link
@@ -1915,8 +1921,9 @@ const examOk = st => st.goal === 'cert' && !(st.level === 'junior' && CERT_REQ[s
 const roleStart = (id, st) => (DATA.courses || []).find(c => !ended(c) && ((c.startForRole || {})[stepGroup(st)] || []).includes(id));
 const isIntro = c => !!c.juniorStart || /^(Entry|Basics|Level 1)/.test(c.level || '');
 const startCourse = (id, st) => {
+  const basics = st.moved && SWITCH_BASE[st.role].split(' ').includes(id); if (basics) st = {...st, level: 'junior', moved: false}; // the basics of a new discipline start from the course for beginners
   const own = roleStart(id, st); if (own) return own;
-  const senior = st.level === 'senior', all = coursesFor(id, st), exam = all.find(c => c.examPrep); if (exam && examOk(st) && st.level !== 'junior') return exam;
+  const senior = st.level === 'senior', all = coursesFor(id, st).filter(c => !basics || c.for !== 'senior'), exam = all.find(c => c.examPrep); if (exam && examOk(st) && st.level !== 'junior') return exam;
   const cs0 = all.filter(c => !c.examPrep), items = cs0.concat(guidesFor(id)), marked = k => items.find(c => (c[k] || []).includes(id)), mark = (senior && marked('startForSenior')) || (st.level === 'mid' && marked('startForMid')) || marked('startFor'); if (mark) return mark;
   const easy = cs0.filter(c => !c.notFirst), fit = senior ? easy.filter(c => !isIntro(c)) : easy, cs = fit.length ? fit : easy.length ? easy : cs0; return cs.find(c => costKind(c) === 'free') || cs[0]; };
 // The course to show: the one to start with or, when the visitor has already watched it, the next one. nextCourses in radar.json gives the order for each skill, by level
@@ -2257,7 +2264,7 @@ function presetForm(){
 }
 function save(){ CHOSE = true; try { const st = state(); localStorage.setItem('aecRadar', JSON.stringify({role:st.role, level:st.level, goal:st.goal, sys:$('#sys').value})); } catch(e) {} }
 
-$('#pick').addEventListener('change', e => { if (e.target.id === 'knowRevit' && knownSet().has('revit') !== e.target.checked) setKnown('revit'); radarSel = null; save(); render(); });  // a new profile opens the radar on its own first skill
+$('#pick').addEventListener('change', e => { if (e.target.id === 'knowRevit') { if ($('#level').value !== 'junior') setMoved(e.target.checked); else if (knownSet().has('revit') !== e.target.checked) setKnown('revit'); } radarSel = null; save(); render(); });  // a new profile opens the radar on its own first skill
 // "See my plan" confirms the role, level and goal shown in the form, also when nothing was changed
 $('#v-start .go .btn').addEventListener('click', () => { if (DATA && isExample()) { save(); render(); } });
 // "I already know this": the skill leaves the plan and the next one takes its place
