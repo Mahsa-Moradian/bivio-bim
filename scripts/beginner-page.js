@@ -1,4 +1,5 @@
 'use strict';
+const {taskPicture} = require('./task-pictures.js');
 // The page for people who do not know BIM yet (architecture, civil, mechanical, electrical, infrastructure, geometri), English and Italian.
 // Used by build-pages.js. Job numbers come from jobs.json; laws and tenders are written here by hand, so LAW_CHECKED holds the hash
 // of the art. 43 status in radar.json that these texts were compared with: when that status changes, the build stops until they are read again.
@@ -74,6 +75,8 @@ function beginnerPage({page, lang, l, jobs, lawHash, problems, shell, changed, e
 <p>${tr(`BIM is not a program: it is a way of working with shared information (${src(0,'the ISO 19650 definition')}). Companies use different programs: Revit, Archicad or Tekla Structures to model, Navisworks or Solibri to check the models.`,`Il BIM non è un programma: è un modo di lavorare con informazioni condivise (${src(0,'la definizione della ISO 19650')}). Le aziende usano programmi diversi: Revit, Archicad o Tekla Structures per modellare, Navisworks o Solibri per controllare i modelli.`)}</p></div>
 
 <div class="card"><h2>${tr('Why it matters in your field','Perché serve nel tuo campo')}</h2><p>${tr('Everyone who designs a building shares it with others. Each button opens a first plan, already filled in for a beginner; you can change it.','Chi progetta un edificio lo condivide sempre con altri. Ogni pulsante apre un primo piano, già compilato per chi inizia; puoi cambiarlo.')}</p><div class="who">${fields}</div></div>
+
+${taskPicture('section', lang, l)}
 
 <div class="card"><h2>${tr('Why now','Perché adesso')}</h2><ul class="facts">
 <li><b>${tr('Italian law asks for it in public works.','In Italia la legge lo chiede nei lavori pubblici.')}</b> ${tr(`Since 1 January 2025 it is mandatory above €2 million, with some exceptions. ${link('bim-mandatory-italy','See the rule')}`,`Dal 1° gennaio 2025 è obbligatorio sopra i 2 milioni di euro, con alcune eccezioni. ${link('it/obbligo-bim','Vedi la regola')}`)}</li>
