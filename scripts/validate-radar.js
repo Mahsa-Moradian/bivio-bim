@@ -103,6 +103,10 @@ for (const change of data.changes || []){
 }
 
 
+// Italian names of the sources: every key must still be the name of a source; an English name without one is a warning
+{ const names = new Set([...(data.tools || []), ...data.topics, ...(data.problems || []), ...((data.italyNow || {}).items || [])].flatMap(x => (x.sources || []).map(s => s[0])));
+  for (const [en, it] of Object.entries(data.sourceIt || {})){ if (!names.has(en)) errors.push(`sourceIt: no source is called "${en}"`); if (!it) errors.push(`sourceIt "${en}": empty`); }
+  for (const n of names) if (!(data.sourceIt || {})[n] && !/^[“"]/.test(n) && /\b(the|and|of|for|with|what|new|release|released|releases|version|job ad)\b|\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec) 20/i.test(n)) warnings.push(`sourceIt: no Italian name for "${n}"`); }
 for (const course of data.courses || []){
   const n = course.name || '(unnamed course)';
   for (const field of ['name','provider','url','cost','lang','checked']) if (!course[field]) errors.push(`course ${n}: missing ${field}`);

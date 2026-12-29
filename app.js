@@ -157,7 +157,7 @@ const ADV_REVIT = () => ({topic: tr('Advanced Revit (templates, shared families,
 const PATHS = {
   'mod-arc': {
     junior: {grow:'revit arcfam arcdocs qaqc clash scan2bim', next:'revit arcfam arcdocs qaqc clash iso19650', cert:'revit arcdocs uni11337 iso19650 arcfam qaqc', data:'revit arcdocs dynamo qaqc powerbi python'},
-    mid: {grow:'revit scan2bim qaqc dynamo ifc43 clash', next:'revit qaqc clash ifc43 iso19650 scan2bim', cert:'uni11337 iso19650 revit qaqc clash ifc43', data:'dynamo qaqc powerbi ifc43 python sql'},
+    mid: {grow:'revit qaqc ifc43 clash dynamo scan2bim', next:'revit qaqc clash ifc43 iso19650 scan2bim', cert:'uni11337 iso19650 revit qaqc clash ifc43', data:'dynamo qaqc powerbi ifc43 python sql'},
     senior: {grow:'revit qaqc dynamo scan2bim ifc43 cde', next:'qaqc clash ifc43 iso19650 cde dynamo', cert:'uni11337 iso19650 qaqc clash ifc43 cde', data:'dynamo qaqc python ifc43 ids powerbi'}},
   'mod-str': {
     junior: {grow:'revit strdocs tekla ifc43 qaqc clash', next:'revit strdocs tekla ifc43 qaqc iso19650', cert:'revit strdocs uni11337 iso19650 tekla qaqc', data:'revit strdocs dynamo qaqc powerbi python'},
@@ -173,11 +173,11 @@ const PATHS = {
     senior: {grow:'revit qaqc ifc43 infoplans dynamo python', next:'clash solibri infoplans cde uni11337 bimorg', cert:'uni11337 iso19650 infoplans qaqc clash cde', data:'dynamo qaqc powerbi python sql ids'}},
   coord: {
     junior: {grow:'revit clash qaqc ifc43 iso19650 cde', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 ids powerbi python sql'},
-    mid: {grow:'clash ifc43 iso19650 cde solibri infoplans', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
+    mid: {grow:'clash qaqc ifc43 iso19650 cde infoplans', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
     senior: {grow:'clash solibri infoplans cde qaqc ifc43', next:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans clash qaqc cde', data:'qaqc ids powerbi python cde assetinfo'}},
   mgr: {
     junior: {grow:'iso19650 uni11337 infoplans cde qaqc bimorg', cert:'uni11337 iso19650 art43 infoplans cde qaqc', data:'iso19650 qaqc cde powerbi assetinfo sql'},
-    mid: {grow:'iso19650 uni11337 art43 infoplans bimorg qaqc', cert:'uni11337 iso19650 art43 infoplans bimorg cde', data:'qaqc powerbi cde assetinfo sql python'},
+    mid: {grow:'iso19650 uni11337 art43 infoplans bimorg cde', cert:'uni11337 iso19650 art43 infoplans bimorg cde', data:'qaqc powerbi cde assetinfo sql python'},
     senior: {grow:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans bimorg qaqc cde', data:'powerbi qaqc assetinfo bimorg cde sql'}},
   cde: {
     junior: {grow:'iso19650 uni11337 cde accadmin infoplans qaqc', next:'iso19650 cde accadmin infoplans uni11337 bimorg', cert:'uni11337 iso19650 cde accadmin infoplans qaqc', data:'iso19650 cde qaqc powerbi sql python'},
@@ -185,7 +185,7 @@ const PATHS = {
     senior: {grow:'cde accadmin qaqc infoplans assetinfo powerbi', next:'cde infoplans bimorg qaqc assetinfo accadmin', cert:'uni11337 iso19650 cde infoplans qaqc assetinfo', data:'cde qaqc powerbi sql python ifc43'}},
   dm: {
     junior: {grow:'iso19650 qaqc ifc43 powerbi sql python', cert:'uni11337 iso19650 cde qaqc ifc43 ids'},
-    mid: {grow:'cde ifc43 ids sql python assetinfo', cert:'uni11337 iso19650 cde qaqc ifc43 infoplans'},
+    mid: {grow:'qaqc cde ifc43 ids sql python', cert:'uni11337 iso19650 cde qaqc ifc43 infoplans'},
     senior: {grow:'infoplans qaqc ids python ifcopenshell assetinfo', cert:'uni11337 iso19650 cde qaqc ids infoplans'}}
 };
 // A BIM specialist who names a discipline gets the skills of that discipline too (UNI 11337-7 describes the specialist as working in one discipline)
@@ -196,8 +196,8 @@ const SPEC_PATHS = {
 };
 const pathsOf = st => ({...PATHS[st.role][st.level], ...(st.role === 'spec' && SPEC_PATHS[st.sys] ? SPEC_PATHS[st.sys][st.level] : {})});
 const pathOf = st => { const r = pathsOf(st); const p = (r[isGrow(st) ? 'grow' : st.goal] || r.grow).split(' '); return st.moved ? [...new Set(SWITCH_BASE[workDisc(st)].split(' ').concat(p))].filter(id => !st.known.has(id)).slice(0, 6) : p; };
-// After the path: the other steps of the same role and level, then (modelers) AutoCAD, a side skill. They take the place of a skill marked as known
-const reserveOf = st => Object.values(pathsOf(st)).flatMap(p => p.split(' ')).concat(ROLEGRP(st.role) === 'mod' ? 'autocad' : []);
+// After the path: the other steps of the same role and level, then a side skill: AutoCAD for modelers, asset information for the data manager. They take the place of a skill marked as known
+const reserveOf = st => Object.values(pathsOf(st)).flatMap(p => p.split(' ')).concat(ROLEGRP(st.role) === 'mod' ? 'autocad' : st.role === 'dm' ? 'assetinfo' : []);
 // Value for the role: for the data goal, two thirds BIM data manager and one third your current role, so the path starts from what you do now
 function roleValue(t, target, st){
   if (st && st.goal === 'data' && st.role !== 'dm') return Math.round((t.w[ROLES[st.role].w] + 2*t.w.dm) / 3 + 1e-9);
@@ -812,6 +812,9 @@ const MID_TEXT = {
       o:["one company BIM standard, tried by two teams and corrected", "uno standard BIM aziendale, provato da due team e corretto"],
       t:["introduce a new rule, get two teams to follow it, and change it when their comments are right", "introdurre una nuova regola, farla seguire a due team, e cambiarla quando i loro commenti sono giusti"]}},
   cde: {
+    mgr: {n:["Write the company rules for the CDE: statuses, names, permissions, approval and archive. Use them on two projects with different teams for a month, collect every exception that the teams ask for, and correct the rules.", "Scrivi le regole aziendali per l’ACDat: stati, codifica, permessi, approvazione e archivio. Usale per un mese su due progetti con team diversi, raccogli ogni eccezione richiesta dai team e correggi le regole."],
+      o:["the company rules for the CDE, used on two projects for a month and corrected after the comments of the teams", "le regole aziendali per l’ACDat, usate per un mese su due progetti e corrette dopo le osservazioni dei team"],
+      t:["say which exceptions you accepted and which you refused, and what each one costs the company", "dire quali eccezioni hai accettato e quali no, e quanto costa ognuna all’azienda"]},
     coord: {n:["On one project, write the coordination part of the CDE rules: the check a model must pass before it is shared, who approves it, and where the federated model and the issues are published. Use it for two coordination cycles and record every model that arrived with the wrong status or revision.", "Per un progetto, scrivi la parte delle regole dell’ACDat che riguarda il coordinamento: il controllo che un modello deve superare prima della condivisione, chi lo approva, e dove si pubblicano il modello federato e le segnalazioni. Usala per due cicli di coordinamento e annota ogni modello arrivato con stato o revisione sbagliati."],
       o:["the CDE rules for coordination on one project, used for two cycles, with a record of the wrong statuses", "le regole dell’ACDat per il coordinamento di un progetto, usate per due cicli, con un registro degli stati sbagliati"],
       t:["explain why a model with the wrong status or revision must not enter the federated model, and who has to correct it", "spiegare perché un modello con stato o revisione sbagliati non deve entrare nel modello federato, e chi deve correggerlo"]},
@@ -1247,6 +1250,8 @@ const SRC_TYPES = [
   [/(^|\.)ance\.it$/i, ['Industry association','Associazione di categoria'], '']
 ];
 const SRC_LABELS = {training:['Training provider (UNI)','Ente di formazione (UNI)'], draft:['Standards body (draft)','Ente normativo (bozza)'], stdbody:['Standards body','Ente normativo'], docs:['Official documentation','Documentazione ufficiale'], releases:['Project releases','Rilasci del progetto'], listings:['Job listings (aggregator)','Annunci di lavoro (aggregatore)'], unverified:['Company type not verified','Tipo di azienda non verificato'], foreignad:['Foreign job ad (not evidence for Italy)','Annuncio di lavoro estero (non è un’evidenza per l’Italia)']};
+// The name of a source in the page's language. The Italian names are in radar.json (sourceIt); titles of articles and product names stay as they are
+const srcName = l => (LANG === 'it' && DATA.sourceIt && DATA.sourceIt[l]) || l;
 const srcLabel = s => s[2] && SRC_LABELS[s[2]] ? {l: tr(...SRC_LABELS[s[2]]), cls: ''} : srcType(s[1]);
 function srcType(url){
   let k = ''; try { const u = new URL(url); k = u.hostname.replace(/^www\./, '') + (u.hostname === 'github.com' ? u.pathname.split('/').slice(0, 2).join('/') : ''); } catch(e) {}
@@ -1278,7 +1283,7 @@ function evidenceBlock(t){
     ${t.limitedEvidence ? `<p class="small legal">${ic('info')}${tr('Limited evidence: fewer than two sources support this rating (the Italian job-ad sample counts as one; a foreign job ad does not count).','Evidenze limitate: meno di due fonti sostengono questa valutazione (il campione di annunci italiani conta come una; un annuncio estero non conta).')}</p>` : ''}
     ${t.sourceNote ? `<p class="small legal">${ic('info')}${esc(tr(t.sourceNote, 'Le fonti degli annunci di lavoro sono del 2022. Il 22 dic 2026 non è stata trovata una fonte più recente; la valutazione della domanda va ricontrollata.'))}</p>` : ''}
     <div><b>${tr('Where to verify','Dove verificare')}</b>
-      <ul class="srcs">${t.sources.map(s => { const ty = srcLabel(s); return `<li><span class="stype${ty.cls ? ' ' + ty.cls : ''}">${esc(ty.l)}</span> <a href="${esc(safeUrl(s[1]))}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`; }).join('')}</ul></div>
+      <ul class="srcs">${t.sources.map(s => { const ty = srcLabel(s); return `<li><span class="stype${ty.cls ? ' ' + ty.cls : ''}">${esc(ty.l)}</span> <a href="${esc(safeUrl(s[1]))}" target="_blank" rel="noopener">${esc(srcName(s[0]))}</a></li>`; }).join('')}</ul></div>
     ${LEGAL.has(t.id) || t.cat === 'Regulation' ? `<p class="small legal">${ic('info')}${tr('Law, standard or certification topic: check the current official text, or the certification body, before you act. This site summarises; it does not replace them.','Tema di legge, norma o certificazione: prima di agire controlla il testo ufficiale aggiornato o l’ente di certificazione. Questo sito riassume, non li sostituisce.')}</p>` : ''}
     <p class="small muted">${t.sourceDate === 'date not stated by the sources' ? tr('Source date: not stated by the sources','Data della fonte: non indicata dalle fonti') : tr('Source date','Data della fonte') + ': ' + esc(fmtDate(t.sourceDate))} · ${tr('last checked','ultimo controllo')} ${esc(fmtDate(t.reviewed))} ${tr('by Mahsa, with AI-assisted research','da Mahsa, con ricerca assistita da AI')}. ${tr('The verdict is the author’s assessment of this evidence, not an objective fact.','Il giudizio è una valutazione dell’autrice su queste evidenze, non un fatto oggettivo.')} <a href="#about/policy">${tr('Editorial policy','Linee editoriali')}</a></p>
   </div>`;
@@ -1450,7 +1455,7 @@ function toolCard(t){
       <p><span class="lbl">${tr('Saves you from: ','Ti evita di: ')}</span>${esc(itOf(t, 'instead'))}</p>
       <p><span class="lbl">${tr('What it does: ','Cosa fa: ')}</span>${esc(itOf(t, 'what'))}</p>
       <p><span class="lbl">${tr('Why it is listed: ','Perché è in elenco: ')}</span>${esc(toolBasis(t))}</p>
-      <ul>${t.sources.map(s => `<li><a href="${esc(safeUrl(s[1]))}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}${t.repo && !t.sources.some(s => s[1] === t.repo) ? `<li><a href="${esc(safeUrl(t.repo))}" target="_blank" rel="noopener">${tr('Code on GitHub','Codice su GitHub')}</a></li>` : ''}</ul>
+      <ul>${t.sources.map(s => `<li><a href="${esc(safeUrl(s[1]))}" target="_blank" rel="noopener">${esc(srcName(s[0]))}</a></li>`).join('')}${t.repo && !t.sources.some(s => s[1] === t.repo) ? `<li><a href="${esc(safeUrl(t.repo))}" target="_blank" rel="noopener">${tr('Code on GitHub','Codice su GitHub')}</a></li>` : ''}</ul>
       ${(t.videos || []).length ? `<div class="tvid">${t.videos.map(v => `<a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${ic('play')}<span>${v.kind === 'overview' ? tr('Official overview video: ','Video ufficiale di panoramica: ') : tr('Official video: ','Video ufficiale: ')}${esc(v.title)} <span class="muted">(${esc(v.host)})</span><span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></span></a>`).join('')}${t.videos.some(v => v.kind === 'overview') ? `<span class="small muted">${tr('Overview videos cover more than this feature.','I video di panoramica trattano più di questa funzione.')}</span>` : ''}</div>` : ''}
     </article>`;
 }
@@ -1505,7 +1510,7 @@ function renderProblems(){
       <p class="lbl">${tr('What you can do without buying anything','Cosa puoi fare senza comprare niente')}</p><ol>${itOf(p, 'steps').map(x => `<li>${esc(x)}</li>`).join('')}</ol>
       ${p.rule ? `<p class="prule"><span class="lbl">${tr('The rule in Italy: ','La regola in Italia: ')}</span>${esc(itOf(p, 'rule'))}</p>` : ''}
       <p class="lbl">${tr('What can help','Cosa può aiutare')}</p><ul>${p.help.map((h, i) => `<li>${h.tool ? `<b>${link(tools[h.tool].sources[0][1], itOf(tools[h.tool], 'name'))}</b>` : `<b>${link(h.url, h.name)}</b>`} <span class="tag${(h.price || tools[h.tool].price) === 'free' ? ' tfree' : ''}">${esc(PL[h.price || tools[h.tool].price])}</span> ${esc((LANG === 'it' && p.it.help[i]) || h.text)}</li>`).join('')}</ul>
-      ${p.sources.length ? `<p class="small muted">${tr('Sources: ','Fonti: ')}${p.sources.map(([l, u]) => link(u, l)).join(' · ')}</p>` : ''}</div></details>`).join('');
+      ${p.sources.length ? `<p class="small muted">${tr('Sources: ','Fonti: ')}${p.sources.map(([l, u]) => link(u, srcName(l))).join(' · ')}</p>` : ''}</div></details>`).join('');
 }
 function renderTools(){
   renderProblems();
@@ -1772,7 +1777,7 @@ function renderItaly(){
         <p class="iwhy"><b>${i.kind === 'article' ? tr('What you learn:','Che cosa impari:') : tr('Why it matters:','Perché conta:')}</b> ${esc(itOf(i, 'why'))}</p>
         ${i.note ? `<p class="small muted"><b>${tr('Not verified:','Non verificato:')}</b> ${esc(itOf(i, 'note'))}</p>` : ''}
         ${(i.topics || []).length ? `<div class="itags" aria-label="${tr('Related skills','Competenze collegate')}">${i.topics.map(id => `<a href="#ref/topics" data-id="${esc(id)}">${esc(names[id] || id)}</a>`).join(' · ')}</div>` : ''}
-        <p class="isrc">${tr('Source:','Fonte:')} ${i.sources.map(([l,u]) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(l)}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>`).join(' · ')}</p>
+        <p class="isrc">${tr('Source:','Fonte:')} ${i.sources.map(([l,u]) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(srcName(l))}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>`).join(' · ')}</p>
       </div></details>`).join('')}</div>`;
   }).join('') + (n.items.some(i => i.kind === 'event') ? '' : '') + '</div>';
 }
