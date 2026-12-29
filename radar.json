@@ -1890,6 +1890,26 @@
  "changes": [
   {
    "date": "2026-12-29",
+   "topic": "Six new courses, and one main course for each step",
+   "kind": "New courses",
+   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same facts in the same order for every course: level, language, cost, length and account, when the official page states them.",
+   "effect": "Courses and My plan",
+   "topics": [
+    "strdocs",
+    "revit",
+    "arcdocs",
+    "scan2bim",
+    "assetinfo"
+   ],
+   "it": {
+    "src": "80e93347cb92",
+    "topic": "Sei nuovi corsi e un corso principale per ogni passo",
+    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non abbiamo trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi dati nello stesso ordine per ogni corso: livello, lingua, costo, durata e account, quando la pagina ufficiale li indica.",
+    "effect": "Corsi e Il mio piano"
+   }
+  },
+  {
+   "date": "2026-12-29",
    "topic": "Two weak videos removed",
    "kind": "Correction",
    "text": "We removed two videos with very few views: one on IfcOpenShell and one on CDE management. Both skills still have courses and other videos.",
@@ -4274,6 +4294,28 @@
   },
   {
    "topics": [
+    "arcdocs"
+   ],
+   "name": "Revit Architecture: Shop Drawings & BIM Detailing",
+   "provider": "Udemy (Danial Bagherzadeh)",
+   "url": "https://www.udemy.com/course/revit-2025_-detailing-sheets-documentation_project-based/",
+   "cost": "Paid",
+   "lang": "EN",
+   "checked": "2026-12-29",
+   "kind": "course",
+   "signup": "account",
+   "notes": "136 lessons, updated Dec 2026, made with Revit 2025. From the model of a building to plans, sections, detail views and sheets. No earlier Revit experience is needed, and the first part repeats modelling. The part of the page we could read does not mention schedules; the page says that lessons are still being added.",
+   "rating": 4.8,
+   "ratingCount": 312,
+   "length": "30 h 54 m",
+   "notFirst": true,
+   "it": {
+    "src": "990942eaf8d9",
+    "notes": "136 lezioni, aggiornato dicembre 2026, fatto con Revit 2025. Dal modello di un edificio a piante, sezioni, viste di dettaglio e tavole. Non serve conoscere già Revit, e la prima parte ripete la modellazione. La parte di pagina che abbiamo potuto leggere non parla di abachi; la pagina dice che le lezioni vengono ancora aggiunte."
+   }
+  },
+  {
+   "topics": [
     "strdocs"
    ],
    "name": "Add reinforcement to concrete columns",
@@ -4289,13 +4331,60 @@
    "level": "Professional",
    "length": "15 min",
    "softwareCo": "vendor",
-   "startFor": [
-    "strdocs"
-   ],
    "signup": "account",
    "it": {
     "src": "c3ca8c610c5d",
     "notes": "Forme dei ferri, una gabbia di armatura in un pilastro e le impostazioni di vista per mostrarla. Bisogna conoscere le basi di Revit. La stessa serie ha lezioni sulle fondazioni e sul copriferro. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo. Può servire un account Autodesk gratuito. Revit non è incluso."
+   },
+   "startForSwitch": [
+    "strdocs"
+   ]
+  },
+  {
+   "topics": [
+    "strdocs"
+   ],
+   "name": "Add reinforcement to concrete footings",
+   "provider": "Autodesk Learning",
+   "url": "https://www.autodesk.com/learn/ondemand/module/add-reinforcement-to-concrete-footings",
+   "cost": "Free",
+   "lang": "EN",
+   "notes": "Rebar bends and reinforcement in a concrete footing, with the graphic settings of the model. You need to know basic Revit. Autodesk's learning page says its skill-builder courses are free; the page itself does not state the cost. You may need a free Autodesk account. Revit is not included.",
+   "checked": "2026-12-29",
+   "rating": null,
+   "ratingCount": null,
+   "kind": "course",
+   "level": "Professional",
+   "length": "15 min",
+   "softwareCo": "vendor",
+   "signup": "account",
+   "it": {
+    "src": "030f20686c2e",
+    "notes": "Piegature dei ferri e armatura di una fondazione in calcestruzzo, con le impostazioni grafiche del modello. Serve conoscere le basi di Revit. La pagina di formazione di Autodesk dice che i suoi corsi per sviluppare le competenze sono gratuiti; la pagina del modulo non indica il costo. Può servire un account Autodesk gratuito. Revit non è incluso."
+   }
+  },
+  {
+   "topics": [
+    "strdocs"
+   ],
+   "name": "BIM Revit Structure 2026: RC Building, Rebar & Shop Drawing",
+   "provider": "Udemy (Hesamoddin Kheirbakhsh)",
+   "url": "https://www.udemy.com/course/bim-revit-structure-reinforced-concrete-full-course/",
+   "cost": "Paid",
+   "lang": "EN",
+   "checked": "2026-12-29",
+   "kind": "course",
+   "signup": "account",
+   "notes": "100 lessons, updated Oct 2026, made with Revit 2026. A reinforced concrete building from the grids to the drawings: the page says it covers rebar for all structural elements, reinforcement schedules, shop drawings and sheets, with export to PDF and DWG. It starts from the basics of Revit. The page does not list the rebar lessons one by one.",
+   "rating": 4.5,
+   "ratingCount": 130,
+   "length": "13 h 9 m",
+   "startFor": [
+    "strdocs"
+   ],
+   "it": {
+    "src": "85d49dd5d637",
+    "notes": "100 lezioni, aggiornato ottobre 2026, fatto con Revit 2026. Un edificio in cemento armato dalle griglie alle tavole: la pagina dice che copre le armature di tutti gli elementi strutturali, gli abachi delle armature, i disegni esecutivi e le tavole, con esportazione in PDF e DWG. Parte dalle basi di Revit. La pagina non elenca una per una le lezioni sulle armature."
    }
   },
   {
@@ -4316,9 +4405,6 @@
    "length": "20 min",
    "softwareCo": "vendor",
    "notFirst": true,
-   "startForMid": [
-    "strdocs"
-   ],
    "signup": "account",
    "it": {
     "src": "e81c9ddf94ed",
@@ -4427,6 +4513,28 @@
    "it": {
     "src": "8f56e8f8f1dd",
     "notes": "13 h 33 m, aggiornato ago 2026. Modelli di progetto, modelli di vista, parametri condivisi, annotazioni e tipi di famiglie di sistema, impostazioni di stampa ed esportazione. La parte della pagina che abbiamo potuto leggere non cita il worksharing né le famiglie condivise."
+   }
+  },
+  {
+   "topics": [
+    "revit"
+   ],
+   "name": "Revit Collaboration with ISO 19650: BIM Project Management",
+   "provider": "Udemy (Ghasem Ariyani)",
+   "url": "https://www.udemy.com/course/revit-collaboration-with-iso-19650-bim-project-management/",
+   "cost": "Paid",
+   "lang": "EN",
+   "checked": "2026-12-29",
+   "kind": "course",
+   "signup": "account",
+   "notes": "47 lessons, updated Sep 2026. Worksharing in Revit: the central model, worksets, a central template for four disciplines, Copy/Monitor and the interference check. The page does not mention shared families.",
+   "rating": 4.0,
+   "ratingCount": 293,
+   "length": "5 h 30 m",
+   "for": "senior",
+   "it": {
+    "src": "05729dcb4947",
+    "notes": "47 lezioni, aggiornato settembre 2026. Il worksharing in Revit: modello centrale, workset, un template centrale per quattro discipline, Copia/Controlla e verifica delle interferenze. La pagina non parla di famiglie condivise."
    }
   },
   {
@@ -4577,6 +4685,28 @@
   },
   {
    "topics": [
+    "scan2bim"
+   ],
+   "name": "Scan to BIM, Scan to Digital Twin (From Start to End)",
+   "provider": "Udemy (Mono Rakennus Oy)",
+   "url": "https://www.udemy.com/course/scan-to-bim-scan-to-digital-twin-from-start-to-end/",
+   "cost": "Paid",
+   "lang": "EN",
+   "checked": "2026-12-29",
+   "kind": "course",
+   "signup": "account",
+   "notes": "25 lessons, updated Oct 2023. ReCap Pro, the Cintoo cloud platform and about 2 h on modelling walls, floors, doors, windows and roofs in Revit from a point cloud. The part on Cintoo is about one product.",
+   "rating": 4.1,
+   "ratingCount": 145,
+   "length": "5 h 42 m",
+   "notFirst": true,
+   "it": {
+    "src": "78c707200796",
+    "notes": "25 lezioni, aggiornato ottobre 2023. ReCap Pro, la piattaforma cloud Cintoo e circa 2 h di modellazione in Revit da una nuvola di punti: muri, pavimenti, porte, finestre e tetti. La parte su Cintoo riguarda un solo prodotto."
+   }
+  },
+  {
+   "topics": [
     "cam"
    ],
    "name": "I nuovi CAM in Edilizia 2025-2026",
@@ -4674,6 +4804,27 @@
    "it": {
     "src": "348e029c7751",
     "notes": "1 giorno, da remoto, livello specialistico. La pagina è in italiano; i materiali del corso sono in inglese. Serve una conoscenza di base del BIM. Tratta i requisiti informativi dell’asset, la consegna delle informazioni, il CDE per la gestione dell’asset e il modello informativo dell’asset (AIM). La pagina ufficiale ha mostrato sia 570 € sia 600 € + IVA e non siamo riusciti ad aprire la pagina di prenotazione: verifica lì il prezzo prima di iscriverti."
+   }
+  },
+  {
+   "topics": [
+    "assetinfo"
+   ],
+   "name": "Mastering BIM Information Management & ISO 19650 Leadership",
+   "provider": "Udemy (Chartered Engineers)",
+   "url": "https://www.udemy.com/course/mastering-bim-information-management-iso-19650-leadership",
+   "cost": "Paid",
+   "lang": "EN",
+   "checked": "2026-12-29",
+   "kind": "course",
+   "signup": "account",
+   "notes": "48 lessons, updated Nov 2026. Information management with ISO 19650, with parts on the requirements of the organisation and of the asset (OIR and AIR), the asset information model (AIM) and the operational phase of ISO 19650-3. It is a broad course: asset information is one part of it.",
+   "rating": 4.4,
+   "ratingCount": 52,
+   "length": "19 h 6 m",
+   "it": {
+    "src": "3bfde6a42f13",
+    "notes": "48 lezioni, aggiornato novembre 2026. La gestione delle informazioni con la ISO 19650, con parti sui requisiti dell’organizzazione e dell’asset (OIR e AIR), sul modello informativo dell’asset (AIM) e sulla fase di gestione della ISO 19650-3. È un corso ampio: le informazioni sull’asset sono una parte."
    }
   },
   {
@@ -4901,7 +5052,8 @@
    "it": {
     "src": "04a77b0c73a2",
     "notes": "21 h 42 m, aggiornato nov 2026. HVAC, impianti idraulici, antincendio ed elettrici; abachi, clash detection e forometrie nei muri (con Dynamo). Circa 2.000 valutazioni."
-   }
+   },
+   "level": "Beginner"
   },
   {
    "topics": [
@@ -5309,7 +5461,8 @@
      "the module on IDS",
      "il modulo sull’IDS"
     ]
-   }
+   },
+   "level": "Intermediate"
   },
   {
    "topics": [
@@ -5536,7 +5689,8 @@
    "it": {
     "src": "7bc56cf54da1",
     "notes": "Modulo di 30 min con un file di esercizio: configurare ed eseguire Autodesk Model Checker per Revit, leggere il report e approvare un modello per la consegna. Il file di esercizio è per Revit 2021 o successivo. Per chi usa già Revit. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo."
-   }
+   },
+   "level": "Professional"
   },
   {
    "topics": [
@@ -5559,7 +5713,8 @@
    "it": {
     "src": "ffd633b195c7",
     "notes": "Guida di circa 32 pagine della sottocommissione UNI per il BIM, marzo 2024. Spiega le Parti da 1 a 7, con i quattro ruoli della Parte 7, e il legame con il D.Lgs. 36/2023. È precedente al D.Lgs. 209/2024, alla UNI 11337-8:2026 e alla bozza della nuova Parte 7."
-   }
+   },
+   "length": "about 32 pages"
   },
   {
    "topics": [
@@ -5667,7 +5822,8 @@
    "it": {
     "src": "019e4527560c",
     "notes": "1 h 30 m di video, più esercizi, quiz e un progetto finale. Struttura delle cartelle, permessi, versioni, issue, revisioni, trasmissioni e report sullo stato. Attestato di completamento dopo un test finale (75% per superarlo). Insegna il software, non le regole della ISO 19650. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti; la pagina del corso non indica il costo. Per esercitarti ti serve l’accesso al software."
-   }
+   },
+   "level": "Foundational"
   },
   {
    "topics": [
@@ -6139,7 +6295,10 @@
    "it": {
     "src": "bb6f4e5f7962",
     "notes": "Breve guida scritta, aggiornata a febbraio 2025. In Revit: creare una famiglia di forometria riutilizzabile con parametri condivisi, posizionarla, poi etichettarla ed elencarla in un abaco. Non spiega come lo strutturista approva una forometria."
-   }
+   },
+   "startForEn": [
+    "mepopenings"
+   ]
   },
   {
    "topics": [
@@ -6362,7 +6521,11 @@
    ]
   },
   "assetinfo": {
+   "senior": [
+    "https://www.bsigroup.com/it-IT/training-courses/bim-iso-19650-3-information-management-in-the-operational-phase-training-course/"
+   ],
    "all": [
+    "https://www.udemy.com/course/mastering-bim-information-management-iso-19650-leadership",
     "https://www.bsigroup.com/it-IT/training-courses/bim-iso-19650-3-information-management-in-the-operational-phase-training-course/"
    ]
   },
@@ -6381,8 +6544,14 @@
    ]
   },
   "scan2bim": {
-   "all": [
+   "senior": [
     "https://www.gopillaracademy.com/it/product/corso-scan-to-bim/"
+   ],
+   "all": [
+    [
+     "https://www.udemy.com/course/scan-to-bim-scan-to-digital-twin-from-start-to-end/",
+     "https://www.gopillaracademy.com/it/product/corso-scan-to-bim/"
+    ]
    ]
   },
   "solibri": {
@@ -6404,6 +6573,13 @@
      "https://www.coursera.org/learn/bim-fundamentals-for-engineers",
      "https://www.unidprofessional.com/corso-online-progettazione-bim-autodesk-revit-base/"
     ]
+   ],
+   "mid": [
+    "https://www.udemy.com/course/build-any-revit-family-tuition-for-all-levels-of-experience/",
+    "https://www.udemy.com/course/revit-collaboration-with-iso-19650-bim-project-management/",
+    "https://www.autodesk.com/learn/ondemand/course/revit-structural-design-cert-prep",
+    "https://www.autodesk.com/learn/ondemand/course/revit-architectural-design-cert-prep",
+    "https://www.autodesk.com/learn/ondemand/tutorial/enabling-worksharing-and-sharing-project-files"
    ],
    "all": [
     "https://www.autodesk.com/learn/ondemand/course/revit-structural-design-cert-prep",
@@ -6470,7 +6646,8 @@
   },
   "arcdocs": {
    "all": [
-    "https://www.autodesk.com/learn/ondemand/course/revit-architectural-design-cert-prep/module/5jub3hSHLcoNaBemUti6j0"
+    "https://www.autodesk.com/learn/ondemand/course/revit-architectural-design-cert-prep/module/5jub3hSHLcoNaBemUti6j0",
+    "https://www.udemy.com/course/revit-2025_-detailing-sheets-documentation_project-based/"
    ]
   },
   "strdocs": {
