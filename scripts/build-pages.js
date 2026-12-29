@@ -13,6 +13,7 @@ const {consultingPage} = require('./consulting-page.js');
 const {certificatePage} = require('./certificate-page.js');
 const {infodocsPage} = require('./infodocs-page.js');
 const {aiTopicPage} = require('./ai-topic-page.js');
+const {taskPicture} = require('./task-pictures.js');
 const {questionCard} = require('./question-cards');
 
 const root = path.resolve(__dirname, '..');
@@ -261,11 +262,13 @@ function rolePage(page, lang){
   const h1 = l.tr('BIM coordinator in Italy: what to learn next', 'BIM coordinator in Italia: cosa imparare adesso');
   const lead = esc(l.tr(`All ${list.length} skills on the radar, judged for a mid-level BIM coordinator in the Italian market. Start with the ${now.length} marked “Learn now”.`,
     `Tutte le ${list.length} competenze del radar, valutate per un BIM coordinator di livello intermedio nel mercato italiano. Parti dalle ${now.length} indicate come “Da imparare ora”.`));
+  const picture = taskPicture('clash', lang, l);
   const body = `
+${picture}
 <div class="card"><h2>${l.tr('Skills by verdict','Competenze per giudizio')}</h2>${groups}<p class="small muted">${l.tr('“Learn now” are the first four steps of the learning path for this role, set by the author from the work of a coordinator. The other verdicts combine value for the role (counts three times), job demand in Italy, legal weight, how settled the skill is, and the time to reach a working level.','“Da imparare ora” sono i primi quattro passi del percorso di studio di questo ruolo, definito dall’autrice in base al lavoro di un coordinator. Gli altri giudizi combinano il valore per il ruolo (conta tre volte), la domanda di lavoro in Italia, il peso normativo, quanto è consolidata la competenza e il tempo per un livello operativo.')}</p><p>${l.tr('This role also exists on the client’s side:','Questo ruolo esiste anche dalla parte del committente:')} <a href="${lang === 'it' ? '../obbligo-bim/' : '../bim-mandatory-italy/'}#roles">${l.tr('the roles a public client must appoint','i ruoli che la stazione appaltante deve nominare')}</a>.</p></div>
 <div class="card"><h2>${l.tr('Certification in Italy','Certificazione in Italia')}</h2><p>${esc(uStatus)}</p>${certs.length ? `<ul class="src">${certs.map(c => `<li><a href="${esc(safeUrl(c.url))}" rel="noopener">${esc(c.name)}</a> <span class="small muted">· ${esc(c.provider)}${c.accreditor ? l.tr(' (accreditation body; it accredits the certification bodies and does not certify people)',' (ente di accreditamento; accredita gli enti di certificazione e non certifica le persone)') : ''}</span></li>`).join('')}</ul>` : ''}<p class="small muted">${l.tr('Rules differ between certification bodies; check the requirements with the body you choose.','Le regole cambiano da un organismo all’altro; verifica i requisiti con l’organismo che scegli.')}</p></div>
 <div class="card"><h2>${l.tr('Courses for the “Learn now” skills','Corsi per le competenze “Da imparare ora”')}</h2><p class="small muted">${l.tr('Cost and language as shown on the official page on the date checked; prices can change.','Costo e lingua come indicati dalla pagina ufficiale alla data del controllo; i prezzi possono cambiare.')}</p>${courseList(now.map(t => t.id), l)}</div>`;
-  const key = JSON.stringify([groups, uStatus, certs.map(c => c.url), courseList(now.map(t => t.id), l)]);
+  const key = JSON.stringify([picture, groups, uStatus, certs.map(c => c.url), courseList(now.map(t => t.id), l)]);
   return shell({lang, page, title, desc, h1, lead, body, modified: changed(page[lang], key)});
 }
 

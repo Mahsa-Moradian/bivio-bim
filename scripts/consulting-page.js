@@ -1,4 +1,5 @@
 'use strict';
+const {taskPicture} = require('./task-pictures.js');
 // The page about work in BIM without modelling all day: the BIM consultant (English and Italian). Used by build-pages.js.
 // Job numbers come from jobs.json. The legal texts are written here by hand, so LAW_CHECKED holds the hash of the law part of the
 // infoplans and bimorg statuses in radar.json they were compared with: when that part changes, the build stops until they are read again.
@@ -52,6 +53,8 @@ ${row(tr('work the same way on every project','lavorare allo stesso modo in ogni
 ${row(tr('get the team to use it','far usare le regole al team'), tr('training by role, and support on a first real project','formazione per ruolo e affiancamento su una prima commessa reale'))}
 </tbody></table>
 <p class="small muted">${tr('A BEP belongs to one project. What the company keeps is the template and its own rules.','Il piano di gestione informativa riguarda una sola commessa. All’azienda restano il modello del documento e le proprie regole.')}</p></div>
+
+${taskPicture('data', lang, l)}
 
 <div class="card"><h2>${tr('How a small company is guided','Come si accompagna una piccola azienda')}</h2>
 <p>${tr(`Firms that publish their method follow similar steps (${src('har','Harpaceas')}, ${src('bimon','BIMON')}, ${src('fra','Fraunhofer Italia')}). Put together, they look like this:`,`Chi pubblica il proprio metodo segue passi simili (${src('har','Harpaceas')}, ${src('bimon','BIMON')}, ${src('fra','Fraunhofer Italia')}). Messi insieme, sono questi:`)}</p>
