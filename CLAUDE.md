@@ -33,6 +33,7 @@ Before publishing a visible change, also run these (they need Playwright):
 node scripts/quality/content.js .                   # English against Italian, content rules, old dates
 node scripts/quality/pages.js .                     # errors, links, layout; accessibility only with AXE=path/to/axe.min.js
 node scripts/quality/visitor.js .                   # uses the site as a visitor
+node scripts/quality/functions.js .                 # every function once: nothing may be lost
 node scripts/quality/pictures.js . OUT_FOLDER       # pictures; for Italian add: "" IT
 ```
 
