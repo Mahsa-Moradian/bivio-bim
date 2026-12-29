@@ -556,7 +556,7 @@ main .band{padding-top:16px}
 .extras .promocard,.extras .meintro{margin:0;max-width:none}
 @media(max-width:820px){.extras{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){#v-start h1{max-width:none;font-size:28px}}
-/* first page: one question, one button, and the three phases of the plan as the floors of a building, 29 Dec 2026 */
+/* first page: one question, one button, the plan beside one building in three layers, 29 Dec 2026 */
 #v-start{padding-top:clamp(14px,3.6vw,52px)}
 #v-start .lead{max-width:34em;font-size:19px;line-height:1.55}
 #v-start .pick{background:none;border:0;padding:0;margin-top:26px;gap:12px;max-width:820px}
@@ -567,20 +567,17 @@ main .band{padding-top:16px}
 .first{margin:4px 0 0}.first a{font-weight:600}.first a+.small{white-space:nowrap}.first[hidden]{display:none}
 .more summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:44px;display:flex;align-items:center;width:fit-content}.more summary::-webkit-details-marker{display:none}.more summary::before{content:"+";width:18px}.more[open] summary::before{content:"\2212"}
 .more>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;padding-bottom:6px}
-.newto{margin:8px 0 0;font-size:15px}.newto a{font-weight:600;text-underline-offset:3px}
-.floors{margin-top:36px}.floors figure{margin:0 -16px}.floors img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.newto{margin:12px 0 0;font-size:15px}.newto a{font-weight:600;text-underline-offset:3px}
+.floors{margin-top:44px}.floors figure{margin:0;position:relative;padding-right:20%}.floors img{display:block;width:100%;height:auto}
+.floors figcaption span{position:absolute;right:0;width:21%;border-top:2px solid var(--accent);padding-top:4px;font-weight:600;font-size:15px;line-height:1.25}.floors figcaption span:nth-child(1){top:20%}.floors figcaption span:nth-child(2){top:49%}.floors figcaption span:nth-child(3){top:78%}
 .ghead h2{font-size:26px}.floors .route{margin-top:14px}
 .floors .route>li{padding:12px 0 14px;border-top:1px solid var(--line)}.floors .route>.you{border:0;padding:0 0 10px}
 .floors .route>li::before,.floors .route>li::after{display:none}
-.mcap{margin:8px 0 0;font-size:13px;color:var(--soft)}
+.phbtn{display:none}.mcap{margin:8px 0 0;font-size:13px;color:var(--soft)}
 @media(max-width:820px){#v-start .pick>label{grid-column:1/-1}}
 @media(min-width:821px){#v-start h1{font-size:54px;line-height:1.08;max-width:17ch}
 #v-start .pick{grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) auto}#v-start .pick .go{grid-area:1/3}}
-/* wide screens: each phase starts at the height of its floor; the picture is 7/12 of the width, so heights follow the width (cqw) */
-@media(min-width:961px){.floors{container-type:inline-size}.fgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:24px;align-items:start}
-.floors figure{grid-area:1/2;margin:0}.glance{grid-area:1/1}.ghead{min-height:13cqw}
-.floors .route{display:flex;flex-direction:column-reverse;margin:0}
-.floors .route>li{flex:none;min-height:12.75cqw;margin-right:-60px;padding:8px 60px 12px 0;border-top-color:var(--accent)}.floors .route>.you{min-height:0;border-top:1px solid var(--line);padding:8px 0 0}}
+@media(min-width:821px){.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;align-items:center}.floors figure{grid-area:1/2}.glance{grid-area:1/1}}
 #v-start .meintro img{box-shadow:none}
 .route{list-style:none;margin:14px 0 0;padding:0}
 .route>li{position:relative;padding:0 0 13px 32px}
@@ -664,9 +661,12 @@ main .band{padding-top:16px}
 .rsum{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
 #v-start .trust{margin-top:22px}
 #newsletter{padding-block:0 clamp(28px,4vw,48px)}
-.nlbar h2{font-size:24px}.nlbar{border-top:1px solid var(--line);padding-top:clamp(22px,3vw,36px)}
+.nlbar h2{font-size:24px}.nlmore summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent);padding:8px 0;width:fit-content}.nlbar{border-top:1px solid var(--line);padding-top:clamp(22px,3vw,36px)}
 #useful{padding-block:24px;background:none}
-@media(max-width:640px){#v-start .lead{font-size:17px;line-height:1.45}#v-start .pick{margin-top:14px;gap:10px;padding:0}#v-start .pick .go .btn,#v-start .pick select{min-height:50px}#v-start .pick .go{margin-top:4px}.floors{margin-top:18px}}
+@media(max-width:640px){#v-start .lead{font-size:17px;line-height:1.45}#v-start .pick{margin-top:14px;gap:10px;padding:0}#v-start .pick .go .btn,#v-start .pick select{min-height:50px}#v-start .pick .go{margin-top:4px}
+/* phones: a small picture, and the phases open with one tap, so that the page stays short */
+.floors{margin-top:10px}.floors figure{width:min(100%,340px);margin:0 auto;padding-right:27%}.floors figcaption span{width:26%;font-size:13px}.ghead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;margin-top:4px}#v-start .ghead h2{font-size:18px;margin:0}.floors:has(.glance:not(.open):not(.mine)) .rsum{display:none}.promocard .pmart{width:70%;height:auto}#useful{padding-block:8px}footer.band{padding-block:14px 24px}.ghead p{flex:1 0 100%}.ghead p:empty{display:none}.phbtn{display:inline-flex;align-items:center;min-height:44px}.glance:not(.open) .route,.first .about{display:none}.rsum{margin-top:4px;padding-top:8px}.mcap{margin-top:4px;font-size:12px}
+.needs{margin-top:28px}.needs h2{margin-bottom:8px}.ngrid a{padding:11px 0}.ngrid a>span{display:none}#v-start .trust{margin-top:12px}.hiw{margin-top:0}.extras{margin-top:16px;gap:14px}.nlbar{padding-top:18px;gap:12px}}
 /* simpler My plan: other views under "More detail", one course per skill, a short meaning under each skill, 25 Dec 2026 */
 .starthere{display:block;width:max-content;font:600 12px "IBM Plex Sans",sans-serif;color:var(--accent);margin-bottom:2px}
 .cinfo{margin-top:26px}.plist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.plist b{font-weight:600}#certMine .rbox{max-width:720px}#certMine h3{margin:0}
@@ -759,6 +759,7 @@ main .band{padding-top:16px}
   <div class="wrap">
     <h1><span class="hq">Work in architecture, engineering or construction?</span> See what to learn next for your role</h1>
     <p class="lead">Teams share 3D models full of information. This is called BIM. Get a free step-by-step plan for your career in Italy.</p>
+    <p class="newto" id="newTo"><b>What is BIM?</b> <a href="what-is-bim/">See a simple example</a></p>
     <form class="pick" id="pick" onsubmit="return false">
           <label><span id="l-role">Your role</span>
             <select id="role">
@@ -801,17 +802,17 @@ main .band{padding-top:16px}
           </label>
           </div></details>
     </form>
-    <p class="newto" id="newTo"><b>What is BIM?</b> <a href="what-is-bim/">See a simple example</a></p>
     <div class="floors"><div class="fgrid">
-      <figure><img src="pictures/plan-floors.webp" width="1278" height="1189" alt=""></figure>
+      <figure id="layers"><img src="pictures/building-layers.webp" width="1000" height="1080" alt="One building in three layers: rooms and walls, the steel frame, the air ducts"><figcaption><span>Architecture</span><span>Structure</span><span>MEP systems</span></figcaption></figure>
       <div class="glance">
         <div class="ghead"><h2>Your plan at a glance</h2>
         <p class="snew" id="startNew" hidden></p>
-        <p class="muted sprof" id="startProfile"></p></div>
+        <p class="muted sprof" id="startProfile"></p>
+        <button type="button" class="linkbtn phbtn" id="phBtn" aria-expanded="false" aria-controls="startPreview">See the phases</button></div>
         <ol class="route" id="startPreview"></ol>
       </div></div>
       <p class="rsum" id="startSum"></p>
-      <p class="mcap" id="modelCap">Picture made for this site from a sample model, “Office Building”, by the Institute for Automation and Applied Informatics (IAI) / Karlsruhe Institute of Technology (KIT).</p>
+      <p class="mcap" id="modelCap">Model: BSI (2020) “<a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Test Files</a>”, buildingSMART International, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: colours, roof cut off, layers pulled apart.</p>
     </div>
     <div class="needs" id="needs">
       <h2>What else do you need to know?</h2>
@@ -1108,8 +1109,8 @@ main .band{padding-top:16px}
 <section class="band" id="newsletter" aria-label="Newsletter" hidden>
   <div class="wrap nlbar">
     <div id="nlText"><h2>Get the Bivio BIM newsletter</h2>
-      <p>What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian. I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email.</p>
-      <p class="small muted">Your address is used only for this newsletter. <a href="#about/privacy">Privacy</a></p></div>
+      <p>What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian.</p>
+      <details class="nlmore"><summary>How often, and your address</summary><p>I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email. Your address is used only for this newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
     <a class="btn" id="nlBtn" href="#about/privacy" target="_blank" rel="noopener">Subscribe</a>
   </div>
 </section>
@@ -1150,7 +1151,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-29g"></script>
+<script src="app.js?v=2026-12-29i"></script>
 <script src="game.js?v=2026-12-25b"></script>
 </body>
 </html>

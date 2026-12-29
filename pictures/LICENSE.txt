@@ -1,6 +1,7 @@
-plan-floors.webp: made for this site (rendered in Blender, floors pulled apart, own colours) from the sample model "Office Building" (AC20-Institute-Var-2.ifc)
-by the Institute for Automation and Applied Informatics (IAI) / Karlsruhe Institute of Technology (KIT). Terms on the source page: "unrestricted use", with this source named in publications.
-Source: https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples (checked 29 Dec 2026).
+building-layers.webp: made for this site (rendered in Blender) from three discipline models of the Medical-Dental Clinic sample: Clinic_Architectural.ifc, Clinic_Structural.ifc, Clinic_HVAC.ifc.
+Source: BSI (2020) "Medical-Dental Test Files," buildingSMART International, https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic (checked 29 Dec 2026).
+Licence stated there: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Changes: own colours, roofs, ceilings, ramps and the entrance hall left out, walls cut above the second floor, the three layers pulled apart.
 
 ----
 
