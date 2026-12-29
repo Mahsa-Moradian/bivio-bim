@@ -1,8 +1,7 @@
-hospital-model.webp, hospital-model-800.webp: made for this site (rendered in Blender) from five discipline models of one building: architecture, structure, mechanical, plumbing, electrical.
-Source: Solihin, W. "West Riverside Hospital IFC Models", OpenIFC Model Repository, University of Auckland, https://openifcmodel.cs.auckland.ac.nz/
-Copy used: https://huggingface.co/datasets/sylvainhellin/ifc-bench (project west_riverside_hospital, IFC 2x3 files, downloaded 29 Dec 2026).
-Licence stated in that copy: Creative Commons Attribution 3.0 (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/
-Changes: own colours; part of the roofs, facade, inner walls and ceilings cut away; furniture left out; pipes and electrical parts drawn thicker; pipes and plumbing fixtures above the roof of one wing left out (an extra storey in the plumbing file).
+clinic-model.webp, clinic-model-800.webp: made for this site (rendered in Blender) from five discipline models of one building, the Medical-Dental Clinic: architecture, structure, HVAC, plumbing, electrical.
+Source: BSI (2020) "Medical-Dental Test Files," buildingSMART International, https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic
+Licence stated on that page (read 29 Dec 2026): Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Changes: own colours; roof, ceilings and doors of one side cut away and its walls cut 1.1 m above each floor; pipes and lights drawn thicker; buried pipes, most footings, sockets, switches, taps, wall cupboards, small pipe ends and roof drains left out; equipment that is in two files kept once; two small gaps or overlaps between walls corrected.
 
 ----
 
