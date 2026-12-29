@@ -1890,35 +1890,6 @@
  "changes": [
   {
    "date": "2026-12-29",
-   "topic": "Eleven junior and mid-level plans in a better order",
-   "kind": "Plans",
-   "text": "No skill is added or removed; only the order changes. Architecture, junior: drawings come before making families, because views and sheets are the first job. Structure modeler, junior and mid: check your model before you export it to IFC. MEP modeler, mid: advanced Revit comes first, because templates and shared families are the base for parameters. BIM coordinator, junior and mid: model quality comes before clash detection, because clash results on an unchecked model are not reliable. Architecture specialist, mid: point clouds move to the end. This is our judgement on the logic of each job, not a count of adverts. Senior plans do not change.",
-   "effect": "Eleven junior and mid-level plans",
-   "topics": [
-    "arcdocs",
-    "arcfam",
-    "qaqc",
-    "ifc43",
-    "clash",
-    "mepparams",
-    "scan2bim"
-   ],
-   "roles": [
-    "mod-arc",
-    "mod-str",
-    "mod-mep",
-    "spec",
-    "coord"
-   ],
-   "it": {
-    "src": "d5c8e763380c",
-    "topic": "Undici piani junior e di livello intermedio in un ordine migliore",
-    "text": "Nessuna competenza è aggiunta o tolta: cambia solo l’ordine. Architettura, junior: le tavole vengono prima della creazione delle famiglie, perché viste e tavole sono il primo lavoro. Modellatore strutturale, junior e intermedio: controlla il modello prima di esportarlo in IFC. Modellatore MEP, intermedio: Revit avanzato viene per primo, perché template e famiglie condivise sono la base per i parametri. BIM coordinator, junior e intermedio: la qualità del modello viene prima della clash detection, perché i risultati su un modello non controllato non sono affidabili. Specialista di architettura, intermedio: le nuvole di punti passano alla fine. È il nostro giudizio sulla logica di ogni lavoro, non un conteggio di annunci. I piani senior non cambiano.",
-    "effect": "Undici piani junior e di livello intermedio"
-   }
-  },
-  {
-   "date": "2026-12-29",
    "topic": "Six new courses, and one main course for each step",
    "kind": "New courses",
    "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same facts in the same order for every course: level, language, cost, length and account, when the official page states them.",
