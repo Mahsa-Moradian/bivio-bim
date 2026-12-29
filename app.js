@@ -1238,7 +1238,7 @@ function srcType(url){
 const sampleOf = t => { const J = DATA.jobSample; return (J.of || {})[t.id] || J.n; };
 // Job demand: the reason behind the 1-5 rating, from the written rule on the method page (demandBasis in radar.json)
 const demandWhy = t => { const J = DATA.jobSample, n = J && J.counts ? J.counts[t.id] : null; return ({
-  ads: tr(`Share of the sampled job ads: ${n} of ${J ? sampleOf(t) : 0}.`,`Quota degli annunci del campione: ${n} su ${J ? sampleOf(t) : 0}.`),
+  ads: tr(`Share of the sampled job ads: ${n} of ${J ? sampleOf(t) : 0}.`,`Quota degli annunci del campione: ${n} su ${J ? sampleOf(t) : 0}.`) + ((t.only || []).length === 1 && t.demand === 3 && n / sampleOf(t) < 0.1 ? ' ' + tr('It belongs to one discipline, so two ads are enough for a 3.','Riguarda una sola disciplina, quindi per un 3 bastano due annunci.') : ''),
   disc: tr('At least two Italian job ads for this discipline ask for it; the share was not measured.','Almeno due annunci italiani per questa disciplina la chiedono; la quota non è stata misurata.'),
   unmeasured: tr('This skill was not counted in the job-ad sample, so it is rated low until it is measured.','Questa competenza non è stata contata nel campione di annunci, quindi ha una valutazione bassa finché non è misurata.'),
   none: tr('No demand evidence found.','Nessuna evidenza di domanda trovata.')}[t.demandBasis] || ''); };
