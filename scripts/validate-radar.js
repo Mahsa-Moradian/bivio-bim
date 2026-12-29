@@ -43,7 +43,8 @@ for (const topic of data.topics || []){
   }
   { // job demand follows one written rule (see the method page): the count in the job-ad sample decides, when there is one
     const J = data.jobSample, n = J && J.counts ? J.counts[topic.id] : undefined, share = n === undefined ? null : n / ((J.of || {})[topic.id] || J.n);
-    const adScore = share === null ? null : share >= 0.5 ? 5 : share >= 0.25 ? 4 : share >= 0.1 ? 3 : n >= 1 ? 2 : 1;
+    const oneDisc = (topic.only || []).length === 1 && /^mod-/.test(topic.only[0]);   // a skill of a single discipline: two ads are enough for a 3
+    const adScore = share === null ? null : share >= 0.5 ? 5 : share >= 0.25 ? 4 : share >= 0.1 || (oneDisc && n >= 2) ? 3 : n >= 1 ? 2 : 1;
     const want = topic.demandBasis === 'ads' ? adScore : {disc: 3, unmeasured: 2, none: 1}[topic.demandBasis];
     if (want == null) errors.push(`${topic.id}: demandBasis must be ads, disc, unmeasured or none (ads needs a job-ad count)`);
     else if (want !== topic.demand) errors.push(`${topic.id}: demand ${topic.demand} does not follow the rule (${topic.demandBasis} gives ${want})`);

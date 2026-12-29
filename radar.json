@@ -1691,7 +1691,7 @@
    "id": "tekla",
    "topic": "Tekla Structures (steel and concrete models)",
    "cat": "Modelling & coordination",
-   "demand": 2,
+   "demand": 3,
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
@@ -1876,6 +1876,28 @@
   }
  ],
  "changes": [
+ {
+   "date": "2026-12-29",
+   "topic": "Tekla’s job demand and the next Revit course",
+   "kind": "Correction",
+   "text": "Tekla’s job demand goes back from 2 to 3: our rule gives a 3 to a skill of a single discipline with at least two adverts, and 6 of 67 name Tekla. For architectural modelers, a course on Revit families now comes before the exam preparation, because it covers shared families, which are part of the skill.",
+   "effect": "Tekla up one point; no plan changes",
+   "topics": [
+    "tekla",
+    "revit"
+   ],
+   "roles": [
+    "mod-arc",
+    "mod-str",
+    "spec"
+   ],
+   "it": {
+    "src": "dc03013d87b2",
+    "topic": "La domanda di lavoro di Tekla e il prossimo corso di Revit",
+    "text": "La domanda di lavoro di Tekla torna da 2 a 3: la nostra regola dà 3 a una competenza di una sola disciplina con almeno due annunci, e 6 su 67 citano Tekla. Per i modellatori architettonici, un corso sulle famiglie di Revit ora viene prima della preparazione all’esame, perché tratta le famiglie condivise, che fanno parte della competenza.",
+    "effect": "Tekla sale di un punto; nessun piano cambia"
+   }
+  },
   {
    "date": "2026-12-29",
    "topic": "You can skip a course you have already watched",
@@ -6146,9 +6168,9 @@
     ]
    ],
    "all": [
-    "https://www.autodesk.com/learn/ondemand/course/revit-architectural-design-cert-prep",
     "https://www.autodesk.com/learn/ondemand/course/revit-structural-design-cert-prep",
     "https://www.udemy.com/course/build-any-revit-family-tuition-for-all-levels-of-experience/",
+    "https://www.autodesk.com/learn/ondemand/course/revit-architectural-design-cert-prep",
     "https://www.autodesk.com/learn/ondemand/tutorial/enabling-worksharing-and-sharing-project-files"
    ]
   },
