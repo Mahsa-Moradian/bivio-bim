@@ -1546,7 +1546,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Strong",
-   "status": "D.Lgs. 36/2023, Annex I.9, art. 1, c. 8–10: for public works in BIM the client writes the capitolato informativo; bidders answer with the oGI (information management offer) when the tender is awarded on the most economically advantageous offer; the winner writes the pGI (information management plan) after signing the contract and before the work starts, and the client approves it. In the site's sample of public Italian BIM job ads (Dec 2026), 10 of 56 name these documents (EIR, BEP, capitolato, oGI or pGI).",
+   "status": "D.Lgs. 36/2023, Annex I.9, art. 1, c. 8–10: for public works in BIM the client writes the capitolato informativo; bidders answer with the oGI (information management offer) when the tender is awarded on the most economically advantageous offer; the winner writes the pGI (information management plan) after signing the contract and before the work starts, and submits it to the client. In the site's sample of public Italian BIM job ads (Dec 2026), 10 of 56 name these documents (EIR, BEP, capitolato, oGI or pGI).",
    "next": "Take a real public capitolato informativo and write a 2-page oGI outline that answers it.",
    "nextIt": "Prendi un capitolato informativo pubblico reale e scrivi una bozza di oGI di 2 pagine che gli risponda.",
    "sources": [
@@ -1590,8 +1590,8 @@
     "uni11337"
    ],
    "it": {
-    "src": "25b944ed4d47",
-    "status": "D.Lgs. 36/2023, Allegato I.9, art. 1, c. 8–10: per i lavori pubblici in BIM il committente scrive il capitolato informativo; i concorrenti rispondono con l’oGI (offerta di gestione informativa) quando la gara è aggiudicata con l’offerta economicamente più vantaggiosa; l’aggiudicatario scrive il pGI (piano di gestione informativa) dopo la firma del contratto e prima dell’inizio dei lavori, e il committente lo approva. Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 10 su 56 citano questi documenti (EIR, BEP, capitolato, oGI o pGI)."
+    "src": "c0a059af2d1e",
+    "status": "D.Lgs. 36/2023, Allegato I.9, art. 1, c. 8–10: per i lavori pubblici in BIM il committente scrive il capitolato informativo; i concorrenti rispondono con l’oGI (offerta di gestione informativa) quando la gara è aggiudicata con l’offerta economicamente più vantaggiosa; l’aggiudicatario scrive il pGI (piano di gestione informativa) dopo la firma del contratto e prima dell’inizio dei lavori, e lo presenta al committente. Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 10 su 56 citano questi documenti (EIR, BEP, capitolato, oGI o pGI)."
    }
   },
   {
@@ -1876,6 +1876,26 @@
   }
  ],
  "changes": [
+ {
+   "date": "2026-12-29",
+   "topic": "Information requirements and plans (capitolato informativo, oGI, pGI)",
+   "kind": "Correction",
+   "text": "The site said that the client approves the pGI by law. Since 31 December 2024 the law says that the winner submits it to the client; the words about approval were removed. A tender can still ask for approval. A new guide explains the three documents, with a real example.",
+   "effect": "No score change",
+   "topics": [
+    "infoplans"
+   ],
+   "source": [
+    "LavoriPubblici, Annex I.9 before and after D.Lgs. 209/2024",
+    "https://www.lavoripubblici.it/decreto-legislativo-31-marzo-2023-n-36/allegato-i-9-metodi-e-strumenti-di-gestione-informativa-digitale-delle-costruzioni-articolo-43-244"
+   ],
+   "it": {
+    "src": "4032557d5f0b",
+    "topic": "Requisiti e piani informativi (capitolato informativo, oGI, pGI)",
+    "text": "Il sito diceva che per legge il committente approva il pGI. Dal 31 dicembre 2024 la legge dice che l’aggiudicatario lo presenta alla stazione appaltante; le parole sull’approvazione sono state tolte. Una gara può comunque chiederla. Una nuova guida spiega i tre documenti, con un esempio reale.",
+    "effect": "Nessuna variazione di punteggio"
+   }
+  },
   {
    "date": "2026-12-27",
    "topic": "Italian courses for Revit MEP and Revit Structure",
