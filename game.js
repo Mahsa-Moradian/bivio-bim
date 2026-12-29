@@ -342,7 +342,8 @@
   // texts (English in the HTML; Italian set here, also when the language changes)
   function texts(){
     const set = (s, v) => { const el = document.querySelector(s); if (el) el.textContent = v; };
-    ['#pmCardT', '#pmTitle'].forEach(s => { const el = document.querySelector(s); if (el) pixelTitle(el, T('Promoted!', 'Promosso!')); });
+    { const el = document.querySelector('#pmTitle'); if (el) pixelTitle(el, T('Promoted!', 'Promosso!')); }
+    set('#pmTag', T('Mini game', 'Minigioco')); set('#pmCardT', T('Promoted!', 'Promosso!'));
     set('#pmCardP', T('Need a break? Eat pizza. Get promoted.', 'Serve una pausa? Mangia pizza. Fatti promuovere.'));
     set('#pmCardB', T('Play', 'Gioca'));
     const card = document.querySelector('.promocard'); if (card) card.setAttribute('aria-label', T('Optional game', 'Gioco facoltativo'));
