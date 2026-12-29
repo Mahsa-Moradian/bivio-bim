@@ -692,7 +692,7 @@ main .band{padding-top:16px}
 /* lower part: every button on the same left edge as the text above it; only Subscribe is filled. The two boxes reach a little past the text column so that their content keeps that edge */
 .focus .btn,.promocard .btn2{justify-self:start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--ink);font-size:var(--f0);font-weight:600}.focus .btn:hover,.promocard .btn2:hover{background:#e2eaf6}
 .focus{grid-template-columns:minmax(0,1fr);gap:10px}
-.meintro{grid-template-columns:64px minmax(0,1fr)}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}
+.meintro{grid-template-columns:64px minmax(0,1fr);align-items:start}.meintro img{grid-row:1/3;margin-top:5px}.meintro .go3{grid-column:2;justify-self:start}
 .duo{margin-inline:-21px}.duo>*{padding:12px 20px}
 .nlcard{align-content:start}.nlh{grid-column:1/-1}.nlcard #nlGo{grid-area:2/1;margin:0}.nlcard .btn2{min-width:104px}.nlmore{grid-area:2/1/3/3}.nlmore>summary{margin-left:120px;max-width:none}
 .promocard{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}.promocard>div{grid-area:1/1}.promocard .btn2{grid-area:2/1}.promocard .pmart{grid-area:1/2/3/3;align-self:center;width:176px;height:80px}
@@ -710,7 +710,7 @@ main .band{padding-top:16px}
 .ops{grid-template-columns:1fr;gap:2px;margin:8px -8px 0}.o{display:block}.o>button{width:100%;padding:12px 10px;gap:0 14px;grid-template-columns:32px 1fr auto}.o>button>.li{grid-row:1/span 2}.o>button>svg:last-of-type{grid-column:3;grid-row:1/span 2}.o>button>small{grid-column:2}.lk{columns:1;padding:4px 10px 12px 56px}#tp1 .lk{padding:4px 0 8px}
 .kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:15px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
 .focus{grid-template-columns:minmax(0,1fr);margin-top:12px;padding:18px 0}.focus .btn{justify-self:start}.focus h2{font-size:20px;line-height:27px}#madeby h2{font-size:17px;line-height:24px}
-.meintro{gap:0 14px;margin:14px 0 8px;grid-template-columns:64px minmax(0,1fr)}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}.duo{gap:8px;margin-bottom:12px}.duo>*{padding:8px 14px}
+.meintro{gap:0 10px;margin:14px 0 8px;grid-template-columns:56px minmax(0,1fr)}.meintro img{width:56px;height:56px;margin-top:4px}.meintro p{margin-right:-13px;font-size:14px;line-height:20px;text-wrap:wrap}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}.duo{gap:8px;margin-bottom:12px}.duo>*{padding:8px 14px}
 .promocard{gap:12px}.promocard .pmart{width:88px;height:40px}#pmCardP{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 11px;gap:7px}.fguides{column-gap:16px}.flinks{gap:0 12px;font-size:14px}.fb{padding-block:0 20px}.trust{padding-top:6px}
 .top{top:-44px}.top .in{padding-block:0;row-gap:0}.top .brand,.top .lang{height:44px}}
@@ -853,7 +853,7 @@ main .band{padding-top:16px}
     </form>
     </div>
     <div>
-      <div class="bld" id="heroPic"><div class="box"><img class="full" src="../pictures/clinic-layers-full.webp" srcset="../pictures/clinic-layers-full-820.webp 820w, ../pictures/clinic-layers-full.webp 1600w" sizes="(max-width:700px) calc(100vw - 40px), 560px" width="1600" height="1006" fetchpriority="high" alt="Modello 3D di una clinica a due piani, tagliato per mostrare stanze, struttura, canali d’aria principali e grandi macchine"><img class="ly arc" data-n="arc" alt=""><img class="ly str" data-n="str" alt=""><img class="ly mep" data-n="mep" alt=""></div><svg class="ld" aria-hidden="true" focusable="false"></svg><button type="button" class="lb" data-n="mep" aria-pressed="false" tabindex="-1">Impianti</button><button type="button" class="lb" data-n="str" aria-pressed="false" tabindex="-1">Struttura</button><button type="button" class="lb" data-n="arc" aria-pressed="false" tabindex="-1">Architettura</button><button type="button" class="lay" aria-expanded="false" aria-label="Mostra l’edificio a strati" title="Mostra l’edificio a strati"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 4.500-9 4.500-9-4.500z"/><path d="M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500"/></svg></button></div>
+      <div class="bld" id="heroPic"><div class="box"><img class="full" src="../pictures/clinic-layers-full.webp" srcset="../pictures/clinic-layers-full-820.webp 820w, ../pictures/clinic-layers-full.webp 1600w" sizes="(max-width:700px) calc(100vw - 40px), 560px" width="1600" height="1006" fetchpriority="high" alt="Modello 3D di una clinica a due piani, tagliato per mostrare struttura, canali, tubi e luci"><img class="ly arc" data-n="arc" alt=""><img class="ly str" data-n="str" alt=""><img class="ly mep" data-n="mep" alt=""></div><svg class="ld" aria-hidden="true" focusable="false"></svg><button type="button" class="lb" data-n="mep" aria-pressed="false" tabindex="-1">Impianti</button><button type="button" class="lb" data-n="str" aria-pressed="false" tabindex="-1">Struttura</button><button type="button" class="lb" data-n="arc" aria-pressed="false" tabindex="-1">Architettura</button><button type="button" class="lay" aria-expanded="false" aria-label="Mostra l’edificio a strati" title="Mostra l’edificio a strati"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 4.500-9 4.500-9-4.500z"/><path d="M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500"/></svg></button></div>
       <p class="bcap" id="heroCap">Modello IFC: <a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Clinic</a>, buildingSMART, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modificato</p>
     </div>
   </div></div>
@@ -1079,7 +1079,7 @@ main .band{padding-top:16px}
 </main>
 
 <section id="madeby" aria-label="Bivio BIM"><div class="wrap">
-  <div class="meintro onlystart" id="meText"><img src="../mahsa-moradian.jpg" width="56" height="56" loading="lazy" alt="Ritratto di Mahsa Moradian"><p>Mahsa Moradian, laurea magistrale in Building and Architectural Engineering, Politecnico di Milano.</p><a class="go3" href="#about">Leggi la mia storia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+  <div class="meintro onlystart" id="meText"><img src="../mahsa-moradian-round.jpg" width="56" height="56" loading="lazy" alt="Ritratto di Mahsa Moradian"><p>Mahsa Moradian, laurea magistrale in Building and Architectural Engineering, Politecnico di Milano.</p><a class="go3" href="#about">Leggi la mia storia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
   <div class="duo">
   <div class="nlcard" id="newsletter" role="group" aria-label="Newsletter">
     <div id="nlText"><div class="nlh"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 11.500h31v22h-31zM6.500 11.500L22 25l15.500-13.500M6.500 33.500l11.500-12M37.500 33.500L26 21.500"/><path class="h" d="M19 29.500h6"/></svg><h2>Newsletter di Bivio BIM</h2></div><details class="nlmore"><summary>Dettagli e privacy<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p>Le novità del BIM in Italia: norme, strumenti e cosa chiedono gli annunci di lavoro. Gratis, in italiano o in inglese.</p><p>Scrivo solo quando ci sono novità, mai più di una volta ogni due settimane. Puoi disiscriverti da ogni email. Il tuo indirizzo serve solo per questa newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
@@ -1122,7 +1122,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-30d"></script>
+<script src="../app.js?v=2026-12-30e"></script>
 <script src="../game.js?v=2026-12-29a"></script>
 </body>
 </html>
