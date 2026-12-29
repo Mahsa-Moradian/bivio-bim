@@ -664,6 +664,10 @@ main .band{padding-top:16px}
 :is(.more,.st details,.nlmore,.gfold,.hiw)>summary::before{content:"";flex:none;width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:rotate(-45deg)}
 :is(.more,.st details,.nlmore,.gfold,.hiw)[open]>summary::before{transform:rotate(45deg)}
 .sprof{font-size:17px;color:var(--soft)}#v-start .ghead p{margin-top:8px}.ghead p:empty{display:none}.snew{font-size:17px;line-height:24px}
+/* "In focus": one slim line under the form, as wide as the window; on a phone it comes before the picture */
+.focus{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 32px;align-items:center;min-height:86px;padding:14px 0;background:#17303f;box-shadow:0 0 0 100vmax #17303f;clip-path:inset(0 -100vmax)}
+.focus[hidden]{display:none}.focus .fl{font-size:17px;line-height:24px;font-weight:600;color:#9cc2ff}.focus h2{font-size:22px;line-height:28px}.focus .ft{font-size:17px;line-height:24px}.focus a{font-size:17px;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.hero:has(.focus:not([hidden])){padding-bottom:0}
 /* the three phases */
 .tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;position:relative}
 .tl::before{content:"";position:absolute;left:24px;width:calc(66.66% + 16px);top:22px;height:3px;background:var(--accent);transform-origin:0 0}
@@ -709,6 +713,7 @@ footer summary{color:#fff;font-weight:500;min-height:32px}footer .gfold>summary{
 footer .credit{grid-column:1/-1;max-width:760px;font-size:14px;line-height:22px;border-top:1px solid #35536a;padding-top:24px;margin-top:16px}
 @media(max-width:1200px){#v-start .pick>label{grid-column:1/-1}#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}#v-start h1{font-size:44px;line-height:52px}.hero .wrap{gap:32px}}
 @media(max-width:900px){.hero .wrap,.needs,#madeby>.wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+.focus{grid-row:auto}.hero:has(.focus:not([hidden])){padding-bottom:28px}
 .sec{padding-block:56px}.game{padding-top:0;padding-bottom:40px}.hpic{margin:0 -8px;max-width:640px}.photo{order:-1;height:180px;object-position:70% 30%}#madeby>.wrap{gap:32px}
 .tl{display:block;margin-top:28px}.tl::before{display:none}.st{padding:0 0 24px 56px}
 .fend{display:none}.vend{display:block}.st:last-child{padding-bottom:12px}
@@ -718,6 +723,7 @@ footer .credit{grid-column:1/-1;max-width:760px;font-size:14px;line-height:22px;
 #v-start .sec h2{font-size:30px;line-height:36px}#v-start h1{font-size:34px;line-height:40px}#v-start h1 .hq{display:none}#v-start .lead{font-size:18px;line-height:26px;margin-top:10px}
 .hero{padding-block:16px 28px}.hero .wrap{gap:24px}.pane{margin-top:12px;padding:14px 16px;gap:10px}.pane label{line-height:20px;gap:4px}.pane select,.pane .go .btn{min-height:48px;font-size:18px}
 #v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}.pane.three{column-gap:10px}.pane.three #sysW select,.pane.three #levelW select{padding-inline:10px 24px;font-size:17px;background-position:right 9px center}#v-start .pane.three{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.focus{grid-template-columns:minmax(0,1fr);gap:0;min-height:190px;padding:12px 0 4px}.focus h2{font-size:20px;line-height:26px;margin:2px 0 4px}
 .st h3{font-size:22px;line-height:28px}.sk{margin-top:10px}.sk+.sk{margin-top:6px}.st:not(:has(details[open]),.ok) .sk .d,.glance:not(.mine) .st:not(:has(details[open])) .sk .n{display:none}.st details{margin-top:10px}
 .fcourse{display:block;padding:16px 20px}.fcourse #startSum{margin-top:4px}
 .ngrid{gap:12px;margin-top:20px;grid-auto-rows:auto}.ngrid a{padding:16px 20px}.ngrid b{font-size:22px;line-height:28px}.ngrid a>span{margin-top:4px}
@@ -848,6 +854,8 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
           </div></details>
     </form>
     </div>
+    <!-- one topic at a time: "inFocus" in radar.json, filled by renderFocus() in app.js -->
+    <aside class="focus" id="inFocus" aria-labelledby="focusL"></aside>
     <div class="hpic" id="heroPic"><img src="pictures/clinic-model.webp" srcset="pictures/clinic-model-800.webp 800w, pictures/clinic-model.webp 1480w" sizes="(max-width:900px) 100vw, 47vw" width="1480" height="709" fetchpriority="high" alt="Cutaway 3D model of a two-storey clinic: white walls and roofs, blue steel frame, orange air ducts, green pipes, yellow lights"></div>
   </div></div>
   <div class="sec"><div class="wrap">
@@ -1000,7 +1008,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
     </nav>
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="problems">
-      <p class="icard topic" id="topicCard"><span><span class="small muted">In focus</span><br><b><a href="ai-revit-dynamo/">AI in Revit and Dynamo: what really helps today?</a></b><br>What works, what does not, what I tried and what others did.</span></p>
+      <p class="icard topic" id="topicCard"></p>
       <p class="muted intro">The problems of your role come first: why each one matters, what you can do without buying anything, and which tools can help. <b>We have not installed or tested the tools:</b> try them on a copy of your file first.</p>
       <button type="button" class="savebtn ftog" data-ftog="hwrap" aria-expanded="false" aria-controls="hwrap"></button>
       <div class="fwrap" id="hwrap"><div class="filters" id="hfilters" role="group" aria-label="Role or discipline"></div></div>
@@ -1198,7 +1206,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-29p"></script>
+<script src="app.js?v=2026-12-29r"></script>
 <script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>
