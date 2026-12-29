@@ -1,6 +1,18 @@
 {
  "lastReview": "2026-12-23",
  "country": "Italy",
+ "inFocus": {
+  "en": {
+   "title": "AI in Revit and Dynamo: what really helps today?",
+   "text": "What works, what does not, what I tried and what others did.",
+   "link": "ai-revit-dynamo/"
+  },
+  "it": {
+   "title": "AI in Revit e Dynamo: che cosa aiuta davvero oggi?",
+   "text": "Che cosa funziona, che cosa no, che cosa ho provato io e che cosa hanno fatto gli altri.",
+   "link": "it/ai-revit-dynamo/"
+  }
+ },
  "topics": [
   {
    "id": "iso19650",
