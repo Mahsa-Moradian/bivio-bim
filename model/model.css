@@ -49,7 +49,7 @@ dialog{width:min(520px,calc(100% - 32px));border:0;border-radius:14px;padding:24
 /* one row: disciplines on the left, two small icons on the right */
 #tools,main #tools{left:10px;right:10px;top:6px;display:flex;flex-wrap:nowrap;align-items:center;gap:4px;pointer-events:none}#tools button{pointer-events:auto;min-height:44px;display:flex;align-items:center;background:rgba(255,255,255,.9)}
 #tools .chip{gap:5px;padding:0 9px;font-size:15px;white-space:nowrap;color:var(--mut);border:1px solid var(--line);border-radius:12px}.chip svg{width:18px;height:18px;flex:none;fill:none;stroke:#7A8896;stroke-width:1.8}.chip[aria-pressed=true]{color:var(--ink)!important;background:#fff!important}.chip[aria-pressed=true] .lid{fill:var(--ink);stroke:var(--ink)}.chip[aria-pressed=true] .on{fill:#fff;stroke:#fff}.chip[aria-pressed=true] .off,.chip[aria-pressed=false] .on{display:none}
-.chip[aria-busy=true] svg{animation:wait .9s ease-in-out infinite alternate}@keyframes wait{to{opacity:.2}}
+.chip[aria-busy=true] svg{visibility:hidden}#tools .chip{position:relative}.chip[aria-busy=true]::before{content:'';position:absolute;left:10px;top:50%;width:14px;height:14px;margin-top:-7px;border:2px solid var(--line);border-top-color:var(--deep);border-radius:50%;animation:wait .9s linear infinite}@keyframes wait{to{transform:rotate(1turn)}}
 #tools .ico{width:42px;padding:0;justify-content:center;border:0;color:var(--deep);border-radius:12px}#list-on{margin-left:auto}.ico svg,#credit svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#tools .ico[aria-expanded=true]{background:var(--tint)}#tools .ico[aria-expanded=true] svg{transform:none}
 #credit{width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center;right:4px;bottom:4px;background:none;color:var(--mut)}
 main #tree{top:56px;border-top:1px solid var(--line)}main #bar,main[data-open] #bar{top:56px}
@@ -59,6 +59,15 @@ main #tree{top:56px;border-top:1px solid var(--line)}main #bar,main[data-open] #
 @media(max-width:800px){main #tree{top:auto;height:calc(100% - 56px)}main #bar,main[data-open] #bar{left:10px}#card,main[data-open] #card{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom))}}
 @media(max-width:400px){#tools,main #tools{left:8px;right:4px;gap:3px}#tools .chip{padding:0 7px;gap:4px;font-size:14px}.chip svg{width:17px;height:17px}#tools .ico{width:38px}}
 @media(max-width:374px){#tools .chip{padding:0 5px;gap:3px}.chip svg{width:15px;height:15px}#tools .ico{width:34px}}
-@media(prefers-reduced-motion:reduce){.chip[aria-busy=true] svg{animation:none;opacity:.4}}
+@media(prefers-reduced-motion:reduce){.chip[aria-busy=true]::before{animation:none}}
 
 #nojs{position:absolute;inset:40% 16px auto;text-align:center;z-index:2}
+
+/* what the page is, above the buttons; what to do, below the model (the card takes its place) */
+#intro{flex:none;padding:12px 20px 0;font-size:20px;line-height:26px}main{display:flex;flex-direction:column}#stage{position:relative;inset:auto;flex:1;min-height:0}
+#next{display:inline-flex;align-items:center;min-height:32px;color:var(--link);font-weight:600}
+#hint{flex:none;padding:6px 20px calc(6px + env(safe-area-inset-bottom));font-size:15px;line-height:20px;color:var(--mut)}main:has(#card:not([hidden])) #hint{visibility:hidden}
+@media(max-width:800px){#intro{padding:8px 12px 0;font-size:18px;line-height:24px}#hint{padding:2px 12px calc(2px + env(safe-area-inset-bottom));font-size:14px;line-height:18px}}
+@media(max-width:374px){#hint{letter-spacing:-.01em}}
+@media(max-width:400px){#tools .chip[aria-busy=true]::before{left:7px;width:13px;height:13px;margin-top:-6.5px}}
+@media(max-width:374px){#tools .chip[aria-busy=true]::before{left:5px}}
