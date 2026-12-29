@@ -26,6 +26,16 @@ function isDate(value){
 if (!/^20\d{2}-\d{2}-\d{2}$/.test(data.lastReview)) errors.push('lastReview must be a YYYY-MM-DD date');
 if (data.country !== 'Italy') errors.push('country must be Italy');
 
+// "In focus" on the first page: one short topic in both languages, with a link that exists. Without inFocus the strip is not shown
+if (data.inFocus) for (const l of ['en','it']){
+  const f = data.inFocus[l] || {}, n = `inFocus ${l}`;
+  for (const [k, max] of [['title', 70], ['text', 110], ['link', Infinity]]){
+    if (typeof f[k] !== 'string' || !f[k].trim()) errors.push(`${n}: missing ${k}`);
+    else if (f[k].length > max) errors.push(`${n}: ${k} has ${f[k].length} characters, ${max} at most, so that the strip stays slim`);
+  }
+  if (f.link && !/^(https:\/\/|#)/.test(f.link) && !(/^[a-z0-9-]+\/([a-z0-9-]+\/)?$/.test(f.link) && fs.existsSync(path.join(root, f.link, 'index.html')))) errors.push(`${n}: link must be a page of the site, such as "ai-revit-dynamo/" ("it/ai-revit-dynamo/" for Italian), a section such as "#new/tools", or an https:// address`);
+}
+
 const ids = new Set();
 for (const topic of data.topics || []){
   if (ids.has(topic.id)) errors.push(`duplicate topic id: ${topic.id}`);
