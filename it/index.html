@@ -677,18 +677,31 @@ main .band{padding-top:16px}
 .focus{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 60px;margin-top:22px;padding:22px 0;border-block:1px solid var(--line)}.focus[hidden]{display:none}.focus .fl{display:block;font-size:var(--f1);line-height:var(--h1);font-weight:600;color:#1d3c63}.focus h2{font-size:21px;line-height:30px;margin-bottom:2px}.focus p{color:var(--soft)}.focus .btn{color:#fff;min-height:48px;display:inline-flex;align-items:center}
 /* who makes it, newsletter, game */
 :is(.onlystart,#newsletter,#game)[hidden]{display:none!important}
-.meintro{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:0 18px;align-items:center;margin:26px 0}.meintro img{width:56px;height:56px;border-radius:12px;object-fit:cover}.meintro p{font-size:var(--f0);line-height:28px}
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-bottom:36px}.duo:not(:has(>:not([hidden]))){display:none}#madeby:not(:has(.meintro:not([hidden]))) .duo{margin-top:36px}
-.duo>*{border:1px solid var(--line);border-radius:12px;padding:24px 28px}#madeby h2{font-size:21px;line-height:30px;text-wrap:balance}.duo p{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
-.nlcard{display:flex;flex-direction:column;align-items:flex-start}.nlh{display:flex;align-items:center;gap:10px;margin:0 0 8px -6px}.nlh .li{width:40px;height:40px}.nlcard #nlGo{margin-top:auto}
-.nlmore{margin-bottom:10px;font-size:var(--f0);line-height:var(--h0)}:is(.nlmore,footer details)>summary{display:flex;align-items:center;gap:8px;width:fit-content;min-height:44px;font-weight:600;cursor:pointer;list-style:none}:is(.nlmore,footer details)>summary::-webkit-details-marker{display:none}.nlmore p{padding-bottom:10px}
-.promocard{display:grid;grid-template-columns:auto 1fr;gap:0 28px;height:100%;align-content:center;align-items:center}.promocard .pmart{grid-row:1/3;width:220px;height:100px;margin:0}.promocard .btn2{justify-self:start;margin-top:14px}#game .pmtag{font-weight:600;color:#1d3c63}
+.meintro{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:0 18px;align-items:center;margin:16px 0}.meintro img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}.meintro p{font-size:var(--f0);line-height:var(--h0)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:20px}.duo:not(:has(>:not([hidden]))){display:none}#madeby:not(:has(.meintro:not([hidden]))) .duo{margin-top:24px}
+.duo>*{border:1px solid var(--line);border-radius:12px;padding:12px 20px}#madeby h2{font-size:18px;line-height:26px}.duo p{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
+.nlcard{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;gap:0 12px}#nlText{display:contents}.nlh{grid-column:1/-1;display:flex;align-items:center;gap:10px}.nlh .li{width:32px;height:32px;margin-left:-4px}.nlcard #nlGo{grid-area:2/2;z-index:1}.nlcard .btn2,.promocard .btn2{min-height:44px;padding:0 18px;font-size:var(--f0)}
+.nlmore{grid-area:2/1/3/3;font-size:var(--f0);line-height:var(--h0)}.nlmore>summary{max-width:calc(100% - 104px)}:is(.nlmore,footer details)>summary{display:flex;align-items:center;gap:8px;width:fit-content;min-height:44px;font-weight:600;cursor:pointer;list-style:none}:is(.nlmore,footer details)>summary::-webkit-details-marker{display:none}.nlmore p{padding-top:8px}
+.promocard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;height:100%;align-items:center;justify-content:start}.promocard .pmart{width:132px;height:60px;margin:0}#game #pmCardP{font-size:15px;line-height:20px}
+#game .pmtag{font-weight:600;color:#1d3c63}
 /* footer: feedback, then guides and facts about the site */
-#foot{padding:0;font-size:var(--f0);line-height:var(--h0)}.fa{border-top:1px solid var(--line);padding:18px max(5vw,20px)}#useful{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#useful h3{font-size:var(--f0);line-height:var(--h0);margin-right:8px}#usefulBtns{display:flex;gap:8px;margin:0}#usefulBtns[hidden]{display:none}
+#foot{padding:0;font-size:var(--f0);line-height:var(--h0)}.fa{border-top:1px solid var(--line);padding:8px max(5vw,20px)}#useful{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#useful h3{font-size:var(--f0);line-height:var(--h0);margin-right:8px}#usefulBtns{display:flex;gap:8px;margin:0}#usefulBtns[hidden]{display:none}
 #usefulBtns button,footer .fbk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--btn2);color:var(--ink);font:600 var(--f0) "Source Sans 3",sans-serif;text-decoration:none!important;cursor:pointer}.th{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5}[data-v=no] .th{transform:rotate(180deg)}
-.fb{box-sizing:content-box;display:grid;grid-template-columns:1fr 1fr;gap:0 64px;padding:18px max(5vw,20px) 44px;position:relative}.fb::before{content:"";position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);border-top:1px solid var(--line)}footer{overflow-x:clip}
-.fguides{list-style:none;padding:0 0 8px;columns:2;column-gap:24px}.fguides a{display:inline-flex;align-items:center;min-height:40px}.hiw ul{padding:0 0 10px 20px;display:grid;gap:8px}.flinks{display:flex;flex-wrap:wrap;gap:0 24px}.flinks a{display:inline-flex;align-items:center;min-height:44px}.trust,.credit{color:var(--soft)}.trust{padding-top:10px}.fcred>summary{font-weight:400;color:var(--soft)}
-@media(max-width:1000px){.hero>.wrap{gap:28px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.meintro p{font-size:var(--f1);line-height:var(--h1)}.meintro br{display:none}.fb{grid-template-columns:1fr}.promocard{gap:10px 24px}.promocard>div{grid-column:1/-1;grid-row:1}.promocard .pmart{grid-row:2;width:176px;height:80px}.promocard .btn2{margin:0}}
+.fb{box-sizing:content-box;display:grid;grid-template-columns:1fr 1fr;gap:0 64px;padding:6px max(5vw,20px) 24px;position:relative}.fb::before{content:"";position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);border-top:1px solid var(--line)}footer{overflow-x:clip}
+.fguides{list-style:none;padding:0 0 8px;columns:2;column-gap:24px}.fguides a{display:inline-flex;align-items:center;min-height:44px}.fb>div:first-child{display:flex;flex-wrap:wrap;gap:0 28px;align-content:start}.fb details[open],.flinks{flex:1 0 100%}.hiw ul{padding:0 0 10px 20px;display:grid;gap:8px}.flinks{display:flex;flex-wrap:wrap;gap:0 24px}.flinks a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.trust,.credit{color:var(--soft)}.trust{padding-top:10px}.fb>div:last-child{font-size:14px;line-height:20px}.fcred>summary{font-weight:400;color:var(--soft)}
+/* lower part: every button on the same left edge as the text above it; only Subscribe is filled. The two boxes reach a little past the text column so that their content keeps that edge */
+.focus .btn,.promocard .btn2{justify-self:start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--ink);font-size:var(--f0);font-weight:600}.focus .btn:hover,.promocard .btn2:hover{background:#e2eaf6}
+.focus{grid-template-columns:minmax(0,1fr);gap:10px}
+.meintro{grid-template-columns:64px minmax(0,1fr)}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}
+.duo{margin-inline:-21px}.duo>*{padding:12px 20px}
+.nlcard{align-content:start}.nlh{grid-column:1/-1}.nlcard #nlGo{grid-area:2/1;margin:0}.nlcard .btn2{min-width:104px}.nlmore{grid-area:2/1/3/3}.nlmore>summary{margin-left:120px;max-width:none}
+.promocard{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}.promocard>div{grid-area:1/1}.promocard .btn2{grid-area:2/1}.promocard .pmart{grid-area:1/2/3/3;align-self:center;width:176px;height:80px}
+.nlcard{grid-template-rows:1fr auto;row-gap:4px}.nlh{align-self:start}.promocard>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}#pmCardP{flex-basis:100%}
+@media(max-width:700px){#madeby .duo{margin-inline:-13px}#madeby .duo>*{padding:8px 12px}#game .promocard{gap:0 12px}#game .pmart{width:132px;height:60px}}
+/* everything you can tap is at least 44 px high: links inside a text get the room without moving the lines */
+.top .brand{min-height:44px}.lang button{min-height:44px;min-width:44px}.tabs a{min-height:44px;min-width:44px;justify-content:center}
+:is(.lead,.bcap,.nlmore p,.hiw li,.credit,#startNew,#startSum,#usefulThanks) a{padding-block:12px}
+@media(max-width:1000px){.hero>.wrap{gap:28px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}}
 @media(max-width:700px){:root{--f1:17px;--h1:26px;--f0:15px;--h0:22px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
 .hero{padding:14px 0 6px}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:14px}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
 .pick{gap:8px;margin-top:14px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:54px}
@@ -696,9 +709,11 @@ main .band{padding-top:16px}
 .row{justify-content:space-between;gap:0;margin:0 -10px}.row button{flex-direction:column;gap:6px;min-height:0;padding:10px;font-size:15px;line-height:22px}.li{width:40px;height:40px}
 .ops{grid-template-columns:1fr;gap:2px;margin:8px -8px 0}.o{display:block}.o>button{width:100%;padding:12px 10px;gap:0 14px;grid-template-columns:32px 1fr auto}.o>button>.li{grid-row:1/span 2}.o>button>svg:last-of-type{grid-column:3;grid-row:1/span 2}.o>button>small{grid-column:2}.lk{columns:1;padding:4px 10px 12px 56px}#tp1 .lk{padding:4px 0 8px}
 .kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:15px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
-.focus{grid-template-columns:minmax(0,1fr);margin-top:12px;padding:18px 0}.focus .btn{justify-self:start}.focus h2,#madeby h2{font-size:20px;line-height:27px}
-.meintro{gap:0 16px;align-items:start;margin:20px 0 16px;grid-template-columns:56px minmax(0,1fr)}.meintro img{margin-top:5px}.meintro .go3{grid-column:2}.duo{gap:12px;margin-bottom:24px}.duo>*{padding:18px 20px}.promocard{gap:12px 16px}.promocard .pmart{width:132px;height:60px}
-#useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 11px;gap:7px}.fguides{column-gap:16px}.flinks{gap:0 18px}.fb{padding-block:12px 40px}}
+.focus{grid-template-columns:minmax(0,1fr);margin-top:12px;padding:18px 0}.focus .btn{justify-self:start}.focus h2{font-size:20px;line-height:27px}#madeby h2{font-size:17px;line-height:24px}
+.meintro{gap:0 14px;margin:14px 0 8px;grid-template-columns:64px minmax(0,1fr)}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}.duo{gap:8px;margin-bottom:12px}.duo>*{padding:8px 14px}
+.promocard{gap:12px}.promocard .pmart{width:88px;height:40px}#pmCardP{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 11px;gap:7px}.fguides{column-gap:16px}.flinks{gap:0 12px;font-size:14px}.fb{padding-block:0 20px}.trust{padding-top:6px}
+.top{top:-44px}.top .in{padding-block:0;row-gap:0}.top .brand,.top .lang{height:44px}}
 /* motion: short, and only as an answer to a tap or once on arrival; nothing with "reduce motion" */
 @media(prefers-reduced-motion:no-preference){.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
 :is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,#usefulBtns button){transition:transform .2s ease-out,background-color .2s}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,#usefulBtns button):active{transform:scale(.975)}}
@@ -1064,10 +1079,10 @@ main .band{padding-top:16px}
 </main>
 
 <section id="madeby" aria-label="Bivio BIM"><div class="wrap">
-  <div class="meintro onlystart" id="meText"><img src="../mahsa-moradian.jpg" width="56" height="56" loading="lazy" alt="Ritratto di Mahsa Moradian"><p>Mahsa Moradian, laurea magistrale in Building and Architectural Engineering, Politecnico di Milano. <br>Un percorso BIM chiaro per l’Italia.</p><a class="go3" href="#about">Leggi la mia storia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+  <div class="meintro onlystart" id="meText"><img src="../mahsa-moradian.jpg" width="56" height="56" loading="lazy" alt="Ritratto di Mahsa Moradian"><p>Mahsa Moradian, laurea magistrale in Building and Architectural Engineering, Politecnico di Milano.</p><a class="go3" href="#about">Leggi la mia storia<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
   <div class="duo">
   <div class="nlcard" id="newsletter" role="group" aria-label="Newsletter">
-    <div id="nlText"><div class="nlh"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 11.500h31v22h-31zM6.500 11.500L22 25l15.500-13.500M6.500 33.500l11.500-12M37.500 33.500L26 21.500"/><path class="h" d="M19 29.500h6"/></svg><h2>Iscriviti alla newsletter di Bivio BIM</h2></div><p>Le novità del BIM in Italia: norme, strumenti e cosa chiedono gli annunci di lavoro. Gratis, in italiano o in inglese.</p><details class="nlmore"><summary>Frequenza e uso dell’indirizzo<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p>Scrivo solo quando ci sono novità, mai più di una volta ogni due settimane. Puoi disiscriverti da ogni email. Il tuo indirizzo serve solo per questa newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
+    <div id="nlText"><div class="nlh"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 11.500h31v22h-31zM6.500 11.500L22 25l15.500-13.500M6.500 33.500l11.500-12M37.500 33.500L26 21.500"/><path class="h" d="M19 29.500h6"/></svg><h2>Newsletter di Bivio BIM</h2></div><details class="nlmore"><summary>Dettagli e privacy<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p>Le novità del BIM in Italia: norme, strumenti e cosa chiedono gli annunci di lavoro. Gratis, in italiano o in inglese.</p><p>Scrivo solo quando ci sono novità, mai più di una volta ogni due settimane. Puoi disiscriverti da ogni email. Il tuo indirizzo serve solo per questa newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
     <p id="nlGo"><a class="btn2 go" id="nlBtn" href="https://f4856fb9.sibforms.com/serve/MUIFAEXo8ZymHUhnElCF613j-G0whV615uthHXTaQ5oHB_ywNmY2RytVjCXfbaTMRBfvAGxcdlJD35VWU5ibwGNQrcUqolus3E60wey1qMJ9gTjPh5WJUKAsH-oEobI1hD_RdH9X0CNJgciDwL__ZnB4k4Zo8tfy1jsj6JAl1rBFDzwSzmkD_b0R4jJwaD9yYiLYTnDRWVfuwLBqqg==" target="_blank" rel="noopener">Iscriviti</a></p>
   </div>
   <div class="onlystart" id="game">
@@ -1107,7 +1122,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-30b"></script>
+<script src="../app.js?v=2026-12-30c"></script>
 <script src="../game.js?v=2026-12-29a"></script>
 </body>
 </html>
