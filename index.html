@@ -53,7 +53,7 @@ select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px soli
 @media(min-width:641px){.pick{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
 #radar{width:100%;height:auto;display:block}
 #radar text{font:600 11px "Source Sans 3",sans-serif;fill:var(--soft)}
-#radar .cat{font:600 17px "Source Sans 3",sans-serif;fill:var(--ink)}
+#radar .cat{font:600 15px "Source Sans 3",sans-serif;fill:var(--ink)}
 #radar .ring{font:600 12px "Source Sans 3",sans-serif;fill:var(--soft)}
 #radar .num{font:700 12px "Source Sans 3",sans-serif;fill:var(--on);pointer-events:none}
 #radar .num.dark{fill:var(--onIgnore)}
@@ -289,23 +289,22 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 #radarKey{display:block}
 .onlyphone{display:none}
 /* phones: the drawing shows four groups of skills, the six steps of the plan with large numbers and the others as small dots; the names are in the list */
-@media(max-width:640px){.onlyphone{display:block;margin:0 0 6px}.notphone{display:none}.panel[data-sub=radar]:not([hidden]){display:flex;flex-direction:column;gap:18px}.panel[data-sub=radar] .grid2,.panel[data-sub=radar] .grid2>div:last-child{display:contents}#radarPhone{order:1}.panel[data-sub=radar] .grid2>div:first-child{order:2}#rcard{order:3}#radarKey{order:4;margin-top:0}#radarKey .kchips{grid-template-columns:1fr}#radarKey button{min-height:44px;font-size:14px;padding:6px 14px}#radarKey .kn{display:none}#radarKey .kn.pl{display:grid;font-size:12px}.legend .lg-rm{display:none}}
+@media(max-width:640px){.onlyphone{display:block;margin:0 0 6px}.notphone{display:none}.panel[data-sub=radar]:not([hidden]){display:flex;flex-direction:column;gap:18px}.panel[data-sub=radar] .grid2,.panel[data-sub=radar] .grid2>div:last-child{display:contents}#radarPhone{order:1}.panel[data-sub=radar] .grid2>div:first-child{order:2}#rcard{order:3}#radarKey{order:4;margin-top:0}#radarKey .kchips{grid-template-columns:1fr}#radarKey button{min-height:44px;font-size:16px;padding:6px 14px}#radarKey .kn{display:none}#radarKey .kn.pl{display:grid}.legend .lg-rm{display:none}}
 .kgrp+.kgrp{margin-top:20px}
 .kchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px 12px}
 .kchips button{width:auto;grid-template-columns:none}
-.kchips button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;min-height:32px;text-align:left}
+.kchips button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;line-height:1.35;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;min-height:32px;text-align:left}
 .kchips button:hover{border-color:var(--accent)}
 .kchips button[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);font-weight:600}
 .kchips .kd{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
 .kchips .kr .ic{width:14px;height:14px;color:var(--accent)}
-#radar .halo{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-dasharray:3 3}
 #radar .dot.sel .core{stroke:var(--ink);stroke-width:4}
 #radar .dot{transition:transform .15s}
-#radar .dn{font:800 13px "Source Sans 3",sans-serif;fill:#fff;pointer-events:none}
+#radar .dn{font:700 14px "Source Sans 3",sans-serif;fill:#fff;pointer-events:none}#radar .inr .dn{font-size:17px}
 #radar .dn.dk{fill:var(--ink)}
-#radar .ring{font:800 21px "Source Sans 3",sans-serif!important}
-@media(max-width:640px){#radar .ring{font-size:19px!important;letter-spacing:.02em}#radar .dn{font-size:22px}#radar .cat{font-size:20px}}
-.kchips .kn{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 4px;border-radius:999px;background:var(--c);color:var(--on);font-size:12px;font-weight:800;margin-right:6px;flex:none}.kchips .kn.dark{color:var(--onIgnore)}
+#radar .ring{font:800 16px "Source Sans 3",sans-serif!important}
+@media(max-width:640px){#radar .ring{font-size:19px!important;letter-spacing:.02em}#radar .inr .dn{font-size:22px}#radar .cat{font-size:20px}}
+.kchips .kn{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:999px;background:var(--c);color:var(--on);font-size:14px;font-weight:700;margin-right:4px;flex:none}.kchips .kn.dark{color:var(--onIgnore)}
 .knownbtn[aria-pressed="true"]{background:var(--a2);border-color:var(--accent)}
 .linkbtn{background:none;border:0;padding:0;font:inherit;font-size:14px;color:var(--accent);text-decoration:underline;cursor:pointer}
 .evid{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:10px}
@@ -570,8 +569,8 @@ main .band{padding-top:16px}
 .seg a{padding:8px 18px;border-radius:8px;font-weight:600;font-size:14px;color:var(--soft);text-decoration:none}.seg a[aria-current]{background:var(--a2);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.seg button{min-width:52px;min-height:44px;border:0;border-radius:8px;background:none;font:600 16px/1 "Source Sans 3",sans-serif;color:var(--soft);cursor:pointer}.seg button[aria-pressed=true]{background:var(--a2);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.pace{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 10px;font-weight:600}.pace[hidden]{display:none}.pace .seg{margin:0}@media(max-width:640px){.pace{gap:8px 10px;flex-wrap:nowrap;justify-content:space-between}.pace .seg{width:auto;flex:none}.pace .seg button{min-width:44px}}.ptime{font-weight:500;color:var(--soft)}
 .seg button:focus-visible,.seg a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .planone{max-width:760px}#planEnd{margin:18px 0}#planEnd .btn{border:0;cursor:pointer;font:inherit;font-weight:600}#planSave{max-width:760px;margin-bottom:26px}.cnone{grid-column:1/-1;margin-top:18px}
-#filterNote{margin:-4px 0 14px}@media(max-width:640px){.rsub{display:flex;flex-wrap:nowrap;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}.rsub a{flex:1 0 min-content;display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;font-size:13.5px;line-height:1.2;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:6px 4px}.rsub a[aria-current]{border-bottom-color:var(--accent)}#filters{gap:6px;margin:12px 0}#filters button{font-size:14px;padding:0 11px}}@media(max-width:374px){.rsub{flex-wrap:wrap}}
-@media(max-width:640px){#v-plan .vhead .profile{flex-basis:100%}.psub{display:flex;flex-wrap:nowrap;gap:2px;border-bottom:1px solid var(--line)}.psub a{flex:auto;text-align:center;font-size:16px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:10px 3px}.psub a[aria-current]{border-bottom-color:var(--accent)}.seg{display:flex}.seg a{flex:auto;text-align:center;padding:9px 8px}}@media(max-width:359px){.seg a{font-size:13px;padding:9px 4px}}
+#filterNote{margin:-4px 0 14px}@media(max-width:640px){#filters{gap:6px;margin:12px 0}#filters button{font-size:14px;padding:0 11px}}
+@media(max-width:640px){#v-plan .vhead .profile{flex-basis:100%}.seg{display:flex}.seg a{flex:auto;text-align:center;padding:9px 8px}}@media(max-width:359px){.seg a{font-size:13px;padding:9px 4px}}
 .howstar{color:var(--accent);white-space:nowrap}.howstar .ic{margin-right:4px}
 [data-sub=saved] .rbox{max-width:560px}
 .rsaved{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
@@ -635,7 +634,7 @@ main .band{padding-top:16px}
 #v-start,#madeby,footer{padding-inline:max(5vw,20px)}#v-start>.hero>.wrap,#v-start>.wrap,#madeby>.wrap,footer .wrap{max-width:1200px}
 .btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--btn2);color:var(--btn2t);font:600 17px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}.btn2:hover{text-decoration:underline}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .btn2.go{background:var(--ink);color:#fff}
-.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]>summary .dn{transform:rotate(180deg)}
+svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]>summary svg.dn{transform:rotate(180deg)}
 /* the form and the building */
 .hero{display:block;padding:44px 0 32px}.hero>.wrap{display:grid;grid-template-columns:minmax(0,500px) minmax(0,560px);justify-content:space-between;gap:40px;align-items:center}
 #v-start h1{font-size:46px;line-height:52px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:14px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
@@ -716,7 +715,7 @@ main .band{padding-top:16px}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary{list-style:none}:is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::-webkit-details-marker{display:none}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)[open]>summary::before{transform:rotate(45deg)}
-@media(max-width:640px){.view:not(#v-start) h1{font-size:30px;line-height:36px}.view .tabq{font-size:22px;line-height:28px}.vhead .profile{background:none;padding:0}.sub:not(.psub):not(.rsub) a{border-radius:8px}}
+@media(max-width:640px){.view:not(#v-start) h1{font-size:30px;line-height:36px}.view .tabq{font-size:22px;line-height:28px}.vhead .profile{background:none;padding:0}}
 @media print{.rv{opacity:1}}
 /* My plan: one list of steps, each with one main course, 29 Dec 2026 */
 .pprog p{display:flex;justify-content:space-between;gap:4px 16px;margin:0 0 8px}.pbar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;margin:0 0 14px}.pbar i{height:8px;border-radius:4px;background:var(--line)}.pbar i.d{background:var(--accent)}
@@ -731,9 +730,20 @@ main .band{padding-top:16px}
 .road.psteps details .crank{border:0;border-top:1px solid var(--line);border-radius:0;padding:0;margin:0}.road.psteps .crank>summary{display:block;min-height:0;padding:12px 0;font-size:16px;font-weight:600;color:var(--accent)}.others ul{gap:0}.others li{display:grid!important;gap:2px;padding:10px 0;border-top:1px solid var(--line)}.others li>a{justify-self:start;min-height:24px}.others .csame{margin:8px 0 12px}
 .psteps .mk{margin:0 0 12px}.tick{display:flex;align-items:center;gap:12px;min-height:52px;border-top:1px solid var(--line);font-weight:600;cursor:pointer}.tick input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}
 #planEnd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:24px 0}#planEnd:empty{display:none}
-@media(max-width:640px){.mcourse .facts,.ccard .facts{display:flex;flex-wrap:wrap;gap:2px 16px}.facts div{display:flex;gap:5px}.facts dt,.facts dd{font-size:16px;line-height:1.5}#topList .cbtn,#planEnd .btn{width:100%;justify-content:center;text-align:center}.psub a{font-size:15px}}
+@media(max-width:640px){.mcourse .facts,.ccard .facts{display:flex;flex-wrap:wrap;gap:2px 16px}.facts div{display:flex;gap:5px}.facts dt,.facts dd{font-size:16px;line-height:1.5}#topList .cbtn,#planEnd .btn{width:100%;justify-content:center;text-align:center}}
 /* links that stand alone: at least 24 px high, so a finger can hit them */
 .tool ul li a,.ptool ul li a,.ysl,.srcs li a,.ccard .cname{padding-block:3px}.tool ul li a,.ptool ul li a,.srcs li a,.ccard .cname{display:inline-block}
+/* the tabs inside a page have one look on every page: a line under the open one; on phones they share the width in one row */
+@media(max-width:640px){.sub{display:flex;flex-wrap:nowrap;gap:2px;border-bottom:1px solid var(--line)}.sub a{flex:auto;display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 2px;font-size:15px;white-space:nowrap;border:0;border-bottom:3px solid transparent;border-radius:0;background:none}.sub a[aria-current]{border-bottom-color:var(--accent)}}
+@media(max-width:380px){.sub{gap:0}.sub a{font-size:14px;padding:8px 0;letter-spacing:-.01em}}
+@media(max-width:350px){.sub{flex-wrap:wrap}.sub a{padding:8px 4px}}
+/* course cards: one main button, as in My plan; save, preview and "already watched" are plain links */
+.ccard .cact{gap:0 20px}.ccard .cact a.cmain{background:none;border:1.5px solid var(--ink);color:var(--ink);flex:1 0 100%;justify-content:center;min-height:44px;font-size:16px;margin-bottom:4px}.ccard .cact .savebtn,.ccard .cact a:not(.cmain){background:none;border:0;border-radius:0;padding:0;min-height:44px;font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.ccard .cact .savebtn[aria-pressed=true] .ic{fill:currentColor}.ccard .cact a.cmain:hover{background:var(--a2);filter:none}.ccard .cact .na{flex:1 0 100%;font-size:15px}
+.ccard .facts{display:flex;flex-wrap:wrap;gap:2px 16px}.ccard .facts div{display:flex;gap:5px}.ccard .facts dt,.ccard .facts dd{font-size:15px;line-height:1.5}.ccard .inplan,.ccard .prov .pbrand{font-size:14px}.ccard .cdet{font-size:15px}
+/* lists that open: the arrow on the right, the date on its own line */
+.prob>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}.prob>summary>*{grid-column:1}.prob .pq{margin:0}.prob.prob.prob>summary::before{grid-column:2;grid-row:1/span 2;margin:-4px 4px 0 0;width:8px;height:8px;transform:rotate(45deg)}.prob.prob.prob[open]>summary::before{transform:rotate(225deg);margin-top:4px}.inp{display:block}.ilist .prob{margin:0}
+.change .cdet{font-size:inherit;margin:4px 0}.change .cdet summary{font-size:15px;min-height:32px}
+#rcard .pill,#rcard .inplan{font-size:14px}
 </style>
 <noscript><style>.fold2{grid-template-rows:1fr}.fold2>div{visibility:visible}.glance{display:block}.lay,.kt{display:none}.tkd[hidden]{display:block}.kh{display:inline}.tkd+.tkd{margin-top:16px}</style></noscript>
 </head>
@@ -926,7 +936,7 @@ main .band{padding-top:16px}
         <div>
           <svg id="radar" viewBox="-50 20 740 600" role="group" aria-label="Radar of skills by verdict"></svg>
           <div class="legend">
-            <span style="--c:var(--now)"><svg class="ic" aria-hidden="true"><use href="#i-now"/></svg>Learn now</span><span class="lg-chk" style="--c:var(--check)" hidden><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Check what changed</span><span style="--c:var(--later)"><svg class="ic" aria-hidden="true"><use href="#i-later"/></svg>Learn later</span><span style="--c:var(--watch)"><svg class="ic" aria-hidden="true"><use href="#i-watch"/></svg>Watch</span><span style="--c:var(--ignore)"><svg class="ic" aria-hidden="true"><use href="#i-ignore"/></svg>Ignore</span><span class="lg-rm"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Ringed dot: in your roadmap</span>
+            <span style="--c:var(--now)"><svg class="ic" aria-hidden="true"><use href="#i-now"/></svg>Learn now</span><span class="lg-chk" style="--c:var(--check)" hidden><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Check what changed</span><span style="--c:var(--later)"><svg class="ic" aria-hidden="true"><use href="#i-later"/></svg>Learn later</span><span style="--c:var(--watch)"><svg class="ic" aria-hidden="true"><use href="#i-watch"/></svg>Watch</span><span style="--c:var(--ignore)"><svg class="ic" aria-hidden="true"><use href="#i-ignore"/></svg>Ignore</span><span class="lg-rm"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Larger dot: in your roadmap</span>
           </div>
         </div>
         <div>
@@ -1023,8 +1033,8 @@ main .band{padding-top:16px}
       <a href="#ref/topics" data-s="topics">Skills</a>
       <a href="#ref/guides" data-s="guides">Guides</a>
       <a href="#ref/cert" data-s="cert">Certificates</a>
-      <a href="#ref/method" data-s="method">How&nbsp;we score</a>
-      <a href="#ref/week" data-s="week">What changed</a>
+      <a href="#ref/method" data-s="method"><span class="lg">How we score</span><span class="sm">Scoring</span></a>
+      <a href="#ref/week" data-s="week"><span class="lg">What changed</span><span class="sm">Changes</span></a>
     </nav>
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="topics">
@@ -1077,7 +1087,7 @@ main .band{padding-top:16px}
     <h1>About</h1>
     <nav class="sub" aria-label="About">
       <a href="#about/story" data-s="story">My story</a>
-      <a href="#about/privacy" data-s="privacy">How it is made and privacy</a>
+      <a href="#about/privacy" data-s="privacy"><span class="lg">How it is made and privacy</span><span class="sm">Site and privacy</span></a>
       <a href="#about/policy" data-s="policy">Editorial policy</a>
     </nav>
     <h2 class="sr" data-viewh></h2>
@@ -1162,7 +1172,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30b"></script>
+<script src="app.js?v=2026-12-30f"></script>
 <script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>
