@@ -1921,7 +1921,7 @@
    "date": "2026-12-29",
    "topic": "Six new courses, and one main course for each step",
    "kind": "New courses",
-   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same five facts for every course: level, language, cost, length and account.",
+   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same facts in the same order for every course: level, language, cost, length and account, when the official page states them.",
    "effect": "Courses and My plan",
    "topics": [
     "strdocs",
@@ -1931,10 +1931,27 @@
     "assetinfo"
    ],
    "it": {
-    "src": "98e35a2f2501",
+    "src": "80e93347cb92",
     "topic": "Sei nuovi corsi e un corso principale per ogni passo",
-    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non abbiamo trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi cinque dati per ogni corso: livello, lingua, costo, durata e account.",
+    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non abbiamo trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi dati nello stesso ordine per ogni corso: livello, lingua, costo, durata e account, quando la pagina ufficiale li indica.",
     "effect": "Corsi e Il mio piano"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Two weak videos removed",
+   "kind": "Correction",
+   "text": "We removed two videos with very few views: one on IfcOpenShell and one on CDE management. Both skills still have courses and other videos.",
+   "effect": "Videos",
+   "topics": [
+    "ifcopenshell",
+    "cde"
+   ],
+   "it": {
+    "src": "c821a292997b",
+    "topic": "Tolti due video deboli",
+    "text": "Abbiamo tolto due video con pochissime visualizzazioni: uno su IfcOpenShell e uno sulla gestione dell’ACDat. Entrambe le competenze hanno ancora corsi e altri video.",
+    "effect": "Video"
    }
   },
   {
@@ -8845,27 +8862,6 @@
    }
   },
   {
-   "id": "fHzoyavNyyk",
-   "title": "Ambiente di Condivisione Dati — ACDat o CDE: configurazione e responsabilità del CDE Manager",
-   "channel": "Blumatica",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "cde"
-   ],
-   "checked": "2026-12-26",
-   "stats": [
-    89,
-    0
-   ],
-   "length": "12 min",
-   "published": "2026-07-15",
-   "teaches": "What the CDE manager does next to the BIM manager and coordinator: setting up the platform, access rights, approvals and data security. By a software company; an article read aloud.",
-   "it": {
-    "teaches": "Che cosa fa il CDE manager accanto a BIM manager e coordinator: configurazione della piattaforma, permessi, approvazioni e sicurezza dei dati. È di una software house: un articolo letto a voce."
-   }
-  },
-  {
    "id": "BNIIeABrGrs",
    "title": "What is a CDE? | ISO 19650 Common Data Environment Explained",
    "channel": "BIMViktor",
@@ -9174,24 +9170,6 @@
    "teaches": "Install IfcOpenShell, open an IFC file, read information from it with a short Python script, and compare the result with a free viewer. The code is on GitHub.",
    "it": {
     "teaches": "Installare IfcOpenShell, aprire un file IFC, leggerne le informazioni con un breve script Python e confrontare il risultato con un visualizzatore gratuito. Il codice è su GitHub."
-   }
-  },
-  {
-   "id": "115FJN5YMDQ",
-   "title": "Open BIM in Python: Reading an IFC Model with IfcOpenShell | Episode 18",
-   "channel": "Built Intelligence Lab",
-   "official": false,
-   "lang": "EN",
-   "topics": [
-    "ifcopenshell"
-   ],
-   "checked": "2026-12-29",
-   "stats": null,
-   "length": "6 min",
-   "published": "2026-11-27",
-   "teaches": "Read a small IFC4 model with Python: from project to storey and room, the doors with their fire rating, the GlobalId of an object and a missing value. A teaching model with no geometry, made with IfcOpenShell 0.9.",
-   "it": {
-    "teaches": "Leggere un piccolo modello IFC4 con Python: dal progetto al piano e al locale, le porte con la loro resistenza al fuoco, il GlobalId di un oggetto e un valore mancante. Un modello didattico senza geometria, fatto con IfcOpenShell 0.9."
    }
   },
   {
