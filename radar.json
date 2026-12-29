@@ -1890,6 +1890,30 @@
  "changes": [
   {
    "date": "2026-12-29",
+   "topic": "MEP modeler, mid-level: clash detection before openings",
+   "kind": "Plans",
+   "text": "Model quality and clash detection now come before the openings, because a hole is agreed once the route is free of clashes. The structure plans now show a Revit video about structures instead of one about architecture, in English and in Italian. The list of courses is now the same in both languages: two older courses in Italian were missing from the English list. Senior plans do not change.",
+   "effect": "MEP modeler (mid) and the structure plans",
+   "topics": [
+    "clash",
+    "mepopenings",
+    "qaqc",
+    "revit"
+   ],
+   "roles": [
+    "mod-mep",
+    "mod-str",
+    "spec"
+   ],
+   "it": {
+    "src": "43365345f170",
+    "topic": "Modellatore MEP, livello intermedio: clash detection prima delle forometrie",
+    "text": "Qualità del modello e clash detection vengono ora prima delle forometrie, perché un foro si concorda quando il percorso è libero da interferenze. I piani per le strutture mostrano ora un video di Revit sulle strutture al posto di uno sull’architettura, in inglese e in italiano. L’elenco dei corsi è ora uguale nelle due lingue: nell’elenco inglese mancavano due corsi più vecchi in italiano. I piani senior non cambiano.",
+    "effect": "Modellatore MEP (intermedio) e piani per le strutture"
+   }
+  },
+  {
+   "date": "2026-12-29",
    "topic": "Eleven junior and mid-level plans in a better order",
    "kind": "Plans",
    "text": "No skill is added or removed; only the order changes. Architecture, junior: drawings come before making families, because views and sheets are the first job. Structure modeler, junior and mid: check your model before you export it to IFC. MEP modeler, mid: advanced Revit comes first, because templates and shared families are the base for parameters. BIM coordinator, junior and mid: model quality comes before clash detection, because clash results on an unchecked model are not reliable. Architecture specialist, mid: point clouds move to the end. This is our judgement on the logic of each job, not a count of adverts. Senior plans do not change.",
@@ -8534,7 +8558,11 @@
    "teaches": "A building in Revit from a DWG file, with the drawing files to follow along: levels and grids, walls, floors, stairs, curtain walls, roof parapets, and your own door and window families.",
    "it": {
     "teaches": "Un edificio in Revit a partire da un DWG, con i file per esercitarsi: livelli e griglie, muri, solai, scale, facciate continue, parapetti e famiglie di porte e finestre create da zero."
-   }
+   },
+   "disc": [
+    "arc",
+    "mep"
+   ]
   },
   {
    "id": "EywRwwE4HoQ",
@@ -8555,6 +8583,58 @@
    "teaches": "A small house in Revit from a CAD plan: walls, doors, floors, stairs, roof, windows, railings and rooms. Made in 2020: some menus look different today. The practice file is for the author’s supporters.",
    "it": {
     "teaches": "Una piccola casa in Revit a partire da una pianta CAD: muri, porte, pavimenti, scala, copertura, infissi, ringhiere e locali. È del 2020: alcuni menu oggi sono diversi. Il file per esercitarsi è riservato ai sostenitori dell’autore."
+   },
+   "disc": [
+    "arc",
+    "mep"
+   ]
+  },
+  {
+   "id": "tVcspo72rEY",
+   "title": "Revit Structural Detailing & Modelling for Beginner",
+   "channel": "PTS CAD EXPERT",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "revit"
+   ],
+   "checked": "2026-12-29",
+   "stats": [
+    311954,
+    5523
+   ],
+   "length": "1 h 52 m",
+   "published": "2023-12-14",
+   "teaches": "The structure of a building in Revit for beginners: grids, footings and piles, columns, beams and slabs, then notes and dimensions. The author links practice files.",
+   "disc": [
+    "str"
+   ],
+   "it": {
+    "teaches": "La struttura di un edificio in Revit per principianti: griglie, plinti e pali, pilastri, travi e solai, poi annotazioni e quote. L’autore mette a disposizione i file per esercitarsi."
+   }
+  },
+  {
+   "id": "zr6r_BBeFow",
+   "title": "Struttura in cemento armato con Computo Metrico Estimativo in Revit!| adp workshop ✏️📐",
+   "channel": "adp workshop",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "revit"
+   ],
+   "checked": "2026-12-29",
+   "stats": [
+    7893,
+    159
+   ],
+   "length": "23 min",
+   "published": "2020-09-23",
+   "teaches": "A concrete structure in Revit, as the base for a bill of quantities. Made in 2020: some menus look different today. The practice file is for the author’s supporters.",
+   "disc": [
+    "str"
+   ],
+   "it": {
+    "teaches": "Una struttura in calcestruzzo in Revit, come base per il computo metrico estimativo. È del 2020: alcuni menu oggi sono diversi. Il file per esercitarsi è per chi sostiene l’autore."
    }
   },
   {

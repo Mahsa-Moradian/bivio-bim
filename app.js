@@ -164,7 +164,7 @@ const PATHS = {
     senior: {grow:'revit tekla ifc43 qaqc dynamo cde', next:'tekla qaqc clash ifc43 iso19650 cde', cert:'uni11337 iso19650 tekla ifc43 qaqc clash', data:'dynamo qaqc python ifc43 ids powerbi'}},
   'mod-mep': {
     junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepparams mepopenings clash iso19650', cert:'revit revitmep uni11337 iso19650 mepparams mepopenings', data:'revit revitmep mepparams dynamo powerbi python'},
-    mid: {grow:'revit mepparams mepopenings qaqc clash dynamo', next:'mepparams mepopenings clash qaqc ifc43 iso19650', cert:'uni11337 iso19650 mepparams mepopenings clash qaqc', data:'mepparams dynamo qaqc powerbi python sql'},
+    mid: {grow:'revit mepparams qaqc clash mepopenings dynamo', next:'mepparams qaqc clash mepopenings ifc43 iso19650', cert:'uni11337 iso19650 mepparams qaqc clash mepopenings', data:'mepparams dynamo qaqc powerbi python sql'},
     senior: {grow:'revit mepparams mepopenings qaqc dynamo cde', next:'mepopenings clash qaqc ifc43 iso19650 cde', cert:'uni11337 iso19650 mepopenings clash qaqc cde', data:'mepparams dynamo qaqc python ids powerbi'}},
   spec: {
     junior: {grow:'revit qaqc ifc43 clash iso19650 dynamo', next:'revit clash qaqc ifc43 solibri iso19650', cert:'revit qaqc uni11337 iso19650 ifc43 clash', data:'revit qaqc dynamo ifc43 powerbi python'},
@@ -1549,8 +1549,8 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const ended = c => !!c.until && TODAY > c.until;
 const COURSES = () => { const r = stNow(), ids = new Set(DATA.topics.filter(t => visible(t, r)).map(t => t.id)); const jun = (() => { try { return state().level === 'junior'; } catch(e) { return true; } })();
   // "for": beginner courses are for juniors only, advanced ones for mid and senior level
-  // itOnly: an older Italian course that only fills a gap for readers of Italian
-  return (DATA.courses || []).filter(c => !isCert(c) && !isGuide(c) && (!c.itOnly || LANG === 'it') && c.topics.some(id => ids.has(id)) && (!c.for || (c.for === 'junior') === jun || c.topics.some(id => isBase(id, r))) && forMe(c.only, r)); };
+  // itOnly: an older course in Italian; it is in the list in both languages, but it is never the first choice
+  return (DATA.courses || []).filter(c => !isCert(c) && !isGuide(c) && c.topics.some(id => ids.has(id)) && (!c.for || (c.for === 'junior') === jun || c.topics.some(id => isBase(id, r))) && forMe(c.only, r)); };
 const certsFor = id => (DATA.courses || []).filter(c => isCert(c) && !c.accreditor && c.topics.includes(id));
 const accreditorsFor = id => (DATA.courses || []).filter(c => isCert(c) && c.accreditor && c.topics.includes(id));
 // What a guide does not give, in one sentence (limit in radar.json): a guide has no card with details, so it stands beside the link
@@ -1579,7 +1579,9 @@ const costChip = c => { const k = costKind(c); return `<span class="cchip ${k}">
 // signup in the data: 'none' (the content opens without an account), 'account' (an account is needed), or absent when it was not verified
 const signText = c => c.signup === 'none' ? tr('no sign-up','senza registrazione') : c.signup === 'account' ? tr('account needed','serve un account') : '';
 // A checked video for the skill, offered beside a main course that needs an account (or was not verified): never in its place
-const freeVideo = (id, c) => !c || c.signup === 'none' ? null : (DATA.videos || []).filter(v => v.topics[0] === id || v.topics.includes(id)).sort((a, b) => ((b.lang === LANG.toUpperCase()) - (a.lang === LANG.toUpperCase())) || ((b.topics[0] === id) - (a.topics[0] === id)) || ((b.official || 0) - (a.official || 0)))[0] || null;
+// disc in radar.json: the disciplines a video is made for; roles without a discipline see the general building ones (arc)
+const discVideo = v => !v.disc || v.disc.includes(workDisc(stNow()) || 'arc');
+const freeVideo = (id, c) => !c || c.signup === 'none' ? null : (DATA.videos || []).filter(v => v.topics.includes(id) && discVideo(v)).sort((a, b) => ((b.lang === LANG.toUpperCase()) - (a.lang === LANG.toUpperCase())) || ((b.topics[0] === id) - (a.topics[0] === id)) || ((b.official || 0) - (a.official || 0)))[0] || null;
 // Level: the word of the course page, without the explanation in brackets; empty when the page does not say it: such a fact is not shown
 const LEVEL_IT = {Entry:'Introduttivo', Basics:'Base', Foundational:'Base', Beginner:'Principianti', Associate:'Associate', Professional:'Professional', Intermediate:'Intermedio', Expert:'Esperto', 'Level 1 of 3':'Livello 1 di 3', 'Level 2 of 3':'Livello 2 di 3', 'Level 3 of 3':'Livello 3 di 3'};
 const levelL = c => { const x = (c.level || '').replace(/\s*\(.*$/, ''); return x ? tr(x, LEVEL_IT[x] || x) : ''; };
@@ -1697,7 +1699,7 @@ function renderVideos(){
   let plan = {};
   try { const st = state(), by = Object.fromEntries(scored(st.target).map(t => [t.id, t])), order = roadHere(st) ? ROAD.ids.filter(id => by[id]) : planIds(scored(st.target), st); phasesOf(order).forEach((p, i) => p.forEach(id => { plan[id] = {phase: i + 1, t: by[id], n: order.indexOf(id) + 1}; })); } catch(e) {}
   const sc = (() => { try { return Object.fromEntries(scored(state().target).map(t => [t.id, t])); } catch(e) { return {}; } })();
-  const inPlanV = v => v.topics.some(id => plan[id]);
+  const inPlanV = v => discVideo(v) && v.topics.some(id => plan[id]);
   const fit = v => vfilter === 'all' || (vfilter === 'plan' ? inPlanV(v) : vfilter === 'official' ? v.official : v.lang === 'IT');
   const n = k => k === 'all' ? all.length : k === 'plan' ? all.filter(inPlanV).length : k === 'official' ? all.filter(v => v.official).length : all.filter(v => v.lang === 'IT').length;
   const opts = [['plan',tr('For your plan','Per il tuo piano')],['all',tr('All videos','Tutti i video')],['official',tr('Official channels','Canali ufficiali')],['it',tr('In Italian','In italiano')]];
