@@ -25,7 +25,7 @@ const CSS = `
 ol.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:14px;counter-reset:s}ol.steps>li{counter-increment:s;padding-left:44px;position:relative}
 ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font-weight:600}
 .who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:18px;margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0}.who .cta{font-size:15px;margin:0}
-@media(max-width:700px){.who{grid-template-columns:minmax(0,1fr)}table.t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table.t tr{display:block;border-top:1px solid var(--line);padding:10px 0}table.t td{display:block;border:0;padding:2px 0}table.t td:first-child{font-weight:600}table.t td:first-child::first-letter{text-transform:uppercase}table.t td[data-h]::before{content:attr(data-h) ": ";font-weight:600}}`;
+@media(max-width:700px){.who{grid-template-columns:minmax(0,1fr)}table.t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table.t tr{display:block;border-top:1px solid var(--line);padding:10px 0}table.t td{display:block;border:0;padding:2px 0}table.t td:first-child{font-weight:600}table.t td+td::before{content:attr(data-h) ": ";font-weight:600}table.t td:first-child::before{content:attr(data-h) " ";font-weight:400;color:var(--soft)}}`;
 
 function consultingPage({page, lang, l, jobs, topics, problems, shell, changed, esc}){
   const lawText = ['infoplans','bimorg'].map(id => topics[id].status.split(' In the site')[0]).join('\n');
@@ -37,7 +37,7 @@ function consultingPage({page, lang, l, jobs, topics, problems, shell, changed, 
   const src = (k, text) => `<a href="${esc(S[k][1])}" rel="noopener">${text}</a>`;
   const plan = (profile, text) => `<a class="cta" href="../#plan/road?p=${profile}">${text}</a>`;
   const nCons = (jobs.seniority.find(x => x.en === 'Consultant') || {n: 0}).n, D = job('infodocs'), O = job('bimorg');
-  const row = (a, b) => `<tr><td>${a}</td><td data-h="${tr('The consultant writes or prepares','Il consulente scrive o prepara')}">${b}</td></tr>`;
+  const row = (a, b) => `<tr><td data-h="${tr('The client needs to…','Il cliente deve…')}">${a}</td><td data-h="${tr('The consultant writes or prepares','Il consulente scrive o prepara')}">${b}</td></tr>`;
 
   const h1 = tr('Working in BIM without modelling all day: the BIM consultant', 'Lavorare nel BIM senza modellare tutto il giorno: il consulente BIM');
   const lead = tr('Some people in BIM do not build the models. They help companies and public clients decide how to use BIM, write the rules and make them work.',
