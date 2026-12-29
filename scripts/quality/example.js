@@ -4,7 +4,7 @@
 const {chromium} = require('playwright'), fs = require('fs'), path = require('path'), {serve} = require('./serve.js');
 const IDS = ['startPreview', 'startFirst', 'startSum'];
 const drawn = async (b, base, h, js) => { const c = await b.newContext({locale: h ? 'it-IT' : 'en-GB', javaScriptEnabled: js}); await c.route(u => !u.href.startsWith(base), r => r.abort());
-  const p = await c.newPage(); await p.goto(base + '/' + h); if (js) await p.waitForSelector('#startPreview[data-ready]');
+  const p = await c.newPage(); await p.goto(base + '/' + h); if (js) await p.waitForSelector('#startPreview[data-ready]',{state:'attached'});
   const o = {}; for (const id of IDS) o[id] = (await p.locator('#' + id).innerHTML()).replace(/ data-course="\d+"/g, '').replace(/\s*\n\s*/g, ' ').trim(); await c.close(); return o; };
 module.exports = {drawn, IDS};
 if (require.main === module) (async () => {

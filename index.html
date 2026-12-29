@@ -24,9 +24,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/","inLanguage":["en","it"],"description":"Free guide for BIM professionals in Italy: which skills to learn next, in what order, and which courses fit.","author":{"@type":"Person","name":"Mahsa Moradian"}}</script>
 <link rel="preload" href="fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="fonts/fonts.css?v=2026-12-29d" rel="stylesheet">
+<link href="fonts/fonts.css?v=2026-12-30b" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:only light;
 --bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
 --line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);
 --now:light-dark(#1a56a8,#7fb2f5);--later:light-dark(#0b7a75,#5cc8c1);--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
@@ -48,7 +48,7 @@ a{color:var(--accent)}
 select{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* own arrow: the browser's arrow touches the border on iPhones */
-.pick select{-webkit-appearance:none;appearance:none;padding-inline:10px 28px;text-overflow:ellipsis;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231d63d8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center}
+.pick select{-webkit-appearance:none;appearance:none;padding-inline:10px 28px;text-overflow:ellipsis;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center}
 .pick .full{grid-column:1/-1}
 @media(min-width:641px){.pick{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
 #radar{width:100%;height:auto;display:block}
@@ -182,13 +182,7 @@ details.topic summary::-webkit-details-marker{display:none}
 .story::after{content:"";display:block;clear:both}
 @media(max-width:420px){.story .me{float:none;display:block;margin:12px 0 4px}}
 #newsletter[hidden],#nlPrivacy[hidden]{display:none}
-#usefulBtns{display:flex;gap:8px}
-#usefulBtns button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 #usefulBtns button:hover{border-color:var(--accent)}
-#usefulBtns button{display:inline-flex;align-items:center;gap:9px}
-#usefulBtns button::before{content:"";width:27px;height:25.2px;flex:none;background:linear-gradient(90deg,var(--soft) 15%,var(--accent) 15%);-webkit-mask:var(--px) center/100% 100% no-repeat;mask:var(--px) center/100% 100% no-repeat}
-#usefulBtns button[data-v=yes]{--px:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 14'%3E%3Cpath d='M7 0h.88v.88h-.88zM8 0h.88v.88h-.88zM6 1h.88v.88h-.88zM7 1h.88v.88h-.88zM8 1h.88v.88h-.88zM6 2h.88v.88h-.88zM7 2h.88v.88h-.88zM8 2h.88v.88h-.88zM5 3h.88v.88h-.88zM6 3h.88v.88h-.88zM7 3h.88v.88h-.88zM8 3h.88v.88h-.88zM4 4h.88v.88h-.88zM5 4h.88v.88h-.88zM6 4h.88v.88h-.88zM7 4h.88v.88h-.88zM3 5h.88v.88h-.88zM4 5h.88v.88h-.88zM5 5h.88v.88h-.88zM6 5h.88v.88h-.88zM7 5h.88v.88h-.88zM8 5h.88v.88h-.88zM9 5h.88v.88h-.88zM10 5h.88v.88h-.88zM11 5h.88v.88h-.88zM12 5h.88v.88h-.88zM0 6h.88v.88h-.88zM1 6h.88v.88h-.88zM3 6h.88v.88h-.88zM4 6h.88v.88h-.88zM5 6h.88v.88h-.88zM6 6h.88v.88h-.88zM7 6h.88v.88h-.88zM8 6h.88v.88h-.88zM9 6h.88v.88h-.88zM10 6h.88v.88h-.88zM11 6h.88v.88h-.88zM12 6h.88v.88h-.88zM13 6h.88v.88h-.88zM0 7h.88v.88h-.88zM1 7h.88v.88h-.88zM3 7h.88v.88h-.88zM4 7h.88v.88h-.88zM5 7h.88v.88h-.88zM6 7h.88v.88h-.88zM7 7h.88v.88h-.88zM8 7h.88v.88h-.88zM9 7h.88v.88h-.88zM10 7h.88v.88h-.88zM0 8h.88v.88h-.88zM1 8h.88v.88h-.88zM3 8h.88v.88h-.88zM4 8h.88v.88h-.88zM5 8h.88v.88h-.88zM6 8h.88v.88h-.88zM7 8h.88v.88h-.88zM8 8h.88v.88h-.88zM9 8h.88v.88h-.88zM10 8h.88v.88h-.88zM11 8h.88v.88h-.88zM12 8h.88v.88h-.88zM13 8h.88v.88h-.88zM0 9h.88v.88h-.88zM1 9h.88v.88h-.88zM3 9h.88v.88h-.88zM4 9h.88v.88h-.88zM5 9h.88v.88h-.88zM6 9h.88v.88h-.88zM7 9h.88v.88h-.88zM8 9h.88v.88h-.88zM9 9h.88v.88h-.88zM10 9h.88v.88h-.88zM0 10h.88v.88h-.88zM1 10h.88v.88h-.88zM3 10h.88v.88h-.88zM4 10h.88v.88h-.88zM5 10h.88v.88h-.88zM6 10h.88v.88h-.88zM7 10h.88v.88h-.88zM8 10h.88v.88h-.88zM9 10h.88v.88h-.88zM10 10h.88v.88h-.88zM11 10h.88v.88h-.88zM12 10h.88v.88h-.88zM0 11h.88v.88h-.88zM1 11h.88v.88h-.88zM3 11h.88v.88h-.88zM4 11h.88v.88h-.88zM5 11h.88v.88h-.88zM6 11h.88v.88h-.88zM7 11h.88v.88h-.88zM8 11h.88v.88h-.88zM9 11h.88v.88h-.88zM10 11h.88v.88h-.88zM0 12h.88v.88h-.88zM1 12h.88v.88h-.88zM3 12h.88v.88h-.88zM4 12h.88v.88h-.88zM5 12h.88v.88h-.88zM6 12h.88v.88h-.88zM7 12h.88v.88h-.88zM8 12h.88v.88h-.88zM9 12h.88v.88h-.88zM10 12h.88v.88h-.88zM11 12h.88v.88h-.88zM12 12h.88v.88h-.88zM0 13h.88v.88h-.88zM1 13h.88v.88h-.88zM4 13h.88v.88h-.88zM5 13h.88v.88h-.88zM6 13h.88v.88h-.88zM7 13h.88v.88h-.88zM8 13h.88v.88h-.88zM9 13h.88v.88h-.88zM10 13h.88v.88h-.88zM11 13h.88v.88h-.88z'/%3E%3C/svg%3E")}
-#usefulBtns button[data-v=no]{--px:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 14'%3E%3Cpath d='M0 0h.88v.88h-.88zM1 0h.88v.88h-.88zM4 0h.88v.88h-.88zM5 0h.88v.88h-.88zM6 0h.88v.88h-.88zM7 0h.88v.88h-.88zM8 0h.88v.88h-.88zM9 0h.88v.88h-.88zM10 0h.88v.88h-.88zM11 0h.88v.88h-.88zM0 1h.88v.88h-.88zM1 1h.88v.88h-.88zM3 1h.88v.88h-.88zM4 1h.88v.88h-.88zM5 1h.88v.88h-.88zM6 1h.88v.88h-.88zM7 1h.88v.88h-.88zM8 1h.88v.88h-.88zM9 1h.88v.88h-.88zM10 1h.88v.88h-.88zM11 1h.88v.88h-.88zM12 1h.88v.88h-.88zM0 2h.88v.88h-.88zM1 2h.88v.88h-.88zM3 2h.88v.88h-.88zM4 2h.88v.88h-.88zM5 2h.88v.88h-.88zM6 2h.88v.88h-.88zM7 2h.88v.88h-.88zM8 2h.88v.88h-.88zM9 2h.88v.88h-.88zM10 2h.88v.88h-.88zM0 3h.88v.88h-.88zM1 3h.88v.88h-.88zM3 3h.88v.88h-.88zM4 3h.88v.88h-.88zM5 3h.88v.88h-.88zM6 3h.88v.88h-.88zM7 3h.88v.88h-.88zM8 3h.88v.88h-.88zM9 3h.88v.88h-.88zM10 3h.88v.88h-.88zM11 3h.88v.88h-.88zM12 3h.88v.88h-.88zM0 4h.88v.88h-.88zM1 4h.88v.88h-.88zM3 4h.88v.88h-.88zM4 4h.88v.88h-.88zM5 4h.88v.88h-.88zM6 4h.88v.88h-.88zM7 4h.88v.88h-.88zM8 4h.88v.88h-.88zM9 4h.88v.88h-.88zM10 4h.88v.88h-.88zM0 5h.88v.88h-.88zM1 5h.88v.88h-.88zM3 5h.88v.88h-.88zM4 5h.88v.88h-.88zM5 5h.88v.88h-.88zM6 5h.88v.88h-.88zM7 5h.88v.88h-.88zM8 5h.88v.88h-.88zM9 5h.88v.88h-.88zM10 5h.88v.88h-.88zM11 5h.88v.88h-.88zM12 5h.88v.88h-.88zM13 5h.88v.88h-.88zM0 6h.88v.88h-.88zM1 6h.88v.88h-.88zM3 6h.88v.88h-.88zM4 6h.88v.88h-.88zM5 6h.88v.88h-.88zM6 6h.88v.88h-.88zM7 6h.88v.88h-.88zM8 6h.88v.88h-.88zM9 6h.88v.88h-.88zM10 6h.88v.88h-.88zM0 7h.88v.88h-.88zM1 7h.88v.88h-.88zM3 7h.88v.88h-.88zM4 7h.88v.88h-.88zM5 7h.88v.88h-.88zM6 7h.88v.88h-.88zM7 7h.88v.88h-.88zM8 7h.88v.88h-.88zM9 7h.88v.88h-.88zM10 7h.88v.88h-.88zM11 7h.88v.88h-.88zM12 7h.88v.88h-.88zM13 7h.88v.88h-.88zM3 8h.88v.88h-.88zM4 8h.88v.88h-.88zM5 8h.88v.88h-.88zM6 8h.88v.88h-.88zM7 8h.88v.88h-.88zM8 8h.88v.88h-.88zM9 8h.88v.88h-.88zM10 8h.88v.88h-.88zM11 8h.88v.88h-.88zM12 8h.88v.88h-.88zM4 9h.88v.88h-.88zM5 9h.88v.88h-.88zM6 9h.88v.88h-.88zM7 9h.88v.88h-.88zM5 10h.88v.88h-.88zM6 10h.88v.88h-.88zM7 10h.88v.88h-.88zM8 10h.88v.88h-.88zM6 11h.88v.88h-.88zM7 11h.88v.88h-.88zM8 11h.88v.88h-.88zM6 12h.88v.88h-.88zM7 12h.88v.88h-.88zM8 12h.88v.88h-.88zM7 13h.88v.88h-.88zM8 13h.88v.88h-.88z'/%3E%3C/svg%3E")}
 #usefulBtns button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 main .band{padding-top:clamp(22px,3vw,40px)}
 
@@ -564,7 +558,7 @@ main .band{padding-top:16px}
 .todohow{margin:4px 0 0;padding-left:20px;display:grid;gap:8px;font-size:15px}.todoitem .gives{margin:6px 0 0}
 #mineKnown p{margin:10px 0 0}#mineKnown ul{margin:4px 0 0;padding-left:18px}
 .rbox{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px}
-.rbox.next{background:var(--a2);border-color:transparent}
+.rbox.next{border-color:var(--line)}
 .rbox p{margin:8px 0 0}.rbox .btn{border:0;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}.rbox .sactions{margin:12px 0 0}.rbox>.linkbtn{margin-top:12px}
 /* saving made visible: three steps, the sign next to the progress, the state of the link and the short message, 24 Dec 2026 */
 .how{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px;counter-reset:h}
@@ -626,128 +620,99 @@ main .band{padding-top:16px}
 .since>p{margin:10px 0 0}#roadNext{margin-top:16px}#mineEnd,#planNews{margin-top:18px}.mlinks{margin-top:14px}#sinceMore .since{margin:12px 0 0}
 .std li>p{padding-left:0;margin:10px 0}
 #topList details.why,#topList details.why[open]{border:0;padding:0;margin:0 0 10px;background:none}#topList details.why summary{list-style:none;display:block;padding:0;min-height:0}#topList details.why p{padding:0}
-.snew{margin:10px 0 4px;padding:10px 14px;border-radius:10px;background:light-dark(#e9f0fa,#0b1f2a)}
+.snew{margin:10px 0 4px;padding:10px 14px;border-radius:10px;background:#fff}
 .certreq{margin:0;padding:10px 12px;border-left:4px solid var(--accent,#1a56a8);background:var(--a2);font-size:14px}
-/* dark mode: the arrow of the choice boxes in the light blue of dark mode */
-@media(prefers-color-scheme:dark){.pick select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%239cc2ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E")}}
 /* phones: small links that open something are at least 32 px high */
 .crank>summary,.cdet>summary,#topList details.why summary{padding-block:5px}.linkbtn{padding-block:5px}
-/* ---------- first page and footer, 29 Dec 2026: bands with one grid of 1200 px, two text sizes, one card style ---------- */
-:root{--text:light-dark(#33414f,#d5deea);--field:light-dark(#5a6775,#8fa1b3);--tint:light-dark(#eaf2fd,#0b1f2a);--card:light-dark(#ffffff,#1b3646);--rail:light-dark(#a9c4ee,#3e617a);--btn2:light-dark(#eaf2fd,#2a4a5e);--btn2t:light-dark(#1650b4,#cfe1ff);
---shadow:0 1px 2px light-dark(rgba(11,31,42,.06),rgba(0,0,0,.3)),0 8px 24px light-dark(rgba(11,31,42,.08),transparent)}
+/* ---------- first page and footer, final round, 29 Dec 2026: white, navy text, thin lines; light blue only on small things you can tap; light theme only ---------- */
+:root{--text:#0b1f2a;--field:#5a6775;--card:#fff;--rail:#a9c4ee;--btn2:#e2eaf6;--btn2t:#0b1f2a;--shadow:0 0 0 1px var(--line);--f1:18px;--h1:27px;--f0:16px;--h0:24px;--mv:cubic-bezier(.3,.7,.2,1)}
 .top{background:var(--bg)}.top .in{min-height:64px}.brand{font-size:21px;gap:10px}.lang{border:0;border-radius:0;gap:4px}.lang button{font-size:17px;font-weight:500;min-width:36px;padding:0 6px}.lang button[aria-pressed=true]{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--accent)}
-#v-start,#madeby,#game,footer{color:var(--text);font-size:19px;line-height:28px}
-:where(#v-start,#madeby,#game,footer) :is(h1,h2,h3){color:var(--ink)}
-:where(#v-start,#madeby,#game,footer) p{margin:0}
-:where(#v-start,#madeby,#game,footer) a:not(.btn,.btn2){text-underline-offset:4px;text-decoration-thickness:1px}
-.sec{padding:96px max(5vw,20px)}.tint{background:var(--tint)}
-#v-start .sec h2{font-size:42px;line-height:50px;font-weight:700;margin:0}
+.btn{background:var(--ink)}
+:is(#v-start,#madeby,footer){color:var(--text);font-size:var(--f1);line-height:var(--h1)}
+:where(#v-start,#madeby,footer) :is(h1,h2,h3){color:var(--ink);font-weight:650;margin:0}
+:where(#v-start,#madeby,footer) :is(p,ul){margin:0}
+:is(#v-start,#madeby,footer) a:not(.btn,.btn2){color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px}
+#v-start,#madeby,footer{padding-inline:max(5vw,20px)}#v-start>.hero>.wrap,#v-start>.wrap,#madeby>.wrap,footer .wrap{max-width:1200px}
 .btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--btn2);color:var(--btn2t);font:600 17px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}.btn2:hover{text-decoration:underline}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.hero{display:block;background:#0b1f2a;color-scheme:dark;color:#d5deea;padding:64px max(5vw,20px) 72px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.hero a{color:#fff}
-/* the picture goes past the text grid and stops 40 px before the edge of the window */
-.hpic{margin-right:calc(-1*clamp(0px,(100vw - 1296px)/2,120px))}.hpic img{display:block;width:100%;height:auto}
-#v-start h1{font-size:54px;line-height:62px;font-weight:700;margin:0}
-#v-start h1 .hq{display:block;font:600 20px/28px "Source Sans 3",sans-serif;letter-spacing:0;color:#d5deea;margin-bottom:12px}
-#v-start .lead{font-size:21px;line-height:30px;margin:20px 0 0;max-width:31em}#v-start .lead a{white-space:nowrap}
-.pane{color-scheme:light dark;background:var(--card);color:var(--text);border:0;border-radius:12px;box-shadow:var(--shadow);margin-top:32px;padding:24px;gap:16px}
-.pane a:not(.btn){color:var(--accent)}.pane .btn{color:var(--on)}.pane label{font-size:17px;line-height:24px;font-weight:600;color:var(--ink);gap:6px}
-.pane select{min-height:56px;border-radius:8px;border-color:var(--field);background-color:var(--card);font-size:19px;letter-spacing:0;padding-inline:14px 32px}
-.pane .go .btn{display:flex;justify-content:center;min-height:56px;border-radius:8px;font-size:19px;font-weight:600}
-.pane.three #roleW{grid-column:1/-1}.pane.three{grid-template-columns:repeat(2,minmax(0,1fr))}
-.pane label.chk{font-weight:500;color:var(--text);display:flex;align-items:center;gap:10px}.pane input{accent-color:var(--accent);flex:none;margin:0}
-.pane .small{font-size:17px;line-height:24px}
-.more summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:17px;min-height:32px}
-.more>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;padding-top:8px}
-:is(.more,.st details,.nlmore,.gfold,.hiw)>summary{display:flex;align-items:center;gap:10px;width:fit-content;list-style:none;cursor:pointer}
-:is(.more,.st details,.nlmore,.gfold,.hiw)>summary::-webkit-details-marker{display:none}
-:is(.more,.st details,.nlmore,.gfold,.hiw)>summary::before{content:"";flex:none;width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:rotate(-45deg)}
-:is(.more,.st details,.nlmore,.gfold,.hiw)[open]>summary::before{transform:rotate(45deg)}
-.sprof{font-size:17px;color:var(--soft)}#v-start .ghead p{margin-top:8px}.ghead p:empty{display:none}.snew{font-size:17px;line-height:24px}
-/* "In focus": one slim line under the form, as wide as the window; on a phone it comes before the picture */
-.focus{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 32px;align-items:center;min-height:86px;padding:14px 0;background:#17303f;box-shadow:0 0 0 100vmax #17303f;clip-path:inset(0 -100vmax)}
-.focus[hidden]{display:none}.focus .fl{font-size:17px;line-height:24px;font-weight:600;color:#9cc2ff}.focus h2{font-size:22px;line-height:28px}.focus .ft{font-size:17px;line-height:24px}.focus a{font-size:17px;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
-.hero:has(.focus:not([hidden])){padding-bottom:0}
-/* the three phases */
-.tl{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;position:relative}
-.tl::before{content:"";position:absolute;left:24px;width:calc(66.66% + 16px);top:22px;height:3px;background:var(--accent);transform-origin:0 0}
-.st{position:relative;padding-right:16px}
-.st .no{position:relative;z-index:1;width:48px;height:48px;font-family:"Source Sans 3",sans-serif;border-radius:50%;background:light-dark(#0b1f2a,#9cc2ff);color:light-dark(#fff,#0b1f2a);font-weight:600;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px var(--bg)}
-.st h3{font-size:24px;line-height:30px;margin:24px 0 0}
-.st .ptime,.sk .d,.sk .n{display:block;font-size:17px;line-height:24px;color:var(--soft)}
-.sk .d{max-width:30em}.sk{margin-top:20px}.sk>a{font-weight:600;color:var(--ink);text-decoration:none}.sk>a:hover,.sk>a:focus-visible{text-decoration:underline;color:var(--accent)}.sk .n .ic{color:var(--accent)}
-.st details{margin-top:16px;font-size:17px;line-height:24px}.st summary{color:var(--accent);font-weight:500;min-height:32px}.st details p{margin:8px 0 0 17px!important}.st details b{font-weight:500;color:var(--ink)}
-.fcourse{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:8px 32px;background:var(--btn2);border-radius:12px;padding:16px 28px}
-.fcourse a{font-weight:600}.fcourse .k,.fcourse .k a{font-size:17px;line-height:24px;font-weight:400}.fcourse .k{display:block}.fcourse #startSum{flex:none}.fcourse #startSum:empty{display:none}.glance.mine .fcourse #startSum{flex:1}
-@media(prefers-color-scheme:dark){.fcourse{--soft:#d5deea}}
-/* the road forks after the last phase: the line that gives the site its name, used only here */
-.tlw{position:relative}.tlw path{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}.tlw .b{stroke:var(--rail)}.tlw circle{fill:var(--accent)}
-.fend{position:absolute;left:calc(66.66% + 64px);top:0;width:min(300px,calc(33.33% - 72px));height:48px;overflow:visible}.vend{display:none;width:44px;height:56px;overflow:visible}
-/* three questions and the photo */
-.needs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:center}
-.ngrid{display:grid;grid-auto-rows:1fr;gap:16px;margin-top:32px}
-.ngrid a{display:block;background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:24px 28px;color:var(--text);text-decoration:none!important}
-.ngrid b{display:block;font:700 24px/30px "Source Sans 3",sans-serif;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-.ngrid a>span{display:block;margin-top:6px;max-width:500px}.ngrid span b{display:inline;font:inherit;font-weight:600;letter-spacing:0;color:inherit;text-decoration:none}
-.ngrid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.photo{display:block;width:100%;height:560px;object-fit:cover;object-position:72% 50%;border-radius:12px}
+.btn2.go{background:var(--ink);color:#fff}
+.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]>summary .dn{transform:rotate(180deg)}
+/* the form and the building */
+.hero{display:block;padding:44px 0 32px}.hero>.wrap{display:grid;grid-template-columns:minmax(0,500px) minmax(0,560px);justify-content:space-between;gap:40px;align-items:center}
+#v-start h1{font-size:46px;line-height:52px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:14px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;padding:0;border:0;background:none}.pick>*{grid-column:1/-1}.pick.three :is(#levelW,#sysW),.pick.sys2 :is(#levelW,#sysW){grid-column:auto}.pick p{margin:0}
+.pick label:not(.chk){position:relative;display:block}.pick label:not(.chk)>span{position:absolute;left:17px;top:7px;font-size:15px;line-height:20px;font-weight:400;color:var(--soft);pointer-events:none}
+.pick select{width:100%;height:60px;padding:24px 38px 5px 16px;border:1px solid var(--field);border-radius:10px;background-color:#fff;background-position:right 16px center;font-size:var(--f1);line-height:26px;font-weight:600;color:var(--ink)}
+.pick .chk{display:flex;align-items:center;gap:12px;min-height:44px;font-size:var(--f1);font-weight:600}.pick .chk[hidden]{display:none}.pick .chk input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--ink)}
+.pick .go .btn{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:10px;font-size:20px;font-weight:650}
+.pick .small{font-size:var(--f0);line-height:var(--h0)}
+/* three layers of one building; app.js opens them */
+.bld{position:relative;--sc:.8;--gap:.32;--tx:11%;cursor:pointer;touch-action:manipulation;transition:height .45s var(--mv)}
+.bld .box{position:absolute;left:0;top:0;width:100%;aspect-ratio:1915/1204;transition:top .45s var(--mv)}.bld:not([style]){height:auto}.bld:not([style]) .box{position:relative}
+.bld img{position:absolute;inset:0;width:100%;height:100%}.bld .ly{opacity:0;transform-origin:50% 0;transition:transform .45s var(--mv),opacity .2s .25s}.bld .full{transition:opacity .2s .2s}.bld .ly:not([src]){visibility:hidden}
+.xo .full{opacity:0!important}.xo .ly{opacity:1!important;transform:translate(var(--tx),calc(var(--i)*var(--gap)*var(--sc)*100%)) scale(var(--sc));transition-delay:0s!important}.ly.mep{--i:0}.ly.str{--i:1}.ly.arc{--i:2}.xo.pk .ly:not(.sel){opacity:.2!important}
+.ld{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.ld path{fill:none;stroke:var(--soft);stroke-width:1;opacity:0}.xo .ld path{opacity:.8}.xo.pk .ld g:not(.sel) path{opacity:.25}
+.lb{position:absolute;left:0;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:650 var(--f0)/var(--h0) "Source Sans 3",sans-serif;cursor:pointer;visibility:hidden;opacity:0}.xo .lb{visibility:visible;opacity:1;transition:opacity .2s .25s}.xo.pk .lb:not(.sel){opacity:.75}
+.lay{position:absolute;right:0;bottom:0;width:44px;height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--btn2);color:var(--ink);cursor:pointer}.xo .lay{background:var(--ink);color:#fff}
+.bcap{margin-top:12px!important;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.bcap a{white-space:nowrap}.bcap b{display:block;font-weight:600;color:var(--ink)}
+:is(.lb,.lay,.row button,.o>button,.kt button,.go3,.fbk):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* a returning visitor: the way back to the list. A new visitor sees this block only without JavaScript, as an example plan */
+.glance{display:none}.glance.mine{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 32px;margin-bottom:20px;padding:16px 0;border-block:1px solid var(--line)}.glance.mine .tlw,.glance.mine #startFirst{display:none}.glance h2{font-size:21px;line-height:30px}.sprof{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.sprof:empty{display:none}
+#v-start .snew{margin:0 0 16px;padding:0;background:none;font-size:var(--f0);line-height:var(--h0)}
+.tl{list-style:none;margin:20px 0!important;padding:0}.st{padding:0 0 16px}.st .no{display:none}.st h3{font-size:21px;line-height:30px}.st .ptime,.sk .d,.sk .n{display:block;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.sk{margin-top:8px}.sk>a{font-weight:600}
+/* certificates, courses, tools: one row, each opens below */
+.li{width:44px;height:44px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.5}.li .h{stroke:#b9602b}
+.topics button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}.row{display:flex;gap:12px 20px;margin-left:-14px}.row button{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 18px 10px 14px;border-radius:10px;font-weight:650;white-space:nowrap}
+:is(.row button,.o>button)[aria-expanded=true]{background:var(--btn2)}
+.fold2{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--mv)}.fold2>div{overflow:hidden;visibility:hidden}.op>.fold2,.fold2.op{grid-template-rows:1fr}.op>.fold2>div,.fold2.op>div{visibility:visible}
+.tp>div>:nth-child(2){padding-top:16px}.tp p{color:var(--soft)}.ops{display:grid;grid-template-columns:repeat(4,1fr);gap:0 10px;margin:10px 0 0}.o{display:contents}
+.o>button{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;align-content:start;padding:14px;border-radius:10px}.o .li{width:36px;height:36px}.o b{font-weight:650}.o>button>small{grid-column:1/-1;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.o>button>svg:last-of-type{transition:transform .3s}.o.op>button>svg:last-of-type{transform:rotate(180deg)}.o>.fold2{grid-column:1/-1;grid-row:2}
+.lk{list-style:none;padding:12px 14px 0;columns:2;column-gap:44px}.lk li{break-inside:avoid}.lk a{display:grid;grid-template-columns:1fr 20px;gap:2px 14px;align-items:center;min-height:48px;padding:9px 0;text-decoration:none;font-weight:650;line-height:24px}.lk small{grid-column:1;font-weight:400;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
+:is(.lk,.tmore,.go3) svg{width:20px;height:20px;flex:none}.lk svg{grid-column:2;grid-row:1/span 2}#tp1 .lk{padding-inline:0}
+.tmore{display:flex;flex-wrap:wrap;gap:0 26px;padding:8px 0}.tmore a,.go3{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:650;text-decoration:none!important}
+.kt{display:flex;width:max-content;max-width:100%;margin:12px 0 10px;gap:4px;padding:4px!important;border:1px solid var(--line);border-radius:12px}.kt button{min-height:44px;padding:0 18px;border-radius:8px;font-weight:600}.kt [aria-pressed=true]{background:var(--btn2)}.kh{display:none}
+.tls{list-style:none;padding:0}.tls li{display:grid;grid-template-columns:250px 1fr auto;gap:2px 24px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.tls b{font-weight:650}.tls span{color:var(--soft)}.tls em{font-style:normal;font-weight:600;font-size:var(--f0)}.tkd+p{margin-top:10px}
+/* "In focus": one topic at a time */
+.focus{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 60px;margin-top:22px;padding:22px 0;border-block:1px solid var(--line)}.focus[hidden]{display:none}.focus .fl{display:block;font-size:var(--f1);line-height:var(--h1);font-weight:600;color:#1d3c63}.focus h2{font-size:21px;line-height:30px;margin-bottom:2px}.focus p{color:var(--soft)}.focus .btn{color:#fff;min-height:48px;display:inline-flex;align-items:center}
 /* who makes it, newsletter, game */
-#madeby>.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center}
-:is(.meintro,.onlystart,#newsletter)[hidden]{display:none!important}
-#madeby:has(.meintro[hidden]){padding-block:0 48px}#madeby:has(.meintro[hidden])>.wrap{grid-template-columns:minmax(0,1fr)}#madeby:has(.meintro[hidden]):has(#newsletter[hidden]){padding:0}
-.meintro{display:flex;gap:28px;align-items:center;padding-right:24px}.meintro img{flex:none;width:136px;height:136px;border-radius:50%}
-:is(#madeby,footer) :is(h2,h3){font-size:24px;line-height:30px;margin:0}#madeby p{margin-top:8px}
-.nlcard{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:32px}.nlcard #nlGo{margin-top:16px}
-#madeby:has(.meintro[hidden]) .nlcard{border:1px solid var(--line);box-shadow:none}
-.nlmore{margin-top:12px;font-size:17px;line-height:24px}.nlmore summary{color:var(--accent);font-weight:500;min-height:32px}
-.game{padding-block:0 72px}.promocard{display:flex;align-items:center;justify-content:center;gap:20px}
-#game h2{display:inline;font-size:18px;line-height:28px;letter-spacing:0}#game #pmCardP{display:inline}#game .pmtag{font-size:14px;line-height:20px;font-weight:600;color:var(--soft)}
-.promocard .pmart{width:106px;height:48px;margin:0;border-radius:6px;flex:none}.promocard .btn2{flex:none}
-/* footer */
-footer{background:light-dark(#0b1f2a,#07161e);padding:64px max(5vw,20px)}footer .wrap{color-scheme:dark;color:#d5deea;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;font-size:17px;line-height:24px}
-footer a,footer :is(h2,h3){color:#fff!important}footer .wrap p,footer .wrap details,#usefulBtns{margin-top:16px}
-footer summary{color:#fff;font-weight:500;min-height:32px}footer .gfold>summary{display:none}
-.fguides{list-style:none;margin:0;padding:0;columns:2;column-gap:24px}.fguides li{break-inside:avoid;padding-bottom:8px}
-.hiw ul{margin:8px 0 0;padding-left:20px;display:grid;gap:8px}
-#usefulBtns[hidden]{display:none}#usefulBtns button{border-color:#8fa1b3;background:none;color:#fff;border-radius:8px}
-footer .credit{grid-column:1/-1;max-width:760px;font-size:14px;line-height:22px;border-top:1px solid #35536a;padding-top:24px;margin-top:16px}
-@media(max-width:1200px){#v-start .pick>label{grid-column:1/-1}#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}#v-start h1{font-size:44px;line-height:52px}.hero .wrap{gap:32px}}
-@media(max-width:900px){.hero .wrap,.needs,#madeby>.wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
-.focus{grid-row:auto}.hero:has(.focus:not([hidden])){padding-bottom:28px}
-.sec{padding-block:56px}.game{padding-top:0;padding-bottom:40px}.hpic{margin:0 -8px;max-width:640px}.photo{order:-1;height:180px;object-position:70% 30%}#madeby>.wrap{gap:32px}
-.tl{display:block;margin-top:28px}.tl::before{display:none}.st{padding:0 0 24px 56px}
-.fend{display:none}.vend{display:block}.st:last-child{padding-bottom:12px}
-.st::before{content:"";position:absolute;left:17px;top:8px;bottom:-8px;width:3px;background:var(--accent);transform-origin:0 0}
-.st .no{position:absolute;left:0;top:0;width:36px;height:36px;font-size:17px;box-shadow:0 0 0 6px var(--bg)}.st h3{margin:0;padding-top:5px}.fcourse{margin-top:14px}}
-@media(max-width:640px){.top .in{min-height:0}#v-start .pick>label{grid-column:1/-1}.brand{font-size:19px}.lang button{font-size:16px}#v-start,#madeby,#game{font-size:18px;line-height:26px}
-#v-start .sec h2{font-size:30px;line-height:36px}#v-start h1{font-size:34px;line-height:40px}#v-start h1 .hq{display:none}#v-start .lead{font-size:18px;line-height:26px;margin-top:10px}
-.hero{padding-block:16px 28px}.hero .wrap{gap:24px}.pane{margin-top:12px;padding:14px 16px;gap:10px}.pane label{line-height:20px;gap:4px}.pane select,.pane .go .btn{min-height:48px;font-size:18px}
-#v-start .pane.three>label:is(#levelW,#sysW){grid-column:auto}.pane.three{column-gap:10px}.pane.three #sysW select,.pane.three #levelW select{padding-inline:10px 24px;font-size:17px;background-position:right 9px center}#v-start .pane.three{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.focus{grid-template-columns:minmax(0,1fr);gap:0;min-height:190px;padding:12px 0 4px}.focus h2{font-size:20px;line-height:26px;margin:2px 0 4px}
-.st h3{font-size:22px;line-height:28px}.sk{margin-top:10px}.sk+.sk{margin-top:6px}.st:not(:has(details[open]),.ok) .sk .d,.glance:not(.mine) .st:not(:has(details[open])) .sk .n{display:none}.st details{margin-top:10px}
-.fcourse{display:block;padding:16px 20px}.fcourse #startSum{margin-top:4px}
-.ngrid{gap:12px;margin-top:20px;grid-auto-rows:auto}.ngrid a{padding:16px 20px}.ngrid b{font-size:22px;line-height:28px}.ngrid a>span{margin-top:4px}
-.meintro{gap:20px;padding:0}.meintro img{width:88px;height:88px}.nlcard{padding:20px}:is(#madeby,footer) :is(h2,h3){font-size:22px;line-height:28px}
-.promocard{gap:14px;justify-content:flex-start}.promocard .pmart{width:88px;height:40px}.promocard .btn2{margin-left:auto;padding:0 18px}#game #pmCardP{display:block;font-size:15px;line-height:20px}
-footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;margin-top:8px}.fguides a{display:inline-flex;min-height:32px;align-items:center}footer .credit{margin-top:0}}
-/* motion: once, under half a second, only opacity and transform; nothing with "reduce motion" */
-@media(prefers-reduced-motion:no-preference){
-.hpic img{animation:fadein .45s ease-out both}@keyframes fadein{from{opacity:0}}
-.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
-.draw::before{transform:scaleX(0)}.draw.in::before{transform:none;transition:transform .45s ease-out}
-@media(max-width:900px){.draw .st::before{transform:scaleY(0)}.draw.in .st::before{transform:none;transition:transform .45s ease-out}}
-.ngrid a,.nlcard{transition:transform .2s ease-out,box-shadow .2s ease-out}
-.ngrid a:active{transform:translateY(-2px)}
-@media(hover:hover){.ngrid a:hover,.nlcard:hover{transform:translateY(-3px);box-shadow:0 2px 4px light-dark(rgba(11,31,42,.08),rgba(0,0,0,.3)),0 14px 32px light-dark(rgba(11,31,42,.13),rgba(0,0,0,.25))}}}
+:is(.onlystart,#newsletter,#game)[hidden]{display:none!important}
+.meintro{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:0 18px;align-items:center;margin:26px 0}.meintro img{width:56px;height:56px;border-radius:12px;object-fit:cover}.meintro p{font-size:var(--f0);line-height:28px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-bottom:36px}.duo:not(:has(>:not([hidden]))){display:none}#madeby:not(:has(.meintro:not([hidden]))) .duo{margin-top:36px}
+.duo>*{border:1px solid var(--line);border-radius:12px;padding:24px 28px}#madeby h2{font-size:21px;line-height:30px;text-wrap:balance}.duo p{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
+.nlcard{display:flex;flex-direction:column;align-items:flex-start}.nlh{display:flex;align-items:center;gap:10px;margin:0 0 8px -6px}.nlh .li{width:40px;height:40px}.nlcard #nlGo{margin-top:auto}
+.nlmore{margin-bottom:10px;font-size:var(--f0);line-height:var(--h0)}:is(.nlmore,footer details)>summary{display:flex;align-items:center;gap:8px;width:fit-content;min-height:44px;font-weight:600;cursor:pointer;list-style:none}:is(.nlmore,footer details)>summary::-webkit-details-marker{display:none}.nlmore p{padding-bottom:10px}
+.promocard{display:grid;grid-template-columns:auto 1fr;gap:0 28px;height:100%;align-content:center;align-items:center}.promocard .pmart{grid-row:1/3;width:220px;height:100px;margin:0}.promocard .btn2{justify-self:start;margin-top:14px}#game .pmtag{font-weight:600;color:#1d3c63}
+/* footer: feedback, then guides and facts about the site */
+#foot{padding:0;font-size:var(--f0);line-height:var(--h0)}.fa{border-top:1px solid var(--line);padding:18px max(5vw,20px)}#useful{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#useful h3{font-size:var(--f0);line-height:var(--h0);margin-right:8px}#usefulBtns{display:flex;gap:8px;margin:0}#usefulBtns[hidden]{display:none}
+#usefulBtns button,footer .fbk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--btn2);color:var(--ink);font:600 var(--f0) "Source Sans 3",sans-serif;text-decoration:none!important;cursor:pointer}.th{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5}[data-v=no] .th{transform:rotate(180deg)}
+.fb{box-sizing:content-box;display:grid;grid-template-columns:1fr 1fr;gap:0 64px;padding:18px max(5vw,20px) 44px;position:relative}.fb::before{content:"";position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);border-top:1px solid var(--line)}footer{overflow-x:clip}
+.fguides{list-style:none;padding:0 0 8px;columns:2;column-gap:24px}.fguides a{display:inline-flex;align-items:center;min-height:40px}.hiw ul{padding:0 0 10px 20px;display:grid;gap:8px}.flinks{display:flex;flex-wrap:wrap;gap:0 24px}.flinks a{display:inline-flex;align-items:center;min-height:44px}.trust,.credit{color:var(--soft)}.trust{padding-top:10px}.fcred>summary{font-weight:400;color:var(--soft)}
+@media(max-width:1000px){.hero>.wrap{gap:28px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.meintro p{font-size:var(--f1);line-height:var(--h1)}.meintro br{display:none}.fb{grid-template-columns:1fr}.promocard{gap:10px 24px}.promocard>div{grid-column:1/-1;grid-row:1}.promocard .pmart{grid-row:2;width:176px;height:80px}.promocard .btn2{margin:0}}
+@media(max-width:700px){:root{--f1:17px;--h1:26px;--f0:15px;--h0:22px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
+.hero{padding:14px 0 6px}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:14px}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
+.pick{gap:8px;margin-top:14px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:54px}
+.bld{--sc:.78;--gap:.33;--tx:13%}
+.row{justify-content:space-between;gap:0;margin:0 -10px}.row button{flex-direction:column;gap:6px;min-height:0;padding:10px;font-size:15px;line-height:22px}.li{width:40px;height:40px}
+.ops{grid-template-columns:1fr;gap:2px;margin:8px -8px 0}.o{display:block}.o>button{width:100%;padding:12px 10px;gap:0 14px;grid-template-columns:32px 1fr auto}.o>button>.li{grid-row:1/span 2}.o>button>svg:last-of-type{grid-column:3;grid-row:1/span 2}.o>button>small{grid-column:2}.lk{columns:1;padding:4px 10px 12px 56px}#tp1 .lk{padding:4px 0 8px}
+.kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:15px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
+.focus{grid-template-columns:minmax(0,1fr);margin-top:12px;padding:18px 0}.focus .btn{justify-self:start}.focus h2,#madeby h2{font-size:20px;line-height:27px}
+.meintro{gap:0 16px;align-items:start;margin:20px 0 16px;grid-template-columns:56px minmax(0,1fr)}.meintro img{margin-top:5px}.meintro .go3{grid-column:2}.duo{gap:12px;margin-bottom:24px}.duo>*{padding:18px 20px}.promocard{gap:12px 16px}.promocard .pmart{width:132px;height:60px}
+#useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 11px;gap:7px}.fguides{column-gap:16px}.flinks{gap:0 18px}.fb{padding-block:12px 40px}}
+/* motion: short, and only as an answer to a tap or once on arrival; nothing with "reduce motion" */
+@media(prefers-reduced-motion:no-preference){.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
+:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,#usefulBtns button){transition:transform .2s ease-out,background-color .2s}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,#usefulBtns button):active{transform:scale(.975)}}
+@media(prefers-reduced-motion:reduce){.bld,.bld *,.fold2,.o svg{transition:none!important}}
+@media(hover:hover){:is(.row button,.o>button,.kt button):hover{background:var(--btn2)}}
+/* inner pages: light blue stays on buttons and chosen items; blocks of text are white with a thin line */
 /* inner pages: the type, corners, shadows and markers of the first page; blocks are told apart by a pale blue, not by a coloured edge */
 .view:not(#v-start) h1{font-size:42px;line-height:50px;font-weight:700}
 .view .tabq{font:700 24px/30px "Source Sans 3",sans-serif}
 .view:not(#v-start) .small{font-size:15px;line-height:1.5}.view:not(#v-start) .intro{font-size:17px;max-width:62ch}
-.btn,.savebtn,.filters button,.cact a.cmain,.seg,.pmplay{border-radius:8px}.profile{border-radius:8px;border:0;background:var(--a2);font-size:15px}
+.btn,.savebtn,.filters button,.cact a.cmain,.seg,.pmplay{border-radius:8px}.profile{border-radius:8px;font-size:15px}
 .ccard,.rbox,.icard,.prob,.rcard,.fact,.story,.ptool[open],#knowBox,.simport{border-radius:12px}
 .ccard,.rbox:not(.next),.prob,.rcard{border-color:transparent;background:var(--card);box-shadow:var(--shadow)}
-.icard.topic,.story,.certreq{border:0;background:var(--a2)}.fact,.ktest,#knowDlg .kq{border-left:0;background:var(--a2);border-radius:8px;padding:12px 16px}.certreq{border-radius:8px}
+.icard.topic,.story,.certreq{background:#fff;border:1px solid var(--line)}.fact,.ktest,#knowDlg .kq{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+:is(.note,.pbrief,.watched,.mex,.sendin,.simport,.gives,.mcourse,.rbox.next){background:#fff;border:1px solid var(--line)}
+.deg{color:var(--soft)}.deg b{color:var(--ink);font-weight:600}.certreq{border-radius:8px}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary{list-style:none}:is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::-webkit-details-marker{display:none}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)[open]>summary::before{transform:rotate(45deg)}
@@ -760,7 +725,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 .psteps li>details{padding:0 16px;background:var(--panel)}.psteps li.now>details{border:2px solid var(--accent);box-shadow:var(--shadow);padding:0 15px}.psteps li>details>summary{min-height:64px;padding:12px 0;gap:14px}
 .psteps .sn{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;font-weight:700;font-size:16px;color:var(--accent)}.psteps .done .sn{background:var(--accent);color:var(--on)}.psteps .rn{flex:1;font-size:18px;line-height:1.35}.psteps .rd{font-size:16px;margin-top:2px}
 .road.psteps details[open]>summary .rd{display:none}.road.psteps .done details[open]>summary .rd{display:block}
-.mcourse{background:light-dark(var(--a2),var(--bg));border-radius:12px;padding:16px;margin:4px 0 14px}.mcourse p{margin:0}.mcourse .ml{font-size:14px;font-weight:600;color:var(--soft)}#topList .mcourse .fc{margin:2px 0;font-size:19px;line-height:1.3;font-weight:600}#topList .mcourse .fc a{color:var(--ink);text-decoration:none}#topList .mcourse .fc a:hover{color:var(--accent);text-decoration:underline}.mcourse .prov{color:var(--soft)}.mcourse .mnote{margin:0 0 14px}
+.mcourse{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:4px 0 14px}.mcourse p{margin:0}.mcourse .ml{font-size:14px;font-weight:600;color:var(--soft)}#topList .mcourse .fc{margin:2px 0;font-size:19px;line-height:1.3;font-weight:600}#topList .mcourse .fc a{color:var(--ink);text-decoration:none}#topList .mcourse .fc a:hover{color:var(--accent);text-decoration:underline}.mcourse .prov{color:var(--soft)}.mcourse .mnote{margin:0 0 14px}
 .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 14px}.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font-weight:600;font-size:16px}.ccard .facts{margin:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 24px}
 #topList .cbtn{font-size:16px;margin:0}.mcourse .wline{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:6px}.mcourse .wline>*{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
 .road.psteps details .crank{border:0;border-top:1px solid var(--line);border-radius:0;padding:0;margin:0}.road.psteps .crank>summary{display:block;min-height:0;padding:12px 0;font-size:16px;font-weight:600;color:var(--accent)}.others ul{gap:0}.others li{display:grid!important;gap:2px;padding:10px 0;border-top:1px solid var(--line)}.others li>a{justify-self:start;min-height:24px}.others .csame{margin:8px 0 12px}
@@ -770,6 +735,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 /* links that stand alone: at least 24 px high, so a finger can hit them */
 .tool ul li a,.ptool ul li a,.ysl,.srcs li a,.ccard .cname{padding-block:3px}.tool ul li a,.ptool ul li a,.srcs li a,.ccard .cname{display:inline-block}
 </style>
+<noscript><style>.fold2{grid-template-rows:1fr}.fold2>div{visibility:visible}.glance{display:block}.lay,.kt{display:none}.tkd[hidden]{display:block}.kh{display:inline}.tkd+.tkd{margin-top:16px}</style></noscript>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -827,10 +793,10 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 <section class="view" id="v-start">
   <div class="hero"><div class="wrap">
     <div class="htext">
-    <h1><span class="hq">Which way next in your construction career?</span> See what to learn next for your role</h1>
-    <p class="lead">A free plan to work in Italy with 3D building models full of data: <a href="what-is-bim/">that is BIM</a>.</p>
-    <form class="pick pane three" id="pick" onsubmit="return false">
-          <label id="roleW"><span id="l-role">Your role</span>
+    <h1>What should you learn next in your role?</h1>
+    <p class="lead">A free plan for work in Italy with data-rich 3D building models: <a href="what-is-bim/">that is BIM</a>.</p>
+    <form class="pick" id="pick" onsubmit="return false">
+          <label id="roleW"><span id="l-role">Role</span>
             <select id="role">
               <option value="mod-arc">BIM modeler – Architecture</option>
               <option value="mod-str">BIM modeler – Structure</option>
@@ -842,24 +808,17 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
               <option value="dm">BIM data manager</option>
             </select>
           </label>
-          <label id="levelW"><span id="l-level">Your level</span>
+          <label id="levelW"><span id="l-level">Level</span>
             <select id="level">
               <option value="junior">Junior (0–2 yrs)</option>
               <option value="mid" selected>Mid (3–6 yrs)</option>
               <option value="senior">Senior (7+ yrs)</option>
             </select>
           </label>
-          <label id="sysW"><span id="l-sys">Your discipline</span>
+          <label id="sysW"><span id="l-sys">Discipline</span>
             <select id="sys"><option value="all" selected>All / not sure</option><option value="arc">Architecture</option><option value="str">Structure</option><option value="mep">MEP systems</option></select>
           </label>
-          <label class="full chk" id="knowRevitW" hidden><input type="checkbox" id="knowRevit"><span id="l-kr">I already model in Revit in another discipline</span></label>
-          <p class="full small certreq" id="certNote" hidden></p>
-          <p class="full small" id="startErr" role="alert" style="margin:0" hidden></p>
-          <noscript><p class="full small" style="margin:0">The plans need JavaScript. The guides linked at the end of the page work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.</p></noscript>
-          <p class="go full"><a class="btn" href="#plan">See my plan</a></p>
-          <p class="full small muted" id="dmNote" style="margin:0" hidden></p>
-          <details class="full more" id="more"><summary id="moreSum">Add your goal (optional)</summary><div>
-          <label><span id="l-goal">Your goal</span>
+          <label><span id="l-goal">Goal</span>
             <select id="goal">
               <option value="start">Start working in BIM</option>
               <option value="grow" selected>Get stronger in my current role</option>
@@ -868,33 +827,32 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
               <option value="data">Move toward BIM data and automation</option>
             </select>
           </label>
-          </div></details>
+          <label class="chk" id="knowRevitW" hidden><input type="checkbox" id="knowRevit"><span id="l-kr">I already model in Revit in another discipline</span></label>
+          <p class="small" id="startErr" role="alert" hidden></p>
+          <p class="go"><a class="btn" href="#plan">See my plan</a></p>
+          <noscript><p class="full small" style="margin:0">The plans need JavaScript. The guides linked in the footer work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.</p></noscript>
+          <p class="small certreq" id="certNote" hidden></p>
+          <p class="small muted" id="dmNote" hidden></p>
     </form>
     </div>
-    <!-- one topic at a time: "inFocus" in radar.json, filled by renderFocus() in app.js -->
-    <aside class="focus" id="inFocus" aria-labelledby="focusL"></aside>
-    <div class="hpic" id="heroPic"><img src="pictures/clinic-model.webp" srcset="pictures/clinic-model-800.webp 800w, pictures/clinic-model.webp 1480w" sizes="(max-width:900px) 100vw, 47vw" width="1480" height="709" fetchpriority="high" alt="Cutaway 3D model of a two-storey clinic: white walls and roofs, blue steel frame, orange air ducts, green pipes, yellow lights"></div>
-  </div></div>
-  <div class="sec"><div class="wrap">
-    <div class="glance">
-      <div class="ghead"><h2>Example plan</h2>
-      <p class="snew" id="startNew" hidden></p>
-      <p class="muted sprof" id="startProfile"></p></div>
-      <div class="tlw"><svg class="fend" viewBox="0 0 300 48" aria-hidden="true" focusable="false"><path class="b" d="M110 24C145 24 145 42 185 42H292"/><path d="M0 24H110C145 24 145 6 185 6H290"/><circle cx="292" cy="6" r="6"/></svg>
-      <ol class="tl" id="startPreview"><li class="st"><span class="no" aria-hidden="true">1</span><h3>Phase 1</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/revit">Advanced Revit</a><span class="d">Revit beyond modelling: templates, families, teamwork</span><span class="n">6 courses, 1 free</span></div><div class="sk"><a href="#skill/qaqc">Data governance and model quality</a><span class="d">Checks that keep model data correct</span><span class="n">6 courses, 3 free</span></div><details><summary>Details and courses<span class="sr">, phase 1</span></summary><p><b>Advanced Revit (templates, shared families, worksharing set-up)</b><br>Start with <a href="#plan/courses">Revit Template Masterclass – For Revit Users and BIM Modelers</a> (Udemy, paid, account needed)</p><p><b>Data governance and model quality (QA/QC)</b><br>Start with <a href="#plan/courses">BIMcollab Zoom basic course</a> (BIMcollab Academy, free, account needed)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">2</span><h3>Phase 2</h3><p class="ptime">about 3 months</p><div class="sk"><a href="#skill/ifc43">IFC and openBIM exchange</a><span class="d">The open format for exchanging BIM models</span><span class="n">4 courses, 2 free</span></div><div class="sk"><a href="#skill/clash">Clash detection and model coordination</a><span class="d">Finding where building elements collide</span><span class="n">5 courses, 2 free</span></div><details><summary>Details and courses<span class="sr">, phase 2</span></summary><p><b>IFC and openBIM exchange</b><br>Start with <a href="https://autodesk.ifc-manual.com/" target="_blank" rel="noopener">Autodesk Revit IFC Manual<span class="sr"> (opens in a new tab)</span></a> (Autodesk, free guide, no sign-up)</p><p><b>Clash detection and model coordination (Navisworks)</b><br>Start with <a href="#plan/courses">BIM Coordination with ISO 19650: Clash Detection and IFC</a> (EDWartens UK, free)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">3</span><h3>Phase 3</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/infoplans">Information requirements and plans</a><span class="d">What the client asks of your model</span><span class="n">3 courses</span></div><div class="sk"><a href="#skill/dynamo">Dynamo</a><span class="d">Visual programming that automates Revit tasks</span><span class="n">3 courses</span></div><details><summary>Details and courses<span class="sr">, phase 3</span></summary><p><b>Information requirements and plans (capitolato informativo, oGI, pGI)</b><br>Start with <a href="#plan/courses">Gestione Informativa dei Dati: normativa, appalti e processi BIM avanzati</a> (IQUA NQA Italia, paid, in Italian)</p><p><b>Dynamo</b><br>Start with <a href="#plan/courses">BIM Dynamo for Revit – Time-Saving &amp; Automation Workflows</a> (Udemy, paid, account needed)</p><p><a href="#plan/road">Open the full plan</a></p></details></li></ol>
-      <svg class="vend" viewBox="0 0 44 56" aria-hidden="true" focusable="false"><path class="b" d="M18.5 6C18.5 26 34 22 34 46"/><path d="M18.5 -8V6C18.5 26 4 22 4 44"/><circle cx="4" cy="46" r="5"/></svg></div>
-      <div class="fcourse"><p id="startFirst"><span class="k">First course</span> <a href="https://www.udemy.com/course/revit-template-masterclass-for-revit-users-and-bim-modelers/" target="_blank" rel="noopener">Revit Template Masterclass – For Revit Users and BIM Modelers<span class="sr"> (opens in a new tab)</span></a> <span class="k">Udemy, paid, account needed · <a href="#plan/courses">About this course</a></span></p><p id="startSum"><a href="#plan/courses">All 26 courses</a></p></div>
+    <div>
+      <div class="bld" id="heroPic"><div class="box"><img class="full" src="pictures/clinic-layers-full.webp" srcset="pictures/clinic-layers-full-820.webp 820w, pictures/clinic-layers-full.webp 1600w" sizes="(max-width:700px) calc(100vw - 40px), 560px" width="1600" height="1006" fetchpriority="high" alt="3D model of a two-storey clinic, cut open to show its structure, ducts, pipes and lights"><img class="ly arc" data-n="arc" alt=""><img class="ly str" data-n="str" alt=""><img class="ly mep" data-n="mep" alt=""></div><svg class="ld" aria-hidden="true" focusable="false"></svg><button type="button" class="lb" data-n="mep" aria-pressed="false" tabindex="-1">MEP</button><button type="button" class="lb" data-n="str" aria-pressed="false" tabindex="-1">Structure</button><button type="button" class="lb" data-n="arc" aria-pressed="false" tabindex="-1">Architecture</button><button type="button" class="lay" aria-expanded="false" aria-label="Show the building in layers" title="Show the building in layers"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 4.500-9 4.500-9-4.500z"/><path d="M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500"/></svg></button></div>
+      <p class="bcap" id="heroCap"><b>Federated IFC model: architecture, structure, MEP.</b> <span><a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Clinic</a>, buildingSMART, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></p>
     </div>
   </div></div>
-  <div class="sec tint"><div class="wrap needs" id="needs">
-      <div class="nq"><h2>What else do you need to know?</h2>
-      <div class="ngrid">
-        <a href="which-bim-certificate/"><b>Which certificate should I take?</b><span>UNI, ISO 19650, buildingSMART or Autodesk: answer three questions.</span></a>
-        <a href="bim-jobs-italy/"><b>What do Italian employers ask for?</b><span id="homeJobsP">Software, standards and experience counted in public job adverts.</span></a>
-        <a href="bim-consultant-italy/"><b>Can I work in BIM without modelling all day?</b><span>What a BIM consultant does, and how to get there.</span></a>
-      </div></div>
-      <img class="photo" src="pictures/model-review.webp" srcset="pictures/model-review-800.webp 800w, pictures/model-review.webp 1400w" sizes="(max-width:900px) 100vw, 490px" width="1400" height="1269" loading="lazy" alt="Two people check a 3D structural model on two screens, one pointing at a detail">
-  </div></div>
+  <div class="wrap">
+    <p class="snew" id="startNew" hidden></p>
+    <!-- a returning visitor sees a line with the next step; without JavaScript this is the example plan (scripts/quality/example.js) -->
+    <div class="glance">
+      <div><h2>Example plan</h2>
+      <p class="sprof" id="startProfile"></p></div>
+      <div class="tlw"><ol class="tl" id="startPreview"><li class="st"><span class="no" aria-hidden="true">1</span><h3>Phase 1</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/revit">Advanced Revit</a><span class="d">Revit beyond modelling: templates, families, teamwork</span><span class="n">6 courses, 1 free</span></div><div class="sk"><a href="#skill/qaqc">Data governance and model quality</a><span class="d">Checks that keep model data correct</span><span class="n">6 courses, 3 free</span></div><details><summary>Details and courses<span class="sr">, phase 1</span></summary><p><b>Advanced Revit (templates, shared families, worksharing set-up)</b><br>Start with <a href="#plan/courses">Revit Template Masterclass – For Revit Users and BIM Modelers</a> (Udemy, paid, account needed)</p><p><b>Data governance and model quality (QA/QC)</b><br>Start with <a href="#plan/courses">BIMcollab Zoom basic course</a> (BIMcollab Academy, free, account needed)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">2</span><h3>Phase 2</h3><p class="ptime">about 3 months</p><div class="sk"><a href="#skill/ifc43">IFC and openBIM exchange</a><span class="d">The open format for exchanging BIM models</span><span class="n">4 courses, 2 free</span></div><div class="sk"><a href="#skill/clash">Clash detection and model coordination</a><span class="d">Finding where building elements collide</span><span class="n">5 courses, 2 free</span></div><details><summary>Details and courses<span class="sr">, phase 2</span></summary><p><b>IFC and openBIM exchange</b><br>Start with <a href="https://autodesk.ifc-manual.com/" target="_blank" rel="noopener">Autodesk Revit IFC Manual<span class="sr"> (opens in a new tab)</span></a> (Autodesk, free guide, no sign-up)</p><p><b>Clash detection and model coordination (Navisworks)</b><br>Start with <a href="#plan/courses">BIM Coordination with ISO 19650: Clash Detection and IFC</a> (EDWartens UK, free)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">3</span><h3>Phase 3</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/infoplans">Information requirements and plans</a><span class="d">What the client asks of your model</span><span class="n">3 courses</span></div><div class="sk"><a href="#skill/dynamo">Dynamo</a><span class="d">Visual programming that automates Revit tasks</span><span class="n">3 courses</span></div><details><summary>Details and courses<span class="sr">, phase 3</span></summary><p><b>Information requirements and plans (capitolato informativo, oGI, pGI)</b><br>Start with <a href="#plan/courses">Gestione Informativa dei Dati: normativa, appalti e processi BIM avanzati</a> (IQUA NQA Italia, paid, in Italian)</p><p><b>Dynamo</b><br>Start with <a href="#plan/courses">BIM Dynamo for Revit – Time-Saving &amp; Automation Workflows</a> (Udemy, paid, account needed)</p><p><a href="#plan/road">Open the full plan</a></p></details></li></ol></div>
+      <div><p id="startFirst"><span class="k">First course</span> <a href="https://www.udemy.com/course/revit-template-masterclass-for-revit-users-and-bim-modelers/" target="_blank" rel="noopener">Revit Template Masterclass – For Revit Users and BIM Modelers<span class="sr"> (opens in a new tab)</span></a> <span class="k">Udemy, paid, account needed · <a href="#plan/courses">About this course</a></span></p><p id="startSum"><a href="#plan/courses">All 26 courses</a></p></div>
+    </div>
+    <div class="topics" id="topics"><div class="row"><button type="button" data-t="0" aria-expanded="false" aria-controls="tp0"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M9 5.500h18l7 7V24M9 5.500v33h13.500M27 5.500v7h7M14.500 17.500h14M14.500 22.500h9M14.500 27.500h7"/><path class="h" d="M36 31a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM28 35.500v5.500l3-2 3 2v-5.500"/></svg><span>Certificates</span></button><button type="button" data-t="1" aria-expanded="false" aria-controls="tp1"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 11.500v25M22 11.500C18.500 9.300 13 8.500 5.500 8.500v25c7.500 0 13 .8 16.500 3 3.500-2.200 9-3 16.500-3v-25c-7.500 0-13 .8-16.500 3zM10 15.500h7M10 20.500h7M10 25.500h7"/><path class="h" d="M27.500 16.500v10l8-5z"/></svg><span>Courses</span></button><button type="button" data-t="2" aria-expanded="false" aria-controls="tp2"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M5.500 7.500h33v29h-33zM5.500 13.500h33M22 17l8 4.500v8.500l-8 4.500-8-4.500v-8.500zM14 21.500l8 4.500 8-4.500M22 26v8.500"/><path class="h" d="M9 10.500h2M14 10.500h2M19 10.500h2"/></svg><span>Software and tools</span></button></div><div class="tp fold2"><div id="tp0"><h2 class="sr">Certificates</h2><p class="tq">A certificate is optional. What do you want to show?</p><div class="ops"><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc0"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 7.500l12.500 7.200v14.600L22 36.500 9.500 29.300V14.700zM9.500 14.700L22 22l12.500-7.300M22 22v14.500"/><path class="h" d="M19.500 19.500h5v5h-5z"/></svg><b>buildingSMART and IFC</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You want to show the basics of openBIM.</small></button><div class="fold2"><div id="tc0"><ul class="lk"><li><a href="https://www.ibimi.it/certificazione/badge-entry-level/" target="_blank" rel="noopener"><span>Entry Level<span class="sr"> (opens in a new tab)</span></span><small>Free badge with an online exam</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://education.buildingsmart.org/foundation/" target="_blank" rel="noopener"><span>Foundation<span class="sr"> (opens in a new tab)</span></span><small>Personal certificate on the basics</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://education.buildingsmart.org/openbim-practitioner/" target="_blank" rel="noopener"><span>openBIM Practitioner<span class="sr"> (opens in a new tab)</span></span><small>Official page of buildingSMART</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc1"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M14 6.500h15l5.500 5.500v19H14zM29 6.500V12h5.500M9.500 11.500v25H29M19 16.500h10M19 21h10"/><path class="h" d="M19 25.500h6"/></svg><b>ISO 19650</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You coordinate, or work with international teams.</small></button><div class="fold2"><div id="tc1"><ul class="lk"><li><a href="https://plannerly.com/courses/expert/" target="_blank" rel="noopener"><span>ISO 19650 Expert, Plannerly<span class="sr"> (opens in a new tab)</span></span><small>Free course, in English</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/" target="_blank" rel="noopener"><span>Part 1 Fundamentals, BSI<span class="sr"> (opens in a new tab)</span></span><small>Course in English, £600 plus VAT (seen on 27 Dec 2026, during an offer)</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://bregroup.com/services/standards/information-management/iso-19650-individuals" target="_blank" rel="noopener"><span>BRE<span class="sr"> (opens in a new tab)</span></span><small>Certifies you as a person; price on request</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="iso-19650/"><span>What ISO 19650 says</span><small>Our guide, in plain words</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc2"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 37.500v-6l5.500-4.500h11l5.500 4.500v6zM11.500 13.500h12v5.500a6 6 0 0 1-12 0zM9 13.500h17M14.500 13.500v-4h6v4"/><path class="h" d="M29 17.500l3.500 3.500 6.500-7.500"/></svg><b>UNI 11337-7</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You want proof of a BIM role in Italy.</small></button><div class="fold2"><div id="tc2"><ul class="lk"><li><a href="which-bim-certificate/#uni"><span>Which role fits you?</span><small>Specialist, Coordinator, Manager, CDE Manager</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.certificazioneprofessionistibim.it/tariffario/" target="_blank" rel="noopener"><span>Fees at GCERTI<span class="sr"> (opens in a new tab)</span></span><small>€450 to €1,000, then €100–200 a year, plus VAT</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.nqa.com/getmedia/9758cd0b-fcbb-49ac-b500-bb25cd7d578b/RP01_REGOL-TECNICO-certificazione-persone-BIM-rev-15.pdf" target="_blank" rel="noopener"><span>Exam rules, NQA Italia<span class="sr"> (opens in a new tab)</span></span><small>Who can apply, and how the exam works</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.tuvsud.com/it-it/servizi/certificazione-del-personale/figure-professionali-bim-uni-11337-7" target="_blank" rel="noopener"><span>TÜV Italia<span class="sr"> (opens in a new tab)</span></span><small>Certification body</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.icmq.it/certificazione-personale/esperti-bim.php" target="_blank" rel="noopener"><span>ICMQ<span class="sr"> (opens in a new tab)</span></span><small>Certification body</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.accredia.it/servizio-accreditato/professionisti-bim/" target="_blank" rel="noopener"><span>Check a body on Accredia<span class="sr"> (opens in a new tab)</span></span><small>Is it accredited for your role?</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc3"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M5.500 7.500h33v24h-33zM15.500 37.500h13M22 31.500v6M22 12.500l7 4v7l-7 4-7-4v-7zM15 16.500l7 4M22 20.500v7"/><path class="h" d="M22 20.500l7-4"/></svg><b>Autodesk (Revit)</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You want to show that you use the software well.</small></button><div class="fold2"><div id="tc3"><ul class="lk"><li><a href="which-bim-certificate/"><span>Compare it with the others</span><small>Exam in English, valid 3 years, $200 list price</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div></div><p class="tmore"><a href="which-bim-certificate/">Not sure? Answer three questions<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="#ref/cert">All certificates<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p></div></div><div class="tp fold2"><div id="tp1"><h2 class="sr">Courses</h2><p class="tq">A checked list, with free options.</p><ul class="lk"><li><a href="#plan/courses"><span>All courses</span><small>By skill, with level, language, cost and length.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="bim-jobs-italy/"><span>What do Italian employers ask for?</span><small id="homeJobsP">Software, standards and experience counted in public job adverts.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="bim-consultant-italy/"><span>Can I work in BIM without modelling all day?</span><small>What a BIM consultant does, and how to get there.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div><div class="tp fold2"><div id="tp2"><h2 class="sr">Software and tools</h2><p class="tq">Which repetitive work do you want to avoid?</p><div class="kt"><button type="button" data-kd="0" aria-pressed="true">Plugins</button><button type="button" data-kd="1" aria-pressed="false">In your software</button><button type="button" data-kd="2" aria-pressed="false">Separate programs</button></div><div class="tkd"><p><b class="kh">Plugins. </b>You add them to Revit or another program.</p><ul class="tls"><li><b>DiRootsOne</b><span>Saves you from creating sheets and renumbering element by element.</span><em>Free</em></li><li><b>pyRevit 7.1</b><span>Saves you from checking view settings one by one to find a missing element.</span><em>Free</em></li><li><b>IFC exporter for Revit 2027</b><span>Saves you from correcting the same export errors by hand before each delivery.</span><em>Free</em></li></ul></div><div class="tkd" hidden><p><b class="kh">In your software. </b>Nothing to install, if you have the right version.</p><ul class="tls"><li><b>Tag by Example</b><span>Saves you from re-setting tag options.</span><em>Included</em></li><li><b>MEP Sizing Calculator</b><span>Saves you from sizing with external charts or spreadsheets.</span><em>Included</em></li><li><b>Isolate Annotations</b><span>Saves you from grabbing walls or pipes by accident while moving tags.</span><em>Included</em></li></ul></div><div class="tkd" hidden><p><b class="kh">Separate programs. </b>They work next to your modelling software.</p><ul class="tls"><li><b>Solibri</b><span>Saves you from exporting to IFC again before each internal check.</span><em>Paid</em></li><li><b>IDEA StatiCa Checkbot</b><span>Saves you from re-entering each steel connection by hand.</span><em>Free</em></li><li><b>DIALux evo 14</b><span>Saves you from recalculating the whole building after changing one room.</span><em>Free</em></li></ul></div><p>A few examples from the site. We have not installed or tested them.</p><p class="tmore"><a href="#new/tools">See all the tools<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p></div></div></div>
+    <!-- one topic at a time: "inFocus" in radar.json, filled by renderFocus() in app.js -->
+    <aside class="focus" id="inFocus" aria-labelledby="focusL"></aside>
+  </div>
 </section>
 
 <!-- MY TO-DO LIST: the saved plan, 26 Dec 2026 -->
@@ -1127,6 +1085,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
     <div class="story">
       <h3>Why I built this</h3>
       <img class="me" src="mahsa-moradian.jpg" width="140" height="140" alt="Portrait of Mahsa Moradian">
+      <p class="deg"><b>Mahsa Moradian</b><br>MSc Building and Architectural Engineering, Politecnico di Milano</p>
       <p>Ciao! I'm Mahsa Moradian, and I'm building my career toward BIM data management in Italy.</p>
       <p>When I started in AEC, I felt a constant fear of missing out: new tools, plugins and standards every week, and no clear answer to "what should I learn next?". Later, in my daily work, I kept asking how to stay up to date and do my tasks more professionally.</p>
       <p>This site is the guide I wished I had: free, sourced and clearly scored, so you can see what is worth your time for your role and goal. I hope it saves you time too, and your feedback is very welcome.</p>
@@ -1159,46 +1118,23 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 </section>
 </main>
 
-<section class="sec" id="madeby" aria-label="Bivio BIM"><div class="wrap">
-  <div class="meintro onlystart">
-    <img src="mahsa-moradian.jpg" width="136" height="136" loading="lazy" alt="Portrait of Mahsa Moradian">
-    <div><h2>Made by Mahsa Moradian</h2><p>The guide I wished I had when I started. <a href="#about">Read my story</a></p></div>
-  </div>
+<section id="madeby" aria-label="Bivio BIM"><div class="wrap">
+  <div class="meintro onlystart" id="meText"><img src="mahsa-moradian.jpg" width="56" height="56" loading="lazy" alt="Portrait of Mahsa Moradian"><p>Mahsa Moradian, MSc Building and Architectural Engineering, Politecnico di Milano. <br>A clear BIM learning path for Italy.</p><a class="go3" href="#about">Read my story<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+  <div class="duo">
   <div class="nlcard" id="newsletter" role="group" aria-label="Newsletter">
-    <div id="nlText"><h2>Get the Bivio BIM newsletter</h2>
-      <p>What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian.</p>
-      <details class="nlmore"><summary>How often, and your address</summary><p>I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email. Your address is used only for this newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
-    <p id="nlGo"><a class="btn2" id="nlBtn" href="https://f4856fb9.sibforms.com/serve/MUIFAF6I-8JBoQlKUB6zbV30EP0CmjWxNGrwxhHUMm_7NpcIa4GOF6Pvw0e70oG844mYmqafNeQA8VIXm1FXM7HrddrpzP0cn5XUbQ7X0I9tJNj2L0pqYVJxXPwWD0MUVoZ7eB_DptAW4p92M2nHf3SnnV9sazjGLousgrkdHTt1jKVWfz_6mJ_6tJCh6YEU5dgTcUP18CiGy_HP9w==" target="_blank" rel="noopener">Subscribe</a></p>
+    <div id="nlText"><div class="nlh"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 11.500h31v22h-31zM6.500 11.500L22 25l15.500-13.500M6.500 33.500l11.500-12M37.500 33.500L26 21.500"/><path class="h" d="M19 29.500h6"/></svg><h2>Get the Bivio BIM newsletter</h2></div><p>What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian.</p><details class="nlmore"><summary>How often, and your address<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p>I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email. Your address is used only for this newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
+    <p id="nlGo"><a class="btn2 go" id="nlBtn" href="https://f4856fb9.sibforms.com/serve/MUIFAF6I-8JBoQlKUB6zbV30EP0CmjWxNGrwxhHUMm_7NpcIa4GOF6Pvw0e70oG844mYmqafNeQA8VIXm1FXM7HrddrpzP0cn5XUbQ7X0I9tJNj2L0pqYVJxXPwWD0MUVoZ7eB_DptAW4p92M2nHf3SnnV9sazjGLousgrkdHTt1jKVWfz_6mJ_6tJCh6YEU5dgTcUP18CiGy_HP9w==" target="_blank" rel="noopener">Subscribe</a></p>
   </div>
-</div></section>
-
-<section class="sec game onlystart" id="game" aria-label="Promoted!"><div class="wrap">
+  <div class="onlystart" id="game">
   <div class="promocard" role="group" aria-label="Optional game">
     <canvas class="pmart scene" width="88" height="40" data-art="card" aria-hidden="true"></canvas>
-    <div><p class="pmtag" id="pmTag">Mini game</p><h2 id="pmCardT">Promoted!</h2> <p id="pmCardP">Need a break? Eat pizza. Get promoted.</p></div>
-    <button type="button" class="btn2 pmopen" id="pmCardB" data-open-promo>Play</button>
+    <div><p class="pmtag" id="pmTag">Mini game</p><h2 id="pmCardT">Promoted!</h2><p id="pmCardP">Need a break? Eat pizza. Get promoted.</p></div>
+    <button type="button" class="btn2 go pmopen" id="pmCardB" data-open-promo>Play</button>
+  </div></div>
   </div>
 </div></section>
 
-<footer><div class="wrap">
-  <div><h3>Guides</h3><details class="gfold" open><summary>The 10 guides</summary><ul class="fguides"><li><a href="iso-19650/">ISO 19650</a></li><li><a href="uni-11337/">UNI 11337</a></li><li><a href="cde-acdat/">CDE (ACDat)</a></li><li><a href="bim-mandatory-italy/">BIM obligation in Italy</a></li><li><a href="capitolato-informativo/">Capitolato informativo, oGI, pGI</a></li><li><a href="bim-coordinator-italy/">BIM coordinator in Italy</a></li><li><a href="bim-consultant-italy/">BIM consultant in Italy</a></li><li><a href="which-bim-certificate/">Which BIM certificate?</a></li><li><a href="ai-revit-dynamo/">AI in Revit and Dynamo</a></li><li><a href="bim-jobs-italy/">What BIM employers ask for</a></li></ul></details></div>
-  <div><h3>About this site</h3><p class="trust">By Mahsa Moradian, reviewed every two weeks.<br>Latest review <span id="lastReview">23 Dec 2026 · last correction 29 Dec 2026</span>.<br>Scores are judgments based on sources, not facts.</p>
-    <details class="hiw">
-      <summary>How it works</summary>
-      <ul>
-        <li><b>Name:</b> <i>Bivio</i> is Italian for a fork in the road.</li>
-        <li><b>Scores:</b> every skill is scored with the same method. <a href="#ref/method">See the method</a></li>
-        <li><b>Sources:</b> facts link to their sources. Anything that could not be checked says “not verified”.</li>
-        <li><b>Only Italy:</b> laws, certifications and job demand are researched for Italy only.</li>
-        <li><b>Updates:</b> the site is reviewed every two weeks. <a href="#ref/week">See the latest review</a></li>
-        <li><b>Saving:</b> your choices, your ticks and what you save with ☆ are saved by themselves, in this browser only. <a href="#mine">My to-do list</a> gives you a link to continue elsewhere.</li>
-      </ul>
-    </details>
-    <p><a href="#about">About</a> · <a href="#about/privacy">Privacy</a> · <a href="#about/policy">Editorial policy</a> · <a href="https://github.com/Mahsa-Moradian/bivio-bim">Source on GitHub</a></p></div>
-  <div id="useful"><h3 id="usefulQ">Was this site useful for you?</h3><div id="usefulBtns"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">Not really</button></div><p id="usefulThanks" hidden>Thank you. Want to say more? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p>
-    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Give feedback</a></p></div>
-  <p class="credit">Building image: made from the Medical-Dental Clinic IFC models, BSI (2020) “<a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Test Files</a>”, buildingSMART International, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: colours, part of the roof and walls cut away, some elements left out or drawn thicker. Photo: <a href="https://unsplash.com/photos/colleagues-collaborate-while-examining-computer-designs-VFMhqkiL6E4" target="_blank" rel="noopener">Evgeniy Surzhan</a>, on Unsplash.</p>
-</div></footer>
+<footer id="foot"><div class="fa"><div class="wrap" id="useful"><h3 id="usefulQ">Was this site useful for you?</h3><div id="usefulBtns"><button type="button" data-v="yes"><svg class="th" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 10.500h4v10h-4zM7.500 11.500l4-8c1.700 0 2.700 1.100 2.500 2.800l-.6 3.200h5.600c1.200 0 2 1 1.700 2.200l-1.700 7c-.2.900-.9 1.500-1.800 1.500H7.500"/></svg>Yes</button><button type="button" data-v="no"><svg class="th" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 10.500h4v10h-4zM7.500 11.500l4-8c1.700 0 2.700 1.100 2.500 2.800l-.6 3.200h5.600c1.200 0 2 1 1.700 2.200l-1.700 7c-.2.900-.9 1.500-1.800 1.500H7.500"/></svg>Not really</button></div><p id="usefulThanks" hidden>Thank you. Want to say more? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p><a class="fbk" href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Give feedback</a></div></div><div class="wrap fb"><div><details class="gfold"><summary>Guides (10)<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><ul class="fguides"><li><a href="iso-19650/">ISO 19650</a></li><li><a href="uni-11337/">UNI 11337</a></li><li><a href="cde-acdat/">CDE (ACDat)</a></li><li><a href="bim-mandatory-italy/">BIM obligation in Italy</a></li><li><a href="capitolato-informativo/">Capitolato informativo, oGI, pGI</a></li><li><a href="bim-coordinator-italy/">BIM coordinator in Italy</a></li><li><a href="bim-consultant-italy/">BIM consultant in Italy</a></li><li><a href="which-bim-certificate/">Which BIM certificate?</a></li><li><a href="ai-revit-dynamo/">AI in Revit and Dynamo</a></li><li><a href="bim-jobs-italy/">What BIM employers ask for</a></li></ul></details><details class="hiw"><summary>How it works<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><ul><li><b>Name:</b> <i>Bivio</i> is Italian for a fork in the road.</li><li><b>Scores:</b> every skill is scored with the same method. <a href="#ref/method">See the method</a></li><li><b>Sources:</b> facts link to their sources. Anything that could not be checked says “not verified”.</li><li><b>Only Italy:</b> laws, certifications and job demand are researched for Italy only.</li><li><b>Updates:</b> the site is reviewed every two weeks. <a href="#ref/week">See the latest review</a></li><li><b>Saving:</b> your choices, your ticks and what you save with ☆ are saved by themselves, in this browser only. <a href="#mine">My to-do list</a> gives you a link to continue elsewhere.</li></ul></details><p class="flinks"><a href="#about">About</a><a href="#about/privacy">Privacy</a><a href="#about/policy">Editorial policy</a><a href="https://github.com/Mahsa-Moradian/bivio-bim">Source on GitHub</a></p></div><div><p class="trust">By Mahsa Moradian, reviewed every two weeks.<br>Latest review <span id="lastReview">23 Dec 2026 · last correction 29 Dec 2026</span>.<br>Scores are judgments based on sources, not facts.</p><details class="fcred"><summary>Image credits<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p class="credit">Building image: made from the Medical-Dental Clinic IFC models, BSI (2020) “<a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Test Files</a>”, buildingSMART International, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: colours, part of the roof and walls cut away, some elements left out or drawn thicker.</p></details></div></div></footer>
 
 <script>window.goatcounter = {no_onload: true};</script>
 <script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -1226,7 +1162,7 @@ footer{padding-block:40px}footer .gfold>summary{display:flex}.fguides{columns:1;
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30a"></script>
+<script src="app.js?v=2026-12-30b"></script>
 <script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>

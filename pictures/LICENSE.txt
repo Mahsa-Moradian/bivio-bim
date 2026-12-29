@@ -1,7 +1,7 @@
-clinic-model.webp, clinic-model-800.webp: made for this site (rendered in Blender) from five discipline models of one building, the Medical-Dental Clinic: architecture, structure, HVAC, plumbing, electrical.
+clinic-layers-full, -arc, -str, -mep .webp and their -820 copies: made for this site (rendered in Blender) from five discipline models of one building, the Medical-Dental Clinic: architecture, structure, HVAC, plumbing, electrical.
 Source: BSI (2020) "Medical-Dental Test Files," buildingSMART International, https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic
 Licence stated on that page (read 29 Dec 2026): Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-Changes: own colours; roof, ceilings and doors of one side cut away and its walls cut 1.1 m above each floor; pipes and lights drawn thicker; buried pipes, most footings, sockets, switches, taps, wall cupboards, small pipe ends and roof drains left out; equipment that is in two files kept once; two small gaps or overlaps between walls corrected.
+Changes: own colours, thin edge lines added; roof, ceilings and doors of one side cut away and its walls cut 1.1 m above each floor; pipes and lights drawn thicker; buried pipes, most footings, sockets, switches, taps, wall cupboards, small pipe ends and roof drains left out; equipment that is in two files kept once; two small gaps or overlaps between walls corrected. HVAC, plumbing and electrical are shown as one layer, MEP.
 
 ----
 
@@ -9,12 +9,6 @@ task-clash.webp, task-data.webp, task-section.webp and their -700 copies: made f
 Source and licence: as above, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 Changes: own colours; each picture shows a small part of the building. Clash: slabs, roof and walls left out. Data: slabs, roof, walls, ceilings and the main steel beams left out. Section: cut at one line; sockets, switches, exit signs, lifts, chillers and footings left out.
 Elements shown: clash = pipe 3gHpFwr6bC$O7soa3RzGtE through beam 2t9idiDlv0ZBWxqSNhKYKb; data = 1nnMo_AKzCgPoNKZdxVAD0; beam labelled in the section = 2t9idiDlv0ZBWxqSNhKbBh (IFC GUIDs).
-
-----
-
-model-review.webp, model-review-800.webp: photo by Evgeniy Surzhan, "Colleagues collaborate while examining computer designs", https://unsplash.com/photos/colleagues-collaborate-while-examining-computer-designs-VFMhqkiL6E4
-Licence: Unsplash License, https://unsplash.com/license
-Changes: cropped, made smaller, brand marks on the monitors painted over.
 
 ----
 
