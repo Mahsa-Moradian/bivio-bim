@@ -133,7 +133,7 @@
    "maturity": "Standard",
    "effort": "Medium",
    "evidence": "Strong",
-   "status": "UNI 11337-7 defines 4 roles: BIM Specialist, BIM Coordinator, BIM Manager, CDE Manager, certified under UNI/PdR 78:2020. Part 7 is being revised: a draft (UNI1613830) was open for public comments until 28 Nov 2026. It lists 6 roles, adding BIMGIS Specialist and BIM Tendering Specialist, and asks for more experience for some roles. It is not in force and can still change; the 2018 text still applies. UNI 11337-8:2026 (BIM management systems of organisations) published 9 Apr 2026, replacing UNI/PdR 74:2019; Accredia transition deadline 8 Jan 2027. UNI 11337-11:2026 (e-Permit) published 8 Sep 2026.",
+   "status": "UNI 11337-7 defines 4 roles: BIM Specialist, BIM Coordinator, BIM Manager, CDE Manager, certified under UNI/PdR 78:2020. Part 7 is being revised: a draft (UNI1613830) was open for public comments until 28 Nov 2026. It lists 6 roles, adding BIMGIS Specialist and BIM Tendering Specialist, and asks for more experience for some roles. It is not in force and can still change; the 2018 text still applies. UNI 11337-8:2026 (BIM management systems of organisations) published 9 Apr 2026, replacing UNI/PdR 74:2019. Accredia sets two deadlines: 8 Jan 2027 for the certification bodies, 8 Apr 2028 to move company certificates to the new standard. UNI 11337-11:2026 (e-Permit) published 8 Sep 2026.",
    "next": "Check the requirements for BIM Coordinator or CDE Manager certification at an accredited body.",
    "nextIt": "Verifica i requisiti per la certificazione di BIM Coordinator o CDE Manager presso un organismo accreditato.",
    "sources": [
@@ -202,8 +202,8 @@
     "iso19650"
    ],
    "it": {
-    "src": "1b210a238ae5",
-    "status": "La UNI 11337-7 definisce 4 ruoli: BIM Specialist, BIM Coordinator, BIM Manager e CDE Manager, certificati secondo la UNI/PdR 78:2020. La parte 7 è in revisione: una bozza (UNI1613830) è stata in inchiesta pubblica fino al 28 novembre 2026. Prevede 6 ruoli, con BIMGIS Specialist e BIM Tendering Specialist in più, e chiede più esperienza per alcuni ruoli. Non è in vigore e può ancora cambiare; vale ancora il testo del 2018. La UNI 11337-8:2026 (sistemi di gestione BIM delle organizzazioni) è stata pubblicata il 9 aprile 2026 e sostituisce la UNI/PdR 74:2019; termine di transizione Accredia: 8 gennaio 2027. La UNI 11337-11:2026 (e-Permit) è stata pubblicata l’8 settembre 2026."
+    "src": "cf6799d9c155",
+    "status": "La UNI 11337-7 definisce 4 ruoli: BIM Specialist, BIM Coordinator, BIM Manager e CDE Manager, certificati secondo la UNI/PdR 78:2020. La parte 7 è in revisione: una bozza (UNI1613830) è stata in inchiesta pubblica fino al 28 novembre 2026. Prevede 6 ruoli, con BIMGIS Specialist e BIM Tendering Specialist in più, e chiede più esperienza per alcuni ruoli. Non è in vigore e può ancora cambiare; vale ancora il testo del 2018. La UNI 11337-8:2026 (sistemi di gestione BIM delle organizzazioni) è stata pubblicata il 9 aprile 2026 e sostituisce la UNI/PdR 74:2019. Accredia fissa due termini: 8 gennaio 2027 per gli organismi di certificazione, 8 aprile 2028 per passare i certificati delle aziende alla nuova norma. La UNI 11337-11:2026 (e-Permit) è stata pubblicata l’8 settembre 2026."
    }
   },
   {
@@ -1888,6 +1888,53 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "topic": "UNI 11337-8: two deadlines, not one",
+   "kind": "Correction",
+   "text": "The site gave only 8 January 2027 as the transition deadline from UNI/PdR 74:2019. That date is for the certification bodies. Company certificates must move to UNI 11337-8 by 8 April 2028.",
+   "effect": "No score change",
+   "topics": [
+    "uni11337",
+    "bimorg"
+   ],
+   "source": [
+    "Accredia: circular DC 20/2026",
+    "https://www.accredia.it/wp-content/uploads/2026/05/Circolare_tecnica_DC_20-2026_ITA-Accreditamento-sistemi-di-gestione-dei-processi-digitalizzati-nei-settori-costruzioni-e-immobiliare-UNI-11337-8.pdf"
+   ],
+   "it": {
+    "src": "a2de03834dcf",
+    "topic": "UNI 11337-8: due termini, non uno",
+    "text": "Il sito indicava solo l’8 gennaio 2027 come termine di transizione dalla UNI/PdR 74:2019. Quella data riguarda gli organismi di certificazione. I certificati delle aziende devono passare alla UNI 11337-8 entro l’8 aprile 2028.",
+    "effect": "Nessuna variazione di punteggio"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "New mid-level exercises",
+   "kind": "Plans",
+   "text": "Tekla, point clouds, Dynamo and UNI 11337 (BIM manager) had the same exercise at junior and mid level. The mid level now has its own exercise, result and test. The steps, their order and the courses do not change, and neither do the junior and senior plans.",
+   "effect": "Mid-level plans",
+   "topics": [
+    "tekla",
+    "scan2bim",
+    "dynamo",
+    "uni11337"
+   ],
+   "roles": [
+    "mod-arc",
+    "mod-str",
+    "mod-mep",
+    "spec",
+    "mgr"
+   ],
+   "it": {
+    "src": "50b4fe32711b",
+    "topic": "Nuovi esercizi per il livello intermedio",
+    "text": "Tekla, nuvole di punti, Dynamo e UNI 11337 (BIM manager) avevano lo stesso esercizio a livello junior e intermedio. Il livello intermedio ha ora esercizio, risultato e prova propri. I passi, il loro ordine e i corsi non cambiano, e nemmeno i piani junior e senior.",
+    "effect": "Piani di livello intermedio"
+   }
+  },
   {
    "date": "2026-12-29",
    "topic": "MEP modeler, mid-level: clash detection before openings",

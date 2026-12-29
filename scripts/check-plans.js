@@ -64,8 +64,8 @@ const DAILY = {'mod-arc':['revit','qaqc','cde'], 'mod-str':['revit','qaqc','cde'
 for (const lang of ['en','it']) for (const [role, own] of Object.entries(DAILY)){ const jr = {};
   for (const goal of ['grow','next','cert','data']) for (const t of textsFor(role, 'junior', goal, 'all', lang)) jr[t.id] = t;
   for (const t of textsFor(role, 'senior', 'grow', 'all', lang)) if (own.includes(t.id) && jr[t.id] && (jr[t.id].next === t.next || jr[t.id].out === t.out)) errors.push(`${role}/senior: ${t.id} repeats the junior exercise or result (${lang})`); }
-// The mid level does not repeat the junior exercise either. SAME_MID: new also at mid level (first automation, a second program, point clouds) or the same for everybody (certification, law)
-const SAME_MID = ['dynamo','tekla','scan2bim','uni11337','art43'];
+// The mid level does not repeat the junior exercise either. SAME_MID: the same for everybody (law)
+const SAME_MID = ['art43'];
 for (const lang of ['en','it']) for (const [role, sys] of [['mod-arc','all'],['mod-str','all'],['mod-mep','all'],['spec','all'],['spec','arc'],['spec','str'],['spec','mep'],['coord','all'],['mgr','all'],['cde','all'],['dm','all']]){
   const jr = {}, sr = {};
   for (const goal of ['grow','next','cert','data']) for (const t of textsFor(role, 'junior', goal, sys, lang)) jr[t.id] = t;
