@@ -695,7 +695,8 @@ main .band{padding-top:16px}
 .nlcard{align-content:start}.nlh{grid-column:1/-1}.nlcard #nlGo{grid-area:2/1;margin:0}.nlcard .btn2{min-width:104px}.nlmore{grid-area:2/1/3/3}.nlmore>summary{margin-left:120px;max-width:none}
 .promocard{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}.promocard>div{grid-area:1/1}.promocard .btn2{grid-area:2/1}.promocard .pmart{grid-area:1/2/3/3;align-self:center;width:176px;height:80px}
 .nlcard{grid-template-rows:1fr auto;row-gap:4px}.nlh{align-self:start}.promocard>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}#pmCardP{flex-basis:100%}
-@media(max-width:700px){#madeby .duo{margin-inline:-13px}#madeby .duo>*{padding:8px 12px}#game .promocard{gap:0 12px}#game .pmart{width:132px;height:60px}}
+/* phone: the two boxes are twins: title line, then the button on the left and its detail on the right, on one centre line */
+@media(max-width:700px){#madeby .duo{margin-inline:0;gap:16px}#madeby .duo>*{padding:12px 16px}#madeby .nlcard,#madeby .promocard{grid-template:28px 44px/112px minmax(0,1fr);gap:8px 12px;height:auto}#madeby .nlcard{grid-template-rows:28px auto}#madeby .nlh,#madeby .promocard>div{grid-area:1/1/2/3;align-self:center}#madeby .btn2{width:112px;min-width:0;padding:0}#madeby .nlmore>summary{margin-left:auto}#game .pmart{grid-area:2/2;justify-self:end;width:88px;height:40px}}
 /* everything you can tap is at least 44 px high: links inside a text get the room without moving the lines */
 .top .brand{min-height:44px}.lang button{min-height:44px;min-width:44px}.tabs a{min-height:44px;min-width:44px;justify-content:center}
 :is(.lead,.bcap,.nlmore p,.hiw li,.credit,#startSum,#usefulThanks) a{padding-block:12px}
@@ -708,7 +709,7 @@ main .band{padding-top:16px}
 .ops{grid-template-columns:1fr;gap:2px;margin:8px -8px 0}.o{display:block}.o>button{width:100%;padding:12px 10px;gap:0 14px;grid-template-columns:32px 1fr auto}.o>button>.li{grid-row:1/span 2}.o>button>svg:last-of-type{grid-column:3;grid-row:1/span 2}.o>button>small{grid-column:2}.lk{columns:1;padding:4px 10px 12px 56px}#tp1 .lk{padding:4px 0 8px}
 .kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:15px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
 .focus{grid-template-columns:minmax(0,1fr);margin-top:12px;padding:18px 0}.focus .btn{justify-self:start}.focus h2{font-size:20px;line-height:27px}#madeby h2{font-size:17px;line-height:24px}
-.meintro{gap:0 10px;margin:14px 0 8px;grid-template-columns:56px minmax(0,1fr)}.meintro img{width:56px;height:56px;margin-top:4px}.meintro p{margin-right:-13px;font-size:14px;line-height:20px;text-wrap:wrap}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}.duo{gap:8px;margin-bottom:12px}.duo>*{padding:8px 14px}
+.meintro{gap:0 8px;margin:14px 0 16px;padding-bottom:6px;border-bottom:1px solid var(--line);grid-template-columns:56px minmax(0,1fr)}.meintro img{width:56px;height:56px;margin-top:4px}.meintro p{font-size:14px;line-height:20px;letter-spacing:-.015em;text-wrap:wrap}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}.duo{gap:8px;margin-bottom:12px}.duo>*{padding:8px 14px}
 .promocard{gap:12px}.promocard .pmart{width:88px;height:40px}#pmCardP{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 11px;gap:7px}.fguides{column-gap:16px}.flinks{gap:0 12px;font-size:14px}.fb{padding-block:0 20px}.trust{padding-top:6px}
 .top{top:-44px}.top .in{padding-block:0;row-gap:0}.top .brand,.top .lang{height:44px}}
