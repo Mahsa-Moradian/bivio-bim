@@ -1890,6 +1890,46 @@
  "changes": [
   {
    "date": "2026-12-29",
+   "topic": "Four mid-level plans in a better order",
+   "kind": "Plans",
+   "text": "BIM manager: CDE management takes the place of model checking, because the manager sets the rules for the shared file space and the coordinator checks the models. BIM coordinator: model checking enters the plan and Solibri, one of the tools for it, moves to the next skills. BIM data manager: data quality comes first and asset information moves to the next skills. Architectural modeler: point clouds move from step 2 to step 6. This is our judgement on the logic of each job, not a count of adverts. Only the plans for “stronger in my current role” at mid level change.",
+   "effect": "Four mid-level plans",
+   "topics": [
+    "cde",
+    "qaqc",
+    "solibri",
+    "assetinfo",
+    "scan2bim"
+   ],
+   "roles": [
+    "mgr",
+    "coord",
+    "dm",
+    "mod-arc"
+   ],
+   "it": {
+    "src": "586cd928e0fc",
+    "topic": "Quattro piani di livello intermedio in un ordine migliore",
+    "text": "BIM manager: la gestione dell’ACDat prende il posto del controllo dei modelli, perché il manager stabilisce le regole dell’ambiente di condivisione e il coordinator controlla i modelli. BIM coordinator: il controllo dei modelli entra nel piano e Solibri, uno degli strumenti per farlo, passa alle competenze successive. BIM data manager: la qualità dei dati viene per prima e le informazioni sugli asset passano alle competenze successive. Modellatore architettonico: le nuvole di punti passano dal passo 2 al passo 6. È il nostro giudizio sulla logica di ogni lavoro, non un conteggio di annunci. Cambiano solo i piani per «più forte nel ruolo attuale» di livello intermedio.",
+    "effect": "Quattro piani di livello intermedio"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Easier to read on a phone",
+   "kind": "Correction",
+   "text": "Small texts are larger and links are easier to tap. On the Italian site, the names of the sources are now in Italian. Ten more courses say that they need an account.",
+   "effect": "Reading on a phone; course labels",
+   "topics": [],
+   "it": {
+    "src": "6555f3ef3b44",
+    "topic": "Più facile da leggere sul telefono",
+    "text": "I testi piccoli sono più grandi e i link più facili da toccare. Nel sito italiano i nomi delle fonti ora sono in italiano. Altri dieci corsi indicano che serve un account.",
+    "effect": "Lettura sul telefono; etichette dei corsi"
+   }
+  },
+  {
+   "date": "2026-12-29",
    "topic": "Cleaning data, five new videos and a sign-up label",
    "kind": "New courses",
    "text": "Two courses teach how to clean data: a free one by Microsoft Learn and a longer one by Microsoft on Coursera. Their examples are not BIM. Five new videos: openings for building services, IfcOpenShell (two), Revit families and Autodesk Construction Cloud (these last two in Italian). Each course now says “No sign-up” or “Account needed” before you click, when we could verify it. If the main course may need an account, a video with no sign-up is shown beside it.",
@@ -4576,7 +4616,8 @@
    "it": {
     "src": "5ab5def7e164",
     "notes": "1 h, studio autonomo, livello base. Gratuito con un BIMcollab ID. Gestire le issue BCF in Revit con BCF Manager di BIMcollab (uno strumento del produttore). Lingua non indicata; la pagina è in inglese."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -4596,7 +4637,8 @@
    "it": {
     "src": "cecac325eb38",
     "notes": "2 h, studio autonomo, livello esperto, con un esame (80% per superarlo) e un certificato. Gratuito con un BIMcollab ID; serve uno spazio BIMcollab, e le parti avanzate richiedono una licenza BIMcollab Zoom. Lingua non indicata; la pagina è in inglese."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -4763,7 +4805,8 @@
    "it": {
     "src": "2916ff7b52e1",
     "notes": "14 h di e-learning, moduli in ordine. Prepara all’esame buildingSMART Foundation (la pagina dice che prepara all’esame di certificazione professionale “Foundation” e segue il buildingSMART Learning Outcome Framework). Tratta la storia del BIM, le norme italiane, i capitolati, i ruoli (BIM Manager, CDE Manager, BIM Coordinator, BIM Specialist) e l’openBIM. Pagina, programma e CFP sono italiani; la lingua del corso non è indicata a parte. IBIMI buildingSMART Italia lo elenca tra gli enti di formazione riconosciuti per “BIM Fondamenti”."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -4964,7 +5007,8 @@
    "it": {
     "src": "9ae5244273a6",
     "notes": "16 h on demand. DM 24 nov 2025, criteri per edifici e prodotti, esercitazione sulla relazione CAM. Il kit comprende una guida al criterio 2.1.3 (BIM)."
-   }
+   },
+   "signup": "account"
   },
   {
    "checked": "2026-12-23",
@@ -5005,7 +5049,8 @@
    "it": {
     "src": "92a61da9522b",
     "notes": "19 h on demand, accesso per 6 mesi, con esercizi guidati e un esame finale. Basi per l’architettura: livelli e griglie, muri, pavimenti, tetti, scale, famiglie, abachi, viste e tavole. Indicati 19 CFP. Versione di Revit non indicata; software non incluso. La pagina è in italiano; non indica a parte la lingua del corso."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -5067,7 +5112,8 @@
    "it": {
     "src": "a4951f3a60b0",
     "notes": "24 h on demand in 6 moduli, con esercizi. Geometria parametrica, dati di Revit, collegamento con Excel e Dynamo Player. Per chi usa già bene Revit; Revit è necessario. Versione di Dynamo non indicata."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -5149,7 +5195,8 @@
    "it": {
     "src": "c757112558aa",
     "notes": "18 h di videolezioni, accesso per 6 mesi. Il BIM in azienda: standard interni, controllo qualità e gestione del cambiamento, con UNI 11337, ISO 19650 e D.Lgs. 36/2023. La pagina è in italiano; non indica a parte la lingua del corso."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -5338,7 +5385,8 @@
    "it": {
     "src": "1b8a3c24cd39",
     "notes": "On demand, 12 mesi di accesso, 12 moduli da zero: disegno, layer, blocchi, stampa, 3D e tre progetti guidati. La pagina non dice se l’IVA è inclusa, né la versione di AutoCAD. L’esame Autodesk non è incluso."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -5622,7 +5670,8 @@
    "it": {
     "src": "89c5583f3832",
     "notes": "19 h, 46 lezioni in 3 parti con un test dopo ciascuna: ReCap, CloudCompare, poi modellazione in Revit dal rilievo (muri, solai, tetti, volte, terreno). La pagina non indica la versione di Revit, la data dell’ultimo aggiornamento né recensioni: chiedi la lezione di prova gratuita prima di acquistarlo."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -5765,7 +5814,8 @@
    "it": {
     "src": "038654254dc2",
     "notes": "Videocorso di 5 h, livello base, in due parti: apertura e federazione di modelli IFC, classificazione, poi Ruleset Manager, controllo, comunicazione e quantità. La pagina non indica la versione di Solibri, la durata dell’accesso né se c’è un certificato, e non mostra recensioni: chiedi prima di acquistarlo. La pagina è in italiano; non indica a parte la lingua del corso."
-   }
+   },
+   "signup": "account"
   },
   {
    "topics": [
@@ -10442,5 +10492,135 @@
    1000,
    200
   ]
+ },
+ "sourceIt": {
+  "ACPV Architects: BIM Technician job ad (read 25 Dec 2026)": "ACPV Architects: annuncio per BIM Technician (letto il 25 dicembre 2026)",
+  "AEC Magazine: AI write access in Revit": "AEC Magazine: l’IA che può scrivere in Revit",
+  "AEC Magazine: BIM for smaller practices": "AEC Magazine: il BIM per gli studi più piccoli",
+  "AEC Magazine: building services automation, 8 Dec 2026": "AEC Magazine: automazione per gli impianti, 8 dicembre 2026",
+  "AEC Tech Talk: clearance zones in families": "AEC Tech Talk: zone di rispetto nelle famiglie",
+  "AEC+Tech: Snaptrude universal agent": "AEC+Tech: l’agente universale di Snaptrude",
+  "ANCE: UNI 11337-11:2026 published": "ANCE: pubblicata la UNI 11337-11:2026",
+  "ANCE: new CAM decree, rules from 2026": "ANCE: il nuovo decreto CAM, regole dal 2026",
+  "APS blog: DevCon 2026": "Blog APS: DevCon 2026",
+  "Accredia: UNI/PdR 78 press release": "Accredia: comunicato stampa sulla UNI/PdR 78",
+  "Accredia: circular DC 20/2026 on UNI 11337-8": "Accredia: circolare DC 20/2026 sulla UNI 11337-8",
+  "Accredia: circular DC 20/2026 on UNI 11337-8:2026": "Accredia: circolare DC 20/2026 sulla UNI 11337-8:2026",
+  "ArchSmarter: open-source family generator": "ArchSmarter: generatore di famiglie open source",
+  "Autodesk Learning: Introduction to BIM for architectural design": "Autodesk Learning: introduzione al BIM per la progettazione architettonica",
+  "Autodesk blog: AEC Data Model APIs (16 Dec 2026)": "Blog Autodesk: le API di AEC Data Model (16 dicembre 2026)",
+  "Autodesk blog: BIM data specialists": "Blog Autodesk: gli specialisti dei dati BIM",
+  "Autodesk blog: Revit Public MCP Server": "Blog Autodesk: Revit Public MCP Server",
+  "Autodesk forum: Navisworks 2027, what's new": "Forum Autodesk: Navisworks 2027, le novità",
+  "Autodesk: AutoCAD 2027 announcement (25 Mar 2026)": "Autodesk: annuncio di AutoCAD 2027 (25 marzo 2026)",
+  "Autodesk: Forma March 2026 construction releases": "Autodesk: le novità di Forma per il cantiere, marzo 2026",
+  "Autodesk: Revit 2027 help, MEP": "Autodesk: guida di Revit 2027, impianti",
+  "Autodesk: Revit Public MCP Server": "Autodesk: Revit Public MCP Server (server pubblico MCP)",
+  "Autodesk: Revit help, DWG export setups": "Autodesk: guida di Revit, impostazioni di esportazione DWG",
+  "Autodesk: What's new in ReCap Pro 2027": "Autodesk: le novità di ReCap Pro 2027",
+  "Autodesk: What's new in Revit 2027": "Autodesk: le novità di Revit 2027",
+  "Autodesk: What's new in Revit 2027.3 and 2027.4": "Autodesk: le novità di Revit 2027.3 e 2027.4",
+  "Autodesk: apply a view template to all views on a sheet": "Autodesk: applicare un modello di vista a tutte le viste di una tavola",
+  "Autodesk: clash results and status": "Autodesk: risultati dei clash e loro stato",
+  "Autodesk: clash test types": "Autodesk: tipi di clash test",
+  "Autodesk: conductors in Revit 2026": "Autodesk: i conduttori in Revit 2026",
+  "Autodesk: draw sloped pipes": "Autodesk: disegnare tubi in pendenza",
+  "Autodesk: from wall objects to wall systems": "Autodesk: dai muri come oggetti ai sistemi di muri",
+  "Autodesk: partner integrations": "Autodesk: integrazioni dei partner",
+  "Autodesk: routing preferences": "Autodesk: preferenze di instradamento",
+  "Autodesk: schedules with shared parameters": "Autodesk: abachi con parametri condivisi",
+  "Autodesk: user-defined property sets": "Autodesk: insiemi di proprietà definiti dall’utente",
+  "BSI/nima webinar": "Webinar BSI/nima",
+  "BSI/nima webinar on proposed changes": "Webinar BSI/nima sulle modifiche proposte",
+  "BibLus: UNI 11337-14 in final public inquiry": "BibLus: la UNI 11337-14 in inchiesta pubblica finale",
+  "BibLus: draft UNI 11337-14 in final public inquiry, 17 Dec 2026 to 15 Feb 2027": "BibLus: il progetto di UNI 11337-14 in inchiesta pubblica finale, dal 17 dicembre 2026 al 15 febbraio 2027",
+  "BibLus: structural drawings and how to coordinate them with BIM (updated 2 Dec 2026)": "BibLus: gli elaborati strutturali e come coordinarli con il BIM (aggiornato il 2 dicembre 2026)",
+  "BibLus: what a BIM modeler does (updated 26 Nov 2026)": "BibLus: che cosa fa un modellatore BIM (aggiornato il 26 novembre 2026)",
+  "BibLus: what a MEP BIM modeler does (updated 26 Nov 2026)": "BibLus: che cosa fa un modellatore BIM MEP (aggiornato il 26 novembre 2026)",
+  "Bivio BIM: count of public Italian BIM job ads (2 of 106 name Power BI)": "Bivio BIM: conteggio degli annunci BIM pubblici in Italia (2 su 106 citano Power BI)",
+  "Blender extensions: versions and licence": "Estensioni di Blender: versioni e licenza",
+  "CNI circular on DM CAM 2025": "Circolare CNI sul DM CAM 2025",
+  "CNI: certifiable BIM roles": "CNI: i ruoli BIM certificabili",
+  "CalcoloGratis: summary of UNI EN 12056": "CalcoloGratis: sintesi della UNI EN 12056",
+  "Certifico: DM 24 Nov 2025": "Certifico: DM 24 novembre 2025",
+  "D.Lgs. 36/2023, Annex I.9 (text updated to D.Lgs. 209/2024, Servizio Contratti Pubblici), art. 1(7): for public works the UNI EN ISO 19650 series applies (UNI 11337 as a useful reference)": "D.Lgs. 36/2023, allegato I.9 (testo aggiornato al D.Lgs. 209/2024, Servizio Contratti Pubblici), art. 1, c. 7: per le opere pubbliche si applica la serie UNI EN ISO 19650 (UNI 11337 come riferimento utile)",
+  "D.Lgs. 36/2023, Annex I.9 (text updated to D.Lgs. 209/2024, Servizio Contratti Pubblici), art. 1: design verification uses the information models; at handover the models and a report on compliance with the information requirements are checked by the testing body": "D.Lgs. 36/2023, allegato I.9 (testo aggiornato al D.Lgs. 209/2024, Servizio Contratti Pubblici), art. 1: la verifica della progettazione usa i modelli informativi; al collaudo si controllano i modelli e una relazione sul rispetto dei requisiti informativi",
+  "D.Lgs. 36/2023, Annex I.9, art. 1(7) (Servizio Contratti Pubblici): the UNI 11337 series is named as a useful reference for public works": "D.Lgs. 36/2023, allegato I.9, art. 1, c. 7 (Servizio Contratti Pubblici): la serie UNI 11337 è citata come riferimento utile per le opere pubbliche",
+  "D.Lgs. 36/2023, Annex I.9, art. 1, c. 2 (Servizio Contratti Pubblici)": "D.Lgs. 36/2023, allegato I.9, art. 1, c. 2 (Servizio Contratti Pubblici)",
+  "D.Lgs. 36/2023, Annex I.9, art. 1, c. 8–10 (Servizio Contratti Pubblici)": "D.Lgs. 36/2023, allegato I.9, art. 1, c. 8–10 (Servizio Contratti Pubblici)",
+  "DE247: MagiCAD 2026 released": "DE247: uscito MagiCAD 2026",
+  "DIAL: press release": "DIAL: comunicato stampa",
+  "DIALux: requirements and cost": "DIALux: requisiti e costo",
+  "DM 24 Nov 2025: decree text and Annex 1 (copy published by ANIT), criterion 2.1.3": "DM 24 novembre 2025: testo del decreto e allegato 1 (copia pubblicata da ANIT), criterio 2.1.3",
+  "DailyCADCAM: MagiCAD 2027 released": "DailyCADCAM: uscito MagiCAD 2027",
+  "DiRoots: part of the NTI Group (18 June 2026)": "DiRoots: ora fa parte del gruppo NTI (18 giugno 2026)",
+  "Dynamo Primer (official open-source guide, Dynamo 2.13 and newer)": "Dynamo Primer (guida ufficiale open source, Dynamo 2.13 e successivi)",
+  "Edilportale, 14 Dec 2026": "Edilportale, 14 dicembre 2026",
+  "Edilportale, 17 Nov 2026: draft UNI 11337-7 in public inquiry": "Edilportale, 17 novembre 2026: il progetto di UNI 11337-7 in inchiesta pubblica",
+  "Ediltecnico, 21 Oct 2026": "Ediltecnico, 21 ottobre 2026",
+  "European Commission: EU works threshold EUR 5,404,000 from 1 Jan 2026 (C(2025) 7085)": "Commissione europea: soglia UE per i lavori di 5.404.000 euro dal 1° gennaio 2026 (C(2025) 7085)",
+  "Geberit: BIM plug-in": "Geberit: plug-in BIM",
+  "Geberit: release notes": "Geberit: note di rilascio",
+  "GitHub: FreeCAD releases": "GitHub: versioni di FreeCAD",
+  "GitHub: pyRevit releases": "GitHub: versioni di pyRevit",
+  "GitHub: revit-ifc releases": "GitHub: versioni di revit-ifc",
+  "Graphisoft help: electrical features (Italian)": "Guida Graphisoft: funzioni per gli impianti elettrici (in italiano)",
+  "Graphisoft: 2026 products": "Graphisoft: prodotti 2026",
+  "IBIMI: what is not decided yet for people already certified": "IBIMI: che cosa non è ancora deciso per chi è già certificato",
+  "ICIS: BIM Specialist, structures (Tekla and/or Revit; read 25 Dec 2026)": "ICIS: BIM Specialist, strutture (Tekla e/o Revit; letto il 25 dicembre 2026)",
+  "IDEA StatiCa: CAD plugins": "IDEA StatiCa: plugin per i CAD",
+  "IDEA StatiCa: supported versions": "IDEA StatiCa: versioni supportate",
+  "ISO 19650-3:2020 (operational phase; ISO marks it “to be revised”)": "ISO 19650-3:2020 (fase di esercizio; per ISO è «da revisionare»)",
+  "ISO/IEC 30173:2023 Digital twin: concepts and terminology": "ISO/IEC 30173:2023, gemello digitale: concetti e terminologia",
+  "ISO: ISO/DIS 19650-1 stage": "ISO: fase della ISO/DIS 19650-1",
+  "IfcOpenShell and Bonsai releases on GitHub (Bonsai 0.9.1 alpha builds, Oct 2026)": "Versioni di IfcOpenShell e Bonsai su GitHub (versioni alfa di Bonsai 0.9.1, ottobre 2026)",
+  "Ingenio: workflow to coordinate openings in BIM models": "Ingenio: workflow per il coordinamento delle forometrie nei modelli BIM",
+  "Itransition job ad (Austria, Germany, Poland, Switzerland)": "Annuncio di lavoro Itransition (Austria, Germania, Polonia, Svizzera)",
+  "Jooble: Navisworks job offers in Italy": "Jooble: offerte di lavoro Navisworks in Italia",
+  "Jooble: Revit job offers in Italy": "Jooble: offerte di lavoro Revit in Italia",
+  "Land F/X: Planting F/X for Revit": "Land F/X: Planting F/X per Revit",
+  "LavoriPubblici: OICE report on 2025 BIM tenders": "LavoriPubblici: rapporto OICE sulle gare BIM del 2025",
+  "MIT, 23 Feb 2026": "MIT, 23 febbraio 2026",
+  "MIT: guidelines published": "MIT: pubblicate le linee guida",
+  "MIT: text of the guidelines (PDF)": "MIT: testo delle linee guida (PDF)",
+  "MLabs: Revit MEP plugin": "MLabs: plugin per Revit MEP",
+  "Ministry of Defence: capitolato informativo, Nov 2023 (real example, written before the 2024 changes to the Code)": "Ministero della Difesa: capitolato informativo, novembre 2023 (esempio reale, scritto prima delle modifiche del 2024 al Codice)",
+  "Nordic BIM: buildingSMART standards": "Nordic BIM: gli standard di buildingSMART",
+  "Normattiva: D.Lgs. 36/2023, art. 43 (text in force since 31 Dec 2024)": "Normattiva: D.Lgs. 36/2023, art. 43 (testo in vigore dal 31 dicembre 2024)",
+  "OSArch: Speckle validation beta": "OSArch: la validazione di Speckle in versione beta",
+  "PSE Milano: BIM Specialist MEP job ad (14 Oct 2026, now closed)": "PSE Milano: annuncio per BIM Specialist MEP (14 ottobre 2026, ora chiuso)",
+  "Polistudio: BIM Specialist MEP job ad (page modified 10 Nov 2026)": "Polistudio: annuncio per BIM Specialist MEP (pagina modificata il 10 novembre 2026)",
+  "Politecna Europa (Turin): BIM Specialist for mechanical systems (page modified 26 Feb 2026)": "Politecna Europa (Torino): BIM Specialist per impianti meccanici (pagina modificata il 26 febbraio 2026)",
+  "Politecnica: BIM Modeler, structures (job ad)": "Politecnica: BIM Modeler, strutture (annuncio di lavoro)",
+  "PyPI: version, date and licence": "PyPI: versione, data e licenza",
+  "QElectroTech: version 0.100": "QElectroTech: versione 0.100",
+  "Regione Lombardia, 2027 international fair calendar": "Regione Lombardia, calendario delle fiere internazionali 2027",
+  "Regione Veneto: EU thresholds from 1 Jan 2026": "Regione Veneto: soglie UE dal 1° gennaio 2026",
+  "Solibri 26.6 release notes": "Solibri 26.6: note di rilascio",
+  "Solibri: December 2026 release notes": "Solibri: note di rilascio di dicembre 2026",
+  "Solibri: Revit models without IFC export": "Solibri: modelli Revit senza esportazione IFC",
+  "Solibri: next evolution (Apr 2026)": "Solibri: la prossima evoluzione (aprile 2026)",
+  "Speckle blog (Aug 2026)": "Blog di Speckle (agosto 2026)",
+  "Symetri: working with sloped piping": "Symetri: lavorare con i tubi in pendenza",
+  "TeamSystem: BIM obligation and ACDat": "TeamSystem: obbligo BIM e ACDat",
+  "Tekla: 2026 release notes": "Tekla: note di rilascio 2026",
+  "Tekla: Tekla Structures 2026 release notes": "Tekla: note di rilascio di Tekla Structures 2026",
+  "TuttoGare, 15 Dec 2026": "TuttoGare, 15 dicembre 2026",
+  "UNI 11337-5:2017 (UNI store, contents preview): verification levels V1–V3 for data and models, and coordination levels 1–3 with clash and inconsistency matrices": "UNI 11337-5:2017 (UNI Store, anteprima dei contenuti): livelli di verifica V1–V3 per dati e modelli e livelli di coordinamento 1–3 con matrici di interferenze e incoerenze",
+  "UNITRAIN (UNI): course on UNI EN 17412-1, level of information need (June 2022)": "UNITRAIN (UNI): corso sulla UNI EN 17412-1, livello di fabbisogno informativo (giugno 2022)",
+  "Ubunlog: what is new in 26.3": "Ubunlog: le novità della versione 26.3",
+  "Udemy: Revit Families, from beginner to pro (contents)": "Udemy: Revit Families, from beginner to pro (contenuti)",
+  "atomatiq: Revit plugins for electrical engineers": "atomatiq: plugin di Revit per progettisti elettrici",
+  "buildingSMART IDS v1.0 release": "buildingSMART: pubblicazione di IDS v1.0",
+  "buildingSMART: BCF-XML specification (release 3.0 branch)": "buildingSMART: specifica BCF-XML (versione 3.0)",
+  "buildingSMART: IDS 1.0 release (rules for automated model checking)": "buildingSMART: pubblicazione di IDS 1.0 (regole per il controllo automatico dei modelli)",
+  "buildingSMART: IFC5 development repository (alpha, not for production)": "buildingSMART: archivio di sviluppo di IFC5 (versione alfa, non per il lavoro)",
+  "buildingSMART: official bSDD repository (documentation and import templates)": "buildingSMART: archivio ufficiale del bSDD (documentazione e modelli per l’importazione)",
+  "codiceappalti.it: art. 43 text": "codiceappalti.it: testo dell’art. 43",
+  "codiceappalti.it: art. 43 text (platforms must work with open, non-proprietary formats)": "codiceappalti.it: testo dell’art. 43 (le piattaforme devono usare formati aperti non proprietari)",
+  "edilizia.com, 18 Dec 2026": "edilizia.com, 18 dicembre 2026",
+  "pyRevit releases on GitHub (v7.1.0, tested on Revit 2023 to 2027)": "Versioni di pyRevit su GitHub (v7.1.0, provata su Revit dal 2023 al 2027)",
+  "revit.news: read, write, experimental": "revit.news: lettura, scrittura, funzioni sperimentali",
+  "revit.news: supported version and the three servers": "revit.news: versione supportata e i tre server"
  }
 }

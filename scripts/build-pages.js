@@ -136,7 +136,19 @@ const placeOf = page => page.key === 'jobs' ? {tab: 'new', to: 'new/italy', name
 const menu = (l, home, page) => `<nav class="tabs" aria-label="${l.tr('Main','Principale')}">${[['start',['Start here','Start'],['Inizia qui','Inizio']],['plan',['My plan','Plan'],['Il mio piano','Piano']],['new',['At work','Work'],['Al lavoro','Lavoro']],['ref',['Reference','Reference'],['Approfondimenti','Dettagli']],['about',['About','About'],['Chi sono','Chi sono']]]
   .map(([k, en, it]) => { const [lg, sm] = l.it ? it : en; return `<a href="${home}#${k}"${placeOf(page).tab === k ? ' aria-current="true"' : ''}><span class="lg">${lg}</span><span class="sm">${sm}</span></a>`; }).join('')}</nav>`;
 
+// Titles for search results, at most 65 characters with the site name, where the page heading is longer
+const TITLES = {
+  'what-is-bim':'New to BIM? What it is, why and how to start', 'bim-coordinator-italy':'BIM coordinator in Italy: what to learn next',
+  'uni-11337':'UNI 11337 and BIM role certification in Italy', 'cde-acdat':'CDE (ACDat) in Italy: what to learn, by role',
+  'iso-19650':'ISO 19650 in Italy: status and who should learn it', 'bim-mandatory-italy':'BIM obligation in Italian public works (art. 43)',
+  'bim-consultant-italy':'BIM consultant in Italy: BIM without modelling', 'capitolato-informativo':'Capitolato informativo, oGI and pGI: who and when',
+  'it/obbligo-bim':'Obbligo BIM negli appalti pubblici (art. 43)', 'it/bim-coordinator':'BIM coordinator in Italia: cosa imparare adesso',
+  'it/iso-19650':'ISO 19650: stato attuale e per quali ruoli BIM', 'it/consulente-bim':'Consulente BIM: nel BIM senza modellare sempre',
+  'it/capitolato-informativo':'Capitolato informativo, oGI e pGI: chi e quando'
+};
 function shell({lang, page, title, desc, h1, lead, body, modified, planCard = true}){
+  if (TITLES[page[lang]]) title = TITLES[page[lang]] + ' | Bivio BIM';
+  if (title.length > 65) problems.push(`title of ${page[lang]} has ${title.length} characters, at most 65: shorten it in TITLES`);
   const l = L(lang);
   const url = BASE + page[lang] + '/';
   const other = lang === 'it' ? 'en' : 'it';
@@ -218,7 +230,7 @@ function topicPage(page, lang){
   const intro = IT.intro && IT.intro[page.id];
   if (!intro || !intro.en || !intro.it) problems.push(`missing intro for ${page.id} in scripts/pages-it.json`);
   const question = questionCard({id: page.id, lang, l, esc});
-  const srcs = t.sources.concat(((intro && intro.src) || []).filter(([, u]) => !t.sources.some(([, v]) => v === u)));
+  const srcs = t.sources.concat(((intro && intro.src) || []).filter(([, u]) => !t.sources.some(([, v]) => v === u))).map(([n, u]) => [lang === 'it' && (data.sourceIt || {})[n] || n, u]);
   const body = `
 <div class="card"><h2>${l.tr('What it is','Che cos’è')}</h2><p>${esc(intro ? intro[lang] : '')}</p></div>${page.id === 'art43' ? '' : question}
 <div class="card"><h2>${l.tr('Current status','Stato attuale')}</h2><p>${esc(status)}</p><p class="small muted">${l.tr('Latest source','Fonte più recente')}: ${esc(l.date(t.sourceDate))} · ${l.tr('reviewed','revisione')} ${esc(l.date(t.reviewed))}</p></div>${page.id === 'art43' ? question : ''}
