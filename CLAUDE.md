@@ -16,6 +16,7 @@ This page is the short version. `README.md` is the long guide: read its section 
 | Job-advert counts | `jobs.json`, made by `scripts/build-jobs.py` |
 | Colours and fonts | `fonts/fonts.css` |
 | Game on the first page | `game.js` |
+| 3D model page (`/model/`, `/it/model/`) | `model/` |
 
 Never edit by hand, because `build-pages.js` overwrites them: everything in `it/`, the guide folders (`iso-19650/`, `what-is-bim/` and so on), `sitemap.xml`, `scripts/pages-dates.json`.
 `site-text/` is a dated plain-text copy for other AI tools. No script here rebuilds it.

@@ -345,7 +345,26 @@ if (!indexHtml.includes(`<link rel="canonical" href="${BASE}">`)) problems.push(
 try {
   out['it/index.html'] = withDate(italianHome({html: indexHtml, appJs, base: BASE, texts: IT.home}), 'it');
 } catch(e) { problems.push('Italian home page: ' + e.message); }
-const urls = [BASE, BASE + 'it/'].map(loc => ({loc, mod: data.lastReview, alt: homeAlt})).concat(PAGES.flatMap(p => ['en','it'].map(lang => ({loc: BASE + p[lang] + '/', mod: p.type === 'jobs' ? JOBS.updated : newDates[p[lang]].date, alt: {en: BASE + p.en + '/', it: BASE + p.it + '/'}}))));
+// the 3D model page: model/index.html is written by hand, it/model/index.html is made from it
+const MODEL_DATE = '2026-12-29'; // date of the last change to the page
+const modelAlt = {en: BASE + 'model/', it: BASE + 'it/model/'};
+{
+  let h = fs.readFileSync(path.join(root, 'model/index.html'), 'utf8');
+  const swap = (a, b) => { if (!h.includes(a)) problems.push('model/index.html: could not find ' + a); h = h.split(a).join(b); };
+  swap('<html lang="en">', '<html lang="it">');
+  swap('"../', '"../../');
+  swap('href="../../"', 'href="../"');
+  swap(`rel="canonical" href="${modelAlt.en}"`, `rel="canonical" href="${modelAlt.it}"`);
+  swap(`property="og:url" content="${modelAlt.en}"`, `property="og:url" content="${modelAlt.it}"`);
+  swap('og-image.png', 'og-image-it.png');
+  swap('A clinic in 3D: open an IFC model in the browser | Bivio BIM', 'Una clinica in 3D: un modello IFC nel browser | Bivio BIM');
+  swap('Turn a real IFC building model in your browser: architecture, structure and MEP of a clinic. Tap an element to see its type, IFC class, level, material and size.', 'Ruota un vero modello IFC di edificio nel browser: architettura, struttura e impianti di una clinica. Tocca un elemento per vedere tipo, classe IFC, livello, materiale e misura.');
+  swap('>Back to site<', '>Torna al sito<');
+  swap('>Model</h1>', '>Modello</h1>');
+  swap('This page needs JavaScript to show the model.', 'Questa pagina ha bisogno di JavaScript per mostrare il modello.');
+  out['it/model/index.html'] = h;
+}
+const urls = [BASE, BASE + 'it/'].map(loc => ({loc, mod: data.lastReview, alt: homeAlt})).concat(PAGES.flatMap(p => ['en','it'].map(lang => ({loc: BASE + p[lang] + '/', mod: p.type === 'jobs' ? JOBS.updated : newDates[p[lang]].date, alt: {en: BASE + p.en + '/', it: BASE + p.it + '/'}})))).concat(['en','it'].map(lang => ({loc: modelAlt[lang], mod: MODEL_DATE, alt: modelAlt})));
 out['scripts/pages-dates.json'] = JSON.stringify(newDates, null, 1) + '\n';
 out['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
