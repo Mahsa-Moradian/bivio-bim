@@ -1876,7 +1876,69 @@
   }
  ],
  "changes": [
- {
+  {
+   "date": "2026-12-29",
+   "topic": "Six plans corrected",
+   "kind": "Correction",
+   "text": "We read all 123 plans again and corrected six. BIM data manager, goal “Get stronger in my current role”: ISO 19650 enters at junior level, the CDE at mid level and the information plans at senior level. CDE manager, junior: UNI 11337 enters and Power BI leaves. MEP specialist, junior, data goal: the plan now contains MEP systems and parameters. BIM coordinator, junior, data goal: IDS takes the place of Dynamo, which needs Revit first. Saved plans do not change.",
+   "effect": "Six plans changed, scores unchanged",
+   "topics": [
+    "iso19650",
+    "cde",
+    "infoplans",
+    "uni11337",
+    "ids",
+    "revitmep",
+    "mepparams"
+   ],
+   "roles": [
+    "dm",
+    "cde",
+    "spec",
+    "coord"
+   ],
+   "it": {
+    "src": "331dd5a8e5f0",
+    "topic": "Sei piani corretti",
+    "text": "Abbiamo riletto tutti i 123 piani e ne abbiamo corretti sei. BIM data manager, obiettivo «Rafforzarmi nel ruolo attuale»: la ISO 19650 entra a livello junior, l’ACDat a livello intermedio e i piani informativi a livello senior. CDE manager junior: entra la UNI 11337 ed esce Power BI. Specialist MEP junior, obiettivo dati: il piano ora contiene sistemi e parametri MEP. BIM coordinator junior, obiettivo dati: IDS prende il posto di Dynamo, che richiede prima Revit. I piani salvati non cambiano.",
+    "effect": "Sei piani modificati, punteggi invariati"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Job adverts: 65 counted",
+   "kind": "Update",
+   "text": "We read more adverts on the sites of employers and recruiters and checked again some that were not confirmed. The page on job adverts now counts 65 open adverts instead of 56. The scores still use the count of the last review.",
+   "effect": "No score change",
+   "topics": [],
+   "it": {
+    "src": "8674dc7e9674",
+    "topic": "Annunci di lavoro: 65 contati",
+    "text": "Abbiamo letto altri annunci sui siti di aziende e agenzie e ricontrollato alcuni annunci non confermati. La pagina sugli annunci di lavoro ora conta 65 annunci aperti invece di 56. I punteggi usano ancora il conteggio dell’ultima revisione.",
+    "effect": "Nessuna variazione di punteggio"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Courses and a video for thinly covered skills",
+   "kind": "New courses",
+   "text": "We looked for courses for the skills with the fewest. New: an Italian course on running projects in Autodesk’s cloud, a short Autodesk lesson on family and shared parameters, a written guide on MEP openings, and a first video on Bonsai. We still found no good Italian course for IfcOpenShell or for asset information, and no good video on MEP openings.",
+   "effect": "Courses",
+   "topics": [
+    "accadmin",
+    "arcfam",
+    "mepparams",
+    "mepopenings",
+    "ifcopenshell"
+   ],
+   "it": {
+    "src": "8f3833f082ba",
+    "topic": "Corsi e un video per le competenze poco coperte",
+    "text": "Abbiamo cercato corsi per le competenze che ne avevano di meno. Novità: un corso in italiano per gestire i progetti nel cloud di Autodesk, una breve lezione di Autodesk sui parametri di famiglia e condivisi, una guida scritta sulle forometrie e un primo video su Bonsai. Non abbiamo ancora trovato un buon corso in italiano per IfcOpenShell o per le informazioni dell’asset, né un buon video sulle forometrie.",
+    "effect": "Corsi"
+   }
+  },
+  {
    "date": "2026-12-29",
    "topic": "Information requirements and plans (capitolato informativo, oGI, pGI)",
    "kind": "Correction",
@@ -5785,6 +5847,69 @@
     "mod-str"
    ],
    "itOnly": true
+  },
+  {
+   "topics": [
+    "accadmin"
+   ],
+   "name": "Autodesk Forma Data Management",
+   "provider": "Training in a Box (One Team)",
+   "url": "https://www.traininginabox.it/course/corso-autodesk-forma-data-management/",
+   "cost": "Paid",
+   "lang": "IT",
+   "notes": "7 video lessons, 1 h 55 m in total, access for 53 weeks. Account administration, project administration, members, roles and permissions, reviews, issues, file naming and uploading Revit files. The page says that course and software are in Italian; it was last changed in October 2026. To practise you need access to the software.",
+   "checked": "2026-12-29",
+   "kind": "course",
+   "length": "1 h 55 m",
+   "rating": null,
+   "ratingCount": null,
+   "it": {
+    "src": "4974b06b535c",
+    "notes": "7 videolezioni, 1 h 55 m in tutto, accesso per 53 settimane. Amministrazione dell’account e del progetto, membri, ruoli e permessi, revisioni, issue, codifica dei file e caricamento dei file Revit. La pagina dice che corso e software sono in italiano; è stata modificata a ottobre 2026. Per esercitarti ti serve l’accesso al software."
+   }
+  },
+  {
+   "topics": [
+    "arcfam",
+    "mepparams"
+   ],
+   "name": "Parameters for architectural design",
+   "provider": "Autodesk Learning",
+   "url": "https://www.autodesk.com/learn/ondemand/module/parameters-for-architectural-design",
+   "cost": "_",
+   "lang": "EN",
+   "notes": "51 min in 7 units, 2 of them exercises. Family parameters, shared parameters, nested families, tags and schedules. The examples are architectural; shared parameters work the same way in MEP families. The page does not state the cost or the Revit version, and the name of a badge picture on it says Revit 2017: some menus may look different today.",
+   "checked": "2026-11-03",
+   "kind": "course",
+   "length": "51 min",
+   "softwareCo": "vendor",
+   "notFirst": true,
+   "rating": null,
+   "ratingCount": null,
+   "it": {
+    "src": "d8c8baa50c82",
+    "notes": "51 min in 7 unità, 2 delle quali sono esercizi. Parametri di famiglia, parametri condivisi, famiglie nidificate, etichette e abachi. Gli esempi sono architettonici; i parametri condivisi funzionano allo stesso modo nelle famiglie MEP. La pagina non indica il costo né la versione di Revit, e il nome di un’immagine nella pagina dice Revit 2017: alcuni menu oggi possono essere diversi."
+   }
+  },
+  {
+   "topics": [
+    "mepopenings"
+   ],
+   "name": "Creating Builders Work Holes or MEP Service Openings",
+   "provider": "Arkance UK",
+   "url": "https://ukcommunity.arkance.world/hc/en-us/articles/24946873703314-Revit-Tip-Creating-Builders-Works-Holes-or-MEP-Service-Openings",
+   "cost": "Free",
+   "lang": "EN",
+   "notes": "Short written guide, updated in February 2025. In Revit: make a reusable opening family with shared parameters, place it, then tag it and list it in a schedule. It does not explain how the structural engineer approves an opening.",
+   "checked": "2026-12-29",
+   "kind": "guide",
+   "softwareCo": "reseller",
+   "rating": null,
+   "ratingCount": null,
+   "it": {
+    "src": "bb6f4e5f7962",
+    "notes": "Breve guida scritta, aggiornata a febbraio 2025. In Revit: creare una famiglia di forometria riutilizzabile con parametri condivisi, posizionarla, poi etichettarla ed elencarla in un abaco. Non spiega come lo strutturista approva una forometria."
+   }
   }
  ],
  "tools": [
@@ -8233,6 +8358,23 @@
    "teaches": "What the owner of a building should ask for in data about its equipment (AIR), with examples, and how it follows from the goals of the organisation. The last part shows the company’s own software.",
    "it": {
     "teaches": "Quali dati sugli impianti e sui componenti deve chiedere il proprietario di un edificio (AIR), con esempi, e come derivano dagli obiettivi dell’organizzazione. L’ultima parte mostra il software dell’azienda."
+   }
+  },
+  {
+   "id": "Jc896Sob2bU",
+   "title": "Bonsai Tutorial - Beginner Project - Part 1 - Modelling",
+   "channel": "Ifc Architect",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "ifcopenshell"
+   ],
+   "checked": "2026-12-29",
+   "stats": null,
+   "published": "2025-03-18",
+   "teaches": "A first small building in Bonsai, the free tool based on IfcOpenShell: starting an IFC4 project, then walls, doors, windows, spaces, floor, roof, beams, a column and a ramp. Made with Bonsai 0.8.1.",
+   "it": {
+    "teaches": "Un primo piccolo edificio in Bonsai, lo strumento gratuito basato su IfcOpenShell: avvio di un progetto IFC4, poi muri, porte, finestre, spazi, solaio, copertura, travi, un pilastro e una rampa. Fatto con Bonsai 0.8.1."
    }
   }
  ],

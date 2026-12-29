@@ -646,8 +646,13 @@ main .band{padding-top:16px}
 .cvl{margin:10px 0 0;padding-left:18px;display:grid;gap:6px;font-size:15px}
 #roadJobs .sactions{margin-top:14px}#roadJobs .cvmore{margin:8px 0 0}#roadJobs .cvmore ul{color:var(--ink)}
 #knowDlg .btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+#knowBox{margin:0 0 18px}#knowBox details{border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+#knowBox summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 16px;font-weight:600;color:var(--accent);cursor:pointer;list-style:none}#knowBox summary::-webkit-details-marker{display:none}#knowBox .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}#knowBox details[open] .chev{transform:rotate(225deg);margin-bottom:-4px}
+#knowBox .kin{padding:0 16px 16px}#knowBox .kin p{margin:0 0 6px}#knowBox ul{list-style:none;margin:0 0 14px;padding:0}#knowBox li{border-top:1px solid var(--line)}
+#knowBox label{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;cursor:pointer}#knowBox input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}#knowBox label b,#knowBox label span span{display:block}#knowBox label span span{font-size:14px;color:var(--soft)}
+#knowBox .btn{border:0;font:inherit;font-weight:600;cursor:pointer}#knowMsg{margin:0 0 10px}#knowMsg:empty{display:none}
 /* phones: the next step comes before the long list */
-@media(max-width:820px){.roadgrid{display:flex;flex-direction:column;align-items:stretch;gap:0}.roadgrid>div{display:contents}.roadgrid>div>*{order:3}#sumTitle,#paceBox,#sumText,#roadBar{order:1}#roadNext{order:2;margin:14px 0 0}#roadKeep{margin-top:20px}}
+@media(max-width:820px){.roadgrid{display:flex;flex-direction:column;align-items:stretch;gap:0}.roadgrid>div{display:contents}.roadgrid>div>*{order:3}#sumTitle,#knowBox,#paceBox,#sumText,#roadBar{order:1}#roadNext{order:2;margin:14px 0 0}#roadKeep{margin-top:20px}}
 .rsum{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
 #v-start .herob .swords{margin:6px 0 0}
 #v-start .trust{margin-top:22px}
@@ -868,6 +873,7 @@ main .band{padding-top:16px}
       <div class="planone">
         <div>
           <p class="small" id="sumTitle" hidden></p>
+          <div id="knowBox" hidden></div>
           <div class="pace" id="paceBox" hidden></div>
           <p class="muted small" id="sumText" aria-live="polite"></p>
           <ol class="route road" id="topList"></ol>
@@ -1065,7 +1071,7 @@ main .band{padding-top:16px}
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-29a"></script>
+<script src="../app.js?v=2026-12-29d"></script>
 <script src="../game.js?v=2026-12-25b"></script>
 </body>
 </html>

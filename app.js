@@ -145,7 +145,7 @@ const PATHS = {
     mid: {grow:'revit qaqc ifc43 clash infoplans dynamo', next:'clash solibri ifc43 iso19650 infoplans uni11337', cert:'uni11337 iso19650 infoplans qaqc ifc43 clash', data:'dynamo qaqc ifc43 powerbi python sql'},
     senior: {grow:'revit qaqc ifc43 infoplans dynamo python', next:'clash solibri infoplans cde uni11337 bimorg', cert:'uni11337 iso19650 infoplans qaqc clash cde', data:'dynamo qaqc powerbi python sql ids'}},
   coord: {
-    junior: {grow:'revit clash qaqc ifc43 iso19650 cde', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 dynamo powerbi python sql'},
+    junior: {grow:'revit clash qaqc ifc43 iso19650 cde', next:'clash solibri ifc43 iso19650 uni11337 infoplans', cert:'uni11337 iso19650 clash qaqc ifc43 infoplans', data:'qaqc ifc43 ids powerbi python sql'},
     mid: {grow:'clash ifc43 iso19650 cde solibri infoplans', next:'solibri iso19650 uni11337 infoplans cde bimorg', cert:'uni11337 iso19650 infoplans clash solibri cde', data:'qaqc ifc43 powerbi sql python ids'},
     senior: {grow:'clash solibri infoplans cde qaqc ifc43', next:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans clash qaqc cde', data:'qaqc ids powerbi python cde assetinfo'}},
   mgr: {
@@ -153,19 +153,19 @@ const PATHS = {
     mid: {grow:'iso19650 uni11337 art43 infoplans bimorg qaqc', cert:'uni11337 iso19650 art43 infoplans bimorg cde', data:'qaqc powerbi cde assetinfo sql python'},
     senior: {grow:'infoplans bimorg qaqc cde assetinfo powerbi', cert:'uni11337 iso19650 infoplans bimorg qaqc cde', data:'powerbi qaqc assetinfo bimorg cde sql'}},
   cde: {
-    junior: {grow:'iso19650 cde accadmin qaqc infoplans powerbi', next:'iso19650 cde accadmin infoplans uni11337 bimorg', cert:'uni11337 iso19650 cde accadmin infoplans qaqc', data:'iso19650 cde qaqc powerbi sql python'},
+    junior: {grow:'iso19650 uni11337 cde accadmin infoplans qaqc', next:'iso19650 cde accadmin infoplans uni11337 bimorg', cert:'uni11337 iso19650 cde accadmin infoplans qaqc', data:'iso19650 cde qaqc powerbi sql python'},
     mid: {grow:'iso19650 cde accadmin infoplans qaqc assetinfo', next:'iso19650 cde infoplans uni11337 art43 bimorg', cert:'uni11337 iso19650 cde infoplans accadmin art43', data:'cde accadmin qaqc powerbi sql python'},
     senior: {grow:'cde accadmin qaqc infoplans assetinfo powerbi', next:'cde infoplans bimorg qaqc assetinfo accadmin', cert:'uni11337 iso19650 cde infoplans qaqc assetinfo', data:'cde qaqc powerbi sql python ifc43'}},
   dm: {
-    junior: {grow:'qaqc ifc43 powerbi sql python ids', cert:'uni11337 iso19650 cde qaqc ifc43 ids'},
-    mid: {grow:'qaqc ifc43 ids sql python assetinfo', cert:'uni11337 iso19650 cde qaqc ifc43 infoplans'},
-    senior: {grow:'qaqc ids sql python ifcopenshell assetinfo', cert:'uni11337 iso19650 cde qaqc ids infoplans'}}
+    junior: {grow:'iso19650 qaqc ifc43 powerbi sql python', cert:'uni11337 iso19650 cde qaqc ifc43 ids'},
+    mid: {grow:'cde ifc43 ids sql python assetinfo', cert:'uni11337 iso19650 cde qaqc ifc43 infoplans'},
+    senior: {grow:'infoplans qaqc ids python ifcopenshell assetinfo', cert:'uni11337 iso19650 cde qaqc ids infoplans'}}
 };
 // A BIM specialist who names a discipline gets the skills of that discipline too (UNI 11337-7 describes the specialist as working in one discipline)
 const SPEC_PATHS = {
   arc: {junior: {grow:'revit arcfam arcdocs qaqc ifc43 clash', next:'revit arcfam qaqc clash ifc43 solibri', cert:'revit arcdocs uni11337 iso19650 qaqc ifc43'}, mid: {grow:'revit scan2bim qaqc ifc43 clash infoplans'}, senior: {grow:'revit scan2bim qaqc ifc43 infoplans dynamo'}},
   str: {junior: {grow:'revit strdocs tekla qaqc ifc43 clash', next:'revit strdocs qaqc clash ifc43 solibri', cert:'revit strdocs uni11337 iso19650 qaqc ifc43'}, mid: {grow:'revit tekla qaqc ifc43 clash infoplans'}, senior: {grow:'revit tekla qaqc ifc43 infoplans dynamo'}},
-  mep: {junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepopenings qaqc clash solibri', cert:'revit revitmep uni11337 iso19650 mepparams qaqc'}, mid: {grow:'mepparams mepopenings qaqc clash ifc43 infoplans', data:'mepparams dynamo qaqc powerbi python sql'}, senior: {grow:'revit mepparams mepopenings qaqc infoplans dynamo', data:'mepparams dynamo qaqc powerbi python ids'}}
+  mep: {junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepopenings qaqc clash solibri', cert:'revit revitmep uni11337 iso19650 mepparams qaqc', data:'revit revitmep mepparams dynamo powerbi python'}, mid: {grow:'mepparams mepopenings qaqc clash ifc43 infoplans', data:'mepparams dynamo qaqc powerbi python sql'}, senior: {grow:'revit mepparams mepopenings qaqc infoplans dynamo', data:'mepparams dynamo qaqc powerbi python ids'}}
 };
 const pathsOf = st => ({...PATHS[st.role][st.level], ...(st.role === 'spec' && SPEC_PATHS[st.sys] ? SPEC_PATHS[st.sys][st.level] : {})});
 const pathOf = st => { const r = pathsOf(st); return (r[isGrow(st) ? 'grow' : st.goal] || r.grow).split(' '); };
@@ -250,7 +250,7 @@ const DEF_SHORT = {"arcfam": ["doors, windows and facades you can adjust", "port
   "solibri": ["software that checks models against rules", "software che controlla i modelli con delle regole"],
   "accadmin": ["setting up projects in Autodesk’s cloud", "configurare i progetti nel cloud di Autodesk"],
   "cobie": ["a table for handing over building data", "una tabella per consegnare i dati dell’edificio"],
-  "revit": ["Autodesk’s software for BIM models", "il software di Autodesk per i modelli BIM"],
+  "revit": ["Revit beyond modelling: templates, families, teamwork", "Revit avanzato: template, famiglie, lavoro in team"],
   "clash": ["finding where building elements collide", "trovare dove gli elementi dell’edificio si scontrano"],
   "revitmep": ["ducts, pipes and cables that really connect", "canali, tubi e impianti davvero collegati"],
   "mepparams": ["the information inside MEP objects", "le informazioni dentro gli oggetti impiantistici"],
@@ -789,7 +789,10 @@ const MID_TEXT = {
       t:["explain why a model with the wrong status or revision must not enter the federated model, and who has to correct it", "spiegare perché un modello con stato o revisione sbagliati non deve entrare nel modello federato, e chi deve correggerlo"]},
     cde: {n:["Set up one project in your CDE from an empty page: states, metadata, naming, permissions and approval workflow. Test it with one user from each team before the project starts.", "Imposta un progetto nel tuo ACDat partendo da zero: stati, metadati, codifica, permessi e flusso di approvazione. Provalo con un utente di ogni team prima dell’avvio del progetto."],
       o:["a project set up in the CDE and tested with one user from each team", "un progetto impostato nell’ACDat e provato con un utente di ogni team"],
-      t:["set up a new project without copying an old one, and explain the reason for each permission", "impostare un nuovo progetto senza copiarne uno vecchio, e spiegare il motivo di ogni permesso"]}},
+      t:["set up a new project without copying an old one, and explain the reason for each permission", "impostare un nuovo progetto senza copiarne uno vecchio, e spiegare il motivo di ogni permesso"]},
+    dm: {n:["List the data that you can take out of the CDE of one project: file names, statuses, revisions, metadata and dates. Export the list twice, two weeks apart, and join the two exports: which files changed status, which did not move, and which metadata are missing.", "Elenca i dati che puoi estrarre dall’ACDat di un progetto: nomi dei file, stati, revisioni, metadati e date. Esporta l’elenco due volte, a due settimane di distanza, e unisci i due export: quali file hanno cambiato stato, quali sono fermi e quali metadati mancano."],
+      o:["a comparison of two exports of a CDE, with the files that changed status, the ones that did not move and the missing metadata", "un confronto tra due export di un ACDat, con i file che hanno cambiato stato, quelli fermi e i metadati mancanti"],
+      t:["join two exports of the CDE, explain why some files did not move, and say which metadata a report on the project cannot do without", "unire due export dell’ACDat, spiegare perché alcuni file sono fermi e dire quali metadati sono indispensabili per un report sul progetto"]}},
   accadmin: {
     cde: {work: true, n:["Manage one real project in ACC for a month: members by company and role, folder permissions and reviews. Check the permissions with a test user and write a short guide for the teams.", "Gestisci per un mese un progetto reale in ACC: membri per azienda e ruolo, permessi delle cartelle e revisioni. Controlla i permessi con un utente di prova e scrivi una breve guida per i team."],
       o:["one real project managed in ACC for a month, with checked permissions and a short guide for the teams", "un progetto reale gestito in ACC per un mese, con permessi verificati e una breve guida per i team"],
@@ -1924,6 +1927,29 @@ function renderPace(show){
 }
 $('#paceBox').addEventListener('click', e => { const b = e.target.closest('[data-pace]'); if (!b) return; setPace(b.dataset.pace); const y = window.scrollY; render(); window.scrollTo(0, y); $(`#paceBox [data-pace="${pace}"]`).focus({preventScroll: true}); });
 const openIn = (sel, k = 'skill') => new Set([...document.querySelectorAll(`${sel} details[data-${k}][open]`)].map(d => d.dataset[k]));
+// "Which of these do you already know?": the six skills of the plan in one list, each with its test. The ticked ones leave the plan together.
+// Closed until the visitor opens it. Not shown on the example plan or on a saved list, where every skill has its own "I already know this"
+let knowIds = '', knowPicks = new Set(), knowOut = [], knowNew = [];
+function renderKnow(ids, sc){
+  const box = $('#knowBox'), key = ids.join(), open = key === knowIds && !!box.querySelector('details[open]');
+  if (key !== knowIds) { knowIds = key; knowPicks = new Set(); }
+  if (knowOut.some(id => !knownSet().has(id)) || knowNew.some(id => !ids.includes(id))) knowOut = knowNew = [];
+  box.hidden = !ids.length; if (!ids.length) { box.innerHTML = ''; return; }
+  const n = knowOut.length, names = knowNew.map(id => sc[id].topic).join('; ');
+  const msg = !n ? '' : `${esc(tr(`${n} ${n === 1 ? 'skill' : 'skills'} left your plan.`, n === 1 ? '1 competenza tolta dal piano.' : `${n} competenze tolte dal piano.`))}${names ? ` ${tr('New in your plan:','Nuove nel piano:')} <b>${esc(names)}</b>.` : ''} <button type="button" class="linkbtn" data-know="undo">${tr('Undo','Annulla')}</button>`;
+  box.innerHTML = `<p class="small" id="knowMsg" role="status" tabindex="-1">${msg}</p><details${open ? ' open' : ''}><summary><span>${tr('Which of these do you already know?','Quali di queste conosci già?')}</span><span class="chev" aria-hidden="true"></span></summary><div class="kin">
+    <p class="small">${tr('Tick a skill only if you can do this without a video and without help. It leaves the plan and the next one takes its place.','Spunta una competenza solo se sai fare questo senza video e senza aiuto. Esce dal piano e la successiva prende il suo posto.')}</p>
+    <ul>${ids.map(id => `<li><label><input type="checkbox" value="${esc(id)}"${knowPicks.has(id) ? ' checked' : ''}><span><b>${esc(sc[id].topic)}</b><span>${esc(cap(testFor(sc[id])))}</span></span></label></li>`).join('')}</ul>
+    <button type="button" class="btn" data-know="ok"${knowPicks.size ? '' : ' disabled'}>${tr('Update my plan','Aggiorna il piano')}</button></div></details>`;
+}
+$('#knowBox').addEventListener('change', e => { if (e.target.type !== 'checkbox') return; e.target.checked ? knowPicks.add(e.target.value) : knowPicks.delete(e.target.value); $('#knowBox [data-know=ok]').disabled = !knowPicks.size; });
+$('#knowBox').addEventListener('click', e => {
+  const b = e.target.closest('[data-know]'); if (!b) return;
+  const now = () => { const st = state(); return planIds(scored(st.target), st); }, was = now();
+  const out = b.dataset.know === 'ok' ? [...knowPicks] : []; (out.length ? out : knowOut).forEach(id => setKnown(id));
+  knowOut = out; knowNew = out.length ? now().filter(id => !was.includes(id)) : [];
+  render(); $('#knowBox').scrollIntoView({block: 'nearest'}); (out.length ? $('#knowMsg') : $('#knowBox summary')).focus({preventScroll: true});
+});
 // My plan: the general plan for the chosen profile, to read and to save. Nothing is ticked here.
 // A new plan shows its first step open, so that the visitor sees the course to start with; after that the visitor decides what is open
 let planShown = '';
@@ -1936,6 +1962,7 @@ function renderPlan(list, st){
   $('#sumTitle').hidden = !isExample();
   $('#sumTitle').innerHTML = isExample() ? `<b>${tr('This is only an example.','Questo è solo un esempio.')}</b> <a href="#start">${tr('Choose your role','Scegli il tuo ruolo')}</a>` : '';
   const groups = phasesOf(ids).map(p => p.map(id => sc[id])), len = phaseMonths(groups);
+  renderKnow(here || isExample() ? [] : ids, sc);
   renderPace(ids.length > 0);
   $('#sumText').textContent = (ids.length ? planLength(groups) : '') + (st.target === 'mgr' ? mgrAds() : '');
   $('#topList').innerHTML = phasesOf(ids).map((p, i) => `<li class="todo"><span class="rw">${phaseL(i, len[i])}</span><ul>${p.map(row).join('')}</ul></li>`).join('');
@@ -2178,7 +2205,7 @@ function renderWeek(){
   const ch = DATA.changes, last = DATA.lastReview;
   const since = ch.filter(c => c.date > last).length;
   $('#weekText').textContent = tr(`Last full review: ${fmtDate(last)}. ` + (since ? `${since} ${since === 1 ? 'change' : 'changes'} since then. ` : '') + 'The newest are first.', `Ultima revisione completa: ${fmtDate(last)}. ` + (since ? (since === 1 ? 'Da allora 1 modifica. ' : `Da allora ${since} modifiche. `) : '') + 'Le più recenti sono in alto.');
-  const NEWEST = 8, item = c => `<div class="change"><span class="d">${esc(fmtDate(c.date))}</span><div><b>${esc(tr(c.kind, {New:'Novità', Update:'Aggiornamento', Correction:'Correzione', 'New topic':'Nuovo argomento', 'Method change':'Modifica del metodo', Sources:'Fonti', 'New courses':'Nuovi corsi', Baseline:'Versione iniziale'}[c.kind] || c.kind))} · ${esc(itOf(c, 'topic'))}</b><br>${esc(itOf(c, 'text'))} <span class="muted">(${esc(itOf(c, 'effect'))})</span>${c.source ? ` <a href="${esc(safeUrl(c.source[1]))}" target="_blank" rel="noopener">${esc(c.source[0])}</a>` : ''}</div></div>`;
+  const NEWEST = 4, item = c => `<div class="change"><span class="d">${esc(fmtDate(c.date))}</span><div><b>${esc(tr(c.kind, {New:'Novità', Update:'Aggiornamento', Correction:'Correzione', 'New topic':'Nuovo argomento', 'Method change':'Modifica del metodo', Sources:'Fonti', 'New courses':'Nuovi corsi', Baseline:'Versione iniziale'}[c.kind] || c.kind))} · ${esc(itOf(c, 'topic'))}</b><br>${esc(itOf(c, 'text'))} <span class="muted">(${esc(itOf(c, 'effect'))})</span>${c.source ? ` <a href="${esc(safeUrl(c.source[1]))}" target="_blank" rel="noopener">${esc(c.source[0])}</a>` : ''}</div></div>`;
   $('#changes').innerHTML = ch.slice(0, NEWEST).map(item).join('') + (ch.length > NEWEST ? `<details class="fold"><summary>${tr(`Older changes (${ch.length - NEWEST})`,`Modifiche precedenti (${ch.length - NEWEST})`)}</summary><div class="fbody">${ch.slice(NEWEST).map(item).join('')}</div></details>` : '');
 }
 
