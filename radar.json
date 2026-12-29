@@ -1892,7 +1892,7 @@
    "date": "2026-12-29",
    "topic": "Six new courses, and one main course for each step",
    "kind": "New courses",
-   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same five facts for every course: level, language, cost, length and account.",
+   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same facts in the same order for every course: level, language, cost, length and account, when the official page states them.",
    "effect": "Courses and My plan",
    "topics": [
     "strdocs",
@@ -1902,9 +1902,9 @@
     "assetinfo"
    ],
    "it": {
-    "src": "98e35a2f2501",
+    "src": "80e93347cb92",
     "topic": "Sei nuovi corsi e un corso principale per ogni passo",
-    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non abbiamo trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi cinque dati per ogni corso: livello, lingua, costo, durata e account.",
+    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non abbiamo trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi dati nello stesso ordine per ogni corso: livello, lingua, costo, durata e account, quando la pagina ufficiale li indica.",
     "effect": "Corsi e Il mio piano"
    }
   },
