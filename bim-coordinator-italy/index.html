@@ -23,33 +23,35 @@
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="icon" href="../icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link href="../fonts/fonts.css?v=2026-12-24a" rel="stylesheet">
+<link rel="preload" href="../fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/bricolage-grotesque-latin-500-700.woff2" as="font" type="font/woff2" crossorigin>
+<link href="../fonts/fonts.css?v=2026-12-29c" rel="stylesheet">
 <style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);--line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);--now:light-dark(#1a56a8,#7fb2f5);--later:light-dark(#0b7a75,#5cc8c1);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);--on:light-dark(#ffffff,#0b1f2a)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-a{color:var(--accent)}h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.15}
-.top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}[id]{scroll-margin-top:70px}.top .in,.wrap{max-width:900px;margin:0 auto;padding:12px 16px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--accent)}h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;line-height:1.15}
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}[id]{scroll-margin-top:70px}.wrap{max-width:900px;margin:0 auto;padding:12px 16px}.top .in{max-width:1200px;box-sizing:content-box;min-height:64px;margin:0 auto;padding:0 max(5vw,16px)}
 .top .in{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
-.brand img{width:28px;height:28px;border-radius:6px}.lang{font-size:14px;font-weight:600;display:inline-flex;align-items:center;min-height:40px}
-.tabs{display:flex;gap:2px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 11px;border-radius:20px;color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap}.tabs a[aria-current]{background:var(--ink);color:var(--bg)}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
+.brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;letter-spacing:-.02em;font-size:21px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.brand img{width:28px;height:28px;border-radius:6px}.lang{font-size:17px;font-weight:600;display:inline-flex;align-items:center;min-height:40px}
+.tabs{display:flex;gap:2px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 11px;color:var(--ink);text-decoration:none;font-weight:500;font-size:17px;white-space:nowrap}.tabs a[aria-current]{box-shadow:inset 0 -3px 0 var(--accent);font-weight:600}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
 .backto{margin:6px 0 -14px}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.backto a:hover{text-decoration:underline}
-@media(max-width:860px){.top{top:-46px}.top .in{gap:0 12px;padding-block:6px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
-@media(max-width:380px){.tabs a{padding:0 7px;font-size:13px}}
-h1{font-size:clamp(28px,5vw,40px);margin:28px 0 10px}.lead{font-size:18px;color:var(--soft);margin:0 0 20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:16px 0}
-.card h2{font-size:20px;margin:0 0 8px}.card p{margin:6px 0}
-.muted{color:var(--soft)}.small{font-size:14px}
-table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}
+@media(max-width:860px){.top{top:-46px}.brand{font-size:19px}.top .in{gap:0 12px;min-height:0;padding:6px 16px;box-sizing:border-box}.tabs a{font-size:16px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:380px){.tabs a{padding:0 6px;font-size:15px}}
+h1{font-size:42px;line-height:46px;letter-spacing:-.02em;font-weight:700;margin:32px 0 12px}h2,h3{letter-spacing:-.01em}@media(max-width:640px){h1{font-size:31px;line-height:34px}}.lead{font-size:19px;line-height:28px;max-width:36em;color:var(--soft);margin:0 0 20px}
+.card{background:var(--panel);border-radius:12px;box-shadow:0 1px 2px light-dark(rgba(11,31,42,.06),rgba(0,0,0,.3)),0 8px 24px light-dark(rgba(11,31,42,.08),transparent);padding:24px 28px;margin:24px 0}@media(max-width:640px){.card{padding:18px 18px;margin:16px 0}}
+.card h2{font-size:24px;line-height:28px;margin:0 0 8px}.card p{margin:6px 0}
+.muted{color:var(--soft)}.small{font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}
 .v{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;color:var(--on)}
 .v.now{background:var(--now)}.v.later{background:var(--later)}.v.watch{background:var(--watch)}.v.ignore{background:var(--ignore);color:var(--ink)}
 ul.facts,ul.courses,ul.src,ul.skills{padding-left:20px;margin:6px 0}ul.courses li,ul.src li,ul.skills li{margin:6px 0}
 ul.bars{list-style:none;margin:8px 0;padding:0;display:grid;gap:12px}ul.bars .r{display:flex;justify-content:space-between;gap:12px;font-size:15px}ul.bars .r b{white-space:nowrap}
 .bar{display:block;height:10px;margin-top:4px;background:var(--a2);border-radius:0 4px 4px 0}.bar i{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0}
-.note{border-left:4px solid var(--accent)}summary{cursor:pointer;font-weight:600}
+.note{background:var(--a2);box-shadow:none}summary{cursor:pointer;font-weight:600}summary{list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}[open]>summary::before{transform:rotate(45deg)}
 ul.courses .m{display:block;font-size:14px;color:var(--soft)}
-.cta{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;margin:6px 0}
-.guides{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px}
-footer{border-top:1px solid var(--line);margin-top:28px}footer .wrap{font-size:14px;color:var(--soft)}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
+.cta{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin:6px 0}
+.guides{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:17px}
+footer{background:light-dark(#0b1f2a,#07161e);margin-top:56px;padding:32px 0}footer .wrap{color-scheme:dark;font-size:16px;color:#d5deea}footer a{color:#fff}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"BIM coordinator in Italy: what to learn next","description":"What a BIM coordinator in Italy should learn now: Clash detection and model coordination, IFC and openBIM exchange and more, with certification and courses.","inLanguage":"en","dateModified":"2026-12-29","url":"https://biviobim.com/bim-coordinator-italy/","author":{"@type":"Person","name":"Mahsa Moradian"},"publisher":{"@type":"Person","name":"Mahsa Moradian"},"isPartOf":{"@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/"}}</script>
 </head>
 <body>

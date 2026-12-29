@@ -32,6 +32,17 @@ for (const {k, st, list, ids, needs, first} of plans){
 const idsOf = p => p.ph.flatMap(x => [x.m, x.s]).filter(Boolean).map(t => t.id).join();
 for (const role of ['mod-arc','mod-str','mod-mep','spec']){ const p = planFor(role, 'junior', 'start');
   if (p.st.goal !== 'start' || idsOf(p) !== idsOf(planFor(role, 'junior', 'grow'))) errors.push(`${role}/junior/start: not the same plan as "current role"`); }
+// "I already model in Revit in another discipline": the plan starts with the basics of the new discipline, with courses that are not for seniors, and stays complete
+const BASE = {str: ['revit','strdocs','tekla'], mep: ['revitmep','mepparams','mepopenings']};
+for (const [role, sys, d] of [['mod-str','all','str'],['mod-mep','all','mep'],['spec','str','str'],['spec','mep','mep']]) for (const level of ['junior','mid','senior']) for (const goal of ['grow','next','cert','data']){
+  const p = planFor(role, level, goal, sys, true), ids = idsOf(p).split(','), k = `${role}/${sys}/${level}/${goal} with the tick`;
+  if (!p.st.moved || ids.slice(0, 3).join() !== BASE[d].join()) errors.push(`${k}: the plan must start with the basics of the new discipline`);
+  if (new Set(ids).size !== 6) errors.push(`${k}: the roadmap needs 6 different skills`);
+  if (d === 'mep' && level === 'junior' && ids.includes('revit')) errors.push(`${k}: general Revit is already known`);
+  for (const id of ids) if (!p.first[id]) errors.push(`${k}: ${id} has no course or guide to start with`); else if (BASE[d].includes(id) && p.first[id].for === 'senior') errors.push(`${k}: ${id} starts from a senior course`);
+  for (const lang of ['en','it']) for (const t of textsFor(role, level, goal, sys, lang, true)) for (const f of ['name','short','next','out','test','cv','q','why']) if (!t[f] || /undefined|null|NaN/.test(t[f])) errors.push(`${k}: ${t.id} has no ${f} (${lang})`);
+}
+for (const role of ['mod-arc','coord','mgr','cde','dm','spec']) if (planFor(role, 'mid', 'grow', 'all', true).st.moved) errors.push(`${role}: the tick is only for structure and MEP`);
 // Specialised, not general: two disciplines (or two roles) that learn the same skill practise it on their own work.
 // Rules, laws and coding are the same for everybody, so the skills not listed here may share their exercise
 const OWN_WORK = ['revit','qaqc','clash','ifc43','dynamo'], KINDS = {arc: ['mod-arc','all'], str: ['mod-str','all'], mep: ['mod-mep','all'], 'spec-arc': ['spec','arc'], 'spec-str': ['spec','str'], 'spec-mep': ['spec','mep']};
