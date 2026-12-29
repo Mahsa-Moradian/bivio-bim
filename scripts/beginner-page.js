@@ -23,7 +23,7 @@ const CSS = `
 ol.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:14px;counter-reset:s}ol.steps>li{counter-increment:s;padding-left:44px;position:relative}
 ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font-weight:600}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:18px;margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0;display:flex;flex-wrap:wrap;gap:8px}.who .cta{font-size:15px;margin:0}
-.who .mine{border:2px solid var(--accent);background:var(--a2);order:-1;grid-column:1/-1}
+.who .mine{border:2px solid var(--accent);order:-1;grid-column:1/-1}
 @media(max-width:700px){.pair,.who{grid-template-columns:minmax(0,1fr)}}`;
 
 function beginnerPage({page, lang, l, jobs, lawHash, problems, shell, changed, esc}){

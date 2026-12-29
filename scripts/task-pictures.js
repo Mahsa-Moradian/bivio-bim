@@ -4,7 +4,7 @@
 // which has no opening. Data: element 1nnMo_AKzCgPoNKZdxVAD0.
 // Section: beam 2t9idiDlv0ZBWxqSNhKbBh; hot water pipe 713531 (system Domestic Hot Water 1). Rain water is green, hot water is red. Do not change a value without reading the file again.
 const CSS = `
-.task{margin:24px 0;padding:0;background:var(--panel);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px light-dark(rgba(11,31,42,.06),rgba(0,0,0,.3)),0 8px 24px light-dark(rgba(11,31,42,.08),transparent);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center}
+.task{margin:24px 0;padding:0;background:var(--panel);border-radius:12px;overflow:hidden;border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center}
 .task .im{position:relative;align-self:start}.task img{display:block;width:100%;height:auto}.task figcaption{padding:20px 24px}.task h2{margin:0 0 8px}.task p{margin:0}
 .task dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:12px 0 0;font-size:16px}.task dt{color:var(--soft)}.task dd{margin:0;font-weight:600;overflow-wrap:anywhere}.task .cr{font-size:14px;line-height:20px;color:var(--soft);margin-top:14px}
 .task .ring{position:absolute;width:19%;aspect-ratio:1;border:4px solid #fff;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #0b1f2a}
