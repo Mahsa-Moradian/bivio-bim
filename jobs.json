@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-29",
  "windowDays": 90,
- "n": 65,
+ "n": 67,
  "firstRead": "2026-12-24",
  "lastRead": "2026-12-29",
- "employers": 42,
+ "employers": 44,
  "unnamed": 6,
  "left": {
   "unconfirmed": 20,
@@ -18,24 +18,24 @@
    "en": "Revit",
    "it": "Revit",
    "group": "software",
-   "n": 56,
-   "of": 65
+   "n": 58,
+   "of": 67
   },
   {
    "id": "navisworks",
    "en": "Navisworks",
    "it": "Navisworks",
    "group": "software",
-   "n": 24,
-   "of": 65
+   "n": 25,
+   "of": 67
   },
   {
    "id": "autocad",
    "en": "AutoCAD",
    "it": "AutoCAD",
    "group": "software",
-   "n": 23,
-   "of": 65
+   "n": 24,
+   "of": 67
   },
   {
    "id": "clash",
@@ -43,7 +43,7 @@
    "it": "Clash detection (interferenze)",
    "group": "method",
    "n": 22,
-   "of": 64
+   "of": 66
   },
   {
    "id": "qaqc",
@@ -51,7 +51,7 @@
    "it": "Verifica e controllo qualità dei modelli",
    "group": "method",
    "n": 21,
-   "of": 64
+   "of": 66
   },
   {
    "id": "cde",
@@ -59,15 +59,15 @@
    "it": "Ambiente di condivisione dati (ACDat)",
    "group": "method",
    "n": 20,
-   "of": 65
+   "of": 67
   },
   {
    "id": "dynamo",
    "en": "Dynamo",
    "it": "Dynamo",
    "group": "software",
-   "n": 19,
-   "of": 65
+   "n": 20,
+   "of": 67
   },
   {
    "id": "bimorg",
@@ -75,15 +75,15 @@
    "it": "Definire o aggiornare gli standard BIM aziendali",
    "group": "method",
    "n": 17,
-   "of": 64
+   "of": 66
   },
   {
    "id": "certificate",
    "en": "BIM certificate",
    "it": "Certificazione BIM",
    "group": "method",
-   "n": 15,
-   "of": 63
+   "n": 16,
+   "of": 65
   },
   {
    "id": "infodocs",
@@ -91,7 +91,7 @@
    "it": "Documenti informativi (capitolato informativo, BEP, oGI, pGI)",
    "group": "method",
    "n": 13,
-   "of": 65
+   "of": 67
   },
   {
    "id": "acc",
@@ -99,7 +99,7 @@
    "it": "Autodesk Construction Cloud / BIM 360",
    "group": "software",
    "n": 12,
-   "of": 65
+   "of": 67
   },
   {
    "id": "uni11337",
@@ -107,7 +107,7 @@
    "it": "UNI 11337",
    "group": "method",
    "n": 12,
-   "of": 65
+   "of": 67
   },
   {
    "id": "ifc",
@@ -115,7 +115,7 @@
    "it": "IFC o openBIM",
    "group": "method",
    "n": 11,
-   "of": 64
+   "of": 66
   },
   {
    "id": "solibri",
@@ -123,7 +123,7 @@
    "it": "Solibri",
    "group": "software",
    "n": 9,
-   "of": 65
+   "of": 67
   },
   {
    "id": "python",
@@ -131,7 +131,7 @@
    "it": "Python",
    "group": "software",
    "n": 8,
-   "of": 65
+   "of": 67
   },
   {
    "id": "civil3d",
@@ -139,7 +139,7 @@
    "it": "Civil 3D",
    "group": "software",
    "n": 7,
-   "of": 65
+   "of": 67
   },
   {
    "id": "iso19650",
@@ -147,7 +147,7 @@
    "it": "ISO 19650",
    "group": "method",
    "n": 7,
-   "of": 65
+   "of": 67
   },
   {
    "id": "pyrevit",
@@ -155,7 +155,7 @@
    "it": "C# o API di Revit",
    "group": "software",
    "n": 6,
-   "of": 64
+   "of": 66
   },
   {
    "id": "scan2bim",
@@ -163,7 +163,7 @@
    "it": "Nuvole di punti e laser scanner",
    "group": "method",
    "n": 6,
-   "of": 64
+   "of": 66
   },
   {
    "id": "tekla",
@@ -171,7 +171,7 @@
    "it": "Tekla",
    "group": "software",
    "n": 6,
-   "of": 65
+   "of": 67
   },
   {
    "id": "loin",
@@ -179,7 +179,7 @@
    "it": "Livello di dettaglio o di fabbisogno informativo (LOD, LOIN)",
    "group": "method",
    "n": 4,
-   "of": 64
+   "of": 66
   },
   {
    "id": "law",
@@ -187,7 +187,7 @@
    "it": "Codice dei contratti pubblici (D.Lgs. 36/2023)",
    "group": "method",
    "n": 3,
-   "of": 62
+   "of": 64
   },
   {
    "id": "cobie",
@@ -195,7 +195,7 @@
    "it": "COBie",
    "group": "method",
    "n": 2,
-   "of": 64
+   "of": 66
   },
   {
    "id": "powerbi",
@@ -203,7 +203,7 @@
    "it": "Power BI",
    "group": "software",
    "n": 2,
-   "of": 64
+   "of": 66
   },
   {
    "id": "bcf",
@@ -211,7 +211,7 @@
    "it": "BCF",
    "group": "method",
    "n": 1,
-   "of": 64
+   "of": 66
   },
   {
    "id": "twins",
@@ -219,7 +219,7 @@
    "it": "Digital twin",
    "group": "method",
    "n": 1,
-   "of": 64
+   "of": 66
   },
   {
    "id": "cam",
@@ -227,7 +227,7 @@
    "it": "CAM (criteri ambientali minimi)",
    "group": "method",
    "n": 0,
-   "of": 59
+   "of": 61
   },
   {
    "id": "ids",
@@ -235,7 +235,7 @@
    "it": "IDS",
    "group": "method",
    "n": 0,
-   "of": 61
+   "of": 63
   },
   {
    "id": "sql",
@@ -243,19 +243,19 @@
    "it": "SQL",
    "group": "software",
    "n": 0,
-   "of": 61
+   "of": 63
   }
  ],
  "disciplines": [
   {
    "en": "Architecture",
    "it": "Architettura",
-   "n": 21
+   "n": 22
   },
   {
    "en": "MEP",
    "it": "Impianti (MEP)",
-   "n": 9
+   "n": 10
   },
   {
    "en": "Multidisciplinary",
@@ -292,7 +292,7 @@
   {
    "en": "Specialist / modeller",
    "it": "Specialist o modellatore",
-   "n": 43
+   "n": 45
   },
   {
    "en": "Coordinator",
@@ -319,7 +319,7 @@
   {
    "en": "Lombardy",
    "it": "Lombardia",
-   "n": 28
+   "n": 29
   },
   {
    "en": "Lazio",
@@ -332,14 +332,14 @@
    "n": 7
   },
   {
-   "en": "Veneto",
-   "it": "Veneto",
+   "en": "Piedmont",
+   "it": "Piemonte",
    "n": 7
   },
   {
-   "en": "Piedmont",
-   "it": "Piemonte",
-   "n": 6
+   "en": "Veneto",
+   "it": "Veneto",
+   "n": 7
   },
   {
    "en": "Liguria",
@@ -393,14 +393,14 @@
   }
  ],
  "years": {
-  "1-2": 18,
-  "3-4": 14,
+  "1-2": 19,
+  "3-4": 15,
   "5+": 4,
   "none": 29
  },
  "languages": {
-  "of": 64,
-  "english": 32,
+  "of": 66,
+  "english": 34,
   "englishNoItalian": 9
  },
  "ads": [
@@ -677,6 +677,14 @@
    "url": "https://jobs.smartrecruiters.com/KanadeviaInova/744000161471219-bim-coordinator"
   },
   {
+   "company": "Lissoni & Partners",
+   "role": "BIM Expert",
+   "regions": [
+    "Lombardy"
+   ],
+   "url": "https://www.lissoniandpartners.com/en/careers"
+  },
+  {
    "company": "Mario Cucinella Architects (MCA)",
    "role": "BIM Coordinator, architect",
    "regions": [
@@ -748,6 +756,14 @@
     "Lombardy"
    ],
    "url": "https://parkassociati.com/en/careers/bim-coordinator"
+  },
+  {
+   "company": "Politecna Europa",
+   "role": "BIM Specialist, thermal and fluid systems",
+   "regions": [
+    "Piedmont"
+   ],
+   "url": "https://politecna-europa.com/jobs/bim-specialist-impianti-meccanici/"
   },
   {
    "company": "Politecnica",
@@ -1252,123 +1268,123 @@
   },
   {
    "date": "2026-12-29",
-   "n": 65,
+   "n": 67,
    "counts": {
     "revit": [
-     56,
-     65
+     58,
+     67
     ],
     "navisworks": [
-     24,
-     65
+     25,
+     67
     ],
     "autocad": [
-     23,
-     65
+     24,
+     67
     ],
     "clash": [
      22,
-     64
+     66
     ],
     "qaqc": [
      21,
-     64
+     66
     ],
     "cde": [
      20,
-     65
+     67
     ],
     "dynamo": [
-     19,
-     65
+     20,
+     67
     ],
     "bimorg": [
      17,
-     64
+     66
     ],
     "certificate": [
-     15,
-     63
+     16,
+     65
     ],
     "infodocs": [
      13,
-     65
+     67
     ],
     "acc": [
      12,
-     65
+     67
     ],
     "uni11337": [
      12,
-     65
+     67
     ],
     "ifc": [
      11,
-     64
+     66
     ],
     "solibri": [
      9,
-     65
+     67
     ],
     "python": [
      8,
-     65
+     67
     ],
     "civil3d": [
      7,
-     65
+     67
     ],
     "iso19650": [
      7,
-     65
+     67
     ],
     "pyrevit": [
      6,
-     64
+     66
     ],
     "scan2bim": [
      6,
-     64
+     66
     ],
     "tekla": [
      6,
-     65
+     67
     ],
     "loin": [
      4,
-     64
+     66
     ],
     "law": [
      3,
-     62
+     64
     ],
     "cobie": [
      2,
-     64
+     66
     ],
     "powerbi": [
      2,
-     64
+     66
     ],
     "bcf": [
      1,
-     64
+     66
     ],
     "twins": [
      1,
-     64
+     66
     ],
     "cam": [
      0,
-     59
+     61
     ],
     "ids": [
      0,
-     61
+     63
     ],
     "sql": [
      0,
-     61
+     63
     ]
    }
   }

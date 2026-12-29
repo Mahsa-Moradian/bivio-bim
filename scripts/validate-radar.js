@@ -226,6 +226,16 @@ const checkIt = (o, keys, required, n) => {
 for (const t of data.tools || []) checkIt(t, ['name','status','cost','what','instead','dateNote'].concat(t.basis ? 'basis' : []), ['status','cost','what','instead','basis'], `tool ${t.name}`);
 for (const i of (data.italyNow || {}).items || []) checkIt(i, ['status','title','text','why','note'], ['status','title','text','why','note'], `italyNow ${i.title}`);
 for (const c of data.changes || []) checkIt(c, ['topic','text','effect'], ['topic','text','effect'], `change ${c.date} ${c.topic}`);
+// nextCourses: what to show after a course that the visitor has already watched. Every address is a course or guide of this skill, once per list
+for (const [id, lists] of Object.entries(data.nextCourses || {})){
+  if (!data.topics.some(t => t.id === id)) errors.push(`nextCourses: unknown skill ${id}`);
+  if (!Array.isArray(lists.all)) errors.push(`nextCourses ${id}: needs a list "all"`);
+  for (const [level, list] of Object.entries(lists)){
+    if (!['all', 'junior', 'mid', 'senior'].includes(level)) errors.push(`nextCourses ${id}: unknown level ${level}`);
+    const urls = list.flat(); if (new Set(urls).size !== urls.length) errors.push(`nextCourses ${id} ${level}: the same course twice`);
+    for (const u of urls) if (!(data.courses || []).some(c => c.url === u && c.kind !== 'certification' && c.topics.includes(id))) errors.push(`nextCourses ${id} ${level}: no course of this skill with the address ${u}`);
+  }
+}
 for (const c of data.courses || []) if (c.notes) checkIt(c, ['notes'], ['notes'], `course ${c.name}`);
 for (const v of data.videos || []) if (v.note) checkIt(v, ['note'], ['note'], `video ${v.id}`);
 for (const t of data.topics || []) checkIt(t, ['status'], ['status'], `topic ${t.id}`);
