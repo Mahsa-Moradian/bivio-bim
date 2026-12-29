@@ -1892,8 +1892,8 @@
    "date": "2026-12-29",
    "topic": "MEP modeler, mid-level: clash detection before openings",
    "kind": "Plans",
-   "text": "Model quality and clash detection now come before the openings, because a hole is agreed once the route is free of clashes. The structure plans now show a Revit video about structures instead of one about architecture, in English and in Italian. The list of courses is now the same in both languages: two older courses in Italian were missing from the English list. Senior plans do not change.",
-   "effect": "MEP modeler (mid) and the structure plans",
+   "text": "Model quality and clash detection now come before the openings, because a hole is agreed once the route is free of clashes. The structure and MEP plans now show a Revit video of their own discipline instead of one about architecture, in English and in Italian. The list of courses is now the same in both languages: two older courses in Italian were missing from the English list. The steps of the senior plans do not change.",
+   "effect": "MEP and structure plans",
    "topics": [
     "clash",
     "mepopenings",
@@ -1906,10 +1906,10 @@
     "spec"
    ],
    "it": {
-    "src": "43365345f170",
+    "src": "106876598fa1",
     "topic": "Modellatore MEP, livello intermedio: clash detection prima delle forometrie",
-    "text": "Qualità del modello e clash detection vengono ora prima delle forometrie, perché un foro si concorda quando il percorso è libero da interferenze. I piani per le strutture mostrano ora un video di Revit sulle strutture al posto di uno sull’architettura, in inglese e in italiano. L’elenco dei corsi è ora uguale nelle due lingue: nell’elenco inglese mancavano due corsi più vecchi in italiano. I piani senior non cambiano.",
-    "effect": "Modellatore MEP (intermedio) e piani per le strutture"
+    "text": "Qualità del modello e clash detection vengono ora prima delle forometrie, perché un foro si concorda quando il percorso è libero da interferenze. I piani per strutture e MEP mostrano ora un video di Revit della propria disciplina al posto di uno sull’architettura, in inglese e in italiano. L’elenco dei corsi è ora uguale nelle due lingue: nell’elenco inglese mancavano due corsi più vecchi in italiano. I passi dei piani senior non cambiano.",
+    "effect": "Piani MEP e strutture"
    }
   },
   {
@@ -8560,8 +8560,7 @@
     "teaches": "Un edificio in Revit a partire da un DWG, con i file per esercitarsi: livelli e griglie, muri, solai, scale, facciate continue, parapetti e famiglie di porte e finestre create da zero."
    },
    "disc": [
-    "arc",
-    "mep"
+    "arc"
    ]
   },
   {
@@ -8585,8 +8584,7 @@
     "teaches": "Una piccola casa in Revit a partire da una pianta CAD: muri, porte, pavimenti, scala, copertura, infissi, ringhiere e locali. È del 2020: alcuni menu oggi sono diversi. Il file per esercitarsi è riservato ai sostenitori dell’autore."
    },
    "disc": [
-    "arc",
-    "mep"
+    "arc"
    ]
   },
   {
@@ -8635,6 +8633,53 @@
    ],
    "it": {
     "teaches": "Una struttura in calcestruzzo in Revit, come base per il computo metrico estimativo. È del 2020: alcuni menu oggi sono diversi. Il file per esercitarsi è per chi sostiene l’autore."
+   }
+  },
+  {
+   "id": "nxnlQQanVjQ",
+   "title": "How to Set Up an MEP Project in Revit (Step-by-Step Guide)",
+   "channel": "BIM & Tonic",
+   "official": false,
+   "lang": "EN",
+   "topics": [
+    "revit"
+   ],
+   "checked": "2026-12-29",
+   "stats": [
+    7399,
+    169
+   ],
+   "length": "18 min",
+   "teaches": "How to start an MEP project in Revit: template, linked architectural model and its coordinates, copied grids and levels, plans, project browser, duct and pipe systems, spaces and zones. The description also promotes the author’s course.",
+   "disc": [
+    "mep"
+   ],
+   "it": {
+    "teaches": "Come avviare un progetto MEP in Revit: template, modello architettonico collegato e sue coordinate, griglie e livelli copiati, piante, browser di progetto, sistemi di canali e tubazioni, vani e zone. La descrizione promuove anche il corso dell’autore."
+   }
+  },
+  {
+   "id": "5pSCvzEUD_w",
+   "title": "Come iniziare un progetto con Revit MEP",
+   "channel": "Adara Architettura - Centro di Formazione",
+   "official": false,
+   "lang": "IT",
+   "topics": [
+    "revit"
+   ],
+   "checked": "2026-12-29",
+   "stats": [
+    5094,
+    58
+   ],
+   "length": "19 min",
+   "published": "2023-06-06",
+   "teaches": "How to start an MEP project in Revit, in Italian: choice of the template, importing the architectural and the MEP drawings, levels, plan views and first modelling of the systems. The description also promotes the school’s paid courses.",
+   "disc": [
+    "mep"
+   ],
+   "it": {
+    "teaches": "Come iniziare un progetto MEP in Revit: scelta del template, importazione del progetto architettonico e di quello impiantistico, livelli, viste di pianta e prima modellazione degli impianti. La descrizione promuove anche i corsi a pagamento della scuola."
    }
   },
   {
