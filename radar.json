@@ -1890,6 +1890,23 @@
  "changes": [
   {
    "date": "2026-12-29",
+   "topic": "Two weak videos removed",
+   "kind": "Correction",
+   "text": "We removed two videos with very few views: one on IfcOpenShell and one on CDE management. Both skills still have courses and other videos.",
+   "effect": "Videos",
+   "topics": [
+    "ifcopenshell",
+    "cde"
+   ],
+   "it": {
+    "src": "c821a292997b",
+    "topic": "Tolti due video deboli",
+    "text": "Abbiamo tolto due video con pochissime visualizzazioni: uno su IfcOpenShell e uno sulla gestione dell’ACDat. Entrambe le competenze hanno ancora corsi e altri video.",
+    "effect": "Video"
+   }
+  },
+  {
+   "date": "2026-12-29",
    "topic": "Four mid-level plans in a better order",
    "kind": "Plans",
    "text": "BIM manager: CDE management takes the place of model checking, because the manager sets the rules for the shared file space and the coordinator checks the models. BIM coordinator: model checking enters the plan and Solibri, one of the tools for it, moves to the next skills. BIM data manager: data quality comes first and asset information moves to the next skills. Architectural modeler: point clouds move from step 2 to step 6. This is our judgement on the logic of each job, not a count of adverts. Only the plans for “stronger in my current role” at mid level change.",
@@ -8639,27 +8656,6 @@
    }
   },
   {
-   "id": "fHzoyavNyyk",
-   "title": "Ambiente di Condivisione Dati — ACDat o CDE: configurazione e responsabilità del CDE Manager",
-   "channel": "Blumatica",
-   "official": false,
-   "lang": "IT",
-   "topics": [
-    "cde"
-   ],
-   "checked": "2026-12-26",
-   "stats": [
-    89,
-    0
-   ],
-   "length": "12 min",
-   "published": "2026-07-15",
-   "teaches": "What the CDE manager does next to the BIM manager and coordinator: setting up the platform, access rights, approvals and data security. By a software company; an article read aloud.",
-   "it": {
-    "teaches": "Che cosa fa il CDE manager accanto a BIM manager e coordinator: configurazione della piattaforma, permessi, approvazioni e sicurezza dei dati. È di una software house: un articolo letto a voce."
-   }
-  },
-  {
    "id": "BNIIeABrGrs",
    "title": "What is a CDE? | ISO 19650 Common Data Environment Explained",
    "channel": "BIMViktor",
@@ -8968,24 +8964,6 @@
    "teaches": "Install IfcOpenShell, open an IFC file, read information from it with a short Python script, and compare the result with a free viewer. The code is on GitHub.",
    "it": {
     "teaches": "Installare IfcOpenShell, aprire un file IFC, leggerne le informazioni con un breve script Python e confrontare il risultato con un visualizzatore gratuito. Il codice è su GitHub."
-   }
-  },
-  {
-   "id": "115FJN5YMDQ",
-   "title": "Open BIM in Python: Reading an IFC Model with IfcOpenShell | Episode 18",
-   "channel": "Built Intelligence Lab",
-   "official": false,
-   "lang": "EN",
-   "topics": [
-    "ifcopenshell"
-   ],
-   "checked": "2026-12-29",
-   "stats": null,
-   "length": "6 min",
-   "published": "2026-11-27",
-   "teaches": "Read a small IFC4 model with Python: from project to storey and room, the doors with their fire rating, the GlobalId of an object and a missing value. A teaching model with no geometry, made with IfcOpenShell 0.9.",
-   "it": {
-    "teaches": "Leggere un piccolo modello IFC4 con Python: dal progetto al piano e al locale, le porte con la loro resistenza al fuoco, il GlobalId di un oggetto e un valore mancante. Un modello didattico senza geometria, fatto con IfcOpenShell 0.9."
    }
   },
   {
