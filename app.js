@@ -1637,8 +1637,7 @@ function renderCourses(){
     const tops = c.topics.map(id => sc[id]).filter(Boolean).sort((a,b) => b.score - a.score);
     const main = inPlan ? inPlan.t : tops[0];
     const allFits = c.topics.map(id => { const t = sc[id]; return t ? `${esc(t.topic)} <span class="muted">(${esc(VL(t.v))})</span>` : esc(names[id] || id); }).join('; ');
-    const prev = c.preview ? `<a href="${esc(safeUrl(c.preview.url))}" target="_blank" rel="noopener">${ic('play')}${tr('Watch preview','Guarda l’anteprima')}<span class="sr">${tr(' on the official page (opens in a new tab)',' sulla pagina ufficiale (si apre in una nuova scheda)')}</span></a>`
-      : c.cost === 'Free' ? '' : `<span class="na">${ic('play')}${tr('Preview not confirmed','Anteprima non confermata')}</span>`;
+    const prev = !c.preview ? '' : `<a href="${esc(safeUrl(c.preview.url))}" target="_blank" rel="noopener">${ic('play')}${tr('Watch preview','Guarda l’anteprima')}<span class="sr">${tr(' on the official page (opens in a new tab)',' sulla pagina ufficiale (si apre in una nuova scheda)')}</span></a>`;
     const cd = costDetail(c), noPrev = !c.preview && c.cost !== 'Free';
     return `
     <article class="ccard"${own ? ` id="course-${cidx(c)}"` : ''}${later(c) ? ' hidden' : ''} tabindex="-1" aria-label="${esc(c.name)}">
@@ -1647,9 +1646,9 @@ function renderCourses(){
       <span class="prov">${brandBadge(c.provider, true)}</span>
       ${factsBox(c)}
       ${main && !byPlan ? `<p class="cfit">${ic('fit')}<span><b>${tr('Supports:','Utile per:')}</b> ${esc(main.topic)} <span class="muted">(${esc(VL(main.v))})</span>${c.topics.length > 1 ? ` <span class="muted">${tr('+ ' + (c.topics.length - 1) + ' more','+ altre ' + (c.topics.length - 1))}</span>` : ''}</span></p>` : ''}
-      <div class="cact"><a class="cmain" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${ic('ext')}${tr('Official course page','Pagina ufficiale del corso')}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>${PHONE.matches && noPrev ? '' : prev}${saveBtn('courses', ckey(c))}${watchBtn(c, 'savebtn ghost')}</div>
+      <div class="cact"><a class="cmain" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${ic('ext')}${tr('Official course page','Pagina ufficiale del corso')}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>${noPrev ? '' : prev}${saveBtn('courses', ckey(c))}${watchBtn(c, 'savebtn ghost')}${noPrev ? `<span class="na">${ic('play')}${tr('Preview not confirmed','Anteprima non confermata')}</span>` : ''}</div>
       <details class="cdet"><summary>${tr('More details','Più dettagli')}</summary>
-        ${cd ? `<p>${esc(cd)}</p>` : ''}${swNote(c) ? `<p class="small muted swnote">${ic('info')}${esc(swNote(c))}</p>` : ''}${c.certNote ? `<p class="small muted swnote">${ic('info')}${esc(tr(c.certNote, c.certNote.replace(/^The certificate is (.+?)’s own, not an official (.+?) certification\.$/, 'Il certificato è di $1, non è una certificazione ufficiale $2.')))}</p>` : ''}<p>${esc(itOf(c, 'notes'))}</p><p>${ic('star')} ${rate(c)}</p>${PHONE.matches && noPrev ? `<p class="muted">${tr('Preview not confirmed','Anteprima non confermata')}</p>` : ''}
+        ${cd ? `<p>${esc(cd)}</p>` : ''}${swNote(c) ? `<p class="small muted swnote">${ic('info')}${esc(swNote(c))}</p>` : ''}${c.certNote ? `<p class="small muted swnote">${ic('info')}${esc(tr(c.certNote, c.certNote.replace(/^The certificate is (.+?)’s own, not an official (.+?) certification\.$/, 'Il certificato è di $1, non è una certificazione ufficiale $2.')))}</p>` : ''}<p>${esc(itOf(c, 'notes'))}</p><p>${ic('star')} ${rate(c)}</p>
         <p><b>${tr('All supported skills:','Tutte le competenze collegate:')}</b> ${allFits}</p>
         <p class="muted">${tr('Checked','Controllato il')} ${esc(fmtDate(c.checked))}${c.preview ? ' · ' + tr('preview checked','anteprima controllata il') + ' ' + esc(fmtDate(c.preview.checked)) : ''}${c.signup ? '' : '. ' + tr('Sign-up: not verified','Registrazione: non verificata')}</p>
       </details>
@@ -1770,7 +1769,7 @@ function renderItaly(){
     const items = n.items.filter(i => i.kind === k).sort((a,b) => k === 'event' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
     if (!items.length) return '';
     return `<h3>${ic(icn)}${esc(label)}</h3><div class="ilist">${items.map(i => `
-      <details class="prob"><summary><span class="pq">${esc(itOf(i, 'title'))}</span><span class="small muted">${esc(dd(i))} · ${esc(itOf(i, 'status'))}${inPlan(i) ? ` · <b>${tr('in your plan: ','nel tuo piano: ')}${esc(inPlan(i))}</b>` : ''}</span></summary><div class="pbody">
+      <details class="prob"><summary><span class="pq">${esc(itOf(i, 'title'))}</span><span class="small muted">${esc(dd(i))} · ${esc(itOf(i, 'status'))}${inPlan(i) ? `<b class="inp">${tr('In your plan: ','Nel tuo piano: ')}${esc(inPlan(i))}</b>` : ''}</span></summary><div class="pbody">
         <p>${esc(itOf(i, 'text'))}</p>
         <p class="iwhy"><b>${i.kind === 'article' ? tr('What you learn:','Che cosa impari:') : tr('Why it matters:','Perché conta:')}</b> ${esc(itOf(i, 'why'))}</p>
         ${i.note ? `<p class="small muted"><b>${tr('Not verified:','Non verificato:')}</b> ${esc(itOf(i, 'note'))}</p>` : ''}
@@ -2380,7 +2379,9 @@ function renderWeek(){
   const ch = DATA.changes, last = DATA.lastReview;
   const since = ch.filter(c => c.date > last).length;
   $('#weekText').textContent = tr(`Last full review: ${fmtDate(last)}. ` + (since ? `${since} ${since === 1 ? 'change' : 'changes'} since then. ` : '') + 'The newest are first.', `Ultima revisione completa: ${fmtDate(last)}. ` + (since ? (since === 1 ? 'Da allora 1 modifica. ' : `Da allora ${since} modifiche. `) : '') + 'Le più recenti sono in alto.');
-  const NEWEST = 4, item = c => `<div class="change"><span class="d">${esc(fmtDate(c.date))}</span><div><b>${esc(tr(c.kind, {New:'Novità', Update:'Aggiornamento', Correction:'Correzione', 'New topic':'Nuovo argomento', 'Method change':'Modifica del metodo', Sources:'Fonti', 'New courses':'Nuovi corsi', Baseline:'Versione iniziale'}[c.kind] || c.kind))} · ${esc(itOf(c, 'topic'))}</b><br>${esc(itOf(c, 'text'))} <span class="muted">(${esc(itOf(c, 'effect'))})</span>${c.source ? ` <a href="${esc(safeUrl(c.source[1]))}" target="_blank" rel="noopener">${esc(c.source[0])}</a>` : ''}</div></div>`;
+  // a long text shows its first sentence; the rest opens with one tap
+  const text = c => { const s = itOf(c, 'text'), m = s.length > 200 && /^(.{40,}?[.!?:;])\s+(?=[A-ZÀ-Ý])/.exec(s); return m ? `${esc(m[1])}<details class="cdet"><summary>${tr('Read the rest','Leggi il resto')}<span class="sr">: ${esc(itOf(c, 'topic'))}</span></summary><p>${esc(s.slice(m[0].length))}</p></details>` : esc(s) + ' '; };
+  const NEWEST = 4, item = c => `<div class="change"><span class="d">${esc(fmtDate(c.date))}</span><div><b>${esc(tr(c.kind, {New:'Novità', Update:'Aggiornamento', Correction:'Correzione', 'New topic':'Nuovo argomento', 'Method change':'Modifica del metodo', Sources:'Fonti', 'New courses':'Nuovi corsi', Plans:'Piani', Baseline:'Versione iniziale'}[c.kind] || c.kind))} · ${esc(itOf(c, 'topic'))}</b><br>${text(c)}<span class="muted">(${esc(itOf(c, 'effect'))})</span>${c.source ? ` <a href="${esc(safeUrl(c.source[1]))}" target="_blank" rel="noopener">${esc(c.source[0])}</a>` : ''}</div></div>`;
   $('#changes').innerHTML = ch.slice(0, NEWEST).map(item).join('') + (ch.length > NEWEST ? `<details class="fold"><summary>${tr(`Older changes (${ch.length - NEWEST})`,`Modifiche precedenti (${ch.length - NEWEST})`)}</summary><div class="fbody">${ch.slice(NEWEST).map(item).join('')}</div></details>` : '');
 }
 
