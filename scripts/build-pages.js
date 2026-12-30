@@ -370,6 +370,8 @@ const modelAlt = {en: BASE + 'model/', it: BASE + 'it/model/'};
   swap('See what to learn for your role', 'Scopri cosa imparare per il tuo ruolo');
   swap('Tap a wall, beam or pipe to see its data.', 'Tocca un muro, una trave o un tubo per vedere i suoi dati.');
   swap('Tap any part', 'Tocca un elemento');
+  swap('Loading the model…', 'Caricamento del modello…');
+  swap('The model could not be loaded. Check the connection and reload the page.', 'Non è stato possibile caricare il modello. Controlla la connessione e ricarica la pagina.');
   swap('>Model</h1>', '>Modello</h1>');
   swap('This page needs JavaScript to show the model.', 'Questa pagina ha bisogno di JavaScript per mostrare il modello.');
   out['it/model/index.html'] = h;
