@@ -51,7 +51,7 @@ ul.courses .m{display:block;font-size:14px;color:var(--soft)}
 .cta{display:inline-block;background:var(--ink);color:var(--on);text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin:6px 0}
 .guides{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:17px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px}footer .wrap{font-size:16px;color:var(--soft)}footer a{color:var(--ink)}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"CDE (ACDat) management in Italy: what to learn and for which roles","description":"CDE management: current status with sources, the next step to learn it, courses, and a verdict for 8 BIM roles in Italy.","inLanguage":"en","dateModified":"2026-12-29","url":"https://biviobim.com/cde-acdat/","author":{"@type":"Person","name":"Mahsa Moradian"},"publisher":{"@type":"Person","name":"Mahsa Moradian"},"isPartOf":{"@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"CDE (ACDat) management in Italy: what to learn and for which roles","description":"CDE management: current status with sources, the next step to learn it, courses, and a verdict for 8 BIM roles in Italy.","inLanguage":"en","dateModified":"2026-12-30","url":"https://biviobim.com/cde-acdat/","author":{"@type":"Person","name":"Mahsa Moradian"},"publisher":{"@type":"Person","name":"Mahsa Moradian"},"isPartOf":{"@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -65,7 +65,79 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px}foot
 <div class="card" id="process"><h2>How it works: the process first</h2>
 <p>A CDE is a set of rules before it is a product. The rules are the same on every platform: each file has a state, and it changes state only after a check by a named person.</p>
 <h3>1. States, approvals and who is responsible</h3>
-<table class="t"><thead><tr><th>State</th><th>Who can use the file</th><th>Check before the next state</th><th>Italian state (UNI 11337-4)</th></tr></thead><tbody><tr><td><b>Work in progress</b></td><td data-h="Who can use the file">Only the team that is making it</td><td data-h="Check before the next state">The team checks and approves its own file</td><td data-h="Italian state (UNI 11337-4)">L0</td></tr><tr><td><b>Shared</b></td><td data-h="Who can use the file">The other teams, for coordination</td><td data-h="Check before the next state">The lead designer or contractor authorises it, then the client accepts it</td><td data-h="Italian state (UNI 11337-4)">L1</td></tr><tr><td><b>Published</b></td><td data-h="Who can use the file">Everyone, for the use it was approved for</td><td data-h="Check before the next state">A new version starts again from work in progress</td><td data-h="Italian state (UNI 11337-4)">L2</td></tr><tr><td><b>Archive</b></td><td data-h="Who can use the file">Kept as a record of what was shared and published</td><td data-h="Check before the next state">None</td><td data-h="Italian state (UNI 11337-4)">L3</td></tr></tbody></table>
+<style>
+.route{--back:#b9602b;--backText:#8f4517;position:relative;margin:24px 0 8px}
+.route svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.route path{fill:none;stroke:var(--ink);stroke-width:1.5}.route .rec{stroke:var(--accent);stroke-width:1.25}.route .bk{stroke:var(--back);stroke-dasharray:6 4}.route .ax{stroke:var(--line);stroke-width:1}.route .tip{stroke:var(--back)}.route .dia{fill:var(--panel)}.route mask path{stroke:#fff;stroke-width:12}
+.route ol{list-style:none;margin:0;padding:0;font-size:16px;line-height:24px}
+.route .no{position:absolute;z-index:1;width:32px;height:32px;border:1.5px solid var(--ink);border-radius:50%;background:var(--panel);display:grid;place-items:center;font-weight:600;font-size:16px;line-height:1}
+.route .st:last-child .no{border-color:var(--accent);color:var(--accent)}
+.route h4{margin:0 0 4px;font-size:19px;line-height:24px;font-weight:700}.route .st p{margin:0 0 8px}.route .st p b{display:block;font-weight:600}
+.route details p{margin:0 0 8px}.route summary{min-height:44px;display:flex;align-items:center;color:var(--accent)}.route summary::before{flex:none;margin-bottom:0}.route summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.route .dec b{font-weight:600}.route .dec span{display:block}.route .n{color:var(--backText)}.route .n i{font-style:normal}
+.asTable>summary{min-height:44px;display:flex;align-items:center}.asTable>summary::before{flex:none;margin-bottom:0}
+@media(max-width:860px){.route li{position:relative;padding-left:64px}.route .st{padding-bottom:16px}.route .st .no{left:15px;top:-4px}.route .dec{padding-top:4px;padding-bottom:28px}}
+@media(min-width:861px){.route ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;padding-top:176px}.route .st .no{top:88px}.route .st{min-width:0}
+.route .dec{position:absolute;top:0;width:calc((100% - 60px)/4 + 20px);height:176px}.route .dec.a{left:0}.route .dec.b{left:calc((100% + 20px)/4)}
+.route .dec span{position:absolute}.route .q{left:92px;top:36px;width:112px;line-height:20px}.route .y{left:100px;top:110px}.route .n{left:16px;top:-6px;white-space:nowrap;font-size:15px}.route .dec.a .n{left:auto;right:calc(100% - 74px);top:44px}.route .dec.a .n i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.route .dec.b .n{left:auto;right:calc(100% - 74px)}
+.route .st{display:grid;grid-row:1/span 4;grid-template-rows:subgrid;align-content:start}}
+.route.wait .dr{stroke-dashoffset:1}.route.wait .tip{opacity:0}
+@media(prefers-reduced-motion:no-preference){.route.draw .dr{animation:routedraw .7s ease-in-out both}.route.draw .d2{animation-delay:.5s}.route.draw .d3{animation-delay:.9s}.route.draw .tip{animation:routetip .2s 1.5s both}}
+@keyframes routedraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes routetip{from{opacity:0}}
+@media print{.route .tip{opacity:1!important}.route .dr{stroke-dashoffset:0!important;animation:none!important}}
+</style><div class="route" id="route"><svg aria-hidden="true" focusable="false"></svg><ol>
+<li class="st"><span class="no" aria-hidden="true">1</span><h4>Work in progress</h4><p class="who"><b>Who checks</b>The team that makes the file</p><p class="ex"><b>Example</b>The MEP team is still moving the ducts on the second floor.</p><details><summary aria-label="More about: Work in progress">More</summary><p>Nobody outside the team can see the file yet.</p><p>Before sharing it, the team checks the file, then a person in the team reviews and approves it. If something is wrong, the file stays here until it is corrected.</p><p>ISO 19650-1, clauses 12.2 and 12.3</p></details></li>
+<li class="dec a"><span class="q"><b>Check, review, approve</b></span><span class="y">Yes: go on</span><span class="n">No<i>: back to work in progress</i></span></li>
+<li class="st"><span class="no" aria-hidden="true">2</span><h4>Shared</h4><p class="who"><b>Who checks</b>The lead designer or contractor, then the client</p><p class="ex"><b>Example</b>The structural team opens the MEP model and finds a duct that crosses a beam.</p><details><summary aria-label="More about: Shared">More</summary><p>Other teams can use the file to coordinate their work.</p><p>The lead (in ISO words, the lead appointed party) checks it against what was asked and authorises it. Then the client (the appointing party) accepts it.</p><p>If the file must change, it goes back to work in progress and gets a new revision.</p><p>ISO 19650-1, clauses 12.4 and 12.5</p></details></li>
+<li class="dec b"><span class="q"><b>Review, authorise</b></span><span class="y">Yes: go on</span><span class="n">No<i>: back to work in progress</i></span></li>
+<li class="st"><span class="no" aria-hidden="true">3</span><h4>Published</h4><p class="who"><b>Who checks</b>No new check: it has passed both checks</p><p class="ex"><b>Example</b>The site team builds from the authorised drawing.</p><details><summary aria-label="More about: Published">More</summary><p>The file can be used for more detailed design, for construction or for managing the building.</p><p>To change it, the team starts a new version from work in progress.</p><p>ISO 19650-1, clause 12.6</p></details></li>
+<li class="st"><span class="no" aria-hidden="true">4</span><h4>Archive</h4><p class="who"><b>Who checks</b>Nobody: it keeps the history of the files (blue line)</p><p class="ex"><b>Example</b>Months later, someone asks which drawing was valid in May.</p><details><summary aria-label="More about: Archive">More</summary><p>The archive keeps the history of what was shared and published, so you can see which version was used and when.</p><p>ISO 19650-1, clause 12.7</p></details></li>
+</ol></div>
+<p class="small muted">Names of the states and checks: <a href="https://webstore.ansi.org/preview-pages/ISO/preview_ISO+19650-1-2018.pdf" rel="noopener">ISO 19650-1:2018, contents list, clause 12</a>. Who checks, and what happens after a “no”: <a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-C_Facilitating-the-common-data-environment-workflow-and-technical-solutions_Edition-1.pdf" rel="noopener">UK BIM Framework, Guidance Part C</a>. A <a href="https://www.iso.org/standard/89703.html" rel="noopener">new edition</a> of ISO 19650-1 is in preparation. Drawing and examples by Bivio BIM.</p>
+<script>(function client(){
+const box = document.getElementById('route'), svg = box.querySelector('svg');
+const wide = matchMedia('(min-width:861px)');
+const line = (d, cls, order) => `<path class="${cls} dr d${order}" pathLength="1" stroke-dasharray="1" d="${d}"/>`;
+const draw = () => {
+const o = box.getBoundingClientRect(), W = o.width, H = o.height, R = 16, k = 7;
+const at = [...box.querySelectorAll('.no')].map(e => { const r = e.getBoundingClientRect(); return [r.left - o.left + R, r.top - o.top + R]; });
+const [a, b, c, z] = at;
+let main, rec, back, marks, axes = '', tip;
+const dia = (x, y) => `<path class="dia" d="M${x - k} ${y}L${x} ${y - k}L${x + k} ${y}L${x} ${y + k}Z"/>`;
+if (wide.matches){
+const y = a[1], top = 24, low = y + 40, d = [a[0] + 66, b[0] + 66], turn = 12;
+main = `M${a[0] + R} ${y}H${c[0] - R}`;
+rec = [`M${c[0] + R} ${y}H${z[0] - R}`, `M${b[0]} ${y + R}V${low - turn}L${b[0] + turn} ${low}H${c[0] + 48}L${c[0] + 88} ${y}`];
+back = [`M${d[1]} ${y - k}V${top + turn}L${d[1] - turn} ${top}H${a[0] + turn}L${a[0]} ${top + turn}V${y - R - 3}`, `M${d[0]} ${y - k}V${top + turn}L${d[0] - turn} ${top}`];
+tip = `M${a[0] - 4} ${y - R - 10}L${a[0]} ${y - R - 2}L${a[0] + 4} ${y - R - 10}`;
+marks = dia(d[0], y) + dia(d[1], y);
+} else {
+const x = a[0], left = 4, right = x + 25, turn = 10;
+const d = [...box.querySelectorAll('.dec')].map(e => e.getBoundingClientRect().top - o.top + 16);
+main = `M${x} ${a[1] + R}V${c[1] - R}`;
+rec = [`M${x} ${c[1] + R}V${z[1] - R}`, `M${x + R} ${b[1]}L${right} ${b[1] + 9}V${z[1] - 9 - 34}L${x} ${z[1] - 34 + 16}`];
+back = [`M${x - k} ${d[1]}H${left + turn}L${left} ${d[1] - turn}V${a[1] + turn}L${left + turn - 3} ${a[1]}H${x - R - 2}`, `M${x - k} ${d[0]}H${left + turn}L${left} ${d[0] - turn}`];
+tip = `M${x - R - 9} ${a[1] - 4}L${x - R - 2} ${a[1]}L${x - R - 9} ${a[1] + 4}`;
+marks = dia(x, d[0]) + dia(x, d[1]);
+}
+svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+svg.innerHTML = `<mask id="rtm" maskUnits="userSpaceOnUse" x="-20" y="-20" width="${W + 40}" height="${H + 40}">${back.map(p => line(p, '', 3)).join('')}</mask>`
++ line(main, '', 1) + rec.map(p => line(p, 'rec', 2)).join('') + `<g mask="url(#rtm)">${back.map(p => `<path class="bk" d="${p}"/>`).join('')}</g><path class="tip" d="${tip}"/>` + marks;
+};
+draw();
+new ResizeObserver(draw).observe(box);
+if (document.fonts) document.fonts.ready.then(draw);
+if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion:no-preference)').matches) return;
+box.classList.add('wait');
+new IntersectionObserver((es, io) => {
+if (!es.some(e => e.isIntersecting)) return;
+io.disconnect(); box.classList.replace('wait', 'draw');
+setTimeout(() => box.classList.remove('draw'), 1800);   // drawn once: opening a detail later must not start it again
+}, {rootMargin: '0px 0px -25% 0px'}).observe(box);
+})()</script>
+<details class="asTable"><summary>The same states in a table, with the Italian states (UNI 11337-4)</summary>
+<table class="t"><thead><tr><th>State</th><th>Who can use the file</th><th>Check before the next state</th><th>Italian state (UNI 11337-4)</th></tr></thead><tbody><tr><td><b>Work in progress</b></td><td data-h="Who can use the file">Only the team that is making it</td><td data-h="Check before the next state">The team checks and approves its own file</td><td data-h="Italian state (UNI 11337-4)">L0</td></tr><tr><td><b>Shared</b></td><td data-h="Who can use the file">The other teams, for coordination</td><td data-h="Check before the next state">The lead designer or contractor authorises it, then the client accepts it</td><td data-h="Italian state (UNI 11337-4)">L1</td></tr><tr><td><b>Published</b></td><td data-h="Who can use the file">Everyone, for the use it was approved for</td><td data-h="Check before the next state">A new version starts again from work in progress</td><td data-h="Italian state (UNI 11337-4)">L2</td></tr><tr><td><b>Archive</b></td><td data-h="Who can use the file">Kept as a record of what was shared and published</td><td data-h="Check before the next state">None</td><td data-h="Italian state (UNI 11337-4)">L3</td></tr></tbody></table></details>
 <p>UNI 11337-4 also gives each file <a href="https://biblus.acca.it/building-information-modeling-bim-nella-normativa-tecnica-iitaliana-la-uni11337-4/" rel="noopener">an approval state</a>: A0 to be approved, A1 approved, A2 approved with comments, A3 not approved.</p>
 <h3>2. Metadata</h3>
 <p>Every file needs a unique name and three labels: the revision (which version it is), the status (what it may be used for) and the classification (what it is about).</p>
