@@ -361,17 +361,20 @@
   }
   texts();
   const arts = () => document.querySelectorAll('canvas.pmart').forEach(drawArt);
-  // the card on the first page: one scene from the Play button to the pizza, and one snake. When the card is first seen in a visit, the snake walks right, climbs the stairs and stops before the pizza; later, or without movement, it stands there from the start
+  // the card on the first page: one scene from the Play button to the pizza, and one snake. Each time the card comes into view, the snake walks right once, climbs the stairs and stops before the pizza; when the card has left the screen it stands beside Play again. Without movement it stands on the stairs
   { const c = document.querySelector('.promocard .pmart'), END = 63;   // END: where the head stops, in the pixels of the town
     if (c){
-      let seen = false, at = 1; try { seen = !!sessionStorage.getItem('aecSnake'); } catch(e) {}
+      let at = 1, run = 0, ready = true;
       walk = () => { const w = Math.max(88, Math.floor(c.clientWidth)); if (c.width !== w) c.width = w;
         const g = c.getContext('2d'), o = w - 88, x0 = 27 - o; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, 40); g.fillStyle = SKY; g.fillRect(0, 38, w, 2); g.translate(o, 0); scene(g, Math.round(x0 + (END - x0)*at)); };
-      if (!seen && !reduce && 'IntersectionObserver' in window){
+      if (!reduce && 'IntersectionObserver' in window){
         at = 0;
-        const o = new IntersectionObserver(x => { if (!x.some(e => e.isIntersecting)) return; o.disconnect(); try { sessionStorage.setItem('aecSnake', '1'); } catch(e) {}
-          let t0 = 0; const go = t => { t0 = t0 || t; const k = Math.max(0, Math.min(1, (t - t0 - 300)/3000)); at = k < .12 ? k*k/.2112 : k > .88 ? 1 - (1 - k)*(1 - k)/.2112 : (k - .06)/.88; walk(); if (k < 1) requestAnimationFrame(go); }; requestAnimationFrame(go); }, {threshold: .9});
-        o.observe(c.parentNode);
+        new IntersectionObserver(x => { const r = x[x.length - 1];
+          if (!r.isIntersecting) { ready = true; run++; at = 0; walk(); return; }
+          if (!ready || r.intersectionRatio < .9) return;
+          ready = false; const me = ++run; let t0 = 0;
+          const go = t => { if (me !== run) return; t0 = t0 || t; const k = Math.max(0, Math.min(1, (t - t0 - 300)/3000)); at = k < .12 ? k*k/.2112 : k > .88 ? 1 - (1 - k)*(1 - k)/.2112 : (k - .06)/.88; walk(); if (k < 1) requestAnimationFrame(go); };
+          requestAnimationFrame(go); }, {threshold: [0, .9]}).observe(c.parentNode);
       }
       addEventListener('resize', walk);
     } }
