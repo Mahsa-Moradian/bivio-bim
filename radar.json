@@ -4856,21 +4856,21 @@
    "topics": [
     "solibri"
    ],
-   "name": "Solibri Desktop Core Skills Training (Q4 2026)",
+   "name": "Solibri eLearn: onboarding programme",
    "provider": "Solibri",
-   "url": "https://www.solibri.com/events/solibri-desktop-core-skill-training-nov",
-   "cost": "Included with a Solibri maintenance or subscription agreement",
-   "lang": "EN",
-   "notes": "6 h in 2 live online sessions with an approved trainer, introductory level. Interface, IFC model review, basic checking and simple reports; the page does not mention rulesets or BCF. Exact date not stated. No later dates were listed on Solibri's training page on 22 Dec 2026, so it is marked as ended after 31 Dec 2026.",
-   "checked": "2026-12-22",
+   "url": "https://www.solibri.com/solibri-elearn",
+   "cost": "_",
+   "lang": "Not stated",
+   "notes": "Online programme for beginners, at your own pace, with certificates. The page lists the basics of BIM and practice in Solibri: moving in the model, checking, coordination and communication. You need a Solibri account; cost, length and course language are not stated. More advanced programmes are announced as coming soon. It replaces the live Core Skills training of autumn 2026: on 30 December 2026 Solibri’s events page listed no new dates.",
+   "checked": "2026-12-30",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
-   "until": "2026-12-31",
    "softwareCo": "vendor",
+   "signup": "account",
    "it": {
-    "src": "13f8623d350c",
-    "notes": "6 h in 2 sessioni online in diretta con un formatore autorizzato, livello introduttivo. Interfaccia, revisione di modelli IFC, controlli di base e report semplici; la pagina non cita i ruleset né il BCF. Data esatta non indicata. Il 22 dic 2026 la pagina dei corsi di Solibri non elencava date successive, quindi dopo il 31 dic 2026 è segnato come terminato."
+    "src": "30c8e1f66767",
+    "notes": "Programma online per chi inizia, con i propri tempi e con attestati. La pagina indica le basi del BIM e la pratica in Solibri: muoversi nel modello, controlli, coordinamento e comunicazione. Serve un account Solibri; costo, durata e lingua del corso non sono indicati. I programmi più avanzati sono annunciati come in arrivo. Sostituisce il corso in diretta Core Skills dell’autunno 2026: il 30 dicembre 2026 la pagina degli eventi di Solibri non elencava nuove date."
    }
   },
   {
@@ -6684,8 +6684,7 @@
   },
   "solibri": {
    "all": [
-    "https://help.solibri.com/hc/en-us/sections/1500000739702-Rule-Tutorials",
-    "https://www.solibri.com/events/solibri-desktop-core-skill-training-nov"
+    "https://help.solibri.com/hc/en-us/sections/1500000739702-Rule-Tutorials"
    ]
   },
   "accadmin": {
