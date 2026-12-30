@@ -2071,6 +2071,10 @@ const stepNote = (id, st) => {
   let gone = false; const L = (u, name) => { const y = (DATA.courses || []).find(z => z.url.includes(u)); if (!y || isWatched(y) || y === c) { gone = true; return ''; } return `<a href="${esc(safeUrl(y.url))}" target="_blank" rel="noopener">${esc(name || y.name)}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>`; };
   const t = b(x, L); if (!t) return ''; const text = LANG === 'it' ? t[1] : t[0]; return gone ? '' : ` ${noTab(text)}`; };
 const extra = (id, st) => { const note = stepNote(id, st); if (note) return note; const r = roleStart(id, st); if (r && r.gap && !isWatched(r)) return ` ${tr(...r.gap)}`; const g = id === 'revit' && st.level !== 'junior' && !isBase(id, st) && guidesFor(id).find(c => WORKSHARE.test(c.url) && !isWatched(c)); return g ? ` ${tr('For worksharing, add','Per il worksharing, aggiungi')} ${startLink(g)} (${esc(splitName(g.provider)[0])}, ${esc(g.length)}).` : ''; };
+// Advanced Revit, mid level: its three parts as three short lines, each with its course. When one of the courses was watched, the usual sentence stays
+const threeLines = (id, st) => { if (id !== 'revit' || !stepNote(id, st) || asBeginner(id, st).level !== 'mid') return '';
+  const f = u => COURSES().find(c => c.url.includes(u)), cs = [bestCourse(id, st), f('build-any-revit-family'), f('revit-collaboration-with-iso')], l = [tr('Templates','Template'), tr('Shared families','Famiglie condivise'), tr('Worksharing','Worksharing')];
+  return cs.some(c => !c) ? '' : `<ol class="three">${cs.map((c, i) => `<li><b>${l[i]}</b>${startLink(c)}<span class="small muted">${startMeta(c)}</span></li>`).join('')}</ol>${otherCourses(id, st).length ? `<p class="small">${tr('Or choose another course.','Oppure scegli un altro corso.')}</p>` : ''}`; };
 // The course to start with, the same as on the first page, and a way to the other courses
 const noMore = (id, long) => `${tr('We have no good next course for this skill yet. Go on with the practice task.','Non abbiamo ancora un buon corso successivo per questa competenza. Passa all’esercizio pratico.')}${long ? ` ${tr('The <a href="#plan/courses">courses</a> list still has a long programme.','Nella lista dei <a href="#plan/courses">corsi</a> resta un percorso lungo.')}` : ''}`;
 function firstLine(id, st){
@@ -2228,6 +2232,10 @@ const IN_APP = (/LinkedInApp|Instagram|FBAN|FBAV/.exec(navigator.userAgent) || [
 const savedLine = () => { const copy = `<button type="button" class="linkbtn" data-road="copy">${tr('Copy my link','Copia il mio link')}</button>`;
   return IN_APP && linkState() !== 'ok' ? `<span class="inapp"><b>${tr(`Saved only inside the ${IN_APP} app,`, `Salvato solo dentro l’app ${IN_APP},`)}</b> ${tr('not in Safari or Chrome. To open it there:','non in Safari o Chrome. Per aprirlo lì:')} ${copy}</span>`
     : `<span>${ic('fit')}${tr('Saved in this browser','Salvato in questo browser')}</span>`; };
+// The ring beside a phase: empty, part, full with a check. It moves once, from the share before the tick (ringWas), only when the visitor ticks here
+let ringWas = null;
+const ringShare = p => p.length ? Math.round(p.filter(id => stepOf(id) === 3).length / p.length * 100) : 0;
+const ring = (now, was) => `<svg class="ring${now === 100 ? ' full' : ''}${was != null && was < now ? ' go' : ''}" viewBox="0 0 28 28" aria-hidden="true" style="--now:${100 - now};--was:${100 - (was || 0)}"><circle class="rt" cx="14" cy="14" r="12"/>${now ? '<circle class="rp" cx="14" cy="14" r="12" pathLength="100"/>' : ''}${now === 100 ? '<path class="rc" d="M9 14.500l3.500 3.500 6.500-7.500" pathLength="100"/>' : ''}</svg>`;
 // The personal saved plan: one tick per skill, by period. How to learn, practise and check a skill is behind a tap
 function renderMine(){
   if (!ROAD || !$('#todoList')) return;
@@ -2242,12 +2250,12 @@ function renderMine(){
     $('#mineProfile').innerHTML = `${esc(profileL(ROAD))} · <a href="#start">${tr('Change','Cambia')}</a>`;
     $('#roadBar').innerHTML = `<progress max="${ids.length}" value="${ids.filter(id => stepOf(id) === 3).length}" aria-label="${esc(tr('Progress on your plan','Avanzamento del piano'))}"></progress><p class="small rsaved"><b>${esc(roadCount())}</b>${roadSaves ? savedLine() : ''}</p><p class="small muted">${planLength(groups)} <a href="#plan/road">${tr('Change the hours','Cambia le ore')}</a></p>`;
     $('#todoList').innerHTML = roadPhases().map((p, i) => { const d = p.filter(id => stepOf(id) === 3).length;
-      return `<li class="${d === p.length ? 'ok' : 'todo'}"><div class="ph"><h3>${phaseL(i, len[i])}</h3><span class="small muted">${d === p.length ? tr('done','fatto') : tr(`${d} of ${p.length} done`, `${d} su ${p.length}`)}</span></div><ul>${p.map(row).join('')}</ul></li>`; }).join('');
+      return `<li class="${d === p.length ? 'ok' : 'todo'}"><div class="ph">${ring(ringShare(p), ringWas && ringWas[i])}<h3>${phaseL(i, len[i])}</h3><span class="small muted">${d === p.length ? tr('done','fatto') : tr(`${d} of ${p.length} done`, `${d} su ${p.length}`)}</span></div><ul>${p.map(row).join('')}</ul></li>`; }).join('');
     const extra = Object.keys(sc).filter(id => stepOf(id) === 3 && !ids.includes(id)), known = Object.keys(sc).filter(id => knownSet().has(id) && !ids.includes(id) && !extra.includes(id));
     $('#mineKnown').innerHTML = (extra.length ? `<p>${tr('Also done:','Fatte anche:')} ${extra.map(id => esc(sc[id].topic)).join('; ')}.</p>` : '')
       + (known.length ? `<p>${tr('You already know:','Sai già:')}</p><ul>${known.map(id => `<li>${esc(sc[id].topic)} · <button type="button" class="linkbtn" data-road="unknown" data-id="${esc(id)}">${tr('Put it back','Rimettila')}<span class="sr">: ${esc(sc[id].topic)}</span></button></li>`).join('')}</ul>` : '');
     // right side: what to do now, then the job search and how to keep the list
-    $('#roadNext').innerHTML = n ? `<h3>${tr('Do this now','Fai questo adesso')}</h3><p><b>${esc(sc[n].topic)}</b></p><p>${firstLine(n, st)}</p>${bestCourse(n, st) ? '' : `<p>${tr('Make','Realizza')} ${esc(outputFor(sc[n]))}.</p>`}`
+    $('#roadNext').innerHTML = n ? `<h3>${tr('Do this now','Fai questo adesso')}</h3><p><b>${esc(sc[n].topic)}</b></p>${threeLines(n, st) || `<p>${firstLine(n, st)}</p>`}${bestCourse(n, st) ? '' : `<p>${tr('Make','Realizza')} ${esc(outputFor(sc[n]))}.</p>`}`
       : `<h3>${tr('You finished your plan','Hai finito il tuo piano')}</h3><p>${tr('Well done. The next plan leaves out the skills you have done.','Complimenti. Il prossimo piano esclude le competenze che hai già fatto.')}</p><button type="button" class="btn" data-road="next">${tr('Build my next plan','Crea il prossimo piano')}</button><p class="small"><a href="#start">${tr('Change my role, level or goal','Cambia ruolo, livello o obiettivo')}</a></p>`;
     // the newsletter is offered once, next to the first step of a started road, until the visitor answers
     const offer = !!ROAD && !!NEWSLETTER[LANG] && !newsAnswered();
@@ -2296,9 +2304,10 @@ function markSent(){ ROAD.sent = roadLink().split('?')[1]; storeRoad(); render()
 function setDone(id, on){
   if (!ROAD) return;
   roadOpen = openIn('#todoList');
+  ringWas = on && here === 'mine' ? roadPhases().map(ringShare) : null;
   if (on) { ROAD.steps[id] = 3; roadOpen.add(id); } else { delete ROAD.steps[id]; roadOpen.delete(id); }
   storeRoad();
-  const y = window.scrollY; render(); window.scrollTo(0, y);
+  const y = window.scrollY; render(); ringWas = null; window.scrollTo(0, y);
   if (on) gcCount({path: 'road-skill-done', title: 'My road: a skill finished', event: true});
   if (roadSaves) on ? toast(tr('Done and saved. Your CV line is ready.','Fatta e salvata. La riga per il CV è pronta.'), ['#mine', tr('See it','Vedi')]) : toast(tr('Tick removed.','Spunta tolta.'));
 }
@@ -2310,7 +2319,9 @@ function knownOnList(id){
   const f = out ? $(`#mineKnown [data-id="${id}"]`) : document.getElementById('td-' + id); if (f) f.focus({preventScroll: true});
 }
 function startAndCount(){ const ok = startRoad(); if (ok) gcCount({path: 'road-start', title: 'My road: started', event: true}); return ok; }
-$('#todoList').addEventListener('change', e => { const c = e.target.closest('input[data-sid]'); if (!c) return; const key = c.id; setDone(c.dataset.sid, c.checked); const again = document.getElementById(key); if (again) again.focus({preventScroll: true}); });
+$('#todoList').addEventListener('change', e => { const c = e.target.closest('input[data-sid]'); if (!c) return; const key = c.id, top = c.getBoundingClientRect().top; setDone(c.dataset.sid, c.checked); const again = document.getElementById(key); if (!again) return; again.focus({preventScroll: true});
+  // "Do this now" above the plan changes its height with the next skill: the ticked line stays where it was on the screen
+  window.scrollBy({top: again.getBoundingClientRect().top - top, behavior: 'instant'}); });
 // My plan: a tick saves the plan when it is not saved yet, then the next step opens
 $('#topList').addEventListener('change', e => { const c = e.target.closest('input[data-tick]'); if (!c) return; const id = c.dataset.tick, on = c.checked, y = window.scrollY; if (!ROAD && !startAndCount()) return;
   planShown = ''; setDone(id, on); window.scrollTo(0, y); const f = $('#topList details[open]>summary') || $(`#topList details[data-skill="${CSS.escape(id)}"]>summary`); if (f) { f.focus({preventScroll: true}); f.scrollIntoView({block: 'nearest'}); } });

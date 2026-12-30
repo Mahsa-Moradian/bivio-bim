@@ -15,7 +15,7 @@ Visitors choose their role (BIM modeler ARC/STR/MEP, BIM specialist, coordinator
 - a roadmap in three phases with two skills each, mostly in score order (with the radar and the videos under “More detail” in My plan);
 - one course to start with for each skill of the plan, with the others behind a button;
 - every topic with its verified status, next step and sources;
-- “My saved plan”: the plan a visitor saves, on a page of its own, by period, with one tick per skill and “I already know this”, which updates the plan;
+- “My saved plan”: the plan a visitor saves, on a page of its own, by period, with a small progress ring per phase (`ring`; it moves once on a tick, not with “reduce motion”), one tick per skill and “I already know this”, which updates the plan;
 - the latest review's changes and the full change history.
 
 The plan is calculated in the visitor's browser: role, level, goal, saved plan and saved items stay there. Visits are counted with GoatCounter on every page (the guide pages get the script from `shell()` in `scripts/build-pages.js`), which records the page or tab opened (and a few actions, such as changing the language or starting a road), not the visitor's choices. The feedback form is a Google Form.
