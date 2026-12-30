@@ -93,7 +93,8 @@
   // the card scene: a town at night, a staircase of bricks and the snake climbing to its pizza
   const PIZZA = ['.cccccccccc.','cddddddddddc','.yyrryyyyyy.','.yyrryyrryy.','..yyyyyrry..','..yyyyyyyy..','...yrryyy...','...yrryyy...','....yyyy....','....yyyy....','.....yy.....','.....y......'];
   const PCOL = {c: '#f0b264', d: '#c97a35', y: '#ffd76a', r: '#e2503f'};
-  function scene(g){
+  // "head" is where the head of the snake stands; without it the snake stands on the stairs as in the start window of the game. Each brick goes up while its front touches the next step
+  function scene(g, head){
     const box = (c, x, y, w, h) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
     [[0,18,11],[13,10,10],[25,20,9],[36,6,12],[50,2,9]].forEach(([x, y, w], n) => {
       box(BOARD, x, y, w, 38 - y);
@@ -107,8 +108,9 @@
     }
     box(SKY, 0, 38, 88, 2);
     const bit = (x, y, c) => { box(c, x, y, 8, 8); box(shade(c, .5), x, y, 8, 1); box(shade(c, -.4), x, y + 7, 8, 1); };
-    [[3,30,SKY],[12,30,SKY],[21,30,SKY],[33,24,SKY]].forEach(([x, y, c]) => { bit(x, y, c); box(shade(c, -.3), x + 2, y + 3, 4, 3); box(shade(c, .35), x + 2, y + 2, 4, 2); });
-    bit(46, 18, SKY); [48, 51].forEach(x => { box('#fff', x, 20, 2, 3); box(INK, x + 1, 21, 1, 1); }); box(INK, 50, 24, 3, 1);
+    const up = x => 30 - [30, 44, 58].reduce((s, w) => s + Math.round(6*Math.max(0, Math.min(1, (x + 8 - w)/4))), 0), hx = head === undefined ? 46 : head, hy = head === undefined ? 18 : up(head);
+    (head === undefined ? [[3,30,SKY],[12,30,SKY],[21,30,SKY],[33,24,SKY]] : [27, 18, 9].map(n => [head - n, up(head - n), SKY])).forEach(([x, y, c]) => { bit(x, y, c); box(shade(c, -.3), x + 2, y + 3, 4, 3); box(shade(c, .35), x + 2, y + 2, 4, 2); });
+    bit(hx, hy, SKY); [2, 5].forEach(x => { box('#fff', hx + x, hy + 2, 2, 3); box(INK, hx + x + 1, hy + 3, 1, 1); }); box(INK, hx + 4, hy + 6, 3, 1);
     PIZZA.forEach((r, j) => [...r].forEach((c, i) => { if (PCOL[c]) box(PCOL[c], 74 + i, 2 + j, 1, 1); }));
   }
   // the title in real pixels; the text stays in the page for screen readers
@@ -120,7 +122,9 @@
     t.forEach((ch, n) => { const b = GLYPH[ch]; if (b) [...b].forEach((v, i) => { if (v === '1'){ g.fillStyle = i < 20 ? '#ffffff' : SKY; g.fillRect(n*6 + i % 5, Math.floor(i/5), 1, 1); } }); });
     el.replaceChildren(s, c);
   }
+  let walk = () => {};
   function drawArt(c){
+    if (c.dataset.art === 'walk') return walk();
     const g = c.getContext('2d'); g.imageSmoothingEnabled = false; g.clearRect(0, 0, c.width, c.height);
     if (c.dataset.art === 'card') return scene(g);
     const y = 8;
@@ -357,6 +361,23 @@
   }
   texts();
   const arts = () => document.querySelectorAll('canvas.pmart').forEach(drawArt);
+  // the card on the first page: one scene from the Play button to the pizza, and one snake. Each time the card comes into view, the snake walks right once, climbs the stairs and stops before the pizza; when the card has left the screen it stands beside Play again. Without movement it stands on the stairs
+  { const c = document.querySelector('.promocard .pmart'), END = 63;   // END: where the head stops, in the pixels of the town
+    if (c){
+      let at = 1, run = 0, ready = true, was = '';
+      walk = () => { const w = Math.max(88, Math.floor(c.clientWidth)), x = Math.round(115 - w + (END - 115 + w)*at); if (was === w + ' ' + x) return; was = w + ' ' + x; if (c.width !== w) c.width = w;
+        const g = c.getContext('2d'), o = w - 88; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, 40); g.fillStyle = SKY; g.fillRect(0, 38, w, 2); g.translate(o, 0); scene(g, x); };
+      if (!reduce && 'IntersectionObserver' in window){
+        at = 0;
+        new IntersectionObserver(x => { const r = x[x.length - 1];
+          if (!r.isIntersecting) { ready = true; run++; at = 0; walk(); return; }
+          if (!ready || r.intersectionRatio < .9) return;
+          ready = false; const me = ++run; let t0 = 0;
+          const go = t => { if (me !== run) return; t0 = t0 || t; const k = Math.max(0, Math.min(1, (t - t0 - 300)/3000)); at = k < .12 ? k*k/.2112 : k > .88 ? 1 - (1 - k)*(1 - k)/.2112 : (k - .06)/.88; walk(); if (k < 1) requestAnimationFrame(go); };
+          requestAnimationFrame(go); }, {threshold: [0, .9]}).observe(c.parentNode);
+      }
+      addEventListener('resize', walk);
+    } }
   arts(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(arts);
   { const cup = $g('#pmCup'), g = cup.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(sprite('🏆', 24), 0, 0); }
   new MutationObserver(texts).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
