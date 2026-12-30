@@ -750,53 +750,72 @@ I connected Claude, ChatGPT and Codex to Revit through pyRevit. With them I:
 - looked for the Italian construction standards that apply to my model.
 Italian is not my first language, so I need time to read a data sheet before I can start to model. Here AI helped me a lot.
 Mahsa Moradian
-## What others did
-Six real cases, each with a public source, including what went wrong. The results are theirs: I did not repeat the tests.
+## How firms use it
+Four cases, from three large firms and one city, beyond Revit and Dynamo. One is in use, one is a tool opened to the firm’s own staff, and two are pilots. None is a product demo. “In use” is what the company says.
+Design: choosing a steel frame Shimizu, contractor, Japan In-house tool, 2023
+Problem: Plans change often in early design, and every structural review adds to the designers’ workload.
+What the AI does: From the shape and size of the building it finds steel frames that roughly match. The designer chooses one, and the AI builds a 3D model with the assumed member sections. It was trained on about 1,500 generated office buildings.
+Result: Not published. The company claims that preparing the structural analysis takes much less time, without figures.
+Limit: Only fairly regular steel offices up to 60 m tall. The company opened the tool to its staff in 2023 and names no project.
+- Shimizu, company news, 17 October 2023
+Model checking: building permits City of Vienna with TU Wien, Austria Pilot
+Problem: Some planning rules for a plot exist only as text, so checking software cannot use them directly.
+What the AI does: It reads the text and extracts the rules that apply to the building. An officer checks and corrects them. Not AI: the model itself is checked with fixed rules in Solibri.
+Result: Tried on 24 projects: 13 from planning offices and 11 that students modelled from approved projects. The article gives no accuracy for the AI and no measured time saving.
+Limit: The AI does not recognise every kind of rule equally well. Of 100 frequent kinds, the project picked the 24 that it recognised most reliably. For legal approval the projects still needed 2D PDF plans. Use after the pilot: not verified.
+- Urban, Fischer, Schranz, Buildings, peer-reviewed, 17 April 2024
+Site: following the progress NCC, contractor, Nordic countries In use
+Problem: According to the vendor, progress was judged from subjective information collected by hand.
+What the AI does: Cameras record the site. The AI compares the recorded material with the BIM model and the schedule, and shows risks of delay.
+Result: No verified result is published.
+Limit: NCC says that it uses the system “in selected areas” and names no limits. In October 2026 Buildots, which sells the system, announced an agreement with NCC’s building division in Denmark, Finland and Norway.
+- NCC, company page, no date
+- Buildots with NCC, vendor press release, 28 October 2026
+- Buildots on NCC, vendor case study, no date
+Maintenance: defects on bridges Autostrade per l’Italia with Movyon, Italy Pilot
+Problem: The network has about 2,000 bridges and viaducts, and close inspection of every part is very demanding work on site.
+What the AI does: It looks for defects in photos and proposes them. A person confirms or rejects each one. Not AI: the drone survey, the 3D model and the BIM model that shows which part has the defect.
+Result: Not published. Vendor claim: Movyon, the group company that makes the platform, speaks of very high precision, without figures.
+Limit: Five types of concrete defect only. The platform was tested on about 30 structures. In November 2025 the group’s slides spoke of the “development of a platform”. Everyday use of the AI: not verified.
+- Movyon authors, Strade & Autostrade, 6 September 2023 (in Italian)
+- Movyon, company page, no date
+- Tecne (Autostrade group), conference slides, November 2025 (in Italian)
+Sources opened on 30 December 2026.
+## Experiments
+Tests by single people and small teams, not the everyday practice of a firm. Six real cases, each with a public source, including what went wrong. The results are theirs: I did not repeat the tests.
 Claude reads a floor plan of an Autodesk sample project. An early example, from the pyRevit connector by Juan Rodriguez (MIT licence).
-### Asked a model questions in plain language
-Abdul Rehman
-Their own account
+Asked a model questions in plain language Abdul Rehman Their own account
 Connected Claude to Revit 2026 on an Autodesk sample project.
 Result: It counted the 35 doors of one level by block and type, and read areas from the model.
 Limit: Of two cost estimates for the same floor, one was double the other, and a script on 1,128 walls cut the connection.
 Read the source
-### Let AI change the model, not only read it
-Chun-Lin Peng · architectural designer
-Their own account
+Let AI change the model, not only read it Chun-Lin Peng · architectural designer Their own account
 Connected Claude to Revit through pyRevit, with permission to write.
 Result: Ceilings room by room, wall and floor types, filters and plan views.
 Limit: A whole house rebuilt from drawings was recognisable but not good enough to deliver. Stairs were hard.
 Read the source
-### Grouped clashes for a coordinator
-Farias de Medeiros, Pasdiora, Scheer · Federal University of Paraná, Brazil
-Published study
+Grouped clashes for a coordinator Farias de Medeiros, Pasdiora, Scheer · Federal University of Paraná, Brazil Published study
 Connected an AI assistant to the clash results of Navisworks, on a real residential project.
 Result: It turned 45 clashes into 20 groups in order of priority.
 Limit: It mixed the right solution with others that were not used, and nobody measured the time. This summary is based on the abstract, not on the full paper.
 Read the source
-Three more cases: Dynamo scripts, pyRevit buttons, families
-### Wrote Dynamo scripts with AI for MEP drawings
-Amer Agha · Artificial Modelling
-Their own account, sells related services
+Wrote Dynamo scripts with AI for MEP drawings Amer Agha · Artificial Modelling Their own account, sells related services
 Claude wrote the Python inside Dynamo; a person set the rules and ran every script.
 Result: One script set up 1,028 views and sheets, after five versions.
 Limit: A wrong reference level moved elements by about 1.5 m, and one script never wrote anything to the model.
 Read the source
-### Built a personal set of pyRevit buttons
-Parthiban Gopalakrishnan · BIM coordinator
-Their own account
+Built a personal set of pyRevit buttons Parthiban Gopalakrishnan · BIM coordinator Their own account
 Described each tool; Claude wrote the code.
 Result: The article says that the buttons removed almost half of the daily work, but gives no measurements.
 Limit: Each tool failed several times on a test project before it worked.
 Read the source
-### Taught AI to make Revit families
-Kyle Bruxvoort · Fetch, Revit families
-Their own account, sells related services
+Taught AI to make Revit families Kyle Bruxvoort · Fetch, Revit families Their own account, sells related services
 Wrote more than 800 lines of instructions on how a person builds a family.
 Result: Compares the result to a junior for part of the work.
 Limit: The first cabinet came out backwards, and the second had shelves through its back panel.
 Read the source
 ### See it on video
+Demos and tutorials, not project use.
 - Revit + AI Tutorial | Generate & Extract Area Information YouTube · BIM Pure · EnglishClaude works out apartment data, writes it into Revit parameters and exports it to Excel.
 - AI Builds Your Dynamo Graphs Inside Revit (Dynamo 4.2 + Revit 2027.3) YouTube · personal channel of John, who works at Autodesk · EnglishAutodesk Assistant builds, explains and tidies up Dynamo graphs.
 - Introducing Autodesk Assistant in Revit (Tech Preview) YouTube · Autodesk, official channel · EnglishThe maker’s own presentation of the assistant.
@@ -831,6 +850,14 @@ Sources
 - Dynamo blog: Dynamo 4.2, Autodesk Assistant and Dynamo MCP
 - LearnRevitAPI: interview with the creator of a pyRevit connector, on its limits
 - LearnRevitAPI: free pyRevit course for beginners
+- Shimizu, company news, 17 October 2023
+- Urban, Fischer, Schranz, Buildings, peer-reviewed, 17 April 2024
+- NCC, company page, no date
+- Buildots with NCC, vendor press release, 28 October 2026
+- Buildots on NCC, vendor case study, no date
+- Movyon authors, Strade & Autostrade, 6 September 2023 (in Italian)
+- Movyon, company page, no date
+- Tecne (Autostrade group), conference slides, November 2025 (in Italian)
 - Abdul Rehman: Asked a model questions in plain language
 - Chun-Lin Peng: Let AI change the model, not only read it
 - Farias de Medeiros, Pasdiora, Scheer: Grouped clashes for a coordinator
