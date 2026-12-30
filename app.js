@@ -1579,7 +1579,7 @@ function drawFilter(box, sel, opts, now, attr = 'f'){
   const o = opts.filter(x => !x[2]), old = [...$(box).children];
   if (old.length === o.length && old.every((b, i) => b.dataset[attr] === o[i][0])) old.forEach((b, i) => { b.textContent = o[i][1]; b.setAttribute('aria-pressed', String(now === o[i][0])); });
   else $(box).innerHTML = o.map(([k, l]) => `<button type="button" data-${attr}="${esc(k)}" aria-pressed="${now === k}">${esc(l)}</button>`).join('');
-  $(sel).innerHTML = opts.map(([k, l]) => `<option value="${esc(k)}"${now === k ? ' selected' : ''}>${esc(l)}</option>`).join('');
+  $(sel).innerHTML = opts.map(([k, l, , short]) => `<option value="${esc(k)}"${now === k ? ' selected' : ''}>${esc(short || l)}</option>`).join('');
 }
 function renderProblems(){
   const box = $('#probList'); if (!box) return;
@@ -1604,7 +1604,7 @@ function renderTools(){
   const more = keys.includes('mep') ? [] : [['mep', `${DL('mep')} (${toolsFor('mep').length})`, true]], opts = keys.map(k => [k, `${DL(k)} (${toolsFor(k).length})`]);
   drawFilter('#tfilters', '#tSel', opts.slice(0, -1).concat(more, opts.slice(-1)), tfilter);
   const mine = toolsFor(tfilter), list = mine.filter(t => pfilter === 'any' || t.price === pfilter);
-  drawFilter('#pfilters', '#pSel', Object.keys(P).filter(k => k === 'any' || k === pfilter || mine.some(t => t.price === k)).map(k => [k, `${P[k]} (${k === 'any' ? mine.length : mine.filter(t => t.price === k).length})`]), pfilter, 'p');
+  drawFilter('#pfilters', '#pSel', Object.keys(P).filter(k => k === 'any' || k === pfilter || mine.some(t => t.price === k)).map(k => k === 'any' ? [k, `${P[k]} (${mine.length})`, false, `${tr('All','Tutti')} (${mine.length})`] : [k, `${P[k]} (${mine.filter(t => t.price === k).length})`]), pfilter, 'p'); // the dropdown already says "Price:"
   $('#toolList').innerHTML = toolRows(list)
     || `<p class="muted">${isRole && !mine.length ? tr('We have not found a tool made for this role that we can recommend. Choose a discipline to see the others.','Non abbiamo trovato uno strumento fatto per questo ruolo da consigliare. Scegli una disciplina per vedere gli altri.') : tr('No tool here with this price yet.','Ancora nessuno strumento con questo prezzo.')}</p>`;
 }
