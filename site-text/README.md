@@ -186,13 +186,17 @@ In your plan, each skill shows one main course to start with: the one we chose f
 The order: courses rated on an independent platform (Udemy, Coursera, LinkedIn Learning) come first, higher rating first; then all others: official bodies, universities and vendors’ own learning first, then the rest. Ratings that a provider publishes about its own courses are shown with the label “rating from the provider’s own site” and do not count for the order; in the lists of other courses, free courses are not moved up because they are free. For junior level, in the ISO 19650 and IFC lists, the free buildingSMART Entry Level course is marked “Suggested start for juniors”, never above Revit or Navisworks courses. Courses and guides by software companies carry the note “By a software company. The course may also show its own product.”; those by resellers “By a software reseller.” University masters go last, because they take longer than one roadmap phase. "Watch preview" appears only where the official page shows a free preview; it opens that page, and nothing is embedded here. Course descriptions are in English.
 Courses and skills you marked with ☆ Save. They stay in this browser.
 Optional. Short free videos to get a first idea of a skill. Start with the courses.
+Show:
 How videos are chosen and checked
 Your roadmap and the courses are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the skill from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; the videos were not watched in full, and they are not ranked by popularity.
 Videos are linked, not embedded, so no YouTube player or Google tracking loads on this site. A skill without a video that is good enough says so and gives a YouTube search instead. Titles and channels are shown as YouTube lists them.
 # At work
 Problems at work Tools and plugins Italy now
 The problems of your role come first, with what you can do now and which tools can help. I have not installed or tested the tools: try them on a copy of your file first.
+Show:
 Tools and plugins for repetitive work, those for your role first. I have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.
+Show:
+Price:
 What changed in the Italian BIM market in the last weeks: rules, tenders and events. Plus a few chosen articles on where BIM is going, also from abroad. Every item has a date and a source. What job adverts ask for is on its own page, linked here.
 What Italian BIM employers ask for
 Software, standards and experience counted in public job adverts, updated every month. A small sample, not market statistics.

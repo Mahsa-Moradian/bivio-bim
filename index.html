@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/","inLanguage":["en","it"],"description":"Free guide for BIM professionals in Italy: which skills to learn next, in what order, and which courses fit.","author":{"@type":"Person","name":"Mahsa Moradian"}}</script>
 <link rel="preload" href="fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="fonts/fonts.css?v=2026-12-30c" rel="stylesheet">
+<link href="fonts/fonts.css?v=2026-12-30d" rel="stylesheet">
 <style>
 :root{color-scheme:only light;
 --bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
@@ -88,7 +88,6 @@ select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px soli
 .step .kind{font-size:14px;color:var(--soft)}
 .step .name{font-weight:600}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.savebtn.ftog{display:none}@media(max-width:640px){.savebtn.ftog{display:inline-flex;align-items:center;gap:8px;margin:14px 0 12px;min-height:44px}.ftog::after{content:"▾"}.ftog[aria-expanded=true]::after{content:"▴"}.fwrap:not(.open){display:none}}
 .skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}
 .filters button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -132,7 +131,7 @@ details.topic summary::-webkit-details-marker{display:none}
 @media(max-width:820px){.toolgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.hero,.grid2,.phases,.method{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.change{grid-template-columns:minmax(0,1fr);gap:2px}}
-@media(prefers-reduced-motion:no-preference){.fill{transition:width .4s}}
+@media(prefers-reduced-motion:no-preference){.fill{transition:width var(--tap) var(--ease)}}
 
 /* tabs */
 .backto{max-width:calc(1200px + 10vw);margin:0 auto;padding:12px var(--mx) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}
@@ -298,7 +297,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .kchips .kd{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
 .kchips .kr .ic{width:14px;height:14px;color:var(--accent)}
 #radar .dot.sel .core{stroke:#b9602b;stroke-width:6}
-#radar .dot{transition:transform .15s}
+#radar .dot{transition:transform var(--tap) var(--ease)}
 #radar .dn{font:700 14px "Source Sans 3",sans-serif;fill:#fff;pointer-events:none}#radar .inr .dn{font-size:17px}
 #radar .dn.dk{fill:var(--ink)}
 #radar .ring{font:800 16px "Source Sans 3",sans-serif!important}
@@ -536,12 +535,12 @@ main .band{padding-top:16px}
 .road summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 0;cursor:pointer;list-style:none}
 .road summary::-webkit-details-marker{display:none}
 @media(hover:hover){.road summary:hover .rn{color:var(--accent)}}
-.road .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.road details[open]>summary .chev{transform:rotate(225deg);margin-bottom:-4px}
+.road .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.road details[open]:not(.shut)>summary .chev{transform:rotate(225deg);margin-bottom:-4px}
 .road .rn{font-weight:600}.road .cn{flex:none;display:inline-flex;align-items:center;gap:5px}.road .cn .ic,.route .cn .ic{color:var(--accent)}
 .road details>p{margin:0 0 4px}
 .road details a{color:var(--accent);text-decoration:underline}
-.ring{flex:none;width:28px;height:28px;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ring .rt{stroke:var(--line)}.ring .rp,.ring .rc{stroke:var(--accent)}.ring .rp{stroke-dasharray:100 100;stroke-dashoffset:var(--now);stroke-linecap:butt;transform:rotate(-90deg);transform-origin:14px 14px}.ring .rc{stroke-dasharray:100 100}
-@media(prefers-reduced-motion:no-preference){.ring.go .rp{animation:ringgo .7s ease-out both}.ring.go .rc{animation:ringcheck .3s ease-out .55s both}}@keyframes ringgo{from{stroke-dashoffset:var(--was)}}@keyframes ringcheck{from{stroke-dashoffset:100;opacity:0}}
+.ring{flex:none;width:18px;height:18px;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.ring .rt{stroke:var(--line)}.ring .rp,.ring .rc{stroke:var(--accent)}.ring .rp{stroke-dasharray:100 100;stroke-dashoffset:var(--now);stroke-linecap:butt;transform:rotate(-90deg);transform-origin:14px 14px}.ring .rc{stroke-dasharray:100 100}
+@media(prefers-reduced-motion:no-preference){.ring.go .rp{animation:ringgo var(--tap) var(--ease) both}.ring.go .rc{animation:ringcheck var(--tap) var(--ease) both}}@keyframes ringgo{from{stroke-dashoffset:var(--was)}}@keyframes ringcheck{from{stroke-dashoffset:100;opacity:0}}
 /* "Do this now" of a skill with three parts: three numbered lines */
 .three{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:16px;counter-reset:t}.three li{counter-increment:t;position:relative;padding-left:40px;display:grid;gap:2px}.three li::before{box-sizing:border-box;content:counter(t);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font:600 16px/1 "Source Sans 3",sans-serif}.three a{justify-self:start}.rbox .three+p{margin-top:16px}
 #mineKnown p{margin:10px 0 0}#mineKnown ul{margin:4px 0 0;padding-left:18px}
@@ -559,8 +558,8 @@ main .band{padding-top:16px}
 .seg button:focus-visible,.seg a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .planone{max-width:760px}#planEnd{margin:18px 0}#planEnd .btn{border:0;cursor:pointer;font:inherit;font-weight:600}#planSave{max-width:760px;margin-bottom:26px}.cnone{grid-column:1/-1;margin-top:18px}
 #filterNote{margin:-4px 0 14px}.fsel{display:none}
-/* phones: one dropdown in place of the filter buttons, with its note above it, so the list starts right under it */
-@media(max-width:640px){#filters{display:none}#v-ref [data-sub=topics]:not([hidden]){display:flex;flex-direction:column}#list{order:1}#filterNote{order:-1;margin:0 0 8px}.fsel{display:block;position:relative;margin:0 0 8px}.fsel label{position:absolute;left:16px;top:0;line-height:48px;font-size:16px;color:var(--soft);pointer-events:none}.fsel select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;padding:0 40px 0 68px;border:1px solid var(--field);border-radius:12px;font-weight:600;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center}.fsel select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}:lang(it) .fsel select{padding-left:78px}}
+/* phones, one rule for every filter: up to 4 short options are one row of equal segments (.seg), more or longer options one full-width dropdown (.fsel) in place of the buttons */
+@media(max-width:640px){.filters{display:none}:is([data-sub=problems],[data-sub=tools],[data-sub=videos]) .fsel{margin:16px 0}:is([data-sub=problems],[data-sub=tools]) .fsel+.fsel,.pf+.fsel{margin-top:-4px}#v-ref [data-sub=topics]:not([hidden]){display:flex;flex-direction:column}#list{order:1}#filterNote{order:-1;margin:0 0 8px}.fsel{display:block;position:relative;margin:0 0 8px}.fsel label{position:absolute;left:16px;top:0;line-height:48px;font-size:16px;color:var(--soft);pointer-events:none}.fsel select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;padding:0 40px 0 68px;border:1px solid var(--field);border-radius:12px;font-weight:600;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center}.fsel select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}:lang(it) .fsel select{padding-left:78px}}
 @media(max-width:640px){#v-plan .vhead .profile{flex-basis:100%}.seg{display:flex}.seg a{flex:auto;text-align:center;padding:9px 8px}}@media(max-width:359px){.seg a{font-size:13px;padding:9px 4px}}
 .howstar{color:var(--accent);white-space:nowrap}.howstar .ic{margin-right:4px}
 [data-sub=saved] .rbox{max-width:560px}
@@ -579,7 +578,7 @@ main .band{padding-top:16px}
 #roadJobs .sactions{margin-top:14px}#roadJobs .cvmore{margin:8px 0 0}#roadJobs .cvmore ul{color:var(--ink)}
 #knowDlg .btn{border:0;font:inherit;font-weight:600;cursor:pointer}
 #knowBox{margin:0 0 18px}#knowBox details{border:1px solid var(--line);border-radius:12px;background:var(--panel)}
-#knowBox summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 16px;font-weight:600;color:var(--accent);cursor:pointer;list-style:none}#knowBox summary::-webkit-details-marker{display:none}#knowBox .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}#knowBox details[open] .chev{transform:rotate(225deg);margin-bottom:-4px}
+#knowBox summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 16px;font-weight:600;color:var(--accent);cursor:pointer;list-style:none}#knowBox summary::-webkit-details-marker{display:none}#knowBox .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}#knowBox details[open]:not(.shut) .chev{transform:rotate(225deg);margin-bottom:-4px}
 #knowBox .kin{padding:0 16px 16px}#knowBox .kin p{margin:0 0 6px}#knowBox ul{list-style:none;margin:0 0 14px;padding:0}#knowBox li{border-top:1px solid var(--line)}
 #knowBox label{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;cursor:pointer}#knowBox input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}#knowBox label b,#knowBox label span span{display:block}#knowBox label span span{font-size:14px;color:var(--soft)}
 #knowBox .btn{border:0;font:inherit;font-weight:600;cursor:pointer}#knowMsg{margin:0 0 10px}#knowMsg:empty{display:none}
@@ -589,7 +588,6 @@ main .band{padding-top:16px}
 .starthere{display:block;width:max-content;font:600 14px "Source Sans 3",sans-serif;color:var(--accent);margin-bottom:2px}
 .cinfo{margin-top:26px}.plist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.plist b{font-weight:600}#certMine .rbox{max-width:720px}#certMine h3{margin:0}
 .tgrp{margin:22px 0 4px}.tgrp h4{margin:0;font:600 18px "Source Sans 3",sans-serif}.tgrp>p{margin:2px 0 8px}
-#tquick,.pftog{display:none}@media(max-width:640px){#tquick{display:flex;margin:16px 0 0}#tquick button{font-size:14px;font-weight:600;padding:0 11px}#tquick button.ftog::after{content:none}.pftog{display:inline-flex;align-items:center;min-height:44px;margin:8px 0 0;padding:0;border:0;background:none;font-family:inherit;font-size:14px;font-weight:600;color:var(--accent);cursor:pointer}#twrap .filters,#pwrap .filters{margin:8px 0}}
 #toolList{border-top:1px solid var(--line);margin-top:4px}.ptool{display:grid;grid-template-columns:124px minmax(0,1fr);gap:0 16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}.ptool[hidden]{display:none}.ptool>img{display:block;width:100%;height:auto;border-radius:8px}.ptool h3{font-size:18px;line-height:24px;margin:0}.ptool .pt p{margin:4px 0 0;font-size:16px;line-height:24px}.ptool .pt .pr{margin:0;font-size:14px;line-height:20px;font-weight:700;color:var(--accent)}
 .ptool .pf2{display:flex;justify-content:space-between;align-items:center;gap:8px}.ptool .pf2>*{min-height:44px;display:inline-flex;align-items:center;font-family:inherit;font-weight:600;font-size:16px;color:var(--accent)}.ptool .pf2 button{border:0;background:none;padding:0;gap:10px;cursor:pointer}.ptool .pf2 button::after{content:"";width:7px;height:7px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 3px 4px 0}.ptool .pf2 button[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:-4px}
 .ptool .pdet{grid-column:1/-1;padding-top:8px}.ptool .pdet>p{margin:0 0 8px}.ptool .badges .tag{white-space:normal}.ptool .tool{border:0;padding:0;background:none;box-shadow:none}.ptool .thead h3,.ptool .tico,.ptool .tool>.thead+.badges+p{display:none}.tall{margin:16px 0 0;min-height:44px}@media(min-width:801px){#toolList{max-width:860px}.ptool{grid-template-columns:176px minmax(0,1fr);gap:0 24px}.ptool .pdet{grid-column:2}.ptool .pf2{justify-content:flex-start;gap:32px}}
@@ -628,7 +626,7 @@ main .band{padding-top:16px}
 #v-start,#madeby,footer{padding-inline:var(--mx)}#v-start>.hero>.wrap,#v-start>.wrap,#madeby>.wrap,footer .wrap{max-width:1200px}
 .btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:12px;background:var(--btn2);color:var(--btn2t);font:600 17px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}@media(hover:hover){.btn2:hover{text-decoration:underline}}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .btn2.go{background:var(--ink);color:#fff}
-svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]>summary svg.dn{transform:rotate(180deg)}
+svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]:not(.shut)>summary svg.dn{transform:rotate(180deg)}
 /* the form and the building. On a wide screen the headline has two lines, and the text and the form start and end on the same lines */
 @media(min-width:1001px){.htext{display:flex;flex-direction:column;justify-content:space-between;min-height:232px}.pick select,.dd{height:52px!important;padding-top:22px!important;padding-bottom:2px!important}.pick label:not(.chk)>span{top:4px!important}.dd>svg{margin-top:-20px!important}.pick .go .btn{min-height:52px!important}}
 .hero{display:block;padding:var(--gap) 0}.hero>.wrap{display:grid;grid-template-columns:minmax(0,660px) minmax(0,480px);justify-content:space-between;gap:48px;align-items:start}
@@ -637,16 +635,16 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .pick label:not(.chk){position:relative;display:block}.pick label:not(.chk)>span{position:absolute;left:17px;top:6px;font-size:var(--fs);line-height:20px;font-weight:400;color:var(--soft);pointer-events:none}
 .pick label.chosen::after{content:'';position:absolute;left:10px;right:10px;bottom:0;height:2px;border-radius:1px;background:#B9602B;opacity:0;transform-origin:0 50%;pointer-events:none}
 .pick select{width:100%;height:60px;padding:25px 38px 3px 16px;border:1px solid var(--field);border-radius:12px;background-color:#fff;background-position:right 16px center;font-size:var(--f1);line-height:26px;font-weight:600;color:var(--ink)}
-.pick .chk{display:flex;align-items:center;gap:12px;min-height:44px;font-size:var(--f1);font-weight:600}.pick .chk[hidden]{display:none}.pick .chk input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:0;border:1.5px solid var(--field);border-radius:6px;background:#fff;cursor:pointer}.pick .chk input:checked{border-color:var(--ink);background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.500 12.500l4.500 4.500 8.500-10'/%3E%3C/svg%3E") 50%/22px no-repeat}@media(forced-colors:active){.pick .chk input{appearance:auto;-webkit-appearance:auto}}
+.pick .chk{display:flex;align-items:center;gap:12px;min-height:44px;font-size:var(--f1);font-weight:600}.pick .chk[hidden]{display:none}.pick .chk input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:0;border:1.5px solid var(--field);border-radius:6px;background:#fff;cursor:pointer;transition:background-color var(--tap) var(--ease),border-color var(--tap) var(--ease)}.pick .chk input:checked{border-color:var(--ink);background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.500 12.500l4.500 4.500 8.500-10'/%3E%3C/svg%3E") 50%/22px no-repeat}@media(forced-colors:active){.pick .chk input{appearance:auto;-webkit-appearance:auto}}
 .pick .go .btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:12px;font-size:var(--f1);font-weight:650}
 /* the four lists: app.js draws the button and the list over the select, which stays the form's value and works alone without JavaScript */
 .pick{position:relative}.ddw select{position:absolute;inset:0;opacity:0;pointer-events:none}
 .dd{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;height:60px;padding:25px 14px 3px 16px;border:1px solid var(--field);border-radius:12px;background:#fff;color:var(--ink);font:600 var(--f1)/26px "Source Sans 3",sans-serif;text-align:left;cursor:pointer}
-.dd>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dd>svg{flex:none;width:16px;height:16px;margin-top:-22px;transition:transform .26s var(--ddm)}.pick{--ddm:cubic-bezier(.25,.6,.3,1)}
+.dd>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dd>svg{flex:none;width:16px;height:16px;margin-top:-22px;transition:transform var(--open) var(--ease)}
 .ddw>span{z-index:1}.dd[aria-expanded=true]{border-radius:12px 12px 0 0;border-bottom-color:var(--line)}.dd[aria-expanded=true]>svg{transform:rotate(180deg)}
-.pick>.ddl{grid-area:auto;position:absolute;z-index:20;margin:0;padding:4px 0;list-style:none;border:1px solid var(--field);border-top:0;border-radius:0 0 12px 12px;background:#fff;box-shadow:0 12px 24px rgba(11,31,42,.14);overflow:auto;overscroll-behavior:contain;clip-path:inset(0 -28px 100% -28px);visibility:hidden;transition:clip-path .22s var(--ddm),visibility 0s .22s}
-.pick>.ddl.op{clip-path:inset(0 -28px -40px -28px);visibility:visible;transition:clip-path .26s var(--ddm)}
-.ddl li{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 14px 8px 16px;font-size:var(--f1);line-height:22px;color:var(--ink);cursor:pointer;opacity:0;transition:opacity .22s}.op>li{opacity:1;transition:opacity .2s .08s}
+.pick>.ddl{grid-area:auto;position:absolute;z-index:20;margin:0;padding:4px 0;list-style:none;border:1px solid var(--field);border-top:0;border-radius:0 0 12px 12px;background:#fff;box-shadow:0 12px 24px rgba(11,31,42,.14);overflow:auto;overscroll-behavior:contain;clip-path:inset(0 -28px 100% -28px);visibility:hidden;transition:clip-path var(--open) var(--ease),visibility 0s var(--open)}
+.pick>.ddl.op{clip-path:inset(0 -28px -40px -28px);visibility:visible;transition:clip-path var(--open) var(--ease)}
+.ddl li{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 14px 8px 16px;font-size:var(--f1);line-height:22px;color:var(--ink);cursor:pointer;opacity:0;transition:opacity var(--open) var(--ease)}.op>li{opacity:1}
 .ddl svg{flex:none;width:18px;height:18px;opacity:0}.ddl [aria-selected=true]{font-weight:600}.ddl [aria-selected=true] svg{opacity:1}.ddl li:focus{outline:none;background:var(--btn2)}@media(hover:hover){.ddl li:hover{background:var(--btn2)}}html:not(.ptr) .ddl li:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .ddl.nar li{padding:8px 8px 8px 16px;gap:2px}.ddl.nar svg{width:15px}
 @media(prefers-reduced-motion:reduce){.pick>.ddl,.ddl *,.dd>svg{transition:none!important}}
@@ -667,7 +665,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 /* the data of the beam: a dot on the beam, a line that draws upwards, and at its end a drawer like a properties panel. app.js puts .btag on the beam; the drawer stands above it and never on it */
 .btag{--g:26px;position:absolute;left:var(--dx,30%);top:var(--dy,60%);width:0;height:0;pointer-events:none}.ldr{position:absolute;left:-1px;bottom:0;width:14px;height:var(--lh,200px);border:solid #fff;border-width:2px 0 0 2px;clip-path:inset(100% 0 0);transition:clip-path .3s}.ldr::after{content:""}.btag::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px #0b1f2a;opacity:0;transition:opacity .2s .25s}
 .bdw{position:absolute;left:13px;bottom:var(--g);width:max-content;max-width:calc(100cqw - var(--dx,0px) - 21px);border-radius:12px;overflow:hidden;background:#fff;color:#0b1f2a;font-size:16px;line-height:24px;clip-path:inset(0 0 100% 0 round 12px);transition:clip-path .35s}.bdw b{display:block;padding:6px 14px;background:#e9f0fa;font-weight:650}.bdw dl{margin:0;padding:4px 14px 8px;display:grid;grid-template-columns:auto auto;gap:2px 16px}.bdw dl>div{display:contents}.bdw :is(dt,dd){margin:0;opacity:0;transition:opacity .2s}.bdw dt{color:#4a5f73}.bdw dd{font-weight:600}
-.crd .btag::before{opacity:1;transition-delay:0s}.crd .ldr{clip-path:inset(0);transition:clip-path .45s .15s ease-out}.crd .bdw{clip-path:inset(0 0 0 0 round 12px);transition:clip-path .95s .55s ease-out}.crd .bdw :is(dt,dd){opacity:1;transition:opacity .25s calc(.75s + var(--i)*.16s)}
+.crd .btag::before{opacity:1;transition-delay:0s}.crd .ldr{clip-path:inset(0);transition:clip-path .38s .13s ease-out}.crd .bdw{clip-path:inset(0 0 0 0 round 12px);transition:clip-path .81s .47s ease-out}.crd .bdw :is(dt,dd){opacity:1;transition:opacity .21s calc(.64s + var(--i)*.136s)}
 @media(max-width:1200px){.btag{--g:20px}.bdw{font-size:14px;line-height:20px}.bdw b{padding:3px 10px}.bdw dl{padding:3px 10px 5px;gap:0 10px}}
 /* "Tap a beam": a small see-through button in the empty space right of the model, over no layer; a short line from it to one real beam of the structure (GlobalId 2t9idiDlv0ZBWxqSNhKbZv), and that beam in orange. The touch area is 44 px high, the drawn pill 35 px. The dot pulses once. The layer names stay small and quiet */
 .lb{font-size:14px;font-weight:400;color:#c3d0dd}
@@ -696,9 +694,9 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .li{width:44px;height:44px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.5}.li .h{stroke:#b9602b}
 .topics button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px;margin:-10px auto}.row button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:10px 0;border-radius:12px;font-weight:650;white-space:nowrap}
 @media(hover:hover){:is(.row button,.o>button)[aria-expanded=true]{background:var(--btn2)}}
-.fold2{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--mv)}.fold2>div{overflow:hidden;visibility:hidden}.op>.fold2,.fold2.op{grid-template-rows:1fr}.op>.fold2>div,.fold2.op>div{visibility:visible}
+.fold2{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--open) var(--ease)}.fold2>div{overflow:hidden;visibility:hidden}.op>.fold2,.fold2.op{grid-template-rows:1fr}.op>.fold2>div,.fold2.op>div{visibility:visible}
 .tp>div>:nth-child(2){padding-top:16px}.tp p{color:var(--soft)}.ops{display:grid;grid-template-columns:repeat(4,1fr);gap:0 10px;margin:10px 0 0}.o{display:contents}
-.o>button{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;align-content:start;padding:14px;border-radius:12px}.o .li{width:36px;height:36px}.o b{font-weight:650}.o>button>small{grid-column:1/-1;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.o>button>svg:last-of-type{transition:transform .3s}.o.op>button>svg:last-of-type{transform:rotate(180deg)}.o>.fold2{grid-column:1/-1;grid-row:2}
+.o>button{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;align-content:start;padding:14px;border-radius:12px}.o .li{width:36px;height:36px}.o b{font-weight:650}.o>button>small{grid-column:1/-1;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.o>button>svg:last-of-type{transition:transform var(--open) var(--ease)}.o.op>button>svg:last-of-type{transform:rotate(180deg)}.o>.fold2{grid-column:1/-1;grid-row:2}
 .lk{list-style:none;padding:12px 14px 0;columns:2;column-gap:44px}.lk li{break-inside:avoid}.lk a{display:grid;grid-template-columns:1fr 20px;gap:2px 14px;align-items:center;min-height:48px;padding:9px 0;text-decoration:none;font-weight:650;line-height:24px}.lk small{grid-column:1;font-weight:400;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
 :is(.lk,.tmore,.go3) svg{width:20px;height:20px;flex:none}.lk svg{grid-column:2;grid-row:1/span 2}#tp1 .lk{padding-inline:0}
 .tmore{display:flex;flex-wrap:wrap;gap:0 26px;padding:8px 0}.tmore a,.go3{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:650;text-decoration:none!important}
@@ -758,12 +756,12 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 #foot{background:#f4f6f9}.fa{padding-top:var(--gap)}
 /* motion: short, and only as an answer to a tap or once on arrival; nothing with "reduce motion" */
 @media(prefers-reduced-motion:no-preference){.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
-:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button){transition:transform .12s ease-out,background-color .2s}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button):active{transform:scale(.98)}
+:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button){transition:transform var(--tap) var(--ease),background-color var(--tap) var(--ease)}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button):active{transform:scale(.98)}
 /* a field that was just chosen: a thin line draws in. An icon that was tapped: its lines draw once. A watched course: the tick draws, then the next course slides in. Nothing waits for these */
 .pick label.chosen::after{animation:line1 1.4s ease-out}@keyframes line1{0%{opacity:1;transform:scaleX(0)}14%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:none}}
-.li.draw path{stroke-dasharray:1;animation:draw1 .4s ease-out}@keyframes draw1{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.just .ic{stroke-dasharray:40;animation:tick1 .2s ease-out}@keyframes tick1{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
-.slid{animation:slide1 .26s ease-out .2s backwards}@keyframes slide1{from{opacity:0;transform:translateX(18px)}}}
+.li.draw path{stroke-dasharray:1;animation:draw1 var(--open) var(--ease)}@keyframes draw1{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.just .ic{stroke-dasharray:40;animation:tick1 var(--tap) var(--ease)}@keyframes tick1{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+.slid{animation:slide1 var(--tap) var(--ease) backwards}@keyframes slide1{from{opacity:0;transform:translateX(18px)}}}
 @media(prefers-reduced-motion:reduce){.bld,.bld *,.fold2,.o svg{transition:none!important;animation:none!important}}
 @media(hover:hover){:is(.row button,.o>button,.kt button):hover{background:var(--btn2)}}
 /* inner pages: light blue stays on buttons and chosen items; blocks of text are white with a thin line */
@@ -779,7 +777,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .deg{color:var(--soft)}.deg b{color:var(--ink);font-weight:600}.certreq{border-radius:8px}.certreq p{margin:0}.certreq summary{display:flex;align-items:center;min-height:44px;width:fit-content;margin-bottom:-10px;font-weight:600;color:var(--accent);cursor:pointer}.certreq details[open]>summary{margin-bottom:0}.certreq details p+p{margin-top:8px}
 :is(.prob,.crank,.fold,.certreq details,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary{list-style:none}:is(.prob,.crank,.fold,.certreq details,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::-webkit-details-marker{display:none}
 :is(.prob,.crank,.fold,.certreq details,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}
-:is(.prob,.crank,.fold,.certreq details,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)[open]>summary::before{transform:rotate(45deg)}
+:is(.prob,.crank,.fold,.certreq details,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)[open]:not(.shut)>summary::before{transform:rotate(45deg)}
 @media(max-width:640px){.view:not(#v-start) h1{font-size:30px;line-height:36px}.view .tabq{font-size:22px;line-height:28px}.vhead .profile{background:none;padding:0}}
 @media print{.rv{opacity:1}}
 /* My plan: one list of steps, each with one main course, 29 Dec 2026 */
@@ -811,14 +809,14 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 #knowBox{margin:24px 0 0}#knowBox details{border:0;background:none}#knowBox summary{justify-content:flex-start;gap:8px;min-height:44px;padding:0;font-size:16px}#knowBox .kin{padding:0 0 8px}
 details.hw,.road details.hw{border:0;border-radius:0;padding:0;margin:0;background:none;box-shadow:none}
 details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-style:none;display:flex;align-items:center;justify-content:flex-start;gap:8px;min-height:44px;padding:0;font-size:16px;font-weight:600;color:var(--accent);cursor:pointer}details.hw>summary::-webkit-details-marker{display:none}.view .rbox details.hw>summary::before{display:none}.road.psteps details.hw>summary{justify-content:space-between}
-.hw>summary .chev{flex:none;width:8px;height:8px;margin:0 4px 4px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.hw[open]>summary .chev{transform:rotate(225deg);margin:4px 4px 0}
+.hw>summary .chev{flex:none;width:8px;height:8px;margin:0 4px 4px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.hw[open]:not(.shut)>summary .chev{transform:rotate(225deg);margin:4px 4px 0}
 .hwin{padding-bottom:4px}.hwin p{margin:0 0 12px}.hwin .facts{margin:8px 0 12px}.hwin .wline{display:flex;flex-wrap:wrap;gap:0 20px}.hwin .wline>*{display:inline-flex;align-items:center;min-height:44px;font-size:16px}.hwin .mcourse p{margin:0}.hwin .mcourse .mnote{margin:0 0 14px}.hwin .ktest{display:block}
 .hwin details.crank,.road.psteps .hwin details.crank{border:0;border-top:1px solid var(--line);border-radius:0;padding:0;margin:0}.hwin .crank>summary,.road.psteps .hwin .crank>summary{display:block;padding:12px 0;min-height:0;font-size:16px;font-weight:600;color:var(--accent)}.hwin .crank ul{list-style:none;margin:0 0 12px;padding:0}.hwin .crank{font-size:16px}
 #aboutPlan a{color:var(--accent);text-decoration:underline}
 #aboutPlan{margin-top:16px}#aboutPlan #paceBox .crank{border:0}#aboutPlan #planCost{color:inherit}#aboutPlan .scorehow{margin:0 0 12px}.hwin .certreq{margin:0 0 12px}
 .psteps>li>ul>li{display:block}.psteps .rowin{border-bottom:1px solid var(--line);padding:12px 0 4px}.psteps .rowin .rn{display:block}.psteps .rowin .rd{display:block}.psteps .rowin .starthere{font-size:16px;margin:0 0 4px}
 #topList .hwin .mcourse a.cbtn{width:100%;box-sizing:border-box;justify-content:center;background:#fff;color:var(--accent);border:1px solid var(--accent)}
-.psteps.saved:before,.psteps.saved:after{display:none}.psteps.saved .rw{display:flex;align-items:center;gap:12px;padding-left:0}.psteps .cnt{margin-left:auto;font-weight:400;white-space:nowrap}
+.psteps.saved:before,.psteps.saved:after{display:none}.psteps.saved .rw{display:flex;align-items:center;gap:8px;padding:16px 0 0;border-top:1px solid var(--line)}.psteps.saved>li>ul>li:last-child .rowin{border:0}.psteps .cnt{margin-left:auto;font-weight:400;white-space:nowrap}
 .psteps.saved input[data-sid]{position:absolute;left:0;top:10px;width:28px;height:28px;margin:0;accent-color:var(--accent);cursor:pointer}.psteps.saved label.rn{cursor:pointer}.psteps .done .rn{color:var(--soft)}
 .ovlinks{margin:16px 0 0}#roadSide>.rbox{margin:0 0 16px}#roadDel{margin:0}#roadDel .linkbtn{min-height:44px;font-size:15px}
 /* the exercise in detail: goal, what to do, files, software */
@@ -838,7 +836,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 .ccard .cact{gap:0 20px}.ccard .cact a.cmain{background:none;border:1.5px solid var(--ink);color:var(--ink);flex:1 0 100%;justify-content:center;min-height:44px;font-size:16px;margin-bottom:4px}.ccard .cact .savebtn,.ccard .cact a:not(.cmain){background:none;border:0;border-radius:0;padding:0;min-height:44px;font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.ccard .cact .savebtn[aria-pressed=true] .ic{fill:currentColor}@media(hover:hover){.ccard .cact a.cmain:hover{background:var(--a2);filter:none}}.ccard .cact .na{flex:1 0 100%;font-size:15px}
 .ccard .facts{display:flex;flex-wrap:wrap;gap:2px 16px}.ccard .facts div{display:flex;gap:5px}.ccard .facts dt,.ccard .facts dd{font-size:15px;line-height:1.5}.ccard .inplan,.ccard .prov .pbrand{font-size:14px}.ccard .cdet{font-size:15px}
 /* lists that open: the arrow on the right, the date on its own line */
-.prob>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}.prob>summary>*{grid-column:1}.prob .pq{margin:0}.prob.prob.prob>summary::before{grid-column:2;grid-row:1/span 2;margin:-4px 4px 0 0;width:8px;height:8px;transform:rotate(45deg)}.prob.prob.prob[open]>summary::before{transform:rotate(225deg);margin-top:4px}.inp{display:block}.ilist .prob{margin:0}
+.prob>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}.prob>summary>*{grid-column:1}.prob .pq{margin:0}.prob.prob.prob>summary::before{grid-column:2;grid-row:1/span 2;margin:-4px 4px 0 0;width:8px;height:8px;transform:rotate(45deg)}.prob.prob.prob[open]:not(.shut)>summary::before{transform:rotate(225deg);margin-top:4px}.inp{display:block}.ilist .prob{margin:0}
 .change .cdet{font-size:inherit;margin:4px 0}.change .cdet summary{font-size:15px;min-height:32px}
 #rcard .pill,#rcard .inplan{font-size:14px}
 /* a direct link to a plan or another tab: the page is shown when its data is there, so nothing jumps */
@@ -1078,6 +1076,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     <div class="panel" data-sub="videos" hidden>
       <p class="muted intro"><b>Optional.</b> Short free videos to get a first idea of a skill. Start with the <a href="#plan/courses">courses</a>.</p>
       <div class="filters" id="vfilters"></div>
+      <div class="fsel"><label for="vSel">Show:</label><select id="vSel"></select></div>
       <p class="small muted" id="vplanNote" aria-live="polite" style="margin:-4px 0 10px"></p>
       <div class="clist" id="videoList"></div>
       <details class="crank"><summary>How videos are chosen and checked</summary><p>Your roadmap and the <a href="#plan/courses">courses</a> are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the skill from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; <b>the videos were not watched in full</b>, and they are not ranked by popularity.</p><p>Videos are linked, not embedded, so no YouTube player or Google tracking loads on this site. A skill without a video that is good enough says so and gives a YouTube search instead. Titles and channels are shown as YouTube lists them.</p></details>
@@ -1098,16 +1097,16 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="problems">
       <p class="muted intro">The problems of your role come first, with what you can do now and which tools can help. I have not installed or tested the tools: try them on a copy of your file first.</p>
-      <button type="button" class="savebtn ftog" data-ftog="hwrap" aria-expanded="false" aria-controls="hwrap"></button>
-      <div class="fwrap" id="hwrap"><div class="filters" id="hfilters" role="group" aria-label="Role or discipline"></div></div>
+      <div class="filters" id="hfilters" role="group" aria-label="Role or discipline"></div>
+      <div class="fsel"><label for="hSel">Show:</label><select id="hSel"></select></div>
       <div id="probList"></div>
     </div>
     <div class="panel" data-sub="tools" hidden>
       <p class="muted intro">Tools and plugins for repetitive work, those for your role first. I have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.</p>
-      <div class="filters" id="tquick" role="group" aria-label="Discipline"><button type="button" data-f="arc"></button><button type="button" data-f="str"></button><button type="button" data-f="mep"></button><button type="button" class="ftog" data-ftog="twrap" aria-expanded="false" aria-controls="twrap"></button></div>
-      <div class="fwrap" id="twrap"><div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div></div>
-      <button type="button" class="pftog" data-ftog="pwrap" aria-expanded="false" aria-controls="pwrap"></button>
-      <div class="fwrap" id="pwrap"><div class="filters pf" id="pfilters" role="group" aria-label="Price"></div></div>
+      <div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div>
+      <div class="fsel"><label for="tSel">Show:</label><select id="tSel"></select></div>
+      <div class="filters pf" id="pfilters" role="group" aria-label="Price"></div>
+      <div class="fsel"><label for="pSel">Price:</label><select id="pSel"></select></div>
       <div id="toolList"></div>
     </div>
     <div class="panel" data-sub="italy" hidden>
@@ -1273,7 +1272,8 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30zzt"></script>
+<script src="motion.js?v=2026-12-30a"></script>
+<script src="app.js?v=2026-12-30zzv"></script>
 <script src="game.js?v=2026-12-30f"></script>
 </body>
 </html>
