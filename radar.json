@@ -13,6 +13,28 @@
    "link": "it/ai-revit-dynamo/"
   }
  },
+ "updated": {
+  "month": "2026-12",
+  "items": [
+   {
+    "en": "UNI 11337-14, a draft on BIM in public contracts, is open for comments until 15 February 2027.",
+    "it": "La UNI 11337-14, una bozza sul BIM negli appalti pubblici, è aperta ai commenti fino al 15 febbraio 2027.",
+    "until": "2027-02-15",
+    "source": [
+     "UNI",
+     "https://www.uni.com/partecipare/inchieste/finali/dettaglio/?sku=PRJ_UNI1613292_199253_IPF"
+    ]
+   },
+   {
+    "en": "The draft revision of UNI 11337-7 has six certified BIM roles instead of four. It is not in force.",
+    "it": "La bozza di revisione della UNI 11337-7 ha sei ruoli BIM certificati invece di quattro. Non è in vigore.",
+    "source": [
+     "Edilportale",
+     "https://www.edilportale.com/news/2026/11/bim-news/uni-11337-7-le-nuove-figure-bim-in-inchiesta-pubblica_112765_75.html"
+    ]
+   }
+  ]
+ },
  "topics": [
   {
    "id": "iso19650",
