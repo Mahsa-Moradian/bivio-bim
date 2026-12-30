@@ -3,6 +3,7 @@
 // cde: what each Autodesk Forma product and folder permission lets you do. iso19650: how it differs from UNI 11337 and which to learn first.
 // cde also explains the process (states, metadata, responsibilities, approvals) before any product; art43: the three roles a contracting authority must appoint.
 // Autodesk changes names and packages often: read the sources again at each review and update CHECKED.
+const {cdeRoute} = require('./cde-route.js');
 const CHECKED = '2026-12-25';
 const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform';   // the same form as in the footer of the home page
 const S = {
@@ -30,20 +31,18 @@ function questionCard({id, lang, l, esc}){
 
   if (id === 'cde') return `${CSS}
 <div class="card" id="process"><h2>${tr('How it works: the process first','Come funziona: prima il processo')}</h2>
-<p>${tr('A CDE is a set of rules before it is a product. The rules are the same on every platform: each file has a state, and it changes state only after a check by a named person.','Un ACDat è un insieme di regole prima di essere un prodotto. Le regole sono le stesse su ogni piattaforma: ogni file ha uno stato, e lo cambia solo dopo il controllo di una persona precisa.')}</p>
-<h3>${tr('1. States, approvals and who is responsible','1. Stati, approvazioni e responsabilità')}</h3>
-${table([tr('State','Stato'), tr('Who can use the file','Chi può usare il file'), tr('Check before the next state','Controllo prima dello stato successivo'), tr('Italian state (UNI 11337-4)','Stato nella UNI 11337-4')], [
+<p>${tr('A CDE is a set of rules before it is a product. The rules are the same on every platform.','Un ACDat è un insieme di regole prima di essere un prodotto. Le regole sono le stesse su ogni piattaforma.')}</p>
+${cdeRoute({tr, esc, table: table([tr('State','Stato'), tr('Who can use the file','Chi può usare il file'), tr('Check before the next state','Controllo prima dello stato successivo'), tr('Italian state (UNI 11337-4)','Stato nella UNI 11337-4')], [
   [tr('Work in progress','In lavorazione'), tr('Only the team that is making it','Solo il team che lo produce'), tr('The team checks and approves its own file','Il team controlla e approva il proprio file'), 'L0'],
   [tr('Shared','Condiviso'), tr('The other teams, for coordination','Gli altri team, per il coordinamento'), tr('The lead designer or contractor authorises it, then the client accepts it','Il capofila (progettista o impresa) lo autorizza, poi il committente lo accetta'), 'L1'],
   [tr('Published','Pubblicato'), tr('Everyone, for the use it was approved for','Tutti, per l’uso per cui è stato approvato'), tr('A new version starts again from work in progress','Una nuova versione riparte dalla lavorazione'), 'L2'],
   [tr('Archive','Archivio'), tr('Kept as a record of what was shared and published','Conservato come traccia di ciò che è stato condiviso e pubblicato'), tr('None','Nessuno'), 'L3']
-])}
-<p>${tr(`UNI 11337-4 also gives each file ${src('uni4','an approval state')}: A0 to be approved, A1 approved, A2 approved with comments, A3 not approved.`,`La UNI 11337-4 dà a ogni file anche ${src('uni4','uno stato di approvazione')}: A0 da approvare, A1 approvato, A2 approvato con commenti, A3 non approvato.`)}</p>
-<h3>${tr('2. Metadata','2. Metadati')}</h3>
+]), uni: {text: `<p>${tr(`UNI 11337-4 also gives each file ${src('uni4','an approval state')}: A0 to be approved, A1 approved, A2 approved with comments, A3 not approved.`,`La UNI 11337-4 dà a ogni file anche ${src('uni4','uno stato di approvazione')}: A0 da approvare, A1 approvato, A2 approvato con commenti, A3 non approvato.`)}</p>`, src: tr(`The rest of the table: ${src('guid','UK BIM Framework guidance on ISO 19650-2')}. Italian states: ${src('uni4','BibLus')}; matching the two sets of states is the author’s reading.`,`Il resto della tabella: ${src('guid','guida dello UK BIM Framework alla ISO 19650-2')}. Stati italiani: ${src('uni4','BibLus')}; la corrispondenza tra le due serie di stati è una lettura dell’autrice.`)}})}
+<h3>${tr('1. Metadata','1. Metadati')}</h3>
 <p>${tr('Every file needs a unique name and three labels: the revision (which version it is), the status (what it may be used for) and the classification (what it is about).','Ogni file ha bisogno di un nome univoco e di tre etichette: la revisione (quale versione è), lo stato (per che cosa si può usare) e la classificazione (di che cosa tratta).')}</p>
-<h3>${tr('3. Who looks after it','3. Chi se ne occupa')}</h3>
+<h3>${tr('2. Who looks after it','2. Chi se ne occupa')}</h3>
 <p>${tr(`The CDE manager sets up access, states and approval flows. The BIM coordinator uses them every day: takes only shared models, and publishes the results of coordination. A public client must appoint a manager for its CDE: ${page('bim-mandatory-italy/#roles','it/obbligo-bim/#roles','see the three roles in the law')}.`,`Il CDE manager imposta accessi, stati e flussi di approvazione. Il BIM coordinator li usa ogni giorno: prende solo modelli condivisi e pubblica i risultati del coordinamento. Una stazione appaltante deve nominare un gestore del proprio ACDat: ${page('bim-mandatory-italy/#roles','it/obbligo-bim/#roles','vedi i tre ruoli previsti dalla legge')}.`)}</p>
-<p class="small muted">${tr(`States, checks and metadata from the ${src('guid','UK BIM Framework guidance on ISO 19650-2')}; Italian states from ${src('uni4','BibLus')}. The texts of the standards themselves were not read, and matching the two sets of states is the author’s reading.`,`Stati, controlli e metadati dalla ${src('guid','guida dello UK BIM Framework alla ISO 19650-2')}; stati italiani da ${src('uni4','BibLus')}. I testi delle norme non sono stati letti, e la corrispondenza tra le due serie di stati è una lettura dell’autrice.`)}</p></div>
+<p class="small muted">${tr(`Metadata from the ${src('guid','UK BIM Framework guidance on ISO 19650-2')}. The texts of the standards themselves were not read.`,`Metadati dalla ${src('guid','guida dello UK BIM Framework alla ISO 19650-2')}. I testi delle norme non sono stati letti.`)}</p></div>
 <div class="card" id="forma"><h2>${tr('Autodesk Forma (ACC): why can’t I see the clashes?','Autodesk Forma (ACC): perché non vedo le interferenze?')}</h2>
 <p>${tr(`Two things decide what you can do: the product your company pays for, and the permission the project administrator gives you. In March 2026 ${src('names','Autodesk Construction Cloud (ACC) became Autodesk Forma')}, so you will meet both names.`,`Quello che puoi fare dipende da due cose: il prodotto che paga la tua azienda e il permesso che ti dà l’amministratore del progetto. A marzo 2026 ${src('names','Autodesk Construction Cloud (ACC) è diventato Autodesk Forma')}, quindi troverai entrambi i nomi.`)}</p>
 <h3>${tr('1. The product','1. Il prodotto')}</h3>
