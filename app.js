@@ -50,7 +50,7 @@ Object.assign(IT_STATIC, {"#v-plan [data-sub=saved] p.intro": "I corsi e le comp
 Object.assign(IT_STATIC, {"#jobsLink": "<span><b><a href=\"it/lavoro-bim/\">Cosa chiedono gli annunci di lavoro BIM in Italia</a></b><br>Software, norme ed esperienza contati negli annunci pubblici, con un aggiornamento ogni due settimane. Un piccolo campione, non una statistica di mercato.</span>"});
 Object.assign(IT_STATIC, {"#nlText": "<div class=\"nlh\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M6.500 11.500h31v22h-31zM6.500 11.500L22 25l15.500-13.500M6.500 33.500l11.500-12M37.500 33.500L26 21.500\"/><path class=\"h\" d=\"M19 29.500h6\"/></svg><h2>Newsletter di Bivio BIM</h2></div><details class=\"nlmore\"><summary>Dettagli e privacy<svg class=\"dn\" viewBox=\"0 0 14 14\" aria-hidden=\"true\"><path d=\"M2 4.500l5 5 5-5\"/></svg></summary><p>Le novità del BIM in Italia: norme, strumenti e cosa chiedono gli annunci di lavoro. Gratis, in italiano o in inglese.</p><p>Scrivo solo quando ci sono novità, mai più di una volta ogni due settimane. Puoi disiscriverti da ogni email. Il tuo indirizzo serve solo per questa newsletter. <a href=\"#about/privacy\">Privacy</a></p></details>"});
 Object.assign(IT_STATIC, {"#v-start .glance h2": "Piano di esempio"});
-Object.assign(IT_STATIC, {"#heroPic":"<div class=\"box\"><img class=\"full\" src=\"pictures/clinic-layers-full.webp\" srcset=\"pictures/clinic-layers-full-820.webp 820w, pictures/clinic-layers-full.webp 1600w\" sizes=\"(max-width:700px) calc(100vw - 40px), 560px\" width=\"1600\" height=\"1006\" fetchpriority=\"high\" alt=\"Modello 3D di una clinica a due piani, tagliato per mostrare struttura, canali, tubi e luci\"><img class=\"ly arc\" data-n=\"arc\" alt=\"\"><img class=\"ly str\" data-n=\"str\" alt=\"\"><img class=\"ly mep\" data-n=\"mep\" alt=\"\"></div><svg class=\"ld\" aria-hidden=\"true\" focusable=\"false\"></svg><a class=\"b3d\" href=\"it/model/#2t9idiDlv0ZBWxqSNhKbbs\" tabindex=\"-1\" aria-hidden=\"true\"></a><button type=\"button\" class=\"lb\" data-n=\"mep\" aria-pressed=\"false\" tabindex=\"-1\">Impianti</button><button type=\"button\" class=\"lb\" data-n=\"str\" aria-pressed=\"false\" tabindex=\"-1\">Struttura</button><button type=\"button\" class=\"lb\" data-n=\"arc\" aria-pressed=\"false\" tabindex=\"-1\">Architettura</button><button type=\"button\" class=\"lay\" aria-expanded=\"false\" aria-label=\"Mostra l’edificio a strati\" title=\"Mostra l’edificio a strati\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 4.500-9 4.500-9-4.500z\"/><path d=\"M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500\"/></svg></button>"});
+Object.assign(IT_STATIC, {"#heroPic": "<div class=\"box\"><img class=\"shd\" src=\"pictures/clinic-shadow.webp\" width=\"620\" height=\"407\" alt=\"\"><img class=\"full\" src=\"pictures/clinic-layers-full.webp\" srcset=\"pictures/clinic-layers-full-820.webp 820w, pictures/clinic-layers-full.webp 1600w\" sizes=\"(max-width:700px) calc(100vw - 40px), 560px\" width=\"1600\" height=\"1006\" fetchpriority=\"high\" alt=\"Modello 3D di una clinica a due piani, tagliato per mostrare struttura, canali, tubi e luci\"><div class=\"L arc\"><img class=\"ly\" data-n=\"arc\" alt=\"\"><canvas width=\"820\" height=\"516\" aria-hidden=\"true\"></canvas><button type=\"button\" class=\"lb\" data-n=\"arc\" aria-pressed=\"false\" tabindex=\"-1\">Architettura<i></i></button></div><div class=\"L str\"><img class=\"ly\" data-n=\"str\" alt=\"\"><canvas width=\"820\" height=\"516\" aria-hidden=\"true\"></canvas><button type=\"button\" class=\"lb\" data-n=\"str\" aria-pressed=\"false\" tabindex=\"-1\">Struttura<i></i></button></div><div class=\"L mep\"><img class=\"ly\" data-n=\"mep\" alt=\"\"><canvas width=\"820\" height=\"516\" aria-hidden=\"true\"></canvas><button type=\"button\" class=\"lb\" data-n=\"mep\" aria-pressed=\"false\" tabindex=\"-1\">Impianti<i></i></button></div></div><a class=\"b3d\" href=\"it/model/#2t9idiDlv0ZBWxqSNhKbbs\" tabindex=\"-1\" aria-hidden=\"true\"></a><svg class=\"call\" aria-hidden=\"true\" focusable=\"false\"></svg><div class=\"card3\" id=\"heroCard\" aria-live=\"polite\"></div>", "#heroLay": "<button type=\"button\" class=\"lay\" aria-expanded=\"false\" aria-controls=\"heroPic\" aria-label=\"Mostra l’edificio a strati\" title=\"Mostra l’edificio a strati\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 4.500-9 4.500-9-4.500z\"/><path d=\"M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500\"/></svg></button>"});
 Object.assign(IT_STATIC, {"#topics":"<div class=\"row\"><button type=\"button\" data-t=\"0\" aria-expanded=\"false\" aria-controls=\"tp0\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M9 5.500h18l7 7V24M9 5.500v33h13.500M27 5.500v7h7M14.500 17.500h14M14.500 22.500h9M14.500 27.500h7\"/><path class=\"h\" d=\"M36 31a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM28 35.500v5.500l3-2 3 2v-5.500\"/></svg><span>Certificazioni</span></button><button type=\"button\" data-t=\"1\" aria-expanded=\"false\" aria-controls=\"tp1\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M22 11.500v25M22 11.500C18.500 9.300 13 8.500 5.500 8.500v25c7.500 0 13 .8 16.500 3 3.500-2.200 9-3 16.500-3v-25c-7.500 0-13 .8-16.500 3zM10 15.500h7M10 20.500h7M10 25.500h7\"/><path class=\"h\" d=\"M27.500 16.500v10l8-5z\"/></svg><span>Corsi</span></button><button type=\"button\" data-t=\"2\" aria-expanded=\"false\" aria-controls=\"tp2\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M5.500 7.500h33v29h-33zM5.500 13.500h33M22 17l8 4.500v8.500l-8 4.500-8-4.500v-8.500zM14 21.500l8 4.500 8-4.500M22 26v8.500\"/><path class=\"h\" d=\"M9 10.500h2M14 10.500h2M19 10.500h2\"/></svg><span>Software e strumenti</span></button></div><div class=\"tp fold2\"><div id=\"tp0\"><h2 class=\"sr\">Certificazioni</h2><p class=\"tq\">Una certificazione è facoltativa. Che cosa vuoi dimostrare?</p><div class=\"ops\"><div class=\"o\"><button type=\"button\" data-o aria-expanded=\"false\" aria-controls=\"tc0\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M22 7.500l12.500 7.200v14.600L22 36.500 9.500 29.300V14.700zM9.500 14.700L22 22l12.500-7.300M22 22v14.500\"/><path class=\"h\" d=\"M19.500 19.500h5v5h-5z\"/></svg><b>buildingSMART e IFC</b><svg width=\"16\" height=\"11\" viewBox=\"0 0 16 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 2l6 6 6-6\"/></svg><small>Vuoi dimostrare le basi dell’openBIM.</small></button><div class=\"fold2\"><div id=\"tc0\"><ul class=\"lk\"><li><a href=\"https://www.ibimi.it/certificazione/badge-entry-level/\" target=\"_blank\" rel=\"noopener\"><span>Entry Level<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Badge gratuito, con esame online</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://education.buildingsmart.org/foundation/\" target=\"_blank\" rel=\"noopener\"><span>Foundation<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Certificazione della persona, sulle basi</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://education.buildingsmart.org/openbim-practitioner/\" target=\"_blank\" rel=\"noopener\"><span>openBIM Practitioner<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Pagina ufficiale di buildingSMART</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li></ul></div></div></div><div class=\"o\"><button type=\"button\" data-o aria-expanded=\"false\" aria-controls=\"tc1\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M14 6.500h15l5.500 5.500v19H14zM29 6.500V12h5.500M9.500 11.500v25H29M19 16.500h10M19 21h10\"/><path class=\"h\" d=\"M19 25.500h6\"/></svg><b>ISO 19650</b><svg width=\"16\" height=\"11\" viewBox=\"0 0 16 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 2l6 6 6-6\"/></svg><small>Coordini, o lavori con team internazionali.</small></button><div class=\"fold2\"><div id=\"tc1\"><ul class=\"lk\"><li><a href=\"https://plannerly.com/courses/expert/\" target=\"_blank\" rel=\"noopener\"><span>ISO 19650 Expert, Plannerly<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Corso gratuito, in inglese</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/\" target=\"_blank\" rel=\"noopener\"><span>Parte 1 Fundamentals, BSI<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Corso in inglese, 600 £ più IVA (visto il 27 dic 2026, durante un’offerta)</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://bregroup.com/services/standards/information-management/iso-19650-individuals\" target=\"_blank\" rel=\"noopener\"><span>BRE<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Certifica la persona; prezzo su richiesta</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"it/iso-19650/\"><span>Che cosa dice la ISO 19650</span><small>La nostra guida, in parole semplici</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li></ul></div></div></div><div class=\"o\"><button type=\"button\" data-o aria-expanded=\"false\" aria-controls=\"tc2\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M6.500 37.500v-6l5.500-4.500h11l5.500 4.500v6zM11.500 13.500h12v5.500a6 6 0 0 1-12 0zM9 13.500h17M14.500 13.500v-4h6v4\"/><path class=\"h\" d=\"M29 17.500l3.500 3.500 6.500-7.500\"/></svg><b>UNI 11337-7</b><svg width=\"16\" height=\"11\" viewBox=\"0 0 16 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 2l6 6 6-6\"/></svg><small>Vuoi una prova del tuo ruolo BIM in Italia.</small></button><div class=\"fold2\"><div id=\"tc2\"><ul class=\"lk\"><li><a href=\"it/quale-certificazione-bim/#uni\"><span>Quale ruolo fa per te?</span><small>Specialist, Coordinator, Manager, CDE Manager</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://www.certificazioneprofessionistibim.it/tariffario/\" target=\"_blank\" rel=\"noopener\"><span>Tariffe di GCERTI<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Da 450 a 1.000 €, poi 100–200 € all’anno, più IVA</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://www.nqa.com/getmedia/9758cd0b-fcbb-49ac-b500-bb25cd7d578b/RP01_REGOL-TECNICO-certificazione-persone-BIM-rev-15.pdf\" target=\"_blank\" rel=\"noopener\"><span>Regole d’esame, NQA Italia<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Chi può candidarsi e come funziona l’esame</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://www.tuvsud.com/it-it/servizi/certificazione-del-personale/figure-professionali-bim-uni-11337-7\" target=\"_blank\" rel=\"noopener\"><span>TÜV Italia<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Ente di certificazione</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://www.icmq.it/certificazione-personale/esperti-bim.php\" target=\"_blank\" rel=\"noopener\"><span>ICMQ<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>Ente di certificazione</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"https://www.accredia.it/servizio-accreditato/professionisti-bim/\" target=\"_blank\" rel=\"noopener\"><span>Verifica un ente su Accredia<span class=\"sr\"> (si apre in una nuova scheda)</span></span><small>È accreditato per il tuo ruolo?</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li></ul></div></div></div><div class=\"o\"><button type=\"button\" data-o aria-expanded=\"false\" aria-controls=\"tc3\"><svg class=\"li\" viewBox=\"0 0 44 44\" aria-hidden=\"true\"><path d=\"M5.500 7.500h33v24h-33zM15.500 37.500h13M22 31.500v6M22 12.500l7 4v7l-7 4-7-4v-7zM15 16.500l7 4M22 20.500v7\"/><path class=\"h\" d=\"M22 20.500l7-4\"/></svg><b>Autodesk (Revit)</b><svg width=\"16\" height=\"11\" viewBox=\"0 0 16 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 2l6 6 6-6\"/></svg><small>Vuoi dimostrare che usi bene il software.</small></button><div class=\"fold2\"><div id=\"tc3\"><ul class=\"lk\"><li><a href=\"it/quale-certificazione-bim/\"><span>Confrontala con le altre</span><small>Esame in inglese, vale 3 anni, 200 $ di listino</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li></ul></div></div></div></div><p class=\"tmore\"><a href=\"it/quale-certificazione-bim/\">Non sai quale? Rispondi a tre domande<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a><a href=\"#ref/cert\">Tutte le certificazioni<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></p></div></div><div class=\"tp fold2\"><div id=\"tp1\"><h2 class=\"sr\">Corsi</h2><p class=\"tq\">Un elenco controllato, con opzioni gratuite.</p><ul class=\"lk\"><li><a href=\"#plan/courses\"><span>Tutti i corsi</span><small>Per competenza, con livello, lingua, costo e durata.</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"it/lavoro-bim/\"><span>Che cosa chiedono le aziende italiane?</span><small id=\"homeJobsP\">Software, norme ed esperienza contati negli annunci pubblici.</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li><li><a href=\"it/consulente-bim/\"><span>Posso lavorare nel BIM senza modellare sempre?</span><small>Che cosa fa un consulente BIM e come arrivarci.</small><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></li></ul></div></div><div class=\"tp fold2\"><div id=\"tp2\"><h2 class=\"sr\">Software e strumenti</h2><p class=\"tq\">Che lavoro ripetitivo vuoi evitare?</p><div class=\"kt\"><button type=\"button\" data-kd=\"0\" aria-pressed=\"true\">Plugin</button><button type=\"button\" data-kd=\"1\" aria-pressed=\"false\">Nel tuo software</button><button type=\"button\" data-kd=\"2\" aria-pressed=\"false\">Programmi a sé</button></div><div class=\"tkd\"><p><b class=\"kh\">Plugin. </b>Li aggiungi a Revit o a un altro programma.</p><ul class=\"tls\"><li><b>DiRootsOne</b><span>Ti evita di creare tavole e rinumerare un elemento alla volta.</span><em>Gratuito</em></li><li><b>pyRevit 7.1</b><span>Ti evita di controllare le impostazioni della vista una a una per trovare un elemento che non si vede.</span><em>Gratuito</em></li><li><b>IFC exporter for Revit 2027</b><span>Ti evita di correggere a mano gli stessi errori di esportazione prima di ogni consegna.</span><em>Gratuito</em></li></ul></div><div class=\"tkd\" hidden><p><b class=\"kh\">Nel tuo software. </b>Niente da installare, se hai la versione giusta.</p><ul class=\"tls\"><li><b>Tag by Example</b><span>Ti evita di reimpostare le opzioni delle etichette.</span><em>Incluso</em></li><li><b>MEP Sizing Calculator</b><span>Ti evita di dimensionare con tabelle esterne o fogli di calcolo.</span><em>Incluso</em></li><li><b>Isolate Annotations</b><span>Ti evita di selezionare per errore muri o tubi mentre sposti le etichette.</span><em>Incluso</em></li></ul></div><div class=\"tkd\" hidden><p><b class=\"kh\">Programmi a sé. </b>Lavorano accanto al software di modellazione.</p><ul class=\"tls\"><li><b>Solibri</b><span>Ti evita di riesportare in IFC prima di ogni controllo interno.</span><em>A pagamento</em></li><li><b>IDEA StatiCa Checkbot</b><span>Ti evita di reinserire a mano ogni collegamento in acciaio.</span><em>Gratuito</em></li><li><b>DIALux evo 14</b><span>Ti evita di ricalcolare tutto l’edificio dopo aver cambiato un solo locale.</span><em>Gratuito</em></li></ul></div><p>Qualche esempio dal sito. Non li abbiamo installati né provati.</p><p class=\"tmore\"><a href=\"#new/tools\">Vedi tutti gli strumenti<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a></p></div></div>"});
 Object.assign(IT_STATIC, {"#nlGo": "<a class=\"btn2 go\" id=\"nlBtn\" href=\"https://f4856fb9.sibforms.com/serve/MUIFAEXo8ZymHUhnElCF613j-G0whV615uthHXTaQ5oHB_ywNmY2RytVjCXfbaTMRBfvAGxcdlJD35VWU5ibwGNQrcUqolus3E60wey1qMJ9gTjPh5WJUKAsH-oEobI1hD_RdH9X0CNJgciDwL__ZnB4k4Zo8tfy1jsj6JAl1rBFDzwSzmkD_b0R4jJwaD9yYiLYTnDRWVfuwLBqqg==\" target=\"_blank\" rel=\"noopener\">Iscriviti</a>"});
 Object.assign(IT_STATIC, {"#byLine": "<img src=\"mahsa-moradian-round.jpg\" width=\"48\" height=\"48\" loading=\"lazy\" alt=\"Mahsa Moradian\"><p>Creato da Mahsa Moradian, partendo dalla mia ricerca di che cosa imparare adesso. <a href=\"#about/story\">Leggi la mia storia</a></p>", "#heroTap": "Un vero modello BIM", "#heroGo": "<a class=\"btn2\" href=\"it/model/#2t9idiDlv0ZBWxqSNhKbbs\">Esplora il modello 3D</a>", "#heroTip": "Tocca un elemento per vedere i suoi dati", "#heroCap": "Modello IFC: <a href=\"https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic\" target=\"_blank\" rel=\"noopener\">Medical-Dental Clinic</a>, buildingSMART, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, modificato"});
@@ -82,6 +82,64 @@ function syncGoals(){
   g.replaceChildren(...goalOpts.filter(o => goalOf(role, o.value, level) === o.value)); g.value = v;
   const y = $('#sys'), own = SYS_OF[role] || [], was = own.includes(y.value) ? y.value : 'all';
   y.replaceChildren(...['all'].concat(own).map(k => new Option(k === 'all' ? (role === 'spec' ? tr('All / not sure','Tutte / non so') : tr('All / not sure','Tutti / non so')) : tr(...(role === 'spec' ? SPEC_DISC_L[k] : MEP_SYS[k].l)), k))); y.value = was;
+  ddSync();
+}
+// The lists of the form. One button and one list are drawn over each select; the select stays in the page and keeps the value, so the rest of the form does not know about them.
+// A list always opens downward, joined to its field; when the window is too short the page scrolls just enough
+const DD = ['role','level','sys','goal'], DD_TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500 9.500-10.500"/></svg>';
+let ddOpen = '';
+const ddBtn = k => document.getElementById('dd-' + k), ddList = k => document.getElementById('ddl-' + k);
+function ddSync(){
+  if (typeof document === 'undefined' || !document.getElementById || !ddBtn('role')) return;
+  DD.forEach(k => { const s = $('#' + k), b = ddBtn(k), l = ddList(k), o = [...s.options], key = o.map(x => x.value + x.text).join('|');
+    b.firstElementChild.textContent = o[s.selectedIndex] ? o[s.selectedIndex].text : '';
+    if (l.dataset.key !== key) { l.dataset.key = key; l.innerHTML = o.map(x => `<li role="option" tabindex="-1" data-v="${esc(x.value)}"><span>${esc(x.text)}</span>${DD_TICK}</li>`).join(''); }
+    [...l.children].forEach((x, i) => x.setAttribute('aria-selected', String(i === s.selectedIndex))); });
+}
+function ddClose(focus){
+  const k = ddOpen; if (!k) return; ddOpen = '';
+  ddBtn(k).setAttribute('aria-expanded', 'false'); ddList(k).classList.remove('op');
+  if (focus) ddBtn(k).focus({preventScroll: true});
+}
+function ddPlace(k){ const p = $('#pick').getBoundingClientRect(), q = ddBtn(k).getBoundingClientRect(), t = ddList(k).style; t.left = q.left - p.left + 'px'; t.width = q.width + 'px'; t.top = q.bottom - p.top - 1 + 'px'; ddList(k).classList.toggle('nar', q.width < 200); }
+function ddShow(k){
+  if (ddOpen === k) return; ddClose();
+  const b = ddBtn(k), l = ddList(k), calm = matchMedia('(prefers-reduced-motion:reduce)').matches; ddOpen = k;
+  ddPlace(k); l.style.cssText += `max-height:${Math.max(180, innerHeight - b.offsetHeight - 24)}px`;
+  b.setAttribute('aria-expanded', 'true'); l.classList.add('op');
+  const over = b.getBoundingClientRect().bottom + l.offsetHeight + 12 - innerHeight;
+  if (over > 0) scrollBy({top: over, behavior: calm ? 'auto' : 'smooth'});
+  (l.querySelector('[aria-selected=true]') || l.firstElementChild).focus({preventScroll: true});
+}
+function ddPick(k, li){
+  const s = $('#' + k), had = s.value; s.value = li.dataset.v;
+  [...li.parentElement.children].forEach(x => x.setAttribute('aria-selected', String(x === li))); // the tick is seen while the list folds
+  ddClose(true); if (s.value !== had) s.dispatchEvent(new Event('change', {bubbles: true}));
+}
+function ddMake(){
+  if (typeof document === 'undefined' || !document.createElement) return;
+  DD.forEach(k => { const s = $('#' + k), w = s.closest('label'); if (!w) return;
+    const b = document.createElement('button'), l = document.createElement('ul');
+    b.type = 'button'; b.className = 'dd'; b.id = 'dd-' + k; b.innerHTML = `<span id="ddv-${k}"></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500l5 5 5-5"/></svg>`;
+    [['aria-haspopup','listbox'],['aria-expanded','false'],['aria-controls','ddl-' + k],['aria-labelledby',`l-${k} ddv-${k}`]].forEach(x => b.setAttribute(...x));
+    l.className = 'ddl'; l.id = 'ddl-' + k; l.setAttribute('role', 'listbox'); l.setAttribute('aria-labelledby', 'l-' + k);
+    s.tabIndex = -1; s.setAttribute('aria-hidden', 'true'); w.classList.add('ddw'); s.after(b); w.after(l);
+    b.addEventListener('click', e => { e.preventDefault(); ddOpen === k ? ddClose() : ddShow(k); });
+    b.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); ddShow(k); } });
+    s.addEventListener('focus', () => b.focus());
+    l.addEventListener('click', e => { const li = e.target.closest('li'); if (li) ddPick(k, li); });
+    let typed = '', at = 0;
+    l.addEventListener('keydown', e => { const o = [...l.children], i = o.indexOf(document.activeElement), go = {ArrowDown: Math.min(i + 1, o.length - 1), ArrowUp: Math.max(i - 1, 0), Home: 0, End: o.length - 1}[e.key];
+      if (go !== undefined) { e.preventDefault(); o[go].focus(); }
+      else if ((e.key === 'Enter' || (e.key === ' ' && !(typed && e.timeStamp - at < 600 && o.some(x => x.textContent.toLowerCase().startsWith(typed + ' '))))) && i >= 0) { e.preventDefault(); ddPick(k, o[i]); }
+      else if (e.key === 'Escape') { e.preventDefault(); ddClose(true); }
+      else if (e.key === 'Tab') ddClose(true); // the focus goes on from the field
+      else if (e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) { typed = (e.timeStamp - at < 600 ? typed : '') + e.key.toLowerCase(); at = e.timeStamp; const f = o.find(x => x.textContent.toLowerCase().startsWith(typed)) || o.find(x => x.textContent.toLowerCase().includes(' ' + typed)); if (f) f.focus(); } });
+  });
+  document.addEventListener('pointerdown', e => { if (ddOpen && !e.target.closest('#dd-' + ddOpen + ',#ddl-' + ddOpen)) ddClose(); });
+  document.addEventListener('focusin', e => { if (ddOpen && !e.target.closest('#dd-' + ddOpen + ',#ddl-' + ddOpen)) ddClose(); });
+  addEventListener('resize', () => { if (ddOpen) ddPlace(ddOpen); });
+  ddSync();
 }
 // Work experience needed before a UNI 11337-7 exam: general technical work and BIM work. "now" is one certification body's rules (NQA Italia, RP01 rev. 15);
 // "draft" is the revision UNI1613830, not in force. Update both when the new standard is published
@@ -2074,13 +2132,13 @@ function renderPlan(list, st){
   $('#planSave').innerHTML = !ROAD ? `<h3>${tr('Make it your to-do list','Fanne la tua lista')}</h3>${isExample() ? `<p>${tr('This is an example for a','Questo è un esempio per')} ${esc(RL(st.role))}. <a href="#start"><b>${tr('Choose your role first','Scegli prima il tuo ruolo')}</b></a>.</p>` : ''}<p>${tr('Save the plan and get your own page. Tick what you finish, take out what you already know, and the list updates itself.','Salva il piano e ricevi una pagina tua. Spunta quello che finisci, togli quello che sai già, e la lista si aggiorna da sola.')}</p>${ids.length ? `<button type="button" class="btn" data-road="start">${tr('Save my plan','Salva il mio piano')}</button>` : ''}<p class="small">${tr('No account. It stays in this browser.','Senza account. Resta in questo browser.')}</p>`
     : here ? `<h3>${tr('You saved this plan','Hai salvato questo piano')}</h3><p>${esc(roadCount())}.</p><a class="btn" href="#mine">${openL}</a>`
     : `<h3>${tr('You saved another plan','Hai salvato un altro piano')}</h3><p>${esc(profileL(ROAD))}. ${tr('If you save this one, it takes its place. What you ticked stays.','Se salvi questo, ne prende il posto. Quello che hai spuntato resta.')}</p><button type="button" class="btn" data-road="start">${tr('Save this plan instead','Salva questo piano')}</button><p class="small"><a href="#mine">${openL}</a></p>`;
-  // the news comes after the plan or the list, never before it; changed standards open a senior's plan, and follow the list once it is saved
-  $(ROAD && here ? '#mineEnd' : '#planNews').append($('#sinceBox')); $(ROAD && here ? '#mineEnd' : '#planTop').append($('#stdBox'));
+  // the news comes after the plan or the list, never before it; so do the updates of the standards
+  $(ROAD && here ? '#mineEnd' : '#planNews').append($('#sinceBox')); $(ROAD && here ? '#mineEnd' : '#planStd').append($('#stdBox'));
   $('#planEnd').innerHTML = !ids.length ? '' : ROAD && here ? `<a class="btn" href="#mine">${openL}</a>` : `<button type="button" class="btn" data-road="start">${ROAD ? tr('Save this plan instead','Salva questo piano') : tr('Save my plan','Salva il mio piano')}</button><span class="small muted">${tr('No account. It stays in this browser.','Senza account. Resta in questo browser.')}</span>`;
   document.querySelectorAll('.psub a[data-s=saved]').forEach(a => { a.textContent = ROAD ? tr('Saved plan','Piano salvato') : tr('Save plan','Salva piano'); a.setAttribute('href', ROAD && here ? '#mine' : '#plan/saved'); });
   const tab = $('.tabs a[data-v=plan]'); if (tab) tab.setAttribute('href', ROAD ? '#mine' : '#plan');
 }
-// "Save / open on another device", at the top of the plan and of the to-do list. The link is made here and goes only where the visitor sends it.
+// "Save / open on another device", at the end of the plan and of the to-do list. The link is made here and goes only where the visitor sends it.
 // A plan that is not saved here gets a link too; only the link of the saved plan is remembered (ROAD.sent), to say when it is out of date
 let sendOpen = false, sendRoad = null, sendMsg = '';
 function renderSend(){
@@ -2299,21 +2357,20 @@ document.addEventListener('click', e => { if (!e.target.closest('[data-news]')) 
 document.addEventListener('toggle', e => { if (e.target.id === 'sinceMore') sinceOpen = e.target.open; }, true);
 // The name of a skill without its explanation in brackets
 const plainName = t => t.topic.replace(/ \([^)]*\)$/, '');
-// Seniors already use these standards, so their plan opens with what changed in them (nextCheck in radar.json).
-// It is folded once there is something more personal to show: a started road or news since the last visit
+// Seniors already use these standards: one folded line after the last step says what changed in them (std in radar.json: date, sentence, source).
+// What to do about it (nextCheck) is on the page of the skill
 function renderStandards(st){
   const box = $('#stdBox'); if (!box) return;
-  const ts = st.level === 'senior' && !isExample() ? DATA.topics.filter(t => REVIEW.has(t.id) && t.nextCheck) : [];
+  const ts = st.level === 'senior' && !isExample() ? DATA.topics.filter(t => REVIEW.has(t.id) && t.std) : [];
   if (!ts.length) { box.innerHTML = ''; return; }
-  const h = tr('What changed in the standards you use','Cosa è cambiato nelle norme che usi'), text = t => `${esc(nextL(t, 'nextCheck'))} <a href="#skill/${esc(t.id)}">${tr('Sources','Fonti')}<span class="sr">: ${esc(t.topic)}</span></a>`,
-    ul = `<ul>${ts.map(t => PHONE.matches ? `<li><details><summary>${esc(plainName(t))}</summary><p>${text(t)}</p></details></li>` : `<li><p><b>${esc(plainName(t))}.</b> ${text(t)}</p></li>`).join('')}</ul>`;
-  box.innerHTML = ROAD ? `<details class="crank"><summary>${h}</summary><div class="since std">${ul}</div></details>` : `<section class="since std" aria-labelledby="stdT"><h3 id="stdT">${h}</h3>${ul}</section>`;
+  const link = ([n, u]) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(n)}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a>`;
+  box.innerHTML = `<details class="crank stdup"><summary>${tr(`Standards updates (${ts.length}), for reference`,`Aggiornamenti norme (${ts.length}), da consultare`)}</summary><div class="since std"><p>${tr('These are standards and a law, not certificates.','Sono norme e una legge, non certificazioni.')}</p><ul>${ts.map(t => `<li><p><b>${esc(t.std.name || plainName(t))}</b> · ${esc(fmtDate(t.std.date))}<br>${esc(itOf(t.std, 'text'))}<br>${tr('Source:','Fonte:')} ${link(t.std.source)} · <a href="#skill/${esc(t.id)}">${tr('What to check','Che cosa verificare')}<span class="sr">: ${esc(t.topic)}</span></a></p></li>`).join('')}</ul></div></details>`;
 }
 function renderSince(list, st){
   const box = $('#sinceBox'), line = $('#startNew'); if (!box || !line) return;
   const ready = !!VISIT && !!VISIT.base && !isExample();
   if (!ready) { box.innerHTML = ''; line.hidden = true; return; }
-  const mine = roadHere(st); mine ? $('#roadBar').after(line) : $('#planTop').prepend(line); // on My to-do list, between the progress line and "Do this now", or at the top of the plan
+  const mine = roadHere(st); mine ? $('#roadBar').after(line) : $('#planNews').prepend(line); // on My to-do list, between the progress line and "Do this now"; on the plan, after the steps
   const ids = mine ? ROAD.ids : planIds(list, st), news = newsFor(list, st, ids), day = esc(visitDay()), name = id => (list.find(t => t.id === id) || {topic: id}).topic;
   line.hidden = !news.length;
   line.innerHTML = news.length ? `<a href="#${mine ? 'mine' : 'plan/road'}" data-news>${tr(`${news.length} ${news.length === 1 ? 'thing' : 'things'} changed for your role`, news.length === 1 ? '1 novità per il tuo ruolo' : news.length + ' novità per il tuo ruolo')}</a><span class="sd"> ${tr(`since your last visit (${day})`, `dalla tua ultima visita (${day})`)}</span>` : '';
@@ -2334,65 +2391,94 @@ function reviewDates(){
   const c = DATA.changes.filter(x => x.kind === 'Correction').map(x => x.date).sort().pop();
   return fmtDate(DATA.lastReview) + (c && c !== DATA.lastReview ? ` · ${tr('last correction','ultima correzione')} ${fmtDate(c)}` : '');
 }
-// The building of the first page: three layers of one model. A tap opens them, a tap on a layer or its name brings it forward, Escape or a tap outside closes. The pictures of the layers load only when needed
-const BLD = ['mep','str','arc'], BPOS = [0, 2, 3]; // MEP stands twice as far from the structure as the structure from the architecture
-let bldPause = 0;
-let bldW = 0;
+// The building of the first page: one IFC model in three layers. States of #heroPic: closed; "xo hold" = architecture down, structure and MEP still together; "xo" = three layers; "dat" = one part is lit and its card is shown.
+// pictures/clinic-parts-*.json say which part of the model stands at each pixel of the layer pictures, and its data as the model page shows them (values from the IFC file)
+const BLD = ['mep','str','arc'], BEAM = '2t9idiDlv0ZBWxqSNhKbZv', PARTS = {}, bldCalm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+const PART_IT = {'Type name': 'Nome tipo', 'IFC class': 'Classe IFC', 'Level (in IFC)': 'Livello (in IFC)', Material: 'Materiale', System: 'Sistema', 'Section depth (d)': 'Altezza della sezione (d)'};
+const PART_L = {IfcBeam:['Beam','Trave'],IfcColumn:['Column','Pilastro'],IfcFooting:['Footing','Fondazione'],IfcWallStandardCase:['Wall','Muro'],IfcWall:['Wall','Muro'],IfcSlab:['Slab','Solaio'],IfcRoof:['Roof','Copertura'],IfcRailing:['Railing','Parapetto'],IfcRampFlight:['Ramp','Rampa'],IfcStairFlight:['Stair flight','Rampa di scale'],IfcDoor:['Door','Porta'],IfcWindow:['Window','Finestra'],IfcMember:['Mullion or stringer','Montante o cosciale'],IfcPlate:['Curtain wall panel','Pannello di facciata'],IfcFurnishingElement:['Furniture','Arredo'],IfcBuildingElementProxy:['Electrical panel or other part','Quadro elettrico o altra parte'],IfcSanitaryTerminalType:['Sanitary fixture or accessory','Apparecchio o accessorio sanitario'],IfcElectricApplianceType:['Lift or appliance','Ascensore o apparecchio'],IfcDuctSegmentType:['Duct','Canale'],IfcDuctFittingType:['Duct fitting','Raccordo di canale'],IfcPipeSegmentType:['Pipe','Tubazione'],IfcPipeFittingType:['Pipe fitting','Raccordo di tubazione'],IfcAirTerminalType:['Air terminal','Terminale aria'],IfcAirTerminalBoxType:['Air terminal box','Cassetta terminale aria'],IfcFanType:['Fan','Ventilatore'],IfcChillerType:['Chiller','Refrigeratore'],IfcUnitaryEquipmentType:['Air handling unit','Unità di trattamento aria'],IfcPumpType:['Pump','Pompa'],IfcTankType:['Tank','Serbatoio'],IfcValveType:['Valve or tap','Valvola o rubinetto'],IfcTransformerType:['Transformer','Trasformatore'],IfcLightFixtureType:['Light fixture or switch','Apparecchio di illuminazione o interruttore'],IfcOutletType:['Outlet','Presa']};
+let bldT = [];
 function bldLoad(){ const s = matchMedia('(max-width:700px)').matches || innerWidth * devicePixelRatio <= 1300 ? '-820' : ''; return Promise.all([...document.querySelectorAll('#heroPic .ly')].map(i => { if (!i.getAttribute('src')) i.src = ROOT + 'pictures/clinic-layers-' + i.dataset.n + s + '.webp'; return i.decode().catch(() => {}); })); }
-function bldGeo(){ const b = $('#heroPic'), c = getComputedStyle(b), v = k => parseFloat(c.getPropertyValue(k)), W = b.clientWidth, sc = v('--sc'); return {W, h: W * 1204 / 1915, sc, gap: v('--gap'), x: W / 2 + W * v('--tx') / 100 - W * sc / 2}; }
-function layBuilding(open){
-  const b = $('#heroPic'); if (!(b.clientWidth > 0)) return; bldW = b.clientWidth;
-  clearTimeout(bldPause); b.classList.remove('wait');
-  if (open !== undefined) { b.classList.toggle('xo', open); if (!open) b.dataset.sel = ''; else if (!matchMedia('(prefers-reduced-motion:reduce)').matches) { b.classList.add('wait'); bldPause = setTimeout(() => b.classList.remove('wait'), 1450); } } // MEP leaves the structure after a pause of 1 s
-  const on = b.classList.contains('xo'), {W, h, sc, gap, x} = bldGeo(), full = h * sc * (1 + 3 * gap) + 4, tall = on ? Math.max(full, h) : h, top = on ? 0 : (tall - h) / 2, sel = on && b.dataset.sel || '';
-  b.style.height = tall + 'px'; $('#heroPic .box').style.top = top + 'px'; $('#heroPic .lay').style.bottom = top + 'px'; $('#heroPic .lay').setAttribute('aria-expanded', String(on)); b.classList.toggle('pk', !!sel);
-  $('#heroPic .ld').innerHTML = BLD.map((n, i) => { const y = (BPOS[i] * gap + .44) * sc * h; $('#heroPic .lb[data-n=' + n + ']').style.top = y - 36 + 'px'; return `<g data-n="${n}"><path d="M0 ${y + 6}H${x + W * sc * .045}"/></g>`; }).join('');
-  b.querySelectorAll('[data-n]').forEach(e => { e.classList.toggle('sel', e.dataset.n === sel); if (e.tagName === 'BUTTON') { e.tabIndex = on ? 0 : -1; e.setAttribute('aria-pressed', String(e.dataset.n === sel)); } });
+// the map of a layer: m[y * w + x] is the number of the part at that pixel, 0 is empty
+const bldParts = n => PARTS[n] = PARTS[n] || fetch(ROOT + 'pictures/clinic-parts-' + n + '.json').then(r => r.ok ? r.json() : Promise.reject()).then(d => { const m = new Uint16Array(d.w * d.h); let p = 0; for (let i = 0; i < d.r.length; i += 2) { m.fill(d.r[i], p, p + d.r[i + 1]); p += d.r[i + 1]; } return {...d, m}; }).catch(() => { PARTS[n] = null; return null; });
+const bldRows = (d, e) => { const o = []; for (let i = 2; i < e.length; i += 2) { const v = d.s[e[i + 1]]; o.push([LANG === 'it' ? PART_IT[d.s[e[i]]] || d.s[e[i]] : d.s[e[i]], LANG === 'it' && /^-?\d+\.\d+ \S+$/.test(v) ? v.replace('.', ',') : v]); } return o; };
+function bldStop(){ bldT.forEach(t => clearTimeout(t)); bldT = []; }
+function bldName(n){ const b = $('#heroPic'); b.dataset.sel = n; b.classList.toggle('pk', !!n); b.querySelectorAll('.L').forEach(l => { const on = l.classList.contains(n || '-'), t = l.querySelector('.lb'); l.classList.toggle('sel', on); t.setAttribute('aria-pressed', String(on)); }); }
+// how much larger the closed building is than one layer
+function bldFit(){ const b = $('#heroPic'), W = b.querySelector('.L').offsetWidth; if (W > 0) b.style.setProperty('--k', b.clientWidth / W); }
+addEventListener('resize', () => { bldFit(); bldLine(); });
+// back to the first position, or the three layers apart; step = the architecture leaves first
+function layBuilding(open, step){
+  const b = $('#heroPic'); bldStop(); bldData(); bldName(''); bldFit();
+  b.classList.toggle('xo', open); b.classList.toggle('hold', !!(open && step)); $('#heroLay .lay').setAttribute('aria-expanded', String(open)); b.querySelectorAll('.lb').forEach(l => { l.tabIndex = open ? 0 : -1; });
 }
-$('#heroPic').addEventListener('pointerenter', bldLoad, {once: true});
-$('#heroPic').addEventListener('keydown', e => { if (e.key === 'Escape' && $('#heroPic.xo')) { layBuilding(false); $('#heroPic .lay').focus(); } });
+// lights up part e of layer n; from a dot on it a thin line goes up and turns once, to a small card with its data. Without n all of it goes away. rows: the beam of the animation shows only these two
+let bldAt = null;
+function bldLine(){
+  const b = $('#heroPic'), c = $('#heroCard'), v = b.querySelector('.call'); if (!bldAt || !b.classList.contains('dat')) return;
+  const B = b.getBoundingClientRect(), q = b.querySelector('.L.' + bldAt.n + ' canvas').getBoundingClientRect(), x = q.left - B.left + bldAt.x / 820 * q.width, y = q.top - B.top + bldAt.y / 516 * q.height, side = innerWidth > 700, left = x > B.width / 2;
+  c.style.cssText = side ? '' : (left ? `right:${B.width - x + 14}px;max-width:${x - 14}px` : `left:${x + 14}px;max-width:${B.width - x - 14}px`);
+  if (!side) for (let r = [...c.querySelectorAll('dl>div')]; c.offsetHeight > 100 && r.length > 1; ) { const k = r.slice(1).sort((p, q) => q.textContent.length - p.textContent.length)[0]; k.remove(); r = r.filter(z => z !== k); } // the longest value makes room on a phone; the 3D page has all of them
+  const h = side ? 24 : c.offsetTop + c.offsetHeight / 2, X = side ? c.offsetLeft : left ? x - 14 : x + 14;
+  if (!v.firstChild) v.innerHTML = '<path pathLength="1"/><circle r="3"/>'; // after a change of the window size the same line moves, it is not drawn again
+  v.firstChild.setAttribute('d', `M${x} ${y}V${h}H${X}`); v.lastChild.setAttribute('cx', x); v.lastChild.setAttribute('cy', y);
+}
+function bldData(n, d, e, title, slow, rows){
+  const b = $('#heroPic'), go = $('#heroGo a'), c = $('#heroCard'); b.classList.toggle('dat', !!n);
+  if (!n) { bldAt = null; c.classList.remove('one'); return; }
+  bldName(''); b.querySelectorAll('.L canvas').forEach(x => x.getContext('2d').clearRect(0, 0, 820, 516));
+  const x = b.querySelector('.L.' + n + ' canvas').getContext('2d'), im = x.createImageData(820, 516), k = d.e.indexOf(e) + 1; let size = 0, sx = 0, sy = 0;
+  for (let i = 0; i < d.m.length; i++) if (d.m[i] === k) { size++; sx += i % 820; sy += i / 820 | 0; }
+  sx /= size; sy /= size; let near = 1e9; bldAt = {n};
+  for (let i = 0; i < d.m.length; i++) if (d.m[i] === k) { const z = (i % 820 - sx) ** 2 + ((i / 820 | 0) - sy) ** 2; if (z < near) { near = z; bldAt.x = i % 820; bldAt.y = i / 820 | 0; } } // the dot stands on the part, close to its middle
+  const r = size < 60 ? 6 : size < 1500 ? 2 : 1; // a thin part gets a wider edge, to be seen on a phone
+  for (let i = 0; i < d.m.length; i++) if (d.m[i] === k) for (let v = -r; v <= r; v++) for (let u = -r; u <= r; u++) { const q = i + v * 820 + u; if (q >= 0 && q < d.m.length) im.data.set([233, 240, 250, 255], q * 4); }
+  x.putImageData(im, 0, 0);
+  c.classList.toggle('one', !!slow); b.classList.remove('dat'); void b.offsetWidth; b.classList.add('dat'); // the line is drawn again for each part
+  c.innerHTML = (title ? `<h3>${esc(title)}</h3>` : '') + `<dl>${(rows || bldRows(d, e)).map(([a, v], i) => `<div style="--n:${i}"><dt>${esc(a)}:</dt> <dd>${esc(v)}</dd></div>`).join('')}</dl>`;
+  b.querySelector('.call').innerHTML = ''; bldLine();
+  go.href = go.getAttribute('href').replace(/#.*/, '#' + e[0]); // the 3D page opens on the same part
+}
+// the part under a tap, or the nearest one within 10 px: thin pipes and columns are hard to hit
+async function bldTap(ev){
+  const b = $('#heroPic'), box = b.getBoundingClientRect(), hit = BLD.map(n => { const r = b.querySelector('.L.' + n + ' canvas').getBoundingClientRect(); return {n, x: (ev.clientX - r.left) / r.width * 820, y: (ev.clientY - r.top) / r.height * 516, k: 820 / r.width}; }).filter(q => q.x > -40 && q.x < 860 && q.y > -40 && q.y < 556);
+  let best = null;
+  for (const q of hit) { const d = await bldParts(q.n); if (!d) continue; const R = Math.ceil(10 * q.k), X = Math.round(q.x), Y = Math.round(q.y);
+    for (let v = -R; v <= R; v++) for (let u = -R; u <= R; u++) { const px = X + u, py = Y + v, s = (u * u + v * v) / q.k / q.k; if (px < 0 || py < 0 || px >= 820 || py >= 516 || s > 100 || (best && s >= best.s)) continue; const w = d.m[py * 820 + px]; if (w) best = {s, n: q.n, d, e: d.e[w - 1]}; } }
+  if (!b.classList.contains('xo')) return;
+  if (best) bldData(best.n, best.d, best.e, tr(...(PART_L[best.e[1]] || [best.e[1], best.e[1]]))); else { bldData(); bldName(''); }
+}
+$('#heroPic').addEventListener('pointerenter', () => { bldLoad(); BLD.forEach(bldParts); }, {once: true});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && e.target.closest && e.target.closest('.b3') && $('#heroPic.xo')) { layBuilding(false); $('#heroLay .lay').focus(); } });
 document.addEventListener('click', async e => {
-  const b = $('#heroPic'), on = b.classList.contains('xo');
-  if (!e.target.closest('#heroPic')) { if (on && !e.target.closest('#heroCap')) layBuilding(false); return; }
-  if (e.target.closest('.b3d')) return; // the picture opens the model page
-  if (e.target.closest('.lay')) { bldTurnEnd(); if (on) return layBuilding(false); await bldLoad(); return layBuilding(true); }
-  if (!on) return;
-  let n = (e.target.closest('.lb') || {dataset: {}}).dataset.n;
-  if (!n) { const {W, h, sc, gap, x} = bldGeo(), q = b.getBoundingClientRect(), px = (e.clientX - q.left - x) / (W * sc); if (px >= 0 && px <= 1) n = BLD.map((k, i) => [k, Math.abs((e.clientY - q.top - BPOS[i] * gap * sc * h) / (h * sc) - .5)]).filter(k => k[1] < .4).sort((p, q) => p[1] - q[1]).map(k => k[0])[0]; }
-  if (!n) return layBuilding(false);
-  b.dataset.sel = b.dataset.sel === n ? '' : n; layBuilding();
+  const b = $('#heroPic'), on = b.classList.contains('xo'), lay = e.target.closest('#heroLay');
+  if (lay) { b.style.setProperty('--d', '.7s'); if (on) return layBuilding(false); await bldLoad(); layBuilding(true, !bldCalm()); bldT.push(setTimeout(() => b.classList.remove('hold'), 700)); return; }
+  if (!e.target.closest('#heroPic') || e.target.closest('.b3d') || !on || e.target.closest('.card3')) return; // the closed picture opens the model page
+  if (bldT.length) { bldStop(); b.style.setProperty('--d', '0s'); b.classList.remove('hold'); b.querySelectorAll('.L').forEach(l => l.getAnimations({subtree: true}).forEach(x => x.finish())); }
+  const l = e.target.closest('.lb'); if (l) { const n = b.dataset.sel === l.dataset.n ? '' : l.dataset.n; bldData(); return bldName(n); }
+  bldTap(e);
 });
-// The building shows by itself that it is a model: once per visit, when it comes into view, about 4 s. Structure and MEP rise together out of the architecture, a pause of 1 s, then MEP rises from the structure; the parts then stay apart.
-// Later in the same visit and with "reduce motion" the parts are apart from the start. Four pictures of the same view, moved over each other; the model page is not loaded for it. The style sheet holds the end position (.tn).
-// The values of the tag are those of the IFC file: beam 2t9idiDlv0ZBWxqSNhKbbs, material "Metal - Steel - 345 MPa", Length 7.6 m.
-let turnStop = null;
-function bldTurnEnd(){ if (turnStop) turnStop(); }
-async function bldTurn(move){
-  const b = $('#heroPic'), full = $('#heroPic .full'), d = document.createElement('div'), pics = ['base','frame','mep','beam'].map(n => { const i = document.createElement('img'); i.alt = ''; i.src = ROOT + 'pictures/clinic-part-' + n + '.webp'; i.className = n; return i; });
-  try { await Promise.all(pics.map(i => i.decode())); } catch(e) { return; }
-  d.className = 'tn'; d.setAttribute('aria-hidden', 'true'); d.append(...pics); full.before(d); b.classList.add('sep');
-  if (!move || b.classList.contains('xo') || !(b.clientWidth > 0) || document.hidden) return;
+// The building shows by itself what the model holds: once per visit, when it comes into view, 6 s. 0 to 1.5 s the architecture opens; pause of 1 s; 2.5 to 4 s MEP leaves the structure; then one steel beam lights up, a thin line goes from it to a small card, and its section and length appear one after the other (values of that beam in the IFC file).
+// The card stays until the next tap. Later in the same visit and with "reduce motion" the end is there from the start
+async function bldPlay(move){
+  const b = $('#heroPic'), [d] = await Promise.all([bldParts('str'), bldLoad()]), beam = d && d.e.find(e => e[0] === BEAM);
+  if (b.classList.contains('xo')) return;
+  const card = slow => { if (!beam) return; const r = bldRows(d, beam), v = k => (r.find(x => x[0] === k) || [])[1]; bldData('str', d, beam, '', slow, [[tr('Section','Sezione'), v(tr('Type name','Nome tipo'))], [tr('Length','Lunghezza'), v('Length')]]); };
   try { sessionStorage.setItem('aecTurn', '1'); } catch(e) {}
-  const tag = document.createElement('div'); tag.className = 'tg'; tag.innerHTML = '<i></i><span class="tag"></span>'; tag.lastChild.textContent = tr('Steel beam W460X60 · 7.6 m', 'Trave in acciaio W460X60 · 7,6 m'); d.append(tag);
-  // times in ms: 0 still, 300 to 1000 structure and MEP rise, 2000 to 2800 MEP rises, 2800 to 4000 the beam and its tag, nothing else moves
-  const all = 4000, at = (e, k) => e.animate(k.map(([t, p]) => ({offset: t / all, easing: 'ease-in-out', ...p})), {duration: all, fill: 'backwards'}), [, frame, mep, beam] = pics, up = v => ({transform: `translateY(-${v}%)`}), o = v => ({opacity: v}), S = 11, M = 33;
-  const run = [at(full, [[0, o(1)], [180, o(1)], [300, o(0)], [all, o(0)]]), at(frame, [[0, up(0)], [300, up(0)], [1000, up(S)], [all, up(S)]]), at(mep, [[0, up(0)], [300, up(0)], [1000, up(S)], [2000, up(S)], [2800, up(M)], [all, up(M)]]),
-    at(beam, [[0, o(0)], [2800, o(0)], [3000, o(1)], [all, o(1)]]), at(tag, [[0, o(0)], [2800, o(0)], [3000, o(1)], [3800, o(1)], [all, o(0)]])];
-  turnStop = () => { turnStop = null; run.forEach(a => a.cancel()); tag.remove(); };
-  run[4].onfinish = bldTurnEnd;
+  if (!move || document.hidden) { b.style.setProperty('--d', '0s'); layBuilding(true); card(); return; }
+  b.style.setProperty('--d', '1.5s'); layBuilding(true, true);
+  bldT = [setTimeout(() => b.classList.remove('hold'), 2500), setTimeout(() => { bldT = []; card(true); }, 4000)];
 }
 { let seen = false; try { seen = !!sessionStorage.getItem('aecTurn'); } catch(e) {}
   const after = f => document.readyState === 'complete' ? f() : addEventListener('load', f, {once: true});
   if (!(navigator.connection && navigator.connection.saveData)) {
-    if (seen || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion:reduce)').matches) after(() => bldTurn(false));
-    else after(() => { const o = new IntersectionObserver(x => { if (x.some(e => e.intersectionRatio >= .94)) { o.disconnect(); bldTurn(true); } }, {threshold: .95}); o.observe($('#heroPic')); }); } }
+    if (seen || !('IntersectionObserver' in window) || bldCalm()) after(() => bldPlay(false));
+    else after(() => { const need = Math.min(.9, innerHeight * .8 / Math.max(1, $('#heroPic').offsetHeight)), o = new IntersectionObserver(x => { if (x.some(e => e.intersectionRatio >= need)) { o.disconnect(); bldPlay(true); } }, {threshold: [need, Math.min(1, need + .01)]}); o.observe($('#heroPic')); }); } }
 // "Read my story" on the first page goes to the text in About
 document.addEventListener('click', e => { if (!e.target.closest('#byLine a')) return; setTimeout(() => { const h = $('#v-about .story h3'); h.scrollIntoView({block: 'start'}); h.focus({preventScroll: true}); }, 60); });
 // small answers to a tap, drawn by the style sheet: the field that was chosen, the icon that was tapped
 document.addEventListener('change', e => { const l = e.target.matches('.pick select') && e.target.closest('label'); if (!l) return; document.querySelectorAll('.pick .chosen').forEach(x => x.classList.remove('chosen')); void l.offsetWidth; l.classList.add('chosen'); });
 document.querySelectorAll('#topics .li path').forEach(p => p.setAttribute('pathLength', 1));
 document.addEventListener('click', e => { const b = e.target.closest('#topics button'), i = b && b.querySelector('.li'); if (!i) return; i.classList.remove('draw'); void i.getBoundingClientRect(); i.classList.add('draw'); i.addEventListener('animationend', () => i.classList.remove('draw'), {once: true}); });
-window.addEventListener('resize', () => { const w = $('#heroPic').clientWidth; if (w && w !== bldW) layBuilding(); });
 // Certificates, Courses, Software and tools on the first page: one of the three is open at a time
 document.addEventListener('click', e => {
   const b = e.target.closest('#topics [data-t],#topics [data-o],#topics [data-kd]'); if (!b) return;
@@ -2436,6 +2522,7 @@ function presetForm(){
 }
 function save(){ CHOSE = true; try { const st = state(); localStorage.setItem('aecRadar', JSON.stringify({role:st.role, level:st.level, goal:st.goal, sys:$('#sys').value, moved:$('#knowRevit').checked})); } catch(e) {} }
 
+ddMake();
 $('#pick').addEventListener('change', () => { radarSel = null; save(); render(); });  // a new profile opens the radar on its own first skill
 // "See my plan" confirms the role, level and goal shown in the form, also when nothing was changed
 $('#v-start .go .btn').addEventListener('click', () => { if (DATA && isExample()) { save(); render(); } });
@@ -2564,7 +2651,7 @@ function route(keepScroll){
     if (c) places[now] = {from: c.menu || now === 'mine' || c.from === now || !c.from ? '' : c.from};
     here = now;
   }
-  showBack(); newsBox(); if (v === 'start') layBuilding();
+  showBack(); newsBox(); if (v === 'start') bldFit();
   if (!keepScroll) { const y = c ? 0 : (places[now] || {}).y || 0; window.scrollTo(0, y); }
   const p = location.pathname + '#' + v + (s ? '/' + s : '');
   if (p !== lastPath) { lastPath = p; gcCount({path: p, title: 'Bivio BIM – ' + v + (s ? ' / ' + s : '')}); }
