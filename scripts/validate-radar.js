@@ -208,6 +208,7 @@ for (const v of data.videos || []){
   if (v.checked && !isDate(v.checked)) errors.push(`video ${n}: invalid checked date`);
   if (v.stats != null && !(Array.isArray(v.stats) && v.stats.length === 2 && v.stats.every(Number.isInteger))) errors.push(`video ${n}: stats must be [views, likes] or null`);
   if (v.published != null && !isDate(v.published)) errors.push(`video ${n}: invalid published date`);
+  if (v.webinar && !v.published) errors.push(`video ${n}: a webinar needs its published date`);
   if (v.teaches && !(v.it && v.it.teaches)) errors.push(`video ${n}: teaches needs its Italian text in it.teaches`);
   if (v.disc !== undefined && !(Array.isArray(v.disc) && v.disc.length && v.disc.every(d => ['arc','str','mep'].includes(d)))) errors.push(`video ${n}: disc lists arc, str or mep`);
   if (!Array.isArray(v.topics) || !v.topics.length) errors.push(`video ${n}: no topics`);

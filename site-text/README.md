@@ -11,7 +11,7 @@ More detail, each a plain-text page:
 - [Part 3: the guide pages](https://biviobim.com/site-text/3-guides.md)
 
 ## In numbers
-39 skills, 123 plans, 126 courses, certifications and guides, 44 videos, 45 tools, 20 work problems.
+39 skills, 123 plans, 126 courses, certifications and guides, 45 videos, 45 tools, 20 work problems.
 
 ## First page and method (text in the HTML)
 
