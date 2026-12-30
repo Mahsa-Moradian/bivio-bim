@@ -364,9 +364,9 @@
   // the card on the first page: one scene from the Play button to the pizza, and one snake. Each time the card comes into view, the snake walks right once, climbs the stairs and stops before the pizza; when the card has left the screen it stands beside Play again. Without movement it stands on the stairs
   { const c = document.querySelector('.promocard .pmart'), END = 63;   // END: where the head stops, in the pixels of the town
     if (c){
-      let at = 1, run = 0, ready = true;
-      walk = () => { const w = Math.max(88, Math.floor(c.clientWidth)); if (c.width !== w) c.width = w;
-        const g = c.getContext('2d'), o = w - 88, x0 = 27 - o; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, 40); g.fillStyle = SKY; g.fillRect(0, 38, w, 2); g.translate(o, 0); scene(g, Math.round(x0 + (END - x0)*at)); };
+      let at = 1, run = 0, ready = true, was = '';
+      walk = () => { const w = Math.max(88, Math.floor(c.clientWidth)), x = Math.round(115 - w + (END - 115 + w)*at); if (was === w + ' ' + x) return; was = w + ' ' + x; if (c.width !== w) c.width = w;
+        const g = c.getContext('2d'), o = w - 88; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, 40); g.fillStyle = SKY; g.fillRect(0, 38, w, 2); g.translate(o, 0); scene(g, x); };
       if (!reduce && 'IntersectionObserver' in window){
         at = 0;
         new IntersectionObserver(x => { const r = x[x.length - 1];

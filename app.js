@@ -2451,10 +2451,10 @@ function bldCam(){
 function bldFly(back, ms){ const way = bldCam(); bldA.forEach(x => x.cancel()); bldA = way.map(([el, k]) => el.animate(k, {duration: ms, fill: 'both', direction: back ? 'reverse' : 'normal'})); if (!ms) bldA.forEach(x => x.finish()); }
 // the cube of "Explore in 3D". cubeOpen: its nine edges move a little apart and close again, two cycles in 3.6 s, each time the line comes into view. cubeTurn: one turn around its upright axis when a mouse comes to the line or clicks it; only the faces that look at the visitor are drawn. Both begin and end in the drawn icon
 let cubeRun = 0, cubeRest = null, cubeSeen = false;
-function cubeMove(ms, draw){
+function cubeMove(ms, draw, gap = 0){
   const p = [...document.querySelectorAll('#heroGo path')]; if (!p.length || bldCalm()) return;
-  cubeRest = cubeRest || p.map(x => x.getAttribute('d')); const me = ++cubeRun; let t0 = 0;
-  const step = t => { if (me !== cubeRun) return; t0 = t0 || t; const k = (t - t0) / ms, d = k < 1 ? draw(k) : cubeRest; p.forEach((x, i) => x.setAttribute('d', d[i])); if (k < 1) requestAnimationFrame(step); };
+  cubeRest = cubeRest || p.map(x => x.getAttribute('d')); const me = ++cubeRun; let t0 = 0, last = 0;
+  const step = t => { if (me !== cubeRun) return; if (t - last < gap && t - t0 < ms) { requestAnimationFrame(step); return; } last = t; t0 = t0 || t; const k = (t - t0) / ms, d = k < 1 ? draw(k) : cubeRest; p.forEach((x, i) => x.setAttribute('d', d[i])); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
 function cubeTurn(){ cubeMove(1000, k => {
@@ -2463,7 +2463,7 @@ function cubeTurn(){ cubeMove(1000, k => {
 function cubeOpen(){ cubeMove(3600, k => {
   const s = (1 - Math.cos(4 * Math.PI * k)) / 2, o = [[12, 2.5], [20.5, 7.2], [20.5, 16.8], [12, 21.5], [3.5, 16.8], [3.5, 7.2]], c = [12, 12];
   const edge = ([p, q]) => { const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, l = Math.hypot(mx - 12, my - 12), g = 1 - .3 * s, f = 1 + 1.7 * s / l, at = e => (12 + (mx - 12) * f + (e[0] - mx) * g).toFixed(2) + ' ' + (12 + (my - 12) * f + (e[1] - my) * g).toFixed(2); return 'M' + at(p) + 'L' + at(q); };
-  return [o.map((p, i) => edge([p, o[(i + 1) % 6]])).join(''), [o[1], o[3], o[5]].map(p => edge([p, c])).join('')]; }); }
+  return [o.map((p, i) => edge([p, o[(i + 1) % 6]])).join(''), [o[1], o[3], o[5]].map(p => edge([p, c])).join('')]; }, 30); }
 if ('IntersectionObserver' in window && $('#heroGo')) new IntersectionObserver(x => { const on = x[x.length - 1].intersectionRatio >= .9; if (on && !cubeSeen && !$('#heroPic.wait')) cubeOpen(); cubeSeen = on; }, {threshold: [0, .9]}).observe($('#heroGo'));
 document.addEventListener('pointerover', e => { const l = e.pointerType === 'mouse' && e.target.closest && e.target.closest('#heroGo a'); if (l && !l.contains(e.relatedTarget)) cubeTurn(); });
 // closed, or the three layers apart with their names
@@ -2487,12 +2487,14 @@ document.addEventListener('click', async e => {
   e.preventDefault(); bldT.forEach(t => clearTimeout(t)); bldT = []; if (matchMedia('(hover:hover)').matches && go.closest('#heroGo')) cubeTurn(); go.closest('.b3').classList.add('goin'); setTimeout(() => { location.href = go.href; }, 380);
 });
 addEventListener('pageshow', e => { if (!e.persisted || !$('.b3.goin')) return; $('.b3').classList.remove('goin'); if (!bldCalm()) layBuilding($('#heroPic').classList.contains('rdy')); });
-addEventListener('resize', () => { if ($('#heroPic.still')) bldFly(false, 0); });
+if ('ResizeObserver' in window) new ResizeObserver(() => { if ($('#heroPic.still') && $('#heroPic').clientWidth) bldFly(false, 0); }).observe($('#heroPic'));
 { let seen = false; try { seen = !!sessionStorage.getItem('aecBeam'); } catch(e) {}
   const after = f => document.readyState === 'complete' ? f() : addEventListener('load', f, {once: true});
   if (!(navigator.connection && navigator.connection.saveData)) {
-    if (seen || !('IntersectionObserver' in window) || bldCalm()) after(() => bldPlay(false));
-    else { $('#heroPic').classList.add('wait'); after(() => { bldLoad(); const need = Math.min(.9, innerHeight * .8 / Math.max(1, $('#heroPic').offsetHeight)), o = new IntersectionObserver(x => { if (x.some(e => e.intersectionRatio >= need)) { o.disconnect(); bldPlay(true); } }, {threshold: [need, Math.min(1, need + .01)]}); o.observe($('#heroPic')); }); } } }
+    // the pictures are loaded only when the panel is on the screen or close to it, so the other pages stay light
+    const near = f => { if (!('IntersectionObserver' in window)) { f(); return; } const o = new IntersectionObserver(x => { if (x.some(e => e.isIntersecting)) { o.disconnect(); f(); } }, {rootMargin: '400px 0px'}); o.observe($('#heroPic')); };
+    if (seen || !('IntersectionObserver' in window) || bldCalm()) after(() => near(() => bldPlay(false)));
+    else { $('#heroPic').classList.add('wait'); after(() => { near(bldLoad); const need = Math.min(.9, innerHeight * .8 / Math.max(1, $('#heroPic').offsetHeight)), o = new IntersectionObserver(x => { if (x.some(e => e.intersectionRatio >= need)) { o.disconnect(); bldPlay(true); } }, {threshold: [need, Math.min(1, need + .01)]}); o.observe($('#heroPic')); }); } } }
 // "Read my story" on the first page goes to the text in About
 document.addEventListener('click', e => { if (!e.target.closest('#byLine a')) return; setTimeout(() => { const h = $('#v-about .story h3'); h.scrollIntoView({block: 'start'}); h.focus({preventScroll: true}); }, 60); });
 // small answers to a tap, drawn by the style sheet: the field that was chosen, the icon that was tapped
