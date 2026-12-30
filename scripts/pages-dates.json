@@ -1,22 +1,22 @@
 {
  "what-is-bim": {
-  "hash": "1779a161b3444441",
+  "hash": "f02f0c75b0c763d3",
   "date": "2026-12-30"
  },
  "it/cos-e-il-bim": {
-  "hash": "51933e77d8976229",
+  "hash": "4bc584536f4472b7",
   "date": "2026-12-30"
  },
  "iso-19650": {
-  "hash": "ab9b5fa5ecfb1d52",
-  "date": "2026-12-29"
+  "hash": "4773ffe79ed9be45",
+  "date": "2026-12-30"
  },
  "it/iso-19650": {
-  "hash": "a8adfd79119a49f0",
-  "date": "2026-12-29"
+  "hash": "457dbff557d75a7e",
+  "date": "2026-12-30"
  },
  "uni-11337": {
-  "hash": "487a21fbb6102be5",
+  "hash": "11fb7d8581904886",
   "date": "2026-12-30"
  },
  "it/uni-11337": {
@@ -24,28 +24,28 @@
   "date": "2026-12-30"
  },
  "cde-acdat": {
-  "hash": "4541f791bc403f7b",
+  "hash": "428bf65aeaeac144",
   "date": "2026-12-30"
  },
  "it/acdat-cde": {
-  "hash": "a4f4e26ab043079f",
+  "hash": "56fce09336846b68",
   "date": "2026-12-30"
  },
  "bim-mandatory-italy": {
-  "hash": "31ae3a9559593a8a",
-  "date": "2026-12-29"
+  "hash": "67f93995fac50e42",
+  "date": "2026-12-30"
  },
  "it/obbligo-bim": {
   "hash": "407c7af20223f188",
   "date": "2026-12-29"
  },
  "capitolato-informativo": {
-  "hash": "c720da9d84c7b428",
-  "date": "2026-12-29"
+  "hash": "e5ade4d1ebee396e",
+  "date": "2026-12-30"
  },
  "it/capitolato-informativo": {
-  "hash": "1b1d4c661163f883",
-  "date": "2026-12-29"
+  "hash": "4720710a903cb332",
+  "date": "2026-12-30"
  },
  "bim-coordinator-italy": {
   "hash": "8059b16f05ff6949",
@@ -56,27 +56,27 @@
   "date": "2026-12-30"
  },
  "bim-consultant-italy": {
-  "hash": "3ef8348b1cab0bb5",
-  "date": "2026-12-29"
+  "hash": "b0c4f97b72726428",
+  "date": "2026-12-30"
  },
  "it/consulente-bim": {
-  "hash": "791be9b47b58daa0",
-  "date": "2026-12-29"
+  "hash": "6de755845d0eabaa",
+  "date": "2026-12-30"
  },
  "which-bim-certificate": {
-  "hash": "896e8b37b69b2f21",
+  "hash": "257177b3c4c85dee",
   "date": "2026-12-30"
  },
  "it/quale-certificazione-bim": {
-  "hash": "485e3ef7ad8f5d28",
+  "hash": "5c97414d431d0f04",
   "date": "2026-12-30"
  },
  "ai-revit-dynamo": {
-  "hash": "1e9998794214fd00",
-  "date": "2026-12-27"
+  "hash": "beb32af745832765",
+  "date": "2026-12-30"
  },
  "it/ai-revit-dynamo": {
-  "hash": "7eba34f7707584a0",
-  "date": "2026-12-27"
+  "hash": "ab83a153bf440b21",
+  "date": "2026-12-30"
  }
 }
