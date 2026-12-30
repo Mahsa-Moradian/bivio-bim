@@ -105,7 +105,7 @@ The full method, with every rule for goals and levels, is on the site under Refe
 | `index.html` | Page layout and design |
 | `app.js` | Scoring, roadmap and rendering logic |
 | `radar.json` | The data: topics, facts, sources, role weights and change history |
-| `game.js` | The optional game “Promoted!” |
+| `game.js` | The optional game “Promoted!”: four levels (`LEVELS`), each a little harder, and the cup (`cupArt`, `celebrate`) |
 | `scripts/build-pages.js` | Builds the static guide pages (English and Italian) and `sitemap.xml` from `radar.json` |
 | `scripts/consulting-page.js` | Text and layout of the page about the BIM consultant (`bim-consultant-italy/`, `it/consulente-bim/`), English and Italian. If the law part of the `infoplans` or `bimorg` status in `radar.json` changes, the build stops until its texts are read again (`LAW_CHECKED`) |
 | `scripts/infodocs-page.js` | Text of “Capitolato informativo, oGI and pGI” (`capitolato-informativo/`, `it/capitolato-informativo/`), English and Italian. If the law part of the `infoplans` status in `radar.json` changes, the build stops until its texts are read again (`LAW_CHECKED`) |

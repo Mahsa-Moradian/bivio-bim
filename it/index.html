@@ -406,16 +406,15 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 #pmDlg.dead .pmboard{animation:shake .35s steps(4)}
 @keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
 .trophy{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;background:rgba(11,31,42,.92);overflow:hidden}
+@media(max-width:359px){.pmdots{gap:2px!important}}
 .trophy[hidden]{display:none}
-.trophy .rays{position:absolute;left:50%;top:42%;width:170%;aspect-ratio:1;translate:-50% -50%;background:repeating-conic-gradient(from 0deg,rgba(127,178,245,.4) 0 10deg,transparent 10deg 30deg);mask:radial-gradient(circle,#000 16%,transparent 60%);-webkit-mask:radial-gradient(circle,#000 16%,transparent 60%);animation:spin 16s steps(48) infinite}
-.tbig{position:relative;width:46%;aspect-ratio:1;image-rendering:pixelated;image-rendering:crisp-edges;animation:rise .8s steps(6) both,glow 1.6s steps(4) .8s infinite}
+.trophy .rays{position:absolute;left:50%;top:42%;width:170%;aspect-ratio:1;translate:-50% -50%;background:repeating-conic-gradient(from 0deg,rgba(127,178,245,.4) 0 10deg,transparent 10deg 30deg);mask:radial-gradient(circle,#000 16%,transparent 60%);-webkit-mask:radial-gradient(circle,#000 16%,transparent 60%);animation:spin 2.6s steps(16) both}
+.tbig{position:relative;width:46%;aspect-ratio:1;image-rendering:pixelated;image-rendering:crisp-edges;animation:rise .8s steps(8) both}
 .trophy .pmart{position:relative;width:144px;height:36px;margin:0;animation:fadeup .5s steps(4) .8s both}
-.sp{position:absolute;width:8px;height:8px;background:#fff;animation:tw 1.2s steps(3) infinite;opacity:0}
-.sp.s1{left:18%;top:18%;animation-delay:.9s}.sp.s2{right:18%;top:14%;animation-delay:1.2s;width:12px;height:12px}.sp.s3{left:22%;top:58%;animation-delay:1.5s}.sp.s4{right:20%;top:55%;animation-delay:1.05s;width:6px;height:6px}
+.sp{position:absolute;left:calc(50% - 6px);top:calc(42% - 6px);width:12px;height:12px;background:linear-gradient(#fffbe0,#fffbe0) 50%/4px 12px no-repeat,linear-gradient(#f8c648,#f8c648) 50%/12px 4px no-repeat;transform:rotate(var(--a)) translateX(calc(var(--r)*var(--n,3)/3)) rotate(calc(-1*var(--a)));animation:fly .8s .75s steps(10) both}
 @keyframes rise{from{transform:translateY(60%) scale(.4);opacity:0}to{transform:none;opacity:1}}
-@keyframes glow{50%{filter:drop-shadow(0 0 10px rgba(255,214,90,.95))}}
-@keyframes spin{to{rotate:360deg}}
-@keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes spin{from{rotate:0deg;opacity:0}30%{opacity:1}to{rotate:60deg;opacity:.55}}
+@keyframes fly{from{opacity:0;transform:rotate(var(--a)) translateX(20px) rotate(calc(-1*var(--a)))}20%{opacity:1}}
 @keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .cf{position:absolute;top:-10px;width:8px;height:8px;animation:cf 1.8s steps(18) forwards;z-index:2}
 @keyframes cf{to{transform:translateY(520px);opacity:.3}}
@@ -1211,7 +1210,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
   </div>
   <div class="pmhud"><div class="pmlv"><b id="pmLevel"></b><span class="pmdots" id="pmDots" role="img"></span></div><button type="button" class="pmbtn ghost" id="pmPause">Pause</button></div>
   <div class="pmboard"><canvas id="pmCv" tabindex="0" role="img" aria-label="Game board"></canvas>
-    <div class="trophy" id="pmTrophy" hidden><div class="rays" aria-hidden="true"></div><canvas class="tbig" id="pmCup" width="24" height="24" aria-hidden="true"></canvas><i class="sp s1"></i><i class="sp s2"></i><i class="sp s3"></i><i class="sp s4"></i><canvas class="pmart" width="96" height="24" data-art="win" aria-hidden="true"></canvas></div><div class="pmmsg" id="pmMsg" hidden></div>
+    <div class="trophy" id="pmTrophy" hidden><div class="rays" aria-hidden="true"></div><canvas class="tbig" id="pmCup" width="48" height="48" aria-hidden="true"></canvas><i class="sp" style="--a:-160deg;--r:112px"></i><i class="sp" style="--a:-135deg;--r:128px"></i><i class="sp" style="--a:-108deg;--r:104px"></i><i class="sp" style="--a:-72deg;--r:104px"></i><i class="sp" style="--a:-45deg;--r:128px"></i><i class="sp" style="--a:-20deg;--r:112px"></i><i class="sp" style="--a:8deg;--r:120px"></i><i class="sp" style="--a:172deg;--r:120px"></i><canvas class="pmart" width="96" height="24" data-art="win" aria-hidden="true"></canvas></div><div class="pmmsg" id="pmMsg" hidden></div>
   </div>
   <div id="pmCtl" hidden>
     <div class="pmpad" id="pmPad"><button type="button" data-d="ArrowUp" aria-label="Up">▲</button><button type="button" data-d="ArrowLeft" aria-label="Left">◀</button><button type="button" data-d="ArrowDown" aria-label="Down">▼</button><button type="button" data-d="ArrowRight" aria-label="Right">▶</button></div>
@@ -1226,6 +1225,6 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
 <script src="../app.js?v=2026-12-30zy"></script>
-<script src="../game.js?v=2026-12-30d"></script>
+<script src="../game.js?v=2026-12-30f"></script>
 </body>
 </html>
