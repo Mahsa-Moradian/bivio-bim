@@ -1546,13 +1546,23 @@ function toolCard(t){
       ${(t.videos || []).length ? `<div class="tvid">${t.videos.map(v => `<a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${ic('play')}<span>${v.kind === 'overview' ? tr('Official overview video: ','Video ufficiale di panoramica: ') : tr('Official video: ','Video ufficiale: ')}${esc(v.title)} <span class="muted">(${esc(v.host)})</span><span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></span></a>`).join('')}${t.videos.some(v => v.kind === 'overview') ? `<span class="small muted">${tr('Overview videos cover more than this feature.','I video di panoramica trattano più di questa funzione.')}</span>` : ''}</div>` : ''}
     </article>`;
 }
-// My plan, the part with the tools: only those for the visitor's own work, in three groups. The full lists stay in At work
+// How a tool reaches you: a plugin, already in the software, or a separate program
 const TOOL_KINDS = () => [['plugin', tr('Plugins','Plugin'), tr('You add them to Revit or another program.','Li aggiungi a Revit o a un altro programma.')], ['builtin', tr('Already in your software','Già nel tuo software'), tr('Nothing to install, if you have the right version.','Niente da installare, se hai la versione giusta.')], ['app', tr('Separate programs','Programmi a sé'), tr('They work next to your modelling software.','Lavorano accanto al software di modellazione.')]];
-// The tools of a list, grouped by kind; each row opens its card
-function toolGroups(list){
-  const P = {...PRICES(), unknown: tr('Price not verified','Prezzo non verificato')}, order = ['free','inc','paid','unknown'], open = openIn('#toolList', 'tool');
-  return TOOL_KINDS().map(([k, title, text]) => { const ts = list.filter(t => t.kind === k).sort((a, b) => order.indexOf(a.price) - order.indexOf(b.price));
-    return ts.length ? `<section class="tgrp"><h3>${esc(title)} (${ts.length})</h3><p class="small muted">${esc(text)}</p>${ts.map(t => `<details class="ptool" data-tool="${esc(t.name)}"${open.has(t.name) ? ' open' : ''}><summary><span class="pn">${esc(itOf(t, 'name'))}<span class="pd">${tr('Saves you from: ','Ti evita di: ')}${esc(itOf(t, 'instead').replace(/^./, c => c.toLowerCase()))}</span></span><span class="tag${t.price === 'free' ? ' tfree' : ''}">${esc(k === 'builtin' && t.price === 'inc' ? tr('Included','Incluso') : t.price === 'free' ? tr('Free','Gratuito') : P[t.price])}</span><span class="chev" aria-hidden="true"></span></summary>${toolCard(t)}</details>`).join('')}</section>` : ''; }).join('');
+// The tools as a compact list: drawing (drawings/, scripts/drawings.js), name, price, the work it saves; "Details" opens the card.
+// TOP: the first ones for each discipline. Six are visible, the others follow after one tap.
+const TOP = {arc: ['Walls hosted by other walls','Forma analyses in Revit: daylight, wind, microclimate','Forma Carbon Insights','Bonsai','FreeCAD 26.3','DiRootsOne (free tier)'],
+  str: ['Rebar adaptation and 3D rebar placement','IDEA StatiCa Checkbot','pyRevit 7.1','Solibri opens Revit files'],
+  mep: ['MEP Sizing Calculator','DIALux evo 14','Geberit BIM plug-in','pyRevit 7.1','DiRootsOne (free tier)','Solibri opens Revit files']};
+const TFIRST = 6;
+let tmore = false; const topen = new Set();
+const priceLabel = t => t.price === 'free' ? (t.partFree ? tr('Free in part','Gratuito in parte') : tr('Free','Gratuito')) : t.price === 'inc' ? itOf(t, 'cost') : t.price === 'paid' ? tr('Paid','A pagamento') : tr('Price not verified','Prezzo non verificato');
+function toolRows(list){
+  const top = TOP[tfilter] || [], at = t => { const i = top.indexOf(t.name); return i < 0 ? top.length : i; }, all = tmore || list.length <= TFIRST + 2, nt = `<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span>`;
+  const kinds = Object.fromEntries(TOOL_KINDS().map(([k, title, text]) => [k, `${title}: ${text.replace(/^./, c => c.toLowerCase())}`]));
+  return list.slice().sort((a, b) => at(a) - at(b)).map((t, i) => { const name = itOf(t, 'name').replace(/ \((free tier|versione gratuita)\)$/, ''), open = topen.has(t.name), id = 'td-' + t.pic;
+    return `<article class="ptool" data-tool="${esc(t.name)}"${all || i < TFIRST ? '' : ' hidden'}><img src="${ROOT}drawings/${esc(t.pic)}.svg" width="235" height="176" alt="" loading="lazy"><div class="pt"><h3>${esc(name)}</h3><p class="pr">${esc(priceLabel(t))}</p><p><b>${tr('Saves you from:','Ti evita di:')}</b> ${esc(itOf(t, 'instead').replace(/^./, c => c.toLowerCase()))}</p>
+      <div class="pf2"><a href="${esc(safeUrl(t.sources[0][1]))}" target="_blank" rel="noopener">${t.community ? tr('Community page','Pagina della community') : tr('Official page','Pagina ufficiale')}<span class="sr">: ${esc(name)}</span>${nt}</a><button type="button" data-tdet="${id}" aria-expanded="${open}" aria-controls="${id}">${tr('Details','Dettagli')}<span class="sr">: ${esc(name)}</span></button></div></div>
+      <div class="pdet" id="${id}"${open ? '' : ' hidden'}><p class="small muted">${esc(kinds[t.kind])}</p>${toolCard(t)}</div></article>`; }).join('') + (all ? '' : `<button type="button" class="savebtn tall" data-tall>${tr(`Show all ${list.length} tools`,`Mostra tutti i ${list.length} strumenti`)}</button>`);
 }
 // My plan, the part with the certificates: the one that fits the role and level first, then what else exists. Fees: certFees in radar.json
 const UNI_ROLE = {spec:'BIM Specialist', coord:'BIM Coordinator', mgr:'BIM Manager', cde:'CDE Manager'};
@@ -1607,8 +1617,12 @@ function renderTools(){
   const mine = toolsFor(tfilter), list = mine.filter(t => pfilter === 'any' || t.price === pfilter);
   $('#pfilters').innerHTML = Object.keys(P).filter(k => k === 'any' || k === pfilter || mine.some(t => t.price === k)).map(k => `<button type="button" data-p="${k}" aria-pressed="${pfilter===k}">${esc(P[k])} (${k === 'any' ? mine.length : mine.filter(t => t.price === k).length})</button>`).join('');
   // phones: the filters are behind one button that names the current choice
-  document.querySelectorAll('[data-ftog]').forEach(b => { b.textContent = tr('Filter: ','Filtro: ') + DL(tfilter) + (b.dataset.ftog === 'twrap' && pfilter !== 'any' ? ' · ' + P[pfilter] : ''); });
-  $('#toolList').innerHTML = toolGroups(list)
+  const quick = ['arc','str','mep'];
+  $('[data-ftog=hwrap]').textContent = tr('Filter: ','Filtro: ') + DL(tfilter);
+  $('[data-ftog=twrap]').textContent = tr('More','Altro') + (quick.includes(tfilter) ? '' : ': ' + DL(tfilter));
+  $('[data-ftog=pwrap]').textContent = tr('Price: ','Prezzo: ') + (pfilter === 'any' ? tr('all','tutti') : P[pfilter].toLowerCase());
+  document.querySelectorAll('#tquick [data-f]').forEach(b => { b.textContent = b.dataset.f === 'mep' ? tr('MEP','Impianti') : DL(b.dataset.f); b.setAttribute('aria-pressed', b.dataset.f === tfilter); });
+  $('#toolList').innerHTML = toolRows(list)
     || `<p class="muted">${isRole && !mine.length ? tr('We have not found a tool made for this role that we can recommend. Choose a discipline to see the others.','Non abbiamo trovato uno strumento fatto per questo ruolo da consigliare. Scegli una disciplina per vedere gli altri.') : tr('No tool here with this price yet.','Ancora nessuno strumento con questo prezzo.')}</p>`;
 }
 const costKind = c => c.cost === 'Free' ? 'free' : c.cost === '_' ? 'unknown' : 'paid';
@@ -2635,10 +2649,13 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-ftog
 { const r = document.documentElement.classList; r.add('ptr'); addEventListener('pointerdown', () => r.add('ptr'), true);
   addEventListener('keydown', e => { if (!e.ctrlKey && !e.metaKey && !e.altKey && (e.key === 'Tab' || !e.target.matches?.('input,textarea'))) r.remove('ptr'); }, true); }
 $('#skip').addEventListener('click', e => { e.preventDefault(); $('#main').focus(); });
-$('#tfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tfilter = b.dataset.f; tfilterTouched = true; renderTools(); $(`#tfilters [data-f=${tfilter}]`).focus(); });
+$('#tfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tfilter = b.dataset.f; tfilterTouched = true; tmore = false; renderTools(); $(`#tfilters [data-f=${tfilter}]`).focus(); });
+$('#tquick').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (!b) return; tfilter = b.dataset.f; tfilterTouched = true; tmore = false; hopen = null; renderTools(); });
+$('#toolList').addEventListener('click', e => { if (e.target.closest('[data-tall]')) { tmore = true; renderTools(); $(`#toolList .ptool:nth-of-type(${TFIRST + 1}) a`).focus({preventScroll: true}); return; }
+  const b = e.target.closest('[data-tdet]'); if (!b) return; const d = document.getElementById(b.dataset.tdet), n = b.closest('.ptool').dataset.tool, on = d.hidden; d.hidden = !on; b.setAttribute('aria-expanded', on); on ? topen.add(n) : topen.delete(n); });
 $('#hfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tfilter = b.dataset.f; tfilterTouched = true; hopen = null; renderTools(); $(`#hfilters [data-f=${tfilter}]`).focus(); });
 $('#probList').addEventListener('toggle', e => { const d = e.target.closest('.prob'); if (!d) return; if (d.open) hopen = d.dataset.pid; else if (hopen === d.dataset.pid) hopen = null; }, true);
-$('#pfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; pfilter = b.dataset.p; renderTools(); $(`#pfilters [data-p=${pfilter}]`).focus(); });
+$('#pfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; pfilter = b.dataset.p; tmore = false; renderTools(); $(`#pfilters [data-p=${pfilter}]`).focus(); });
 $('#cplanNote').addEventListener('click', e => { if (!e.target.closest('[data-call]')) return; cfilter = cfilter === 'plan' ? 'all' : 'plan'; cshow = false; renderCourses(); $('#cplanNote [data-call]').focus({preventScroll: true}); });
 $('#vfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vfilter = b.dataset.f; renderVideos(); });
 $('#topList').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (a) { e.preventDefault(); openTopic(a.dataset.id); } });

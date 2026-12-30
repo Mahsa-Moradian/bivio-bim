@@ -18,8 +18,6 @@ EN IT
 For anyone who studies or designs buildings and infrastructure, and has worked only in CAD until now. No experience needed.
 Choose your field to open a beginner plan:
 Architecture Structure MEP
-## What BIM is
-In 2D CAD you draw lines. In BIM you build a digital model of the building, and every part of it carries information. Some CAD programs also have objects with data. The real difference is the way of working: the team agrees which information is needed, then shares it and checks it.
 A door in 2D CAD
 Lines and an arc. You draw the door again in the section and count it by hand.
 The same door in BIM
@@ -27,46 +25,57 @@ Size
 90 × 210 cm
 Fire rating
 EI 60
-Room
+From room
+Corridor
+To room
 Stairs
+## What BIM is
+A digital model in which every part carries information the team can share.
+Read more
+In 2D CAD you draw lines. In BIM you build a digital model of the building, and every part of it carries information. Some CAD programs also have objects with data. The real difference is the way of working: the team agrees which information is needed, then shares it and checks it.
 Plans, sections and door schedules all come from the same model. Move the door once, and every view that shows it is updated. Architects, structural engineers and MEP designers can also compare their models and find a duct that crosses a beam before anyone is on site.
 BIM is not a program: it is a way of working with shared information (the ISO 19650 definition). Companies use different programs: Revit, Archicad or Tekla Structures to model, Navisworks or Solibri to check the models.
 ## Why it matters in your field
-Everyone who designs a building shares it with others. Each button opens a first plan, already filled in for a beginner; you can change it.
+Whatever you design, someone else has to work with it.
+Plan for architecture Plan for structures Plan for HVAC Plan for plumbing Plan for electrical Plan for geometri BIM specialist plan
+Read more
+Everyone who designs a building shares it with others. Each button above opens a first plan, already filled in for a beginner; you can change it.
 ### Architecture
 In many offices the person who designs also models. If your model follows shared rules for names, levels and coordinates, the structural and MEP designers can use it and check their work against it.
-Plan for architecture
 ### Civil engineering, structures
 Beams, columns and foundations are objects with material and section. You see early where a beam meets a duct or a door, and quantities come from the model.
-Plan for structures
 ### Building services: HVAC, plumbing
 MEP design often arrives as AutoCAD drawings full of good data, and someone else has to model it again. If you model it yourself, flow, size and system stay in the ducts and pipes, and clashes show before the site.
-Plan for HVAC Plan for plumbing
 ### Building services: electrical
 Panels, circuits, lights and cable trays are objects connected to each other. Loads and schedules come from the model, and cable trays are checked against ducts and beams.
-Plan for electrical
 ### Geometra
 You often work on existing buildings. From one model of a surveyed building you get plans, sections, areas and quantities, and a before and after for the works. Architectural modelling is the closest start.
-Plan for geometri
 ### Infrastructure: roads, railways, bridges
 Large public works are where the Italian obligation applies. This site has no infrastructure plan yet: the BIM specialist plan gives you the common part, and Civil 3D is named in 13 of the 107 adverts we counted.
-BIM specialist plan
-Steel beamAir ductHot water pipeLight
 ## What is above the ceiling
+Ducts, pipes and beams share one narrow space, so they have to be planned together.
+Read more
+Steel beamAir ductHot water pipeLight
 A vertical cut through one floor of a clinic model. Above the ceiling: air ducts (orange), a hot water pipe (red), a steel beam and joists (blue). The lights (yellow) are set in the ceiling.
 Model: Medical-Dental Clinic, buildingSMART International, CC BY 4.0. Rendered and labelled by Bivio BIM; some nearby parts left out.
 ## Why now
+Italian law already asks for it in large public works, and employers name it in job adverts.
+Read more
 - Italian law asks for it in public works. Since 1 January 2025 it is mandatory above €2 million, with some exceptions. See the rule
 - Tenders ask for it more often. BIM was in 27% of public tenders for engineering and architecture services in 2025, and in 13.2% in 2024 (OICE).
 - Employers ask for it, and most often for Revit. Of the 107 Italian BIM job adverts we counted, 92 name Revit, 36 Navisworks, 12 Solibri and 10 Tekla. See the adverts
 - Other European countries are moving too, at different speeds. Spain asks for BIM in large state contracts since 2024, Germany in complex federal buildings, and the Czech Republic in large public works from 1 January 2027. Others, such as Austria, Greece and Hungary, were still at an early stage in 2025.
 To be fair: the Italian obligation covers public works, not private houses or small renovations. CAD is still used: AutoCAD is in 37 of the same 107 adverts. Rules of other countries read on 25 December 2026.
 ## How to start
+Four steps, from the idea to a small building you know.
+Read more
 - Get the idea. Follow the buildingSMART Entry Level course: 30 minutes, free, for people with little or no BIM experience.
 - Get the software. Students of universities and technical institutes can ask Autodesk for free education access. It lasts one year, can be renewed while you study, and is for learning only, not for paid work.
 - Model a small building you know. Your home or a project from school is enough: walls, floors, roof, doors and windows. Then take a plan, a section and a door schedule from the model.
 - Learn to share it. Export the model to IFC, the open format, and check what arrives. Then read what ISO 19650 says about working together.
 ## BIM is not only modelling
+You can work in BIM without becoming a modeler.
+Read more
 Not everyone has to become a modeler. Modelling is one way in, and these are different jobs:
 Modeler builds the model. Specialist knows one discipline or tool in depth. Coordinator brings the models together and solves the conflicts. Manager sets the rules for the company or the project. CDE manager looks after the shared place for project files. Consultant helps companies start with BIM, write their BIM execution plan (BEP) and apply ISO 19650, often without modelling. What a coordinator needs · What a consultant does
 Two honest notes. Of the 107 adverts, 53 state a minimum experience, never less than one year, so a model you can show matters. And the UNI 11337 certification asks for work experience first, so it is not the first step.

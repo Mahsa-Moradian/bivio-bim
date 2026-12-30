@@ -171,6 +171,7 @@ for (const tool of data.tools || []){
   if (tool.sys !== undefined && (!tool.disc.includes('mep') || !Array.isArray(tool.sys) || !tool.sys.length || tool.sys.some(s => !['hvac','plumb','elec'].includes(s)))) errors.push(`tool ${n}: sys must list hvac/plumb/elec, on an MEP tool`);
   if (!['plugin','builtin','app'].includes(tool.kind)) errors.push(`tool ${n}: kind must be plugin (you add it to a program), builtin (already in the software) or app (a separate program)`);
   if (!['free','paid','inc','unknown'].includes(tool.price)) errors.push(`tool ${n}: price must be free, paid, inc (included in the software) or unknown`);
+  if (!tool.pic || !fs.existsSync(path.join(root, 'drawings', tool.pic + '.svg'))) errors.push(`tool ${n}: pic must name a drawing in drawings/ (made by scripts/drawings.js)`);
   if (!tool.basis && !/^Autodesk/.test(tool.vendor)) errors.push(`tool ${n}: basis is needed, what the choice rests on (maker, reviews, updates)`);
   if (tool.repo !== undefined && !/^https:\/\/(www\.)?github\.com\//.test(tool.repo)) errors.push(`tool ${n}: repo must be a GitHub address`);
   if (tool.date != null && !isDate(tool.date)) errors.push(`tool ${n}: invalid date`);
