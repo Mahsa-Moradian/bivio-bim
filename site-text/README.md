@@ -175,7 +175,7 @@ A few examples from the site. I have not installed or tested them.
 See all the tools
 # My plan
 See your plan on the radar
-Plan All courses Radar Saved
+Plan All courses Saved
 About this plan
 For your role: certificates · tools and plugins
 Learn nowCheck what changedLearn laterWatchIgnoreLarger dot: in your roadmap
