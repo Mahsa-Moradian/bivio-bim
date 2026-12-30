@@ -1049,6 +1049,8 @@ const reviewOnly = st => !!st && st.level === 'senior' && ['coord','mgr','cde'].
 // Legal weight, apart from job demand: named or required by Italian public-works law +2, official documents or adopted standards +1
 const LAW = {law:2, docs:1, none:0};
 const NOW_N = 4, EVR = {Strong:2, Medium:1, Weak:0};
+// Senior plans keep the wider name of this skill
+const QA_SENIOR = ['Data governance and model quality (QA/QC)', 'Governance dei dati e qualità del modello (QA/QC)'];
 function scored(target, st){
   if (!st) { try { st = state(); } catch(e) { st = null; } }
   if (st && st.target !== target) st = {...st, goal: st.goal === 'data' && target === 'dm' ? 'data' : 'grow', target};
@@ -1058,7 +1060,7 @@ function scored(target, st){
     const score = 3*rv + t.demand + LAW[t.legal] + MAT[t.maturity] - EFF[t.effort] + la;
     const ms = (t.id === 'revitmep' || t.id === 'mepparams') && st ? mepSys(st) : null, mp = t.id === 'mepparams';
     const rd = t.id === 'revit' ? revitDisc(st) : null;
-    const adv = rd ? {topic: tr(...rd.l), topicEn: t.topicEn || t.topic, next: tr(...rd.next), nextIt: null, nextBy: null} : t.id === 'revit' && st && st.level !== 'junior' ? {...ADV_REVIT(), nextBy: null, nextIt: null} : ms ? {topic: (mp ? tr('MEP parameters and schedules: ', 'Parametri e abachi MEP: ') : 'Revit MEP: ') + tr(...ms.l), topicEn: t.topicEn || t.topic, next: tr(...(mp ? ms.pnext : ms.next)), nextIt: null} : {};
+    const adv = rd ? {topic: tr(...rd.l), topicEn: t.topicEn || t.topic, next: tr(...rd.next), nextIt: null, nextBy: null} : t.id === 'revit' && st && st.level !== 'junior' ? {...ADV_REVIT(), nextBy: null, nextIt: null} : ms ? {topic: (mp ? tr('MEP parameters and schedules: ', 'Parametri e abachi MEP: ') : 'Revit MEP: ') + tr(...ms.l), topicEn: t.topicEn || t.topic, next: tr(...(mp ? ms.pnext : ms.next)), nextIt: null} : t.id === 'qaqc' && st && st.level === 'senior' ? {topic: tr(...QA_SENIOR), topicEn: QA_SENIOR[0]} : {};
     return {...t, ...adv, rv, la, score, v: known.has(t.id) ? 'Known' : verdict(score), known: known.has(t.id)};
   }).sort((a,b) => b.score - a.score || (EVR[b.evidence] || 0) - (EVR[a.evidence] || 0) || EFF[a.effort] - EFF[b.effort] || b.rv - a.rv || (a.topicEn || a.topic).localeCompare(b.topicEn || b.topic))
     .map(t => reviewOnly(st) && REVIEW.has(t.id) && !t.known && t.score >= 13 ? {...t, v: 'Check'} : t)

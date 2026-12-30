@@ -1953,16 +1953,16 @@
    "date": "2026-12-30",
    "topic": "Clearer main courses",
    "kind": "Correction",
-   "text": "The skill “Data governance and model quality” is now called “Model checking (QA/QC)”, which is what its main course teaches. In the junior and mid CDE manager plans it has its own main course. Junior plans say what the short Revit course and the clash detection course leave out. All courses starts with the main courses of your plan.",
+   "text": "In junior and mid plans, the skill “Data governance and model quality” is now called “Model checking (QA/QC)”, which is what its main course teaches. In the junior and mid CDE manager plans it has its own main course. Junior plans say what the short Revit course and the clash detection course leave out. All courses starts with the main courses of your plan.",
    "effect": "Scores and the skills of the plans do not change",
    "topics": [
     "qaqc",
     "clash"
    ],
    "it": {
-    "src": "4e140bcbe7d2",
+    "src": "3c9ed4bf8eb0",
     "topic": "Corsi principali più chiari",
-    "text": "La competenza “Governance dei dati e qualità del modello” ora si chiama “Controllo dei modelli (QA/QC)”, cioè quello che insegna il suo corso principale. Nei piani junior e mid del CDE manager ha un corso principale suo. I piani junior dicono che cosa manca nel corso breve di Revit e in quello sulla clash detection. Tutti i corsi parte dai corsi principali del tuo piano.",
+    "text": "Nei piani junior e mid, la competenza “Governance dei dati e qualità del modello” ora si chiama “Controllo dei modelli (QA/QC)”, cioè quello che insegna il suo corso principale. Nei piani junior e mid del CDE manager ha un corso principale suo. I piani junior dicono che cosa manca nel corso breve di Revit e in quello sulla clash detection. Tutti i corsi parte dai corsi principali del tuo piano.",
     "effect": "Punteggi e competenze dei piani non cambiano"
    }
   },
