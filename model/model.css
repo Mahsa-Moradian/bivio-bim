@@ -71,3 +71,8 @@ main #tree{top:56px;border-top:1px solid var(--line)}main #bar,main[data-open] #
 @media(max-width:374px){#hint{letter-spacing:-.01em}}
 @media(max-width:400px){#tools .chip[aria-busy=true]::before{left:7px;width:13px;height:13px;margin-top:-6.5px}}
 @media(max-width:374px){#tools .chip[aria-busy=true]::before{left:5px}}
+
+/* who models the selected element, and the way to that role's plan; the hint of the first visit */
+#card{max-height:max(25vh,186px);max-height:max(25dvh,186px)}.who{flex:none;margin:4px 12px 0!important;padding-top:4px;border-top:1px solid var(--line);font-size:14px;line-height:19px}.who b{font-weight:650}#acts{flex:none;align-items:center;gap:8px;margin:0;padding:4px 4px 6px 12px}#acts #plan{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--ink);color:#fff;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}#acts #every{min-height:44px;padding:0 8px;border:0;font-size:14px;gap:6px}#acts #every svg{height:20px;transform:rotate(-90deg)}#acts #every[aria-expanded=true] svg{transform:rotate(90deg)}
+#tap{position:absolute;z-index:1;left:50%;top:60px;transform:translateX(-50%);padding:8px 16px;border-radius:12px;background:var(--ink);color:#fff;font-size:16px;line-height:20px;font-weight:600;white-space:nowrap;pointer-events:none}main:has(#tap:not([hidden])) #how{visibility:hidden}main:has(#bar:not([hidden])) #tap{top:112px}main[data-open] #tap{display:none}
+@media(max-width:374px){#acts{padding-left:8px}#acts #plan{padding:0 10px;font-size:14px}#acts #every{padding:0 4px}}
