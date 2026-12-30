@@ -1,6 +1,6 @@
 'use strict';
 // “AI in Revit and Dynamo” (English and Italian): the first of the topic pages that open from the card at the top of At work.
-// Every topic page has the same parts: what it solves, what works today, my own experience, what others did, by role, a safe exercise, your story.
+// Every topic page has the same parts: what it solves, what works today, my own experience, how firms use it, experiments, by role, a safe exercise, your story.
 // These tools change fast: read the sources again at each review, then move CHECKED.
 // “I tried it” is the author's own account. Change it only with the author's words, and never add a result, a time or a number that the author did not give.
 // CASES are named people with a public source. “kind” says how far to trust it: study, own (own account), sells (own account of someone who sells something related).
@@ -16,6 +16,50 @@ const S = {
   pod: ['LearnRevitAPI: interview with the creator of a pyRevit connector, on its limits', 'https://learnrevitapi.com/podcast/14-juan-david-rodriguez/'],
   start: ['LearnRevitAPI: free pyRevit course for beginners', 'https://learnrevitapi.com/fast-track/']
 };
+// FIRMS: large organisations, only from their own pages or peer-reviewed articles that were opened. “status”: use (the organisation says it uses it), pilot, study.
+// “ok” holds a result only when it is published and confirmed. A figure that only a seller gives is marked as a claim. Arup BIMVeritas is left out: its page is undated and still marked for internal reference.
+const FIRMS_CHECKED = '2026-12-30';
+const FIRMS = [
+  {who: ['Shimizu, contractor, Japan', 'Shimizu, impresa di costruzioni, Giappone'], status: 'use',
+    t: ['Design: choosing a steel frame', 'Progetto: scegliere il telaio in acciaio'],
+    pb: ['A building changes often in early design, and each change needs a new structural review.', 'All’inizio del progetto l’edificio cambia spesso, e ogni modifica richiede una nuova verifica strutturale.'],
+    ai: ['From the shape of the building it suggests steel frames, using about 1,500 example buildings that the firm generated. It then builds a 3D model for the structural analysis.', 'Dalla forma dell’edificio propone telai in acciaio, usando circa 1.500 edifici di esempio generati dall’impresa. Poi crea un modello 3D per l’analisi strutturale.'],
+    ok: ['Not published. The company claims a substantial saving of time, without figures.', 'Non pubblicato. L’impresa dichiara un notevole risparmio di tempo, senza numeri.'],
+    no: ['Only fairly regular steel offices up to 60 m tall. The company opened the tool to its staff in 2023 and names no project.', 'Solo uffici in acciaio abbastanza regolari, alti fino a 60 m. L’impresa ha aperto lo strumento al personale nel 2023 e non cita alcun progetto.'],
+    src: [['Shimizu, company news, 17 October 2023', 'Shimizu, notizia aziendale, 17 ottobre 2023', 'https://www.shimz.co.jp/en/company/about/news-release/2023/2023035.html']]},
+  {who: ['City of Vienna with TU Wien, Austria', 'Città di Vienna con TU Wien, Austria'], status: 'pilot',
+    t: ['Model checking: building permits', 'Controllo del modello: permessi edilizi'],
+    pb: ['Some planning rules for a plot exist only as text, so checking software cannot use them directly.', 'Alcune regole urbanistiche di un lotto esistono solo come testo, quindi un software di controllo non può usarle direttamente.'],
+    ai: ['It reads the text and extracts the rules that apply to the building. An officer checks and corrects them. The model itself is checked with Solibri, which follows fixed rules.', 'Legge il testo ed estrae le regole che riguardano l’edificio. Un funzionario le controlla e le corregge. Il modello è poi controllato con Solibri, che segue regole fisse.'],
+    ok: ['Tried on 24 real projects. The authors report that officers and planners rated the pre-check very highly. No measured time saving is given.', 'Provato su 24 progetti reali. Gli autori riportano che funzionari e progettisti hanno valutato molto bene il pre-controllo. Non è indicato alcun risparmio di tempo misurato.'],
+    no: ['For legal approval the projects still had to be submitted as 2D PDF plans. Use after the pilot: not verified.', 'Per l’approvazione legale i progetti andavano comunque presentati come tavole 2D in PDF. Uso dopo il progetto pilota: non verificato.'],
+    src: [['Urban, Fischer, Schranz, Buildings, peer-reviewed, 17 April 2024', 'Urban, Fischer, Schranz, Buildings, articolo con revisione scientifica, 17 aprile 2024', 'https://www.mdpi.com/2075-5309/14/4/1135']]},
+  {who: ['ÉTS Montréal, university, Canada', 'ÉTS Montréal, università, Canada'], status: 'study',
+    t: ['Clashes: removing false ones', 'Clash: scartare quelli falsi'],
+    pb: ['Two public building projects gave about 36,500 clashes, and most of them were not real problems.', 'Due progetti di edifici pubblici hanno prodotto circa 36.500 clash, e la maggior parte non era un problema reale.'],
+    ai: ['It learns from clashes that two coordinators had already sorted, then marks each new clash in Navisworks as real or not.', 'Impara dai clash già classificati da due coordinator, poi in Navisworks segna ogni nuovo clash come reale o no.'],
+    ok: ['An F1 score of 0.96 out of 1 in the authors’ own test. F1 measures how well it finds the real clashes without false alarms.', 'Un punteggio F1 di 0,96 su 1 nella prova degli autori. F1 misura quanto bene trova i clash reali senza falsi allarmi.'],
+    no: ['Trained on two projects only. In one comparison it kept 66 clashes where people kept 14, and it was weak on guardrails against rooms. This summary does not cover the last pages of the article.', 'Addestrata su due soli progetti. In un confronto ha tenuto 66 clash dove le persone ne avevano tenuti 14, ed era debole sui parapetti rispetto ai locali. Questa sintesi non copre le ultime pagine dell’articolo.'],
+    src: [['Ailem, Boton, Automation in Construction, peer-reviewed, online 4 November 2025', 'Ailem, Boton, Automation in Construction, articolo con revisione scientifica, online dal 4 novembre 2025', 'https://www.sciencedirect.com/science/article/pii/S0926580525006843']]},
+  {who: ['NCC, contractor, Nordic countries', 'NCC, impresa di costruzioni, Paesi nordici'], status: 'use',
+    t: ['Site: following the progress', 'Cantiere: seguire l’avanzamento'],
+    pb: ['Progress was judged by hand, from subjective reports.', 'L’avanzamento era valutato a mano, da rapporti soggettivi.'],
+    ai: ['Cameras record the site. The AI compares the images with the BIM model and the schedule, and warns about possible delays.', 'Le telecamere riprendono il cantiere. L’AI confronta le immagini con il modello BIM e il programma lavori, e segnala i possibili ritardi.'],
+    ok: ['Not published by NCC. Vendor claim: Buildots, which sells the system, says that one project finished 2.3 times as many tasks on time, but its pages give different figures.', 'Non pubblicato da NCC. Dichiarazione del venditore: Buildots, che vende il sistema, dice che un progetto ha finito in tempo 2,3 volte più attività, ma le sue pagine riportano cifre diverse.'],
+    no: ['NCC’s own page names no limits and no projects. In October 2026 the two companies signed an agreement for Denmark, Finland and Norway.', 'La pagina di NCC non indica limiti né progetti. Nell’ottobre 2026 le due aziende hanno firmato un accordo per Danimarca, Finlandia e Norvegia.'],
+    src: [['NCC, company page, no date', 'NCC, pagina aziendale, senza data', 'https://www.ncc.com/our-offer/why-choose-ncc/digital-construction/construction-with-ai/'],
+      ['Buildots with NCC, vendor press release, 28 October 2026', 'Buildots con NCC, comunicato del venditore, 28 ottobre 2026', 'https://www.prnewswire.co.uk/news-releases/buildots-named-an-ncc-preferred-supplier-to-leverage-ai-driven-construction-intelligence-302922262.html'],
+      ['Buildots on NCC, vendor case study, no date', 'Buildots su NCC, caso di studio del venditore, senza data', 'https://buildots.com/case-studies/ncc-partners-with-buildots/']]},
+  {who: ['Autostrade per l’Italia with Movyon, Italy', 'Autostrade per l’Italia con Movyon, Italia'], status: 'pilot',
+    t: ['Maintenance: defects on bridges', 'Manutenzione: difetti sui ponti'],
+    pb: ['The network has about 2,000 bridges and viaducts, and inspections on site take a lot of time.', 'La rete ha circa 2.000 ponti e viadotti, e le ispezioni sul posto richiedono molto tempo.'],
+    ai: ['It looks for defects in drone photos and proposes them. An inspector confirms or rejects each one, and a BIM model shows which part it is on.', 'Cerca i difetti nelle foto dei droni e li propone. Un ispettore conferma o rifiuta ogni difetto, e un modello BIM mostra su quale parte si trova.'],
+    ok: ['Not published. Vendor claim: Movyon, the group company that makes the platform, speaks of very high precision, without figures.', 'Non pubblicato. Dichiarazione del venditore: Movyon, la società del gruppo che produce la piattaforma, parla di altissima precisione, senza numeri.'],
+    no: ['Five types of concrete defect only. The platform was tested on about 30 structures. Everyday use of the AI: not verified.', 'Solo cinque tipi di difetto del calcestruzzo. La piattaforma è stata provata su circa 30 opere. Uso quotidiano dell’AI: non verificato.'],
+    src: [['Movyon authors, Strade & Autostrade, 6 September 2023 (in Italian)', 'Autori di Movyon, Strade & Autostrade, 6 settembre 2023', 'https://www.stradeeautostrade.it/tecnologie-e-sistemi/ispezioni-da-remoto-di-ponti-tramite-lutilizzo-di-droni/'],
+      ['Movyon, company page, no date', 'Movyon, pagina aziendale, senza data (in inglese)', 'https://www.movyon.com/en/trends/remote-inspection-of-bridges-using-drones/'],
+      ['Tecne (Autostrade group), conference slides, November 2025 (in Italian)', 'Tecne (gruppo Autostrade), presentazione a un convegno, novembre 2025', 'https://www.reluis.it/wp-content/uploads/2025/12/AUTOSTRADE-E-TECNE-Buttarazzi.pdf']]}
+];
 const CASES = [
   {who: 'Abdul Rehman', kind: 'own', url: 'https://github.com/meet-rehman/revit-mcp-case-study',
     t: ['Asked a model questions in plain language', 'Ha fatto domande al modello in linguaggio naturale'],
@@ -62,12 +106,12 @@ const VIDEOS = [
 ];
 
 const CSS = `
-.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.cases>div{border:1px solid var(--line);border-radius:12px;padding:16px}.cases>div:nth-child(3):last-child{grid-column:1/-1}.cases h3{font-size:17px;margin:0 0 4px}.cases p{margin:0 0 8px;font-size:15px}.cases p:last-child{margin:0}
+.rows{display:grid;gap:8px;margin-top:16px}.rows details{border:1px solid var(--line);border-radius:12px;padding:0 16px}.rows summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:8px;min-height:44px;padding:8px 0}.rows summary::before{margin:0 4px 0 0}.rows summary .w{grid-column:2;font-size:15px;font-weight:400;color:var(--soft)}.rows summary .kind{grid-column:3;grid-row:1/3;font-weight:400}.rows details p{margin:0 0 8px;font-size:15px}.rows .src{margin:0 0 8px;padding:0;list-style:none}.rows .src a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
 .shot{margin:12px 0 0}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.shot figcaption{margin-top:6px}.vids{font-size:17px;margin:18px 0 4px}
 .kind{display:inline-block;font-size:13px;padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
 ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
 .go{display:inline-flex;align-items:center;min-height:44px}
-@media(max-width:700px){.cases{grid-template-columns:minmax(0,1fr)}
+@media(max-width:700px){.rows summary{grid-template-columns:auto minmax(0,1fr)}.rows summary .kind{grid-column:2;grid-row:auto;justify-self:start;margin-top:4px}
 .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.stack tr{display:block;border-top:1px solid var(--line);padding:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:600}}`;
 
 function aiTopicPage({page, lang, l, shell, changed, esc}){
@@ -78,7 +122,13 @@ function aiTopicPage({page, lang, l, shell, changed, esc}){
   const row = (a, b, c) => `<tr><td>${a}</td><td data-l="${colDo}">${b}</td><td data-l="${colCheck}">${c}</td></tr>`;
   const role = (a, b) => `<tr><td>${a}</td><td>${b}</td></tr>`;
 
-  const caseCard = c => `<div><h3>${esc(c.t[i])}</h3><p class="small muted">${esc(c.who)}${c.role ? ' · ' + esc(c.role[i]) : ''}<br><span class="kind">${esc(KIND[c.kind])}</span></p><p>${esc(c.did[i])}</p><p><b>${tr('Result:','Risultato:')}</b> ${esc(c.ok[i])}</p><p><b>${tr('Limit:','Limite:')}</b> ${esc(c.no[i])}</p><p><a class="go" href="${esc(c.url)}" rel="noopener" aria-label="${esc(tr('Read the source','Leggi la fonte') + ': ' + c.who)}">${tr('Read the source','Leggi la fonte')}</a></p></div>`;
+  const STATUS = {use: tr('In use','In uso'), pilot: tr('Pilot','Progetto pilota'), study: tr('Research prototype','Prototipo di ricerca')};
+  const line = (b, text) => `<p><b>${b}</b> ${esc(text)}</p>`;
+  const row1 = (title, who, chip, inside) => `<details><summary><span>${esc(title)}</span><span class="w">${esc(who)}</span><span class="kind">${esc(chip)}</span></summary>${inside}</details>`;
+  const firmCard = f => row1(f.t[i], f.who[i], STATUS[f.status], line(tr('Problem:','Problema:'), f.pb[i]) + line(tr('What the AI does:','Che cosa fa l’AI:'), f.ai[i]) + line(tr('Result:','Risultato:'), f.ok[i]) + line(tr('Limit:','Limite:'), f.no[i])
+    + `<ul class="src">${f.src.map(x => `<li><a href="${esc(x[2])}" rel="noopener">${esc(x[i])}</a></li>`).join('')}</ul>`);
+  const caseCard = c => row1(c.t[i], c.who + (c.role ? ' · ' + c.role[i] : ''), KIND[c.kind], `<p>${esc(c.did[i])}</p>` + line(tr('Result:','Risultato:'), c.ok[i]) + line(tr('Limit:','Limite:'), c.no[i])
+    + `<p><a class="go" href="${esc(c.url)}" rel="noopener" aria-label="${esc(tr('Read the source','Leggi la fonte') + ': ' + c.who)}">${tr('Read the source','Leggi la fonte')}</a></p>`);
 
   const h1 = tr('AI in Revit and Dynamo: what really helps today?', 'AI in Revit e Dynamo: che cosa aiuta davvero oggi?');
   const lead = tr('AI can already read your model, write small tools and make repeated changes. The responsibility for the result stays with you.',
@@ -111,13 +161,17 @@ ${row(tr('A long list of clashes','Un lungo elenco di clash'), tr('Put similar c
 <p>${tr('Italian is not my first language, so I need time to read a data sheet before I can start to model. Here AI helped me a lot.','L’italiano non è la mia prima lingua, quindi mi serve tempo per leggere una scheda tecnica prima di iniziare a modellare. Qui l’AI è stata di grande aiuto.')}</p>
 <p class="small muted">Mahsa Moradian</p></div>
 
-<div class="card"><h2>${tr('What others did','Che cosa hanno fatto gli altri')}</h2>
-<p>${tr('Six real cases, each with a public source, including what went wrong. The results are theirs: I did not repeat the tests.','Sei casi reali, ognuno con una fonte pubblica, compreso ciò che è andato storto. I risultati sono di chi li ha pubblicati: non ho ripetuto le prove.')}</p>
+<div class="card"><h2>${tr('How firms use it','Come la usano le aziende')}</h2>
+<p>${tr('Five cases from large firms, public bodies and one university, beyond Revit and Dynamo. Two are in use, two are pilots and one is a research prototype. None is a product demo. “In use” is what the company says.','Cinque casi di grandi aziende, enti pubblici e un’università, oltre Revit e Dynamo. Due sono in uso, due sono progetti pilota e uno è un prototipo di ricerca. Nessuno è una demo di prodotto. «In uso» è ciò che dichiara l’azienda.')}</p>
+<div class="rows">${FIRMS.map(firmCard).join('')}</div>
+<p class="small muted">${tr(`Sources opened on ${l.date(FIRMS_CHECKED)}.`,`Fonti aperte il ${l.date(FIRMS_CHECKED)}.`)}</p></div>
+
+<div class="card"><h2>${tr('Experiments','Esperimenti')}</h2>
+<p>${tr('Tests by single people and small teams, not the everyday practice of a firm.','Prove di singole persone e piccoli gruppi, non la pratica quotidiana di un’azienda.')} ${tr('Six real cases, each with a public source, including what went wrong. The results are theirs: I did not repeat the tests.','Sei casi reali, ognuno con una fonte pubblica, compreso ciò che è andato storto. I risultati sono di chi li ha pubblicati: non ho ripetuto le prove.')}</p>
 <figure class="shot"><a href="${up}pictures/claude-reads-revit-plan.jpg"><img src="${up}pictures/claude-reads-revit-plan.jpg" width="1500" height="884" loading="lazy" alt="${tr('Two windows side by side: in the chat a person asks Claude for the L2 floor plan and gets its picture with a list of areas; Revit shows the same plan.','Due finestre affiancate: nella chat una persona chiede a Claude la pianta L2 e riceve la sua immagine con un elenco di aree; Revit mostra la stessa pianta.')}"></a>
 <figcaption class="small muted">${tr('Claude reads a floor plan of an Autodesk sample project. An early example, from the pyRevit connector by','Claude legge una pianta di un progetto di esempio Autodesk. È uno dei primi esempi, dal connettore pyRevit di')} <a href="${PIC_SOURCE}" rel="noopener">Juan Rodriguez</a> (${tr('MIT licence','licenza MIT')}).</figcaption></figure>
-<div class="cases">${CASES.slice(0, 3).map(caseCard).join('')}</div>
-<details style="margin-top:14px"><summary>${tr('Three more cases: Dynamo scripts, pyRevit buttons, families','Altri tre casi: script Dynamo, pulsanti pyRevit, famiglie')}</summary><div class="cases">${CASES.slice(3).map(caseCard).join('')}</div></details>
-<h3 class="vids">${tr('See it on video','Guardalo in video')}</h3><ul class="courses">${VIDEOS.map(v => `<li><a href="https://www.youtube.com/watch?v=${v.id}" rel="noopener">${esc(v.title)}</a><span class="m">YouTube · ${esc(v.by[i])} · ${esc(l.lang('EN'))}</span><span class="m">${esc(v.shows[i])}</span></li>`).join('')}</ul></div>
+<div class="rows">${CASES.map(caseCard).join('')}</div>
+<h3 class="vids">${tr('See it on video','Guardalo in video')}</h3><p class="small muted">${tr('Demos and tutorials, not project use.','Demo e tutorial, non uso in un progetto.')}</p><ul class="courses">${VIDEOS.map(v => `<li><a href="https://www.youtube.com/watch?v=${v.id}" rel="noopener">${esc(v.title)}</a><span class="m">YouTube · ${esc(v.by[i])} · ${esc(l.lang('EN'))}</span><span class="m">${esc(v.shows[i])}</span></li>`).join('')}</ul></div>
 
 <div class="card"><h2>${tr('How to connect it','Come si collega')}</h2>
 <p>${tr('The connection often uses MCP, an open standard that lets an AI app use another program.','Il collegamento usa spesso MCP, uno standard aperto che permette a un’app di AI di usare un altro programma.')}</p><ul class="facts">
@@ -155,10 +209,10 @@ ${STORY_FORM[lang] ? `
 <li>${tr('What would you tell someone who starts today?','Che cosa diresti a chi inizia oggi?')}</li></ol>
 <p><a class="cta" href="${esc(STORY_FORM[lang])}" rel="noopener">${tr('Tell us what you did','Racconta che cosa hai fatto')}</a></p>
 <p class="small muted">${tr('Mahsa reads every story before it appears here. You choose your name, your first name only, or no name. Do not send models, drawings or names of clients. The answers are kept in a Google Form, and you can ask to remove your story at any time.','Mahsa legge ogni racconto prima che compaia qui. Scegli tu: nome e cognome, solo il nome o nessun nome. Non inviare modelli, disegni o nomi di clienti. Le risposte restano in un modulo Google e puoi chiedere in qualsiasi momento di togliere il tuo racconto.')}</p></div>` : ''}
-<div class="card"><details><summary>${tr('Sources','Fonti')}</summary><ul class="src">${Object.values(S).concat(CASES.map(c => [c.who + ': ' + c.t[i], c.url])).map(([n, u]) => `<li><a href="${esc(u)}" rel="noopener">${esc(n)}</a></li>`).join('')}</ul></details>
+<div class="card"><details><summary>${tr('Sources','Fonti')}</summary><ul class="src">${Object.values(S).concat(FIRMS.flatMap(f => f.src.map(x => [x[i], x[2]])), CASES.map(c => [c.who + ': ' + c.t[i], c.url])).map(([n, u]) => `<li><a href="${esc(u)}" rel="noopener">${esc(n)}</a></li>`).join('')}</ul></details>
 <p class="small muted">${tr(`Checked on ${l.date(CHECKED)}. These tools change every few weeks: look at the date before you trust a detail.`,`Controllato il ${l.date(CHECKED)}. Questi strumenti cambiano ogni poche settimane: guarda la data prima di fidarti di un dettaglio.`)}</p></div>`;
-  const desc = tr('What AI really does in Revit and Dynamo today: tasks it helps with, six real cases with their limits, advice for each BIM role and a safe exercise.',
-    'Che cosa fa davvero oggi l’AI in Revit e Dynamo: i compiti in cui aiuta, sei casi reali con i loro limiti, consigli per ogni ruolo BIM e un esercizio sicuro.');
+  const desc = tr('What AI really does in Revit and Dynamo today: tasks it helps with, how firms use it, six experiments, advice for each BIM role and a safe exercise.',
+    'Che cosa fa davvero oggi l’AI in Revit e Dynamo: i compiti in cui aiuta, come la usano le aziende, sei esperimenti, consigli per ogni ruolo BIM e un esercizio sicuro.');
   return shell({lang, page, title: tr('AI in Revit and Dynamo: what really helps', 'AI in Revit e Dynamo: che cosa aiuta davvero') + ' | Bivio BIM', desc, h1, lead: esc(lead), body, modified: changed(page[lang], JSON.stringify([h1, lead, body]))});
 }
 module.exports = {aiTopicPage};
