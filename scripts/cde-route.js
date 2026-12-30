@@ -14,7 +14,7 @@ const CSS = `<style>
 .fp .flow{list-style:none;margin:0;padding:0;display:grid;position:relative}
 .fp .c{background:var(--a2);border-radius:12px}.fp .c svg{display:block;width:88px;height:88px}.fp .c h4{font-size:24px;line-height:28px;margin:0}.fp .c p{margin:0;font-size:16px;line-height:22px;text-wrap:balance}
 .fp svg .p{fill:#fff;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.fp svg .l{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.fp svg .b{fill:var(--accent)}.fp svg .w{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.fp svg .g{fill:none;stroke:#8fb0dc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.fp .k{position:relative}.fp .k p{margin:0;font-size:16px;line-height:20px;font-weight:600}.fp .k p span{display:block}.fp .bd{position:absolute;width:40px;height:40px;border-radius:50%;background:var(--accent)}.fp .bd svg{display:block;width:40px;height:40px}
+.fp .k{position:relative}.fp .k p{margin:0;font-size:16px;line-height:20px;font-weight:600}.fp .k p span{display:block;text-wrap:balance}.fp .bd{position:absolute;width:40px;height:40px;border-radius:50%;background:var(--accent)}.fp .bd svg{display:block;width:40px;height:40px}
 .fp .ar{position:absolute;color:var(--ink)}.fp .ar::before,.fp .ar::after{content:"";position:absolute;background:currentColor}
 .fp .back{font-size:16px;line-height:20px;font-weight:600}.fp .back svg{display:block;fill:var(--line);stroke:none}.fp .back span{text-wrap:balance}
 .fp .arc{display:flex;align-items:center;gap:16px;background:#f4f6f9;border-radius:12px;padding:16px 24px;margin:24px 0 8px;color:var(--soft);font-size:16px;line-height:22px}.fp .arc svg{flex:none;width:40px;height:40px}.fp .arc svg *{stroke:var(--soft)}.fp .arc b{color:var(--ink);font-size:19px;margin-right:12px}
@@ -73,7 +73,7 @@ function cdeRoute({tr, esc, table, uni}){
 ${card(1, ICON.wip, wip, tr('Only your team sees it','Lo vede solo il tuo team'))}
 ${check(1, tr('your team approves','il tuo team approva'))}
 ${card(2, ICON.sha, sha, tr('Other teams see it too','Lo vedono gli altri team'))}
-${check(2, tr('<span>lead authorises,</span> <span>client accepts</span>','<span>il capofila autorizza,</span> <span>il committente accetta</span>'))}
+${check(2, tr('<span>lead designer or contractor authorises,</span> <span>client accepts</span>','<span>il capofila autorizza,</span> <span>il committente accetta</span>'))}
 ${card(3, ICON.pub, pub, tr('Approved for use: design, construction or operation','Approvato per l’uso: progettazione, costruzione o gestione'))}
 <li class="back">${svg('0 0 810 88', '<path d="M541 0h36v60a24 24 0 0 1-24 24H103a24 24 0 0 1-24-24V36H63L97 4l34 32h-16v4a8 8 0 0 0 8 8h410a8 8 0 0 0 8-8z"/>', 'h')}<i class="s" aria-hidden="true">${svg('0 0 24 48', '<path d="M16 0v12h8v24h-8v12L0 24z"/>', 'u')}</i><span>${tr('Not approved: back to work in progress','Non approvato: torna in lavorazione')}</span></li>
 </ol>
