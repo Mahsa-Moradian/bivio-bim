@@ -24,7 +24,7 @@ The newsletter sign-up is a button to a page hosted by Brevo, one per language (
 
 ## My plan, before and after saving
 
-My plan has four tabs for the chosen profile: Plan (`renderPlan` and `renderRoad`), Radar, Courses (`renderCourses`, `ctype`, `renderVideos`: always the skills of the plan in order, 1 to 6; then the visitor can choose free, paid or YouTube; a skill without that type says so in its place) and Saved (“Saved courses and skills”). Certificates (`renderCerts`; UNI fees come from `certFees` in `radar.json`, also used by the certificate page) are under Reference, and the tools (`renderTools`, `toolGroups`; every tool needs `kind`: `plugin`, `builtin` or `app`) under At work, both for the chosen role. Old addresses still work (`OLD`). On phones `drawRadar` shows only the six steps with numbers, the other skills as small dots, in four wide slices.
+My plan has four tabs for the chosen profile: Plan (`renderPlan` and `renderRoad`), Radar, Courses (`renderCourses`, `ctype`, `renderVideos`: always the skills of the plan in order, 1 to 6; then the visitor can choose free, paid or YouTube; a skill without that type says so in its place) and Saved (“Saved courses and skills”). Certificates (`renderCerts`; UNI fees come from `certFees` in `radar.json`, also used by the certificate page) are under Guides, and the tools (`renderTools`, `toolGroups`; every tool needs `kind`: `plugin`, `builtin` or `app`) under At work, both for the chosen role. Old addresses still work (`OLD`). On phones `drawRadar` shows only the six steps with numbers, the other skills as small dots, in four wide slices.
 
 A direct link to a plan or another tab shows only a short “Loading…” line until `radar.json` has arrived (class `ld`, set in the head of `index.html`, removed by `shown()` in `app.js`), so nothing jumps. Under the button of the first page, `#newTo` leads to the beginner page (`scripts/beginner-page.js`), where three buttons at the top open the plan of a junior modeler. Above the steps, `#planCert` shows the experience an UNI 11337-7 exam asks for (`CERT_REQ`, junior and mid level only) and `#planCost` how many main courses are paid.
 
@@ -98,7 +98,7 @@ Score = 3 × Role value + Job demand + Legal weight + Settled − Time + Level. 
 - Equal scores: stronger evidence, shorter time, higher role value, then alphabetical order (English name).
 - `only` in a topic or a course limits it to some roles. `DISC_TEXT` in `app.js` gives a shared skill its own exercise, result, test, question and reason for architecture, structures and MEP, and `ROLE_TEXT` does it for coordinator, manager, CDE manager and data manager; `npm run check` fails when two disciplines share a result for Revit, QA/QC, clash, IFC or Dynamo. A BIM specialist can choose a discipline (`SPEC_PATHS`). Junior modelers of architecture and structures have their own Revit exercise (`REVIT_DISC`), MEP modelers one per system (`MEP_SYS`); MEP juniors can tick that they already model in Revit.
 
-The full method, with every rule for goals and levels, is on the site under Reference → How we score.
+The full method, with every rule for goals and levels, is on the site under Guides → How we score.
 
 ## Files
 

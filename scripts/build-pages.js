@@ -133,8 +133,8 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px}foot
 const placeOf = page => page.key === 'jobs' ? {tab: 'new', to: 'new/italy', name: l => l.tr('At work: Italy now','Al lavoro: Italia adesso')}
   : page.type === 'aitopic' ? {tab: 'new', to: 'new/problems', name: l => l.tr('At work','Al lavoro')}
   : page.type === 'beginner' ? {tab: 'start', to: 'start', name: l => l.tr('Start here','Inizia qui')}
-  : {tab: 'ref', to: 'ref/guides', name: l => l.tr('All guides','Tutte le guide')};
-const menu = (l, home, page) => `<nav class="tabs" aria-label="${l.tr('Main','Principale')}">${[['start',['Start here','Start'],['Inizia qui','Inizio']],['plan',['My plan','Plan'],['Il mio piano','Piano']],['new',['At work','Work'],['Al lavoro','Lavoro']],['ref',['Reference','Reference'],['Approfondimenti','Dettagli']],['about',['About','About'],['Chi sono','Chi sono']]]
+  : {tab: 'ref', to: 'ref/guides', name: l => l.tr('All articles','Tutti gli articoli')};
+const menu = (l, home, page) => `<nav class="tabs" aria-label="${l.tr('Main','Principale')}">${[['start',['Start here','Start'],['Inizia qui','Inizio']],['plan',['My plan','Plan'],['Il mio piano','Piano']],['new',['At work','Work'],['Al lavoro','Lavoro']],['ref',['Guides','Guides'],['Guide','Guide']],['about',['About','About'],['Chi sono','Chi sono']]]
   .map(([k, en, it]) => { const [lg, sm] = l.it ? it : en; return `<a href="${home}#${k}"${placeOf(page).tab === k ? ' aria-current="true"' : ''}><span class="lg">${lg}</span><span class="sm">${sm}</span></a>`; }).join('')}</nav>`;
 
 // Titles for search results, at most 65 characters with the site name, where the page heading is longer

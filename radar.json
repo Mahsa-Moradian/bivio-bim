@@ -2761,14 +2761,14 @@
    "date": "2026-12-26",
    "topic": "A simpler My plan",
    "kind": "New",
-   "text": "My plan now has four parts: your plan, the courses in the order of the steps (you can then choose free, paid or YouTube), the radar and your saved plan. The full roadmap is inside the plan. The certificates are now under Reference and the tools under At work, both still chosen for your role.",
+   "text": "My plan now has four parts: your plan, the courses in the order of the steps (you can then choose free, paid or YouTube), the radar and your saved plan. The full roadmap is inside the plan. The certificates are now under Guides and the tools under At work, both still chosen for your role.",
    "effect": "Layout of My plan, no scores",
    "topics": [],
    "roles": "all",
    "it": {
-    "src": "6c4c9c8581b2",
+    "src": "6d3a2a938c28",
     "topic": "Il mio piano, più semplice",
-    "text": "Il mio piano ora ha quattro parti: il tuo piano, i corsi nell’ordine dei passi (poi puoi scegliere gratuiti, a pagamento o YouTube), il radar e il piano salvato. La roadmap completa è dentro il piano. Le certificazioni ora sono in Dettagli e gli strumenti in Al lavoro, sempre scelti per il tuo ruolo.",
+    "text": "Il mio piano ora ha quattro parti: il tuo piano, i corsi nell’ordine dei passi (poi puoi scegliere gratuiti, a pagamento o YouTube), il radar e il piano salvato. La roadmap completa è dentro il piano. Le certificazioni ora sono in Guide e gli strumenti in Al lavoro, sempre scelti per il tuo ruolo.",
     "effect": "Struttura del piano, nessun punteggio"
    }
   },
@@ -2809,15 +2809,15 @@
    "date": "2026-12-26",
    "topic": "Work problems and tools for every role",
    "kind": "New",
-   "text": "“At work” replaces “What’s new” in the menu and opens with the problems of your own role. There are nine new problems, among them the first ones for BIM specialists, coordinators, managers, CDE managers and data managers. The facts about Italy are now in one place, and this list of reviews is in Reference.",
+   "text": "“At work” replaces “What’s new” in the menu and opens with the problems of your own role. There are nine new problems, among them the first ones for BIM specialists, coordinators, managers, CDE managers and data managers. The facts about Italy are now in one place, and this list of reviews is in Guides.",
    "effect": "Menu and contents, no scores",
    "topics": [],
    "roles": "all",
    "it": {
     "topic": "Problemi e strumenti per ogni ruolo",
-    "text": "Nel menu “Al lavoro” sostituisce “Novità” e si apre con i problemi del tuo ruolo. Ci sono nove problemi nuovi, tra cui i primi per BIM specialist, coordinator, manager, CDE manager e data manager. I dati sull’Italia ora sono in un solo posto, e questo elenco delle revisioni è negli Approfondimenti.",
+    "text": "Nel menu “Al lavoro” sostituisce “Novità” e si apre con i problemi del tuo ruolo. Ci sono nove problemi nuovi, tra cui i primi per BIM specialist, coordinator, manager, CDE manager e data manager. I dati sull’Italia ora sono in un solo posto, e questo elenco delle revisioni è in Guide.",
     "effect": "Menu e contenuti, nessun punteggio",
-    "src": "1acd11c6eb0b"
+    "src": "f17801fd6d14"
    }
   },
   {
