@@ -20,6 +20,8 @@ const SOURCES = [
 const CSS = `
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}.pair figure{margin:0;border:1px solid var(--line);border-radius:12px;padding:14px}
 .pair figcaption{font-weight:600;margin-bottom:8px}.pair svg{display:block;width:100%;height:96px}.pair dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0 0;font-size:14px}.pair dt{color:var(--soft)}.pair dd{margin:0;font-weight:600}
+.begin{margin:0 0 24px}.begin p{margin:0 0 8px;font-weight:600}.begin div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:720px}
+.begin a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 8px;border:1px solid var(--accent);border-radius:12px;background:#fff;color:var(--ink);font-size:16px;line-height:20px;font-weight:600;text-align:center;text-decoration:none}@media(hover:hover){.begin a:hover{background:var(--a2)}}
 ol.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:14px;counter-reset:s}ol.steps>li{counter-increment:s;padding-left:44px;position:relative}
 ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font-weight:600}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:18px;margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0;display:flex;flex-wrap:wrap;gap:8px}.who .cta{font-size:15px;margin:0}
@@ -67,6 +69,7 @@ function beginnerPage({page, lang, l, jobs, lawHash, problems, shell, changed, e
     'Per chi studia o progetta edifici e infrastrutture e finora ha lavorato solo in CAD. Non serve esperienza.');
   const body = `
 <style>${CSS}</style>
+<nav class="begin" aria-labelledby="beginH"><p id="beginH">${tr('Choose your field to open a beginner plan:','Scegli il tuo campo e apri un piano per iniziare:')}</p><div>${[['arc',tr('Architecture','Architettura')],['str',tr('Structure','Strutture')],['mep',tr('MEP','Impianti (MEP)')]].map(([k, n]) => `<a href="../#plan/road?p=mod-${k}.junior">${n}</a>`).join('')}</div></nav>
 <div class="card"><h2>${tr('What BIM is','Che cos’è il BIM')}</h2>
 <p>${tr('In 2D CAD you draw lines. In BIM you build a digital model of the building, and every part of it carries information. Some CAD programs also have objects with data. The real difference is the way of working: the team agrees which information is needed, then shares it and checks it.','Nel CAD 2D disegni linee. Con il BIM costruisci un modello digitale dell’edificio, e ogni sua parte contiene informazioni. Anche alcuni programmi CAD hanno oggetti con dati. La vera differenza è il modo di lavorare: il team concorda quali informazioni servono, poi le condivide e le controlla.')}</p>
 <div class="pair"><figure><figcaption>${tr('A door in 2D CAD','Una porta nel CAD 2D')}</figcaption>${svg(door, tr('A door drawn with lines in a plan','Una porta disegnata con linee in pianta'))}<p class="small muted">${tr('Lines and an arc. You draw the door again in the section and count it by hand.','Linee e un arco. La ridisegni nella sezione e la conti a mano.')}</p></figure>
