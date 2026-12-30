@@ -9,16 +9,16 @@ const LAW_CHECKED = 'f0d01ef86393';
 
 const EY_AD = 'https://careers.ey.com/ey/job/Milano-Senior-Consultant-BIM%2C-Digital-Twin-ed-Infrastructure-Roma-Milano-20123/1458124733/';
 const S = {
-  law: ['D.Lgs. 36/2023, Annex I.9 (Servizio Contratti Pubblici)', 'https://serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf'],
-  spec: ['Ministry of Defence: capitolato informativo, November 2023', 'https://www.difesa.it/assets/allegati/34395/09_capitolato_informativo_firmato.pdf'],
-  u8: ['BibLus: UNI 11337-8, management of digital processes', 'https://biblus.acca.it/uni-11337-8-gestione-digitale-dei-processi-informativi-delle-costruzioni/'],
-  cni: ['CNI, 2026: survey of Italian engineers on digitalisation', 'https://www.cni.it/images/News/2026/report_Digitalizz_opere_pubbliche.pdf'],
+  law: ['D.Lgs. 36/2023, Annex I.9 (Servizio Contratti Pubblici)', 'https://serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf', 'D.Lgs. 36/2023, allegato I.9 (Servizio Contratti Pubblici)'],
+  spec: ['Ministry of Defence: capitolato informativo, November 2023', 'https://www.difesa.it/assets/allegati/34395/09_capitolato_informativo_firmato.pdf', 'Ministero della Difesa: capitolato informativo, novembre 2023'],
+  u8: ['BibLus: UNI 11337-8, management of digital processes', 'https://biblus.acca.it/uni-11337-8-gestione-digitale-dei-processi-informativi-delle-costruzioni/', 'BibLus: UNI 11337-8, gestione dei processi digitali'],
+  cni: ['CNI, 2026: survey of Italian engineers on digitalisation', 'https://www.cni.it/images/News/2026/report_Digitalizz_opere_pubbliche.pdf', 'CNI, 2026: indagine sugli ingegneri italiani e la digitalizzazione'],
   ad: ['EY: Senior Consultant, BIM, Digital Twin and Infrastructure', EY_AD],
-  ey: ['EY: BIM and a case with the city of Pordenone', 'https://www.ey.com/it_it/consulting/business-consulting/bim-protagonista-della-trasformazione-digitale'],
-  har: ['Harpaceas: BIM implementation services (2021)', 'https://www.harpaceas.it/blog/divisione-servizi-di-implementazione-bim-e-digitalizzazione-harpaceas'],
+  ey: ['EY: BIM and a case with the city of Pordenone', 'https://www.ey.com/it_it/consulting/business-consulting/bim-protagonista-della-trasformazione-digitale', 'EY: il BIM e un caso con il Comune di Pordenone'],
+  har: ['Harpaceas: BIM implementation services (2021)', 'https://www.harpaceas.it/blog/divisione-servizi-di-implementazione-bim-e-digitalizzazione-harpaceas', 'Harpaceas: servizi di implementazione BIM (2021)'],
   sw: ['Harpaceas: Solibri', 'https://www.harpaceas.it/solibri'],
-  bimon: ['BIMON: BIM consulting', 'https://bimon.it/it/consulenza-bim'],
-  fra: ['Fraunhofer Italia: BIM in private companies and public authorities', 'https://www.fraunhofer.it/en/services/Concept-development-and-feasibility-studies/BIM-in-private-companies-and-public-authorities.html']
+  bimon: ['BIMON: BIM consulting', 'https://bimon.it/it/consulenza-bim', 'BIMON: consulenza BIM'],
+  fra: ['Fraunhofer Italia: BIM in private companies and public authorities', 'https://www.fraunhofer.it/en/services/Concept-development-and-feasibility-studies/BIM-in-private-companies-and-public-authorities.html', 'Fraunhofer Italia: il BIM nelle aziende private e negli enti pubblici']
 };
 
 const CSS = `
@@ -67,7 +67,7 @@ ${taskPicture('data', lang, l)}
 <p style="margin-top:16px">${tr(`The gap is real: in a ${src('cni','survey of Italian engineers')} from autumn 2025, 58.6% of those in individual or loosely organised practices had never worked on a BIM project. That does not prove that they would pay for a consultant.`,`Il divario c’è: in un’${src('cni','indagine tra gli ingegneri italiani')} dell’autunno 2025, il 58,6% di chi lavora in studi individuali o poco strutturati non ha mai lavorato a una commessa BIM. Questo non dimostra che pagherebbe un consulente.`)}</p></div>
 
 <div class="card note"><h2>${tr('Is it a first job?','È un primo lavoro?')}</h2>
-<p>${tr(`Usually not. Of the ${jobs.n} Italian BIM adverts we counted, ${nCons} ${nCons === 1 ? 'has' : 'have'} “consultant” in the title. ${src('ad','The EY advert')} we read in December 2026 asks for 2 to 5 years of experience. Modelling is not among its tasks, but you must know tools such as Revit, Navisworks, Civil 3D, a CDE and Power BI.`,`Di solito no. Tra i ${jobs.n} annunci BIM italiani che abbiamo contato, ${nCons === 1 ? '1 ha' : nCons + ' hanno'} “consultant” nel titolo. ${src('ad','L’annuncio di EY')} letto a dicembre 2026 chiede da 2 a 5 anni di esperienza. Modellare non è tra i compiti, ma bisogna conoscere strumenti come Revit, Navisworks, Civil 3D, un ACDat e Power BI.`)}</p>
+<p>${tr(`Usually not. Of the ${jobs.n} Italian BIM adverts I counted, ${nCons} ${nCons === 1 ? 'has' : 'have'} “consultant” in the title. ${src('ad','The EY advert')} I read in December 2026 asks for 2 to 5 years of experience. Modelling is not among its tasks, but you must know tools such as Revit, Navisworks, Civil 3D, a CDE and Power BI.`,`Di solito no. Tra i ${jobs.n} annunci BIM italiani che ho contato, ${nCons === 1 ? '1 ha' : nCons + ' hanno'} “consultant” nel titolo. ${src('ad','L’annuncio di EY')} letto a dicembre 2026 chiede da 2 a 5 anni di esperienza. Modellare non è tra i compiti, ma bisogna conoscere strumenti come Revit, Navisworks, Civil 3D, un ACDat e Power BI.`)}</p>
 <p>${tr(`The same skills are asked in other jobs too: ${O.n} of ${O.of} adverts name writing or updating company BIM standards, and ${D.n} of ${D.of} name documents such as the BEP, the oGI or the pGI. ${link('bim-jobs-italy','it/lavoro-bim','See the counts')}`,`Le stesse competenze servono anche in altri lavori: ${O.n} annunci su ${O.of} citano la definizione o l’aggiornamento degli standard BIM aziendali e ${D.n} su ${D.of} citano documenti come BEP, oGI o pGI. ${link('bim-jobs-italy','it/lavoro-bim','Vedi i conteggi')}`)}</p></div>
 
 <div class="card"><h2>${tr('Ways to get there','Come arrivarci')}</h2><p>${tr('This site has no consultant plan, because so few adverts would make its scores a guess. These plans build many of the same skills:','Questo sito non ha un piano da consulente: con così pochi annunci i punteggi sarebbero un’ipotesi. Questi piani costruiscono molte delle stesse competenze:')}</p>
@@ -84,14 +84,14 @@ ${taskPicture('data', lang, l)}
 
 <div class="card"><h2>${tr('Standards and certificates','Norme e certificati')}</h2><ul class="facts">
 <li>${tr(`${link('iso-19650','it/iso-19650','ISO 19650')} describes how information is managed on projects and in the use of buildings.`,`La ${link('iso-19650','it/iso-19650','ISO 19650')} descrive come gestire le informazioni nelle commesse e nell’uso degli edifici.`)}</li>
-<li>${tr(`For the company’s own system, the Italian reference is ${src('u8','UNI 11337-8')}. It can be certified; we found no source that makes it mandatory for private companies.`,`Per il sistema interno dell’azienda, il riferimento italiano è la ${src('u8','UNI 11337-8')}. Si può certificare; non abbiamo trovato fonti che la rendano obbligatoria per le aziende private.`)}</li>
+<li>${tr(`For the company’s own system, the Italian reference is ${src('u8','UNI 11337-8')}. It can be certified; I found no source that makes it mandatory for private companies.`,`Per il sistema interno dell’azienda, il riferimento italiano è la ${src('u8','UNI 11337-8')}. Si può certificare; non ho trovato fonti che la rendano obbligatoria per le aziende private.`)}</li>
 <li>${tr(`“BIM consultant” is not one of the four roles of ${link('uni-11337','it/uni-11337','UNI 11337-7')}: specialist, coordinator, manager and CDE manager.`,`Il “consulente BIM” non è tra le quattro figure della ${link('uni-11337','it/uni-11337','UNI 11337-7')}: specialist, coordinator, manager e CDE manager.`)}</li></ul></div>
 
 <div class="card"><h2>${tr('Who offers this work in Italy','Chi offre questo servizio in Italia')}</h2>
 <p>${tr(`Four examples from public pages: ${src('ey','EY')}, ${src('har','Harpaceas')}, ${src('bimon','BIMON')} and ${src('fra','Fraunhofer Italia')}. Some firms also sell modelling, as BIMON does, or ${src('sw','software, as Harpaceas does')}, so read what the job really is before you apply.`,`Quattro esempi da pagine pubbliche: ${src('ey','EY')}, ${src('har','Harpaceas')}, ${src('bimon','BIMON')} e ${src('fra','Fraunhofer Italia')}. Alcune aziende vendono anche modellazione, come BIMON, o ${src('sw','software, come Harpaceas')}: prima di candidarti leggi bene in che cosa consiste il lavoro.`)}</p>
 <p class="small muted">${tr('This is what the companies say about themselves, read on 25 December 2026. It is not a complete list and not a recommendation.','È ciò che le aziende dicono di sé, letto il 25 dicembre 2026. Non è un elenco completo né una raccomandazione.')}</p></div>
 
-<div class="card"><details><summary>${tr('Sources','Fonti')}</summary><ul class="src">${Object.values(S).map(([n, u]) => `<li><a href="${esc(u)}" rel="noopener">${esc(n)}</a></li>`).join('')}</ul><p class="small muted">${tr('The ways in and the exercises are my advice, not a rule.','I percorsi e gli esercizi sono miei consigli, non una regola.')}</p></details></div>`;
+<div class="card"><details><summary>${tr('Sources','Fonti')}</summary><ul class="src">${Object.values(S).map(([n, u, it]) => `<li><a href="${esc(u)}" rel="noopener">${esc(lang === 'it' && it || n)}</a></li>`).join('')}</ul><p class="small muted">${tr('The ways in and the exercises are my advice, not a rule.','I percorsi e gli esercizi sono miei consigli, non una regola.')}</p></details></div>`;
   const desc = tr('What a BIM consultant does in Italy, the documents they write, how small companies are guided, the experience asked and how to get there.',
     'Che cosa fa un consulente BIM in Italia, quali documenti scrive, come accompagna le piccole aziende, quale esperienza serve e come arrivarci.');
   return shell({lang, page, title: tr('BIM consultant in Italy: work in BIM without modelling all day', 'Consulente BIM: lavorare nel BIM senza modellare sempre') + ' | Bivio BIM', desc, h1, lead: esc(lead), body, planCard: false, modified: changed(page[lang], JSON.stringify([h1, lead, body]))});

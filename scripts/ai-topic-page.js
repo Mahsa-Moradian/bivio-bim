@@ -9,12 +9,12 @@ const CHECKED = '2026-12-27';
 const STORY_FORM = {en: process.env.STORY_FORM_PREVIEW || '', it: process.env.STORY_FORM_PREVIEW || ''};
 
 const S = {
-  news: ['Autodesk: Revit 2027.3 and 2027.4', 'https://www.autodesk.com/blogs/aec/2026/11/10/whats-new-in-revit-2027-3-and-2027-4/'],
+  news: ['Autodesk: Revit 2027.3 and 2027.4', 'https://www.autodesk.com/blogs/aec/2026/11/10/whats-new-in-revit-2027-3-and-2027-4/', 'Autodesk: Revit 2027.3 e 2027.4'],
   mcp: ['Autodesk: Revit Public MCP Server', 'https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/'],
-  mcphelp: ['Autodesk help: Revit Public MCP Server', 'https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_revit_mcp_server_html.html'],
-  dyn: ['Dynamo blog: Dynamo 4.2, Autodesk Assistant and Dynamo MCP', 'https://dynamobim.org/dynamo-4-2-in-revit-2027-3-autodesk-assistant-dynamo-mcp/'],
-  pod: ['LearnRevitAPI: interview with the creator of a pyRevit connector, on its limits', 'https://learnrevitapi.com/podcast/14-juan-david-rodriguez/'],
-  start: ['LearnRevitAPI: free pyRevit course for beginners', 'https://learnrevitapi.com/fast-track/']
+  mcphelp: ['Autodesk help: Revit Public MCP Server', 'https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_revit_mcp_server_html.html', 'Guida Autodesk: Revit Public MCP Server'],
+  dyn: ['Dynamo blog: Dynamo 4.2, Autodesk Assistant and Dynamo MCP', 'https://dynamobim.org/dynamo-4-2-in-revit-2027-3-autodesk-assistant-dynamo-mcp/', 'Blog di Dynamo: Dynamo 4.2, Autodesk Assistant e Dynamo MCP'],
+  pod: ['LearnRevitAPI: interview with the creator of a pyRevit connector, on its limits', 'https://learnrevitapi.com/podcast/14-juan-david-rodriguez/', 'LearnRevitAPI: intervista al creatore di un connettore per pyRevit, sui suoi limiti'],
+  start: ['LearnRevitAPI: free pyRevit course for beginners', 'https://learnrevitapi.com/fast-track/', 'LearnRevitAPI: corso gratuito di pyRevit per principianti']
 };
 // FIRMS: large organisations, only from their own pages or peer-reviewed articles that were opened. “status”: use (the organisation says it uses it), house (made and opened to its own staff; use on projects not published), pilot.
 // “ok” holds a result only when it is published and confirmed. A figure that only a seller gives is marked as a claim. Arup BIMVeritas is left out: its page is undated and still marked for internal reference. A clash article (Ailem, Boton 2025) is left out until its full text is read.
@@ -194,15 +194,15 @@ ${role('BIM data manager', tr('Empty, wrong or inconsistent parameters across a 
 <p>${tr(`To understand the scripts it writes, start from the ${src('start','free pyRevit course for beginners')} by LearnRevitAPI (English, needs an email address).`,`Per capire gli script che scrive, parti dal ${src('start','corso gratuito di pyRevit per principianti')} di LearnRevitAPI (in inglese, richiede un indirizzo email).`)}</p></div>
 ${STORY_FORM[lang] ? `
 <div class="card note" id="story"><h2>${tr('And you, what did you do with it?','E tu, che cosa ci hai fatto?')}</h2>
-<p>${tr('Tell us in five short answers. A failed test is as useful as a good one.','Raccontacelo in cinque risposte brevi. Una prova fallita è utile quanto una riuscita.')}</p><ol class="steps">
+<p>${tr('Tell me in five short answers. A failed test is as useful as a good one.','Raccontamelo in cinque risposte brevi. Una prova fallita è utile quanto una riuscita.')}</p><ol class="steps">
 <li>${tr('What did you want to do?','Che cosa volevi fare?')}</li>
 <li>${tr('Which tools did you use?','Quali strumenti hai usato?')}</li>
 <li>${tr('What worked?','Che cosa ha funzionato?')}</li>
 <li>${tr('What went wrong?','Che cosa è andato storto?')}</li>
 <li>${tr('What would you tell someone who starts today?','Che cosa diresti a chi inizia oggi?')}</li></ol>
-<p><a class="cta" href="${esc(STORY_FORM[lang])}" rel="noopener">${tr('Tell us what you did','Racconta che cosa hai fatto')}</a></p>
+<p><a class="cta" href="${esc(STORY_FORM[lang])}" rel="noopener">${tr('Tell me what you did','Racconta che cosa hai fatto')}</a></p>
 <p class="small muted">${tr('Mahsa reads every story before it appears here. You choose your name, your first name only, or no name. Do not send models, drawings or names of clients. The answers are kept in a Google Form, and you can ask to remove your story at any time.','Mahsa legge ogni racconto prima che compaia qui. Scegli tu: nome e cognome, solo il nome o nessun nome. Non inviare modelli, disegni o nomi di clienti. Le risposte restano in un modulo Google e puoi chiedere in qualsiasi momento di togliere il tuo racconto.')}</p></div>` : ''}
-<div class="card"><details><summary>${tr('Sources','Fonti')}</summary><ul class="src">${Object.values(S).concat(FIRMS.flatMap(f => f.src.map(x => [x[i], x[2]])), CASES.map(c => [c.who + ': ' + c.t[i], c.url])).map(([n, u]) => `<li><a href="${esc(u)}" rel="noopener">${esc(n)}</a></li>`).join('')}</ul></details>
+<div class="card"><details><summary>${tr('Sources','Fonti')}</summary><ul class="src">${Object.values(S).map(([n, u, it]) => [lang === 'it' && it || n, u]).concat(FIRMS.flatMap(f => f.src.map(x => [x[i], x[2]])), CASES.map(c => [c.who + ': ' + c.t[i], c.url])).map(([n, u]) => `<li><a href="${esc(u)}" rel="noopener">${esc(n)}</a></li>`).join('')}</ul></details>
 <p class="small muted">${tr(`Checked on ${l.date(CHECKED)}. These tools change every few weeks: look at the date before you trust a detail.`,`Controllato il ${l.date(CHECKED)}. Questi strumenti cambiano ogni poche settimane: guarda la data prima di fidarti di un dettaglio.`)}</p></div>`;
   const desc = tr('What AI really does in Revit and Dynamo today: tasks it helps with, how firms use it, six experiments, advice for each BIM role and a safe exercise.',
     'Che cosa fa davvero oggi l’AI in Revit e Dynamo: i compiti in cui aiuta, come la usano le aziende, sei esperimenti, consigli per ogni ruolo BIM e un esercizio sicuro.');

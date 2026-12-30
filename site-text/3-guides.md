@@ -51,7 +51,7 @@ Panels, circuits, lights and cable trays are objects connected to each other. Lo
 ### Geometra
 You often work on existing buildings. From one model of a surveyed building you get plans, sections, areas and quantities, and a before and after for the works. Architectural modelling is the closest start.
 ### Infrastructure: roads, railways, bridges
-Large public works are where the Italian obligation applies. This site has no infrastructure plan yet: the BIM specialist plan gives you the common part, and Civil 3D is named in 13 of the 107 adverts we counted.
+Large public works are where the Italian obligation applies. This site has no infrastructure plan yet: the BIM specialist plan gives you the common part, and Civil 3D is named in 13 of the 107 adverts I counted.
 ## What is above the ceiling
 Ducts, pipes and beams share one narrow space, so they have to be planned together.
 Read more
@@ -63,7 +63,7 @@ Italian law already asks for it in large public works, and employers name it in 
 Read more
 - Italian law asks for it in public works. Since 1 January 2025 it is mandatory above €2 million, with some exceptions. See the rule
 - Tenders ask for it more often. BIM was in 27% of public tenders for engineering and architecture services in 2025, and in 13.2% in 2024 (OICE).
-- Employers ask for it, and most often for Revit. Of the 107 Italian BIM job adverts we counted, 92 name Revit, 36 Navisworks, 12 Solibri and 10 Tekla. See the adverts
+- Employers ask for it, and most often for Revit. Of the 107 Italian BIM job adverts I counted, 92 name Revit, 36 Navisworks, 12 Solibri and 10 Tekla. See the adverts
 - Other European countries are moving too, at different speeds. Spain asks for BIM in large state contracts since 2024, Germany in complex federal buildings, and the Czech Republic in large public works from 1 January 2027. Others, such as Austria, Greece and Hungary, were still at an early stage in 2025.
 To be fair: the Italian obligation covers public works, not private houses or small renovations. CAD is still used: AutoCAD is in 37 of the same 107 adverts. Rules of other countries read on 25 December 2026.
 ## How to start
@@ -92,7 +92,7 @@ The steps and the first roles are my advice, not a rule.
 ## Other articles
 ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/iso-19650/
 
@@ -175,7 +175,7 @@ See my plan
 ## Other articles
 New to BIM? UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/uni-11337/
 
@@ -236,7 +236,7 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/cde-acdat/
 
@@ -336,7 +336,7 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/bim-mandatory-italy/
 
@@ -402,7 +402,7 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/capitolato-informativo/
 
@@ -471,7 +471,7 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/bim-coordinator-italy/
 
@@ -488,7 +488,7 @@ A clash: the rain-water pipe (green, 168 mm) goes through the steel beam (blue, 
 Model: Medical-Dental Clinic, buildingSMART International, CC BY 4.0. Rendered and labelled by Bivio BIM; some nearby parts left out.
 ## Skills by verdict
 ### Learn now (4)
-- Data governance and model quality (QA/QC)
+- Model checking (QA/QC)
 - Clash detection and model coordination (Navisworks)
 - IFC and openBIM exchange
 - ISO 19650 series (information management)
@@ -561,7 +561,7 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/bim-consultant-italy/
 
@@ -604,7 +604,7 @@ Firms that publish their method follow similar steps (Harpaceas, BIMON, Fraunhof
 - Try it on one real project, correct the rules, then use them on the next ones.
 The gap is real: in a survey of Italian engineers from autumn 2025, 58.6% of those in individual or loosely organised practices had never worked on a BIM project. That does not prove that they would pay for a consultant.
 ## Is it a first job?
-Usually not. Of the 107 Italian BIM adverts we counted, 1 has “consultant” in the title. The EY advert we read in December 2026 asks for 2 to 5 years of experience. Modelling is not among its tasks, but you must know tools such as Revit, Navisworks, Civil 3D, a CDE and Power BI.
+Usually not. Of the 107 Italian BIM adverts I counted, 1 has “consultant” in the title. The EY advert I read in December 2026 asks for 2 to 5 years of experience. Modelling is not among its tasks, but you must know tools such as Revit, Navisworks, Civil 3D, a CDE and Power BI.
 The same skills are asked in other jobs too: 21 of 106 adverts name writing or updating company BIM standards, and 19 of 107 name documents such as the BEP, the oGI or the pGI. See the counts
 ## Ways to get there
 This site has no consultant plan, because so few adverts would make its scores a guess. These plans build many of the same skills:
@@ -623,7 +623,7 @@ CDE manager plan
 - Say clearly that the company is invented, and never use documents of an employer or a client.
 ## Standards and certificates
 - ISO 19650 describes how information is managed on projects and in the use of buildings.
-- For the company’s own system, the Italian reference is UNI 11337-8. It can be certified; we found no source that makes it mandatory for private companies.
+- For the company’s own system, the Italian reference is UNI 11337-8. It can be certified; I found no source that makes it mandatory for private companies.
 - “BIM consultant” is not one of the four roles of UNI 11337-7: specialist, coordinator, manager and CDE manager.
 ## Who offers this work in Italy
 Four examples from public pages: EY, Harpaceas, BIMON and Fraunhofer Italia. Some firms also sell modelling, as BIMON does, or software, as Harpaceas does, so read what the job really is before you apply.
@@ -643,7 +643,7 @@ The ways in and the exercises are my advice, not a rule.
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy Which BIM certificate? AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/which-bim-certificate/
 
@@ -677,11 +677,11 @@ It asks for 3 years of technical work and 1 year of BIM work. Some bodies want t
 BIM Manager asks for 5 years of technical work and 1 year of BIM work. Choose it if you already set the rules for others; choose Coordinator if you bring models together.
 ### Take the one your employer names
 Ask for its exact name and who issues it, and whether the company pays for the exam and the yearly fee. If the answer is only “a BIM certificate”, use the advice below.
-If your Italian is not strong yet: the UNI pages we read do not say whether the exam can be taken in English. Ask the body in writing before you pay. Meanwhile, study ISO 19650 in English, and consider buildingSMART Foundation.
+If your Italian is not strong yet: the UNI pages I read do not say whether the exam can be taken in English. Ask the body in writing before you pay. Meanwhile, study ISO 19650 in English, and consider buildingSMART Foundation.
 ## The four families, side by side
 Certificate | What it shows | Exam language | Cost |
 UNI 11337-7
-Certifies you as a person | That you can do one BIM role in Italy | Not stated on the pages we read | From about €450 to €1,000, then a yearly fee |
+Certifies you as a person | That you can do one BIM role in Italy | Not stated on the pages I read | From about €450 to €1,000, then a yearly fee |
 ISO 19650
 Usually proof of a finished course | That you know how information is managed in a project | BRE and BSI pages are in English | Free to about £600 for a course; ask for the price of a certification |
 buildingSMART
@@ -704,7 +704,7 @@ More on UNI 11337
 - Cost: start free with ISO 19650 Expert by Plannerly. BSI Part 1 Fundamentals is £600 plus VAT (seen on 27 December 2026, during an offer; £799 in November). BRE gives its price on request.
 What ISO 19650 says, in plain words
 ## Before you pay
-- Not every job needs one: 20 of 105 Italian BIM adverts in our small sample name a BIM certificate. See the counts
+- Not every job needs one: 20 of 105 Italian BIM adverts in my small sample name a BIM certificate. See the counts
 - A certificate does not replace a project you can explain, or the conversation with a client.
 - Check that the body is in the Accredia database for the exact role you want.
 See my plan
@@ -726,7 +726,7 @@ The advice is my judgement. Years of experience follow the NQA Italia rules; oth
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy AI in Revit and Dynamo What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/ai-revit-dynamo/
 
@@ -880,7 +880,7 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? What Italian BIM employers ask for
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score
 
 https://biviobim.com/bim-jobs-italy/
 
@@ -1087,4 +1087,4 @@ See my plan
 ## Other articles
 New to BIM? ISO 19650 UNI 11337 CDE (ACDat) BIM obligation in Italy Capitolato informativo, oGI, pGI BIM coordinator in Italy BIM consultant in Italy Which BIM certificate? AI in Revit and Dynamo
 Bivio BIM · by Mahsa Moradian · last review 23 December 2026 · last correction 30 December 2026 · about · privacy
-The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How we score
+The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”. How I score

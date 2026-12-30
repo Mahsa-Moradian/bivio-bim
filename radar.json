@@ -2116,7 +2116,7 @@
    "date": "2026-12-29",
    "topic": "Eleven junior and mid-level plans in a better order",
    "kind": "Plans",
-   "text": "No skill is added or removed; only the order changes. Architecture, junior: drawings come before making families, because views and sheets are the first job. Structure modeler, junior and mid: check your model before you export it to IFC. MEP modeler, mid: advanced Revit comes first, because templates and shared families are the base for parameters. BIM coordinator, junior and mid: model quality comes before clash detection, because clash results on an unchecked model are not reliable. Architecture specialist, mid: point clouds move to the end. This is our judgement on the logic of each job, not a count of adverts. Senior plans do not change.",
+   "text": "No skill is added or removed; only the order changes. Architecture, junior: drawings come before making families, because views and sheets are the first job. Structure modeler, junior and mid: check your model before you export it to IFC. MEP modeler, mid: advanced Revit comes first, because templates and shared families are the base for parameters. BIM coordinator, junior and mid: model quality comes before clash detection, because clash results on an unchecked model are not reliable. Architecture specialist, mid: point clouds move to the end. This is my judgement on the logic of each job, not a count of adverts. Senior plans do not change.",
    "effect": "Eleven junior and mid-level plans",
    "topics": [
     "arcdocs",
@@ -2135,9 +2135,9 @@
     "coord"
    ],
    "it": {
-    "src": "d5c8e763380c",
+    "src": "b29c33d1ddb4",
     "topic": "Undici piani junior e di livello intermedio in un ordine migliore",
-    "text": "Nessuna competenza è aggiunta o tolta: cambia solo l’ordine. Architettura, junior: le tavole vengono prima della creazione delle famiglie, perché viste e tavole sono il primo lavoro. Modellatore strutturale, junior e intermedio: controlla il modello prima di esportarlo in IFC. Modellatore MEP, intermedio: Revit avanzato viene per primo, perché template e famiglie condivise sono la base per i parametri. BIM coordinator, junior e intermedio: la qualità del modello viene prima della clash detection, perché i risultati su un modello non controllato non sono affidabili. Specialista di architettura, intermedio: le nuvole di punti passano alla fine. È il nostro giudizio sulla logica di ogni lavoro, non un conteggio di annunci. I piani senior non cambiano.",
+    "text": "Nessuna competenza è aggiunta o tolta: cambia solo l’ordine. Architettura, junior: le tavole vengono prima della creazione delle famiglie, perché viste e tavole sono il primo lavoro. Modellatore strutturale, junior e intermedio: controlla il modello prima di esportarlo in IFC. Modellatore MEP, intermedio: Revit avanzato viene per primo, perché template e famiglie condivise sono la base per i parametri. BIM coordinator, junior e intermedio: la qualità del modello viene prima della clash detection, perché i risultati su un modello non controllato non sono affidabili. Specialista di architettura, intermedio: le nuvole di punti passano alla fine. È il mio giudizio sulla logica di ogni lavoro, non un conteggio di annunci. I piani senior non cambiano.",
     "effect": "Undici piani junior e di livello intermedio"
    }
   },
@@ -2145,7 +2145,7 @@
    "date": "2026-12-29",
    "topic": "Six new courses, and one main course for each step",
    "kind": "New courses",
-   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course we found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same facts in the same order for every course: level, language, cost, length and account, when the official page states them.",
+   "text": "Reinforcement now starts with a course on a whole concrete building, not with a 15-minute lesson on columns; the free lessons stay. For advanced Revit no single course I found covers everything, so the step names three parts: templates, shared families and worksharing. New second courses for architectural drawings, point clouds and asset information. My plan shows one main course for each step, with the same facts in the same order for every course: level, language, cost, length and account, when the official page states them.",
    "effect": "Courses and My plan",
    "topics": [
     "strdocs",
@@ -2155,9 +2155,9 @@
     "assetinfo"
    ],
    "it": {
-    "src": "80e93347cb92",
+    "src": "0e7b73b04422",
     "topic": "Sei nuovi corsi e un corso principale per ogni passo",
-    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non abbiamo trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi dati nello stesso ordine per ogni corso: livello, lingua, costo, durata e account, quando la pagina ufficiale li indica.",
+    "text": "Le armature ora iniziano con un corso su un intero edificio in cemento armato, non con una lezione di 15 minuti sui pilastri; le lezioni gratuite restano. Per Revit avanzato non ho trovato un solo corso che copra tutto, quindi il passo indica tre parti: template, famiglie condivise e worksharing. Nuovi secondi corsi per le tavole architettoniche, le nuvole di punti e le informazioni sugli asset. Il mio piano mostra un corso principale per ogni passo, con gli stessi dati nello stesso ordine per ogni corso: livello, lingua, costo, durata e account, quando la pagina ufficiale li indica.",
     "effect": "Corsi e Il mio piano"
    }
   },
@@ -2165,16 +2165,16 @@
    "date": "2026-12-29",
    "topic": "Two weak videos removed",
    "kind": "Correction",
-   "text": "We removed two videos with very few views: one on IfcOpenShell and one on CDE management. Both skills still have courses and other videos.",
+   "text": "I removed two videos with very few views: one on IfcOpenShell and one on CDE management. Both skills still have courses and other videos.",
    "effect": "Videos",
    "topics": [
     "ifcopenshell",
     "cde"
    ],
    "it": {
-    "src": "c821a292997b",
+    "src": "6c38c289413d",
     "topic": "Tolti due video deboli",
-    "text": "Abbiamo tolto due video con pochissime visualizzazioni: uno su IfcOpenShell e uno sulla gestione dell’ACDat. Entrambe le competenze hanno ancora corsi e altri video.",
+    "text": "Ho tolto due video con pochissime visualizzazioni: uno su IfcOpenShell e uno sulla gestione dell’ACDat. Entrambe le competenze hanno ancora corsi e altri video.",
     "effect": "Video"
    }
   },
@@ -2182,7 +2182,7 @@
    "date": "2026-12-29",
    "topic": "Four mid-level plans in a better order",
    "kind": "Plans",
-   "text": "BIM manager: CDE management takes the place of model checking, because the manager sets the rules for the shared file space and the coordinator checks the models. BIM coordinator: model checking enters the plan and Solibri, one of the tools for it, moves to the next skills. BIM data manager: data quality comes first and asset information moves to the next skills. Architectural modeler: point clouds move from step 2 to step 6. This is our judgement on the logic of each job, not a count of adverts. Only the plans for “stronger in my current role” at mid level change.",
+   "text": "BIM manager: CDE management takes the place of model checking, because the manager sets the rules for the shared file space and the coordinator checks the models. BIM coordinator: model checking enters the plan and Solibri, one of the tools for it, moves to the next skills. BIM data manager: data quality comes first and asset information moves to the next skills. Architectural modeler: point clouds move from step 2 to step 6. This is my judgement on the logic of each job, not a count of adverts. Only the plans for “stronger in my current role” at mid level change.",
    "effect": "Four mid-level plans",
    "topics": [
     "cde",
@@ -2198,9 +2198,9 @@
     "mod-arc"
    ],
    "it": {
-    "src": "586cd928e0fc",
+    "src": "f7c63fef7e75",
     "topic": "Quattro piani di livello intermedio in un ordine migliore",
-    "text": "BIM manager: la gestione dell’ACDat prende il posto del controllo dei modelli, perché il manager stabilisce le regole dell’ambiente di condivisione e il coordinator controlla i modelli. BIM coordinator: il controllo dei modelli entra nel piano e Solibri, uno degli strumenti per farlo, passa alle competenze successive. BIM data manager: la qualità dei dati viene per prima e le informazioni sugli asset passano alle competenze successive. Modellatore architettonico: le nuvole di punti passano dal passo 2 al passo 6. È il nostro giudizio sulla logica di ogni lavoro, non un conteggio di annunci. Cambiano solo i piani per «più forte nel ruolo attuale» di livello intermedio.",
+    "text": "BIM manager: la gestione dell’ACDat prende il posto del controllo dei modelli, perché il manager stabilisce le regole dell’ambiente di condivisione e il coordinator controlla i modelli. BIM coordinator: il controllo dei modelli entra nel piano e Solibri, uno degli strumenti per farlo, passa alle competenze successive. BIM data manager: la qualità dei dati viene per prima e le informazioni sugli asset passano alle competenze successive. Modellatore architettonico: le nuvole di punti passano dal passo 2 al passo 6. È il mio giudizio sulla logica di ogni lavoro, non un conteggio di annunci. Cambiano solo i piani per «più forte nel ruolo attuale» di livello intermedio.",
     "effect": "Quattro piani di livello intermedio"
    }
   },
@@ -2222,7 +2222,7 @@
    "date": "2026-12-29",
    "topic": "Cleaning data, five new videos and a sign-up label",
    "kind": "New courses",
-   "text": "Two courses teach how to clean data: a free one by Microsoft Learn and a longer one by Microsoft on Coursera. Their examples are not BIM. Five new videos: openings for building services, IfcOpenShell (two), Revit families and Autodesk Construction Cloud (these last two in Italian). Each course now says “No sign-up” or “Account needed” before you click, when we could verify it. If the main course may need an account, a video with no sign-up is shown beside it.",
+   "text": "Two courses teach how to clean data: a free one by Microsoft Learn and a longer one by Microsoft on Coursera. Their examples are not BIM. Five new videos: openings for building services, IfcOpenShell (two), Revit families and Autodesk Construction Cloud (these last two in Italian). Each course now says “No sign-up” or “Account needed” before you click, when I could verify it. If the main course may need an account, a video with no sign-up is shown beside it.",
    "effect": "Courses and videos",
    "topics": [
     "powerbi",
@@ -2233,9 +2233,9 @@
     "accadmin"
    ],
    "it": {
-    "src": "f01334208b5b",
+    "src": "b3526b8101f2",
     "topic": "Pulizia dei dati, cinque nuovi video e un’etichetta sulla registrazione",
-    "text": "Due corsi insegnano a pulire i dati: uno gratuito di Microsoft Learn e uno più lungo di Microsoft su Coursera. Gli esempi non sono BIM. Cinque nuovi video: aperture per gli impianti, IfcOpenShell (due), famiglie di Revit e Autodesk Construction Cloud (questi ultimi due in italiano). Ora ogni corso dice «Senza registrazione» o «Serve un account» prima del clic, quando abbiamo potuto verificarlo. Se per il corso principale può servire un account, accanto trovi un video senza registrazione.",
+    "text": "Due corsi insegnano a pulire i dati: uno gratuito di Microsoft Learn e uno più lungo di Microsoft su Coursera. Gli esempi non sono BIM. Cinque nuovi video: aperture per gli impianti, IfcOpenShell (due), famiglie di Revit e Autodesk Construction Cloud (questi ultimi due in italiano). Ora ogni corso dice «Senza registrazione» o «Serve un account» prima del clic, quando ho potuto verificarlo. Se per il corso principale può servire un account, accanto trovi un video senza registrazione.",
     "effect": "Corsi e video"
    }
   },
@@ -2243,7 +2243,7 @@
    "date": "2026-12-29",
    "topic": "107 job adverts instead of 67",
    "kind": "Correction",
-   "text": "We read more public Italian BIM adverts, from employers and recruiters: the sample is now 107 instead of 67. With more adverts, our rule moves five demand scores: CDE, QA/QC and company BIM organisation go from 4 to 3, Python from 3 to 2, CAM from 1 to 2. No plan changes its steps. For a few roles, a skill outside the plan changes its advice, for example Python from “Learn later” to “Watch”.",
+   "text": "I read more public Italian BIM adverts, from employers and recruiters: the sample is now 107 instead of 67. With more adverts, my rule moves five demand scores: CDE, QA/QC and company BIM organisation go from 4 to 3, Python from 3 to 2, CAM from 1 to 2. No plan changes its steps. For a few roles, a skill outside the plan changes its advice, for example Python from “Learn later” to “Watch”.",
    "effect": "Five demand scores; the steps of every plan stay the same",
    "topics": [
     "cde",
@@ -2254,9 +2254,9 @@
    ],
    "roles": "all",
    "it": {
-    "src": "c666b81aca2c",
+    "src": "e08d755efb61",
     "topic": "107 annunci di lavoro invece di 67",
-    "text": "Abbiamo letto altri annunci BIM italiani pubblici, di aziende e di società di selezione: il campione passa da 67 a 107. Con più annunci, la nostra regola sposta cinque punteggi della domanda di lavoro: ACDat, QA/QC e organizzazione BIM dell’azienda scendono da 4 a 3, Python da 3 a 2, i CAM salgono da 1 a 2. Nessun piano cambia i suoi passi. Per alcuni ruoli cambia il consiglio su una competenza fuori dal piano: per esempio Python passa da «Più avanti» a «Da seguire».",
+    "text": "Ho letto altri annunci BIM italiani pubblici, di aziende e di società di selezione: il campione passa da 67 a 107. Con più annunci, la mia regola sposta cinque punteggi della domanda di lavoro: ACDat, QA/QC e organizzazione BIM dell’azienda scendono da 4 a 3, Python da 3 a 2, i CAM salgono da 1 a 2. Nessun piano cambia i suoi passi. Per alcuni ruoli cambia il consiglio su una competenza fuori dal piano: per esempio Python passa da «Più avanti» a «Da seguire».",
     "effect": "Cinque punteggi della domanda di lavoro; i passi di ogni piano restano uguali"
    }
   },
@@ -2264,7 +2264,7 @@
    "date": "2026-12-29",
    "topic": "Tekla’s job demand and the next Revit course",
    "kind": "Correction",
-   "text": "Tekla’s job demand goes back from 2 to 3: our rule gives a 3 to a skill of a single discipline with at least two adverts, and 6 of 67 name Tekla. For architectural modelers, a course on Revit families now comes before the exam preparation, because it covers shared families, which are part of the skill.",
+   "text": "Tekla’s job demand goes back from 2 to 3: my rule gives a 3 to a skill of a single discipline with at least two adverts, and 6 of 67 name Tekla. For architectural modelers, a course on Revit families now comes before the exam preparation, because it covers shared families, which are part of the skill.",
    "effect": "Tekla up one point; no plan changes",
    "topics": [
     "tekla",
@@ -2276,9 +2276,9 @@
     "spec"
    ],
    "it": {
-    "src": "dc03013d87b2",
+    "src": "ceb9903e0a6e",
     "topic": "La domanda di lavoro di Tekla e il prossimo corso di Revit",
-    "text": "La domanda di lavoro di Tekla torna da 2 a 3: la nostra regola dà 3 a una competenza di una sola disciplina con almeno due annunci, e 6 su 67 citano Tekla. Per i modellatori architettonici, un corso sulle famiglie di Revit ora viene prima della preparazione all’esame, perché tratta le famiglie condivise, che fanno parte della competenza.",
+    "text": "La domanda di lavoro di Tekla torna da 2 a 3: la mia regola dà 3 a una competenza di una sola disciplina con almeno due annunci, e 6 su 67 citano Tekla. Per i modellatori architettonici, un corso sulle famiglie di Revit ora viene prima della preparazione all’esame, perché tratta le famiglie condivise, che fanno parte della competenza.",
     "effect": "Tekla sale di un punto; nessun piano cambia"
    }
   },
@@ -2286,13 +2286,13 @@
    "date": "2026-12-29",
    "topic": "You can skip a course you have already watched",
    "kind": "New",
-   "text": "Every course now has a button: “I’ve already watched this”. The course folds away and the next one for the same skill takes its place. If we have no good next course, the site says so and points to the practice task. The skill stays in your plan, because watching is not the same as being able to do the work. “Undo” brings the course back.",
+   "text": "Every course now has a button: “I’ve already watched this”. The course folds away and the next one for the same skill takes its place. If I have no good next course, the site says so and points to the practice task. The skill stays in your plan, because watching is not the same as being able to do the work. “Undo” brings the course back.",
    "effect": "My plan, your list and Courses",
    "topics": [],
    "it": {
-    "src": "6abb811895b5",
+    "src": "9460b49b1c22",
     "topic": "Puoi saltare un corso che hai già seguito",
-    "text": "Ogni corso ora ha un pulsante: «Ho già seguito questo corso». Il corso si riduce a una riga e il successivo per la stessa competenza prende il suo posto. Se non abbiamo un buon corso successivo, il sito lo dice e rimanda all’esercizio pratico. La competenza resta nel piano, perché seguire un corso non vuol dire saper fare il lavoro. «Annulla» rimette il corso al suo posto.",
+    "text": "Ogni corso ora ha un pulsante: «Ho già seguito questo corso». Il corso si riduce a una riga e il successivo per la stessa competenza prende il suo posto. Se non ho un buon corso successivo, il sito lo dice e rimanda all’esercizio pratico. La competenza resta nel piano, perché seguire un corso non vuol dire saper fare il lavoro. «Annulla» rimette il corso al suo posto.",
     "effect": "Il mio piano, la tua lista e Corsi"
    }
   },
@@ -2300,7 +2300,7 @@
    "date": "2026-12-29",
    "topic": "Six plans corrected",
    "kind": "Correction",
-   "text": "We read all 123 plans again and corrected six. BIM data manager, goal “Get stronger in my current role”: ISO 19650 enters at junior level, the CDE at mid level and the information plans at senior level. CDE manager, junior: UNI 11337 enters and Power BI leaves. MEP specialist, junior, data goal: the plan now contains MEP systems and parameters. BIM coordinator, junior, data goal: IDS takes the place of Dynamo, which needs Revit first. Saved plans do not change.",
+   "text": "I read all 123 plans again and corrected six. BIM data manager, goal “Get stronger in my current role”: ISO 19650 enters at junior level, the CDE at mid level and the information plans at senior level. CDE manager, junior: UNI 11337 enters and Power BI leaves. MEP specialist, junior, data goal: the plan now contains MEP systems and parameters. BIM coordinator, junior, data goal: IDS takes the place of Dynamo, which needs Revit first. Saved plans do not change.",
    "effect": "Six plans changed, scores unchanged",
    "topics": [
     "iso19650",
@@ -2318,9 +2318,9 @@
     "coord"
    ],
    "it": {
-    "src": "331dd5a8e5f0",
+    "src": "f04e50d4d1c5",
     "topic": "Sei piani corretti",
-    "text": "Abbiamo riletto tutti i 123 piani e ne abbiamo corretti sei. BIM data manager, obiettivo «Rafforzarmi nel ruolo attuale»: la ISO 19650 entra a livello junior, l’ACDat a livello intermedio e i piani informativi a livello senior. CDE manager junior: entra la UNI 11337 ed esce Power BI. Specialist MEP junior, obiettivo dati: il piano ora contiene sistemi e parametri MEP. BIM coordinator junior, obiettivo dati: IDS prende il posto di Dynamo, che richiede prima Revit. I piani salvati non cambiano.",
+    "text": "Ho riletto tutti i 123 piani e ne ho corretti sei. BIM data manager, obiettivo «Rafforzarmi nel ruolo attuale»: la ISO 19650 entra a livello junior, l’ACDat a livello intermedio e i piani informativi a livello senior. CDE manager junior: entra la UNI 11337 ed esce Power BI. Specialist MEP junior, obiettivo dati: il piano ora contiene sistemi e parametri MEP. BIM coordinator junior, obiettivo dati: IDS prende il posto di Dynamo, che richiede prima Revit. I piani salvati non cambiano.",
     "effect": "Sei piani modificati, punteggi invariati"
    }
   },
@@ -2328,16 +2328,16 @@
    "date": "2026-12-29",
    "topic": "Job adverts: 67 counted, two scores changed",
    "kind": "Update",
-   "text": "We read more adverts on the sites of employers and recruiters and checked again some that were not confirmed. The site now counts 67 open adverts instead of 56, and the skill scores use the same count. Python is named by 8 of 67, so its job demand goes from 2 to 3. Tekla is named by 6 of 67, so its job demand goes from 3 to 2. It is a small sample, so one advert more or less can change a rating.",
+   "text": "I read more adverts on the sites of employers and recruiters and checked again some that were not confirmed. The site now counts 67 open adverts instead of 56, and the skill scores use the same count. Python is named by 8 of 67, so its job demand goes from 2 to 3. Tekla is named by 6 of 67, so its job demand goes from 3 to 2. It is a small sample, so one advert more or less can change a rating.",
    "effect": "Python up one point, Tekla down one point; no plan changes",
    "topics": [
     "python",
     "tekla"
    ],
    "it": {
-    "src": "bb1f1ca2776d",
+    "src": "3b47b09bfe35",
     "topic": "Annunci di lavoro: 67 contati, due punteggi cambiati",
-    "text": "Abbiamo letto altri annunci sui siti di aziende e agenzie e ricontrollato alcuni annunci non confermati. Il sito ora conta 67 annunci aperti invece di 56, e i punteggi delle competenze usano lo stesso conteggio. Python è citato in 8 annunci su 67, quindi la sua domanda di lavoro passa da 2 a 3. Tekla è citato in 6 su 67, quindi la sua domanda passa da 3 a 2. È un campione piccolo: un annuncio in più o in meno può cambiare una valutazione.",
+    "text": "Ho letto altri annunci sui siti di aziende e agenzie e ricontrollato alcuni annunci non confermati. Il sito ora conta 67 annunci aperti invece di 56, e i punteggi delle competenze usano lo stesso conteggio. Python è citato in 8 annunci su 67, quindi la sua domanda di lavoro passa da 2 a 3. Tekla è citato in 6 su 67, quindi la sua domanda passa da 3 a 2. È un campione piccolo: un annuncio in più o in meno può cambiare una valutazione.",
     "effect": "Python sale di un punto, Tekla scende di un punto; nessun piano cambia"
    }
   },
@@ -2345,7 +2345,7 @@
    "date": "2026-12-29",
    "topic": "Courses and a video for thinly covered skills",
    "kind": "New courses",
-   "text": "We looked for courses for the skills with the fewest. New: an Italian course on running projects in Autodesk’s cloud, a short Autodesk lesson on family and shared parameters, a written guide on MEP openings, a first video on Bonsai, and four free Autodesk exam-preparation courses that also cover worksharing, families and connectors. We still found no good Italian course for IfcOpenShell or for asset information, and no good video on MEP openings.",
+   "text": "I looked for courses for the skills with the fewest. New: an Italian course on running projects in Autodesk’s cloud, a short Autodesk lesson on family and shared parameters, a written guide on MEP openings, a first video on Bonsai, and four free Autodesk exam-preparation courses that also cover worksharing, families and connectors. I still found no good Italian course for IfcOpenShell or for asset information, and no good video on MEP openings.",
    "effect": "Courses",
    "topics": [
     "accadmin",
@@ -2356,9 +2356,9 @@
     "revit"
    ],
    "it": {
-    "src": "e4574ebe0d5e",
+    "src": "da15befa0265",
     "topic": "Corsi e un video per le competenze poco coperte",
-    "text": "Abbiamo cercato corsi per le competenze che ne avevano di meno. Novità: un corso in italiano per gestire i progetti nel cloud di Autodesk, una breve lezione di Autodesk sui parametri di famiglia e condivisi, una guida scritta sulle forometrie, un primo video su Bonsai e quattro corsi gratuiti di Autodesk per la preparazione agli esami, che trattano anche worksharing, famiglie e connettori. Non abbiamo ancora trovato un buon corso in italiano per IfcOpenShell o per le informazioni dell’asset, né un buon video sulle forometrie.",
+    "text": "Ho cercato corsi per le competenze che ne avevano di meno. Novità: un corso in italiano per gestire i progetti nel cloud di Autodesk, una breve lezione di Autodesk sui parametri di famiglia e condivisi, una guida scritta sulle forometrie, un primo video su Bonsai e quattro corsi gratuiti di Autodesk per la preparazione agli esami, che trattano anche worksharing, famiglie e connettori. Non ho ancora trovato un buon corso in italiano per IfcOpenShell o per le informazioni dell’asset, né un buon video sulle forometrie.",
     "effect": "Corsi"
    }
   },
@@ -2386,7 +2386,7 @@
    "date": "2026-12-27",
    "topic": "Italian courses for Revit MEP and Revit Structure",
    "kind": "New courses",
-   "text": "We read the course list of NTI Italy, a company that sells Autodesk software and training. Two of its courses fill a gap: Revit MEP and Revit Structure in Italian, 21 hours each. They were recorded in 2022, so they are older than the three years we normally accept. They appear only in the Italian version of the site, as a second choice, because we found no newer Italian course. Its course on BIM 360 Docs is not listed, because it teaches an older product.",
+   "text": "I read the course list of NTI Italy, a company that sells Autodesk software and training. Two of its courses fill a gap: Revit MEP and Revit Structure in Italian, 21 hours each. They were recorded in 2022, so they are older than the three years I normally accept. They appear only in the Italian version of the site, as a second choice, because I found no newer Italian course. Its course on BIM 360 Docs is not listed, because it teaches an older product.",
    "effect": "Courses",
    "topics": [
     "revitmep",
@@ -2394,9 +2394,9 @@
     "strdocs"
    ],
    "it": {
-    "src": "b9240b0c0fb0",
+    "src": "92211c2e0102",
     "topic": "Corsi in italiano per Revit MEP e Revit Structure",
-    "text": "Abbiamo letto l’elenco dei corsi di NTI Italy, un’azienda che vende software Autodesk e formazione. Due corsi colmano una lacuna: Revit MEP e Revit Structure in italiano, 21 ore ciascuno. Sono stati registrati nel 2022, quindi superano i tre anni che di solito accettiamo. Compaiono solo nella versione italiana del sito, come seconda scelta, perché non abbiamo trovato corsi in italiano più recenti. Il suo corso su BIM 360 Docs non è in elenco, perché insegna un prodotto meno recente.",
+    "text": "Ho letto l’elenco dei corsi di NTI Italy, un’azienda che vende software Autodesk e formazione. Due corsi colmano una lacuna: Revit MEP e Revit Structure in italiano, 21 ore ciascuno. Sono stati registrati nel 2022, quindi superano i tre anni che di solito accetto. Compaiono solo nella versione italiana del sito, come seconda scelta, perché non ho trovato corsi in italiano più recenti. Il suo corso su BIM 360 Docs non è in elenco, perché insegna un prodotto meno recente.",
     "effect": "Corsi"
    }
   },
@@ -2437,13 +2437,13 @@
    "date": "2026-12-27",
    "topic": "Course lengths, a price and the saved list",
    "kind": "Correction",
-   "text": "The length of a course now shows whenever we know it: before, it was missing on 14 courses. The BSI course on ISO 19650 Part 1 is £600 plus VAT on its page, no longer £799. If you save your plan inside the LinkedIn, Instagram or Facebook app, the list tells you to copy your link.",
+   "text": "The length of a course now shows whenever I know it: before, it was missing on 14 courses. The BSI course on ISO 19650 Part 1 is £600 plus VAT on its page, no longer £799. If you save your plan inside the LinkedIn, Instagram or Facebook app, the list tells you to copy your link.",
    "effect": "Scores and plans unchanged",
    "topics": [],
    "it": {
-    "src": "f88721a71e21",
+    "src": "83df720e5e11",
     "topic": "Durata dei corsi, un prezzo e la lista salvata",
-    "text": "La durata di un corso ora compare sempre quando la conosciamo: prima mancava in 14 corsi. Il corso BSI sulla ISO 19650 Parte 1 costa 600 £ più IVA sulla sua pagina, non più 799 £. Se salvi il piano dentro l’app di LinkedIn, Instagram o Facebook, la lista ti dice di copiare il tuo link.",
+    "text": "La durata di un corso ora compare sempre quando la conosco: prima mancava in 14 corsi. Il corso BSI sulla ISO 19650 Parte 1 costa 600 £ più IVA sulla sua pagina, non più 799 £. Se salvi il piano dentro l’app di LinkedIn, Instagram o Facebook, la lista ti dice di copiare il tuo link.",
     "effect": "Punteggi e piani invariati"
    }
   },
@@ -2709,12 +2709,12 @@
     "solibri"
    ],
    "kind": "New courses",
-   "text": "Added 6 courses in Italian: one free and one paid each for SQL and Power BI, and one paid each for Python and Solibri. Solibri also has a free guide by its maker, in English. We found no free Solibri course, and no free Python course in Italian that we could confirm is open to everyone.",
+   "text": "Added 6 courses in Italian: one free and one paid each for SQL and Power BI, and one paid each for Python and Solibri. Solibri also has a free guide by its maker, in English. I found no free Solibri course, and no free Python course in Italian that I could confirm is open to everyone.",
    "effect": "Courses",
    "it": {
-    "src": "5ea4a709bf70",
+    "src": "8c7fe7e4f222",
     "topic": "Corsi in italiano per i dati e Solibri",
-    "text": "Aggiunti 6 corsi in italiano: uno gratuito e uno a pagamento sia per SQL sia per Power BI, e uno a pagamento sia per Python sia per Solibri. Per Solibri c’è anche una guida gratuita del produttore, in inglese. Non abbiamo trovato un corso gratuito su Solibri, né un corso gratuito di Python in italiano che risulti aperto a tutti.",
+    "text": "Aggiunti 6 corsi in italiano: uno gratuito e uno a pagamento sia per SQL sia per Power BI, e uno a pagamento sia per Python sia per Solibri. Per Solibri c’è anche una guida gratuita del produttore, in inglese. Non ho trovato un corso gratuito su Solibri, né un corso gratuito di Python in italiano che risulti aperto a tutti.",
     "effect": "Corsi"
    }
   },
@@ -2941,7 +2941,7 @@
    "date": "2026-12-25",
    "topic": "Plans for coordinators and for juniors who want the UNI certificate",
    "kind": "Correction",
-   "text": "Mid-level coordinators, and mid-level specialists who want to become one, now learn information documents (capitolato informativo, oGI, pGI) instead of IFC: 5 of the 12 coordinator adverts in our sample name these documents, 2 name IFC. Junior modelers and specialists with the UNI 11337 goal now start with Revit, not with a paid exam course. Seniors start model quality with an Autodesk Model Checker module instead of a beginner course. BIM manager plans say how few adverts are for managers.",
+   "text": "Mid-level coordinators, and mid-level specialists who want to become one, now learn information documents (capitolato informativo, oGI, pGI) instead of IFC: 5 of the 12 coordinator adverts in my sample name these documents, 2 name IFC. Junior modelers and specialists with the UNI 11337 goal now start with Revit, not with a paid exam course. Seniors start model quality with an Autodesk Model Checker module instead of a beginner course. BIM manager plans say how few adverts are for managers.",
    "effect": "6 plans and some first courses, no scores",
    "roles": [
     "mod-arc",
@@ -2962,9 +2962,9 @@
     "https://biviobim.com/#ref/method"
    ],
    "it": {
-    "src": "84a85d169668",
+    "src": "5bd324ae2684",
     "topic": "Piani per i coordinator e per i junior che vogliono la certificazione UNI",
-    "text": "I coordinator di livello intermedio, e gli specialist di livello intermedio che vogliono diventarlo, ora studiano i documenti informativi (capitolato informativo, oGI, pGI) al posto dell’IFC: 5 dei 12 annunci per coordinator del nostro campione citano questi documenti, 2 citano l’IFC. Modellatori e specialist junior con l’obiettivo UNI 11337 ora partono da Revit, non da un corso d’esame a pagamento. Chi è senior inizia la qualità dei modelli da un modulo di Autodesk su Model Checker invece che da un corso per principianti. I piani per BIM manager dicono quanto pochi sono gli annunci per manager.",
+    "text": "I coordinator di livello intermedio, e gli specialist di livello intermedio che vogliono diventarlo, ora studiano i documenti informativi (capitolato informativo, oGI, pGI) al posto dell’IFC: 5 dei 12 annunci per coordinator del mio campione citano questi documenti, 2 citano l’IFC. Modellatori e specialist junior con l’obiettivo UNI 11337 ora partono da Revit, non da un corso d’esame a pagamento. Chi è senior inizia la qualità dei modelli da un modulo di Autodesk su Model Checker invece che da un corso per principianti. I piani per BIM manager dicono quanto pochi sono gli annunci per manager.",
     "effect": "6 piani e alcuni primi corsi, nessun punteggio"
    }
   },
@@ -4557,14 +4557,14 @@
    "checked": "2026-12-29",
    "kind": "course",
    "signup": "account",
-   "notes": "136 lessons, updated Dec 2026, made with Revit 2025. From the model of a building to plans, sections, detail views and sheets. No earlier Revit experience is needed, and the first part repeats modelling. The part of the page we could read does not mention schedules; the page says that lessons are still being added.",
+   "notes": "136 lessons, updated Dec 2026, made with Revit 2025. From the model of a building to plans, sections, detail views and sheets. No earlier Revit experience is needed, and the first part repeats modelling. The part of the page I could read does not mention schedules; the page says that lessons are still being added.",
    "rating": 4.8,
    "ratingCount": 312,
    "length": "30 h 54 m",
    "notFirst": true,
    "it": {
-    "src": "990942eaf8d9",
-    "notes": "136 lezioni, aggiornato dicembre 2026, fatto con Revit 2025. Dal modello di un edificio a piante, sezioni, viste di dettaglio e tavole. Non serve conoscere già Revit, e la prima parte ripete la modellazione. La parte di pagina che abbiamo potuto leggere non parla di abachi; la pagina dice che le lezioni vengono ancora aggiunte."
+    "src": "32bf3b0221b3",
+    "notes": "136 lezioni, aggiornato dicembre 2026, fatto con Revit 2025. Dal modello di un edificio a piante, sezioni, viste di dettaglio e tavole. Non serve conoscere già Revit, e la prima parte ripete la modellazione. La parte di pagina che ho potuto leggere non parla di abachi; la pagina dice che le lezioni vengono ancora aggiunte."
    }
   },
   {
@@ -4752,7 +4752,7 @@
    "url": "https://www.udemy.com/course/revit-template-masterclass-for-revit-users-and-bim-modelers/",
    "cost": "Paid",
    "lang": "EN",
-   "notes": "13 h 33 m, updated Aug 2026. Project templates, view templates, shared parameters, annotation and system family types, output settings. The part of the page we could read does not mention worksharing or shared families.",
+   "notes": "13 h 33 m, updated Aug 2026. Project templates, view templates, shared parameters, annotation and system family types, output settings. The part of the page I could read does not mention worksharing or shared families.",
    "checked": "2026-12-26",
    "rating": 4.5,
    "ratingCount": 125,
@@ -4764,8 +4764,8 @@
    ],
    "signup": "account",
    "it": {
-    "src": "8f56e8f8f1dd",
-    "notes": "13 h 33 m, aggiornato ago 2026. Modelli di progetto, modelli di vista, parametri condivisi, annotazioni e tipi di famiglie di sistema, impostazioni di stampa ed esportazione. La parte della pagina che abbiamo potuto leggere non cita il worksharing né le famiglie condivise."
+    "src": "e73de74521ee",
+    "notes": "13 h 33 m, aggiornato ago 2026. Modelli di progetto, modelli di vista, parametri condivisi, annotazioni e tipi di famiglie di sistema, impostazioni di stampa ed esportazione. La parte della pagina che ho potuto leggere non cita il worksharing né le famiglie condivise."
    }
   },
   {
@@ -5049,14 +5049,14 @@
    "url": "https://www.bsigroup.com/it-IT/training-courses/bim-iso-19650-3-information-management-in-the-operational-phase-training-course/",
    "cost": "€570 to €600 + VAT",
    "lang": "EN",
-   "notes": "1 day, remote, specialist level. The page is in Italian; course materials are in English. Needs basic BIM knowledge. Covers asset information requirements, information delivery, the CDE for asset management and the asset information model. The official page has shown both €570 and €600 + VAT, and we could not open its booking page: check the price there before you book.",
+   "notes": "1 day, remote, specialist level. The page is in Italian; course materials are in English. Needs basic BIM knowledge. Covers asset information requirements, information delivery, the CDE for asset management and the asset information model. The official page has shown both €570 and €600 + VAT, and I could not open its booking page: check the price there before you book.",
    "checked": "2026-12-22",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "it": {
-    "src": "348e029c7751",
-    "notes": "1 giorno, da remoto, livello specialistico. La pagina è in italiano; i materiali del corso sono in inglese. Serve una conoscenza di base del BIM. Tratta i requisiti informativi dell’asset, la consegna delle informazioni, il CDE per la gestione dell’asset e il modello informativo dell’asset (AIM). La pagina ufficiale ha mostrato sia 570 € sia 600 € + IVA e non siamo riusciti ad aprire la pagina di prenotazione: verifica lì il prezzo prima di iscriverti."
+    "src": "6ff012360239",
+    "notes": "1 giorno, da remoto, livello specialistico. La pagina è in italiano; i materiali del corso sono in inglese. Serve una conoscenza di base del BIM. Tratta i requisiti informativi dell’asset, la consegna delle informazioni, il CDE per la gestione dell’asset e il modello informativo dell’asset (AIM). La pagina ufficiale ha mostrato sia 570 € sia 600 € + IVA e non ho potuto aprire la pagina di prenotazione: verifica lì il prezzo prima di iscriverti."
    }
   },
   {
@@ -6419,7 +6419,7 @@
    "url": "https://www.ingenio-web.it/articoli/workflow-per-il-coordinamento-delle-forometrie-nei-modelli-bim/",
    "cost": "Free",
    "lang": "IT",
-   "notes": "Article by a BIM consultant and civil engineer, November 2023, about 8 min. In Revit, without a paid plugin: build the opening as a family with its size, place it on the wall or slab, show its height and list the openings in a schedule. Copying in batches and recording the status are only in the full version, after a registration that we did not check. How the structural side approves an opening is mentioned, not explained.",
+   "notes": "Article by a BIM consultant and civil engineer, November 2023, about 8 min. In Revit, without a paid plugin: build the opening as a family with its size, place it on the wall or slab, show its height and list the openings in a schedule. Copying in batches and recording the status are only in the full version, after a registration that I did not check. How the structural side approves an opening is mentioned, not explained.",
    "checked": "2026-12-26",
    "rating": null,
    "ratingCount": null,
@@ -6432,8 +6432,8 @@
     "Mostra come modellare le forometrie in Revit. La parte sulla registrazione dello stato richiede la registrazione al sito."
    ],
    "it": {
-    "src": "8bd7079a52e2",
-    "notes": "Articolo di un consulente BIM e ingegnere civile, novembre 2023, circa 8 min. In Revit, senza plugin a pagamento: creare la forometria come famiglia con le sue dimensioni, posizionarla su parete o solaio, mostrarne la quota ed elencare le forometrie in un abaco. La copia in serie e la registrazione dello stato sono solo nella versione completa, dopo una registrazione che non abbiamo verificato. L’approvazione da parte dello strutturista è citata, non spiegata."
+    "src": "5604799fddaf",
+    "notes": "Articolo di un consulente BIM e ingegnere civile, novembre 2023, circa 8 min. In Revit, senza plugin a pagamento: creare la forometria come famiglia con le sue dimensioni, posizionarla su parete o solaio, mostrarne la quota ed elencare le forometrie in un abaco. La copia in serie e la registrazione dello stato sono solo nella versione completa, dopo una registrazione che non ho verificato. L’approvazione da parte dello strutturista è citata, non spiegata."
    }
   },
   {
@@ -7717,16 +7717,16 @@
     }
    ],
    "it": {
-    "src": "6a892dfffbd8",
+    "src": "720bc694b13e",
     "status": "Disponibile",
     "cost": "A pagamento (abbonamento annuale; prezzo non indicato)",
     "what": "Posiziona e riempie le aree verdi, etichetta le piante, controlla quelle senza etichetta e genera gli abachi del verde; oltre 1.000 famiglie e un database di oltre 55.000 piante.",
     "instead": "Posizionare, etichettare e contare le piante a mano.",
     "dateNote": "Data di uscita non verificata",
-    "basis": "Letto sul sito del produttore; non abbiamo cercato recensioni indipendenti."
+    "basis": "Letto sul sito del produttore; non ho cercato recensioni indipendenti."
    },
    "price": "paid",
-   "basis": "Read on the maker’s site; we did not look for independent reviews.",
+   "basis": "Read on the maker’s site; I did not look for independent reviews.",
    "kind": "plugin",
    "pic": "plant"
   },
@@ -8115,7 +8115,7 @@
    "cost": "Paid: $16.90 once from the maker; free trial",
    "what": "Places hangers along pipes, ducts and cable trays, and sleeves where they cross walls and floors. It also goes around a beam with a 45° or 90° bypass, moves and reconnects runs, and adds dimensions and tags.",
    "instead": "Placing every hanger, sleeve and bypass by hand.",
-   "basis": "The maker reports 4.5 of 5 from 22 Autodesk store reviews and 6,000+ downloads; we could not check these figures in the store.",
+   "basis": "The maker reports 4.5 of 5 from 22 Autodesk store reviews and 6,000+ downloads; I could not check these figures in the store.",
    "sources": [
     [
      "MLabs: Revit MEP plugin",
@@ -8129,12 +8129,12 @@
    "checked": "2026-12-25",
    "dateNote": "Release date not verified; Revit 2025–2027",
    "it": {
-    "src": "2ebf823e614d",
+    "src": "33101736f22e",
     "status": "Disponibile",
     "cost": "A pagamento: 16,90 $ una tantum dal produttore; prova gratuita",
     "what": "Inserisce staffaggi lungo tubi, canali e passerelle, e manicotti dove attraversano pareti e solai. Inoltre aggira una trave con un bypass a 45° o 90°, sposta e ricollega i tratti e aggiunge quote ed etichette.",
     "instead": "Inserire a mano ogni staffaggio, manicotto e bypass.",
-    "basis": "Il produttore riporta 4,5 su 5 da 22 recensioni nello store Autodesk e oltre 6.000 download; non abbiamo potuto verificare questi dati nello store.",
+    "basis": "Il produttore riporta 4,5 su 5 da 22 recensioni nello store Autodesk e oltre 6.000 download; non ho potuto verificare questi dati nello store.",
     "dateNote": "Data di uscita non verificata; Revit 2025–2027"
    },
    "kind": "plugin",
@@ -8195,7 +8195,7 @@
    "cost": "Paid: $99 per user per month, billed yearly",
    "what": "You choose two elements, for example a fixture and a riser. It proposes several routes without clashes, for drainage, vent, water or fire protection, and places the one you choose as normal Revit pipes with your project’s slopes and fittings. One route at a time.",
    "instead": "Drawing and correcting each drainage branch by hand when a beam or duct is in the way.",
-   "basis": "The maker states prices, limits and Revit versions clearly. We found no independent reviews: ask for a demo on your own project.",
+   "basis": "The maker states prices, limits and Revit versions clearly. I found no independent reviews: ask for a demo on your own project.",
    "sources": [
     [
      "Pipeit: Plumbing Copilot",
@@ -8205,12 +8205,12 @@
    "checked": "2026-12-25",
    "dateNote": "Release date not verified; Revit 2024–2027",
    "it": {
-    "src": "4d92d9de0a48",
+    "src": "31e70e664b16",
     "status": "In vendita",
     "cost": "A pagamento: 99 $ per utente al mese, fatturati ogni anno",
     "what": "Scegli due elementi, per esempio un apparecchio e una colonna. Propone più percorsi senza interferenze, per scarichi, ventilazione, acqua o antincendio, e inserisce quello scelto come normali tubi di Revit, con le pendenze e i raccordi del progetto. Un percorso alla volta.",
     "instead": "Disegnare e correggere a mano ogni diramazione di scarico quando c’è una trave o un canale in mezzo.",
-    "basis": "Il produttore indica con chiarezza prezzi, limiti e versioni di Revit. Non abbiamo trovato recensioni indipendenti: chiedi una demo su un tuo progetto.",
+    "basis": "Il produttore indica con chiarezza prezzi, limiti e versioni di Revit. Non ho trovato recensioni indipendenti: chiedi una demo su un tuo progetto.",
     "dateNote": "Data di uscita non verificata; Revit 2024–2027"
    },
    "kind": "plugin",
@@ -8419,7 +8419,7 @@
    "cost": "Price not stated",
    "what": "A new method from a Swedish company: you load the building model and the requirements, and AI agents prepare the electrical design in steps that an engineer approves. It checks cable sizes and voltage drop, and gives Revit models and single-line diagrams.",
    "instead": "Repeating the same electrical calculations and diagrams for each floor.",
-   "basis": "Followed by AEC Magazine. The time savings are the company’s own claims, and we found no statement that it follows Italian standards.",
+   "basis": "Followed by AEC Magazine. The time savings are the company’s own claims, and I found no statement that it follows Italian standards.",
    "sources": [
     [
      "Endra: Power Studio",
@@ -8437,12 +8437,12 @@
    "checked": "2026-12-30",
    "dateNote": null,
    "it": {
-    "src": "4bbd1eebc80e",
+    "src": "e2f171e9d8b5",
     "status": "Lanciato a settembre 2026",
     "cost": "Prezzo non indicato",
     "what": "Un metodo nuovo di un’azienda svedese: carichi il modello dell’edificio e i requisiti, e degli agenti AI preparano il progetto elettrico in passaggi che un ingegnere approva. Controlla sezioni dei cavi e cadute di tensione, e produce modelli Revit e schemi unifilari.",
     "instead": "Ripetere gli stessi calcoli e schemi elettrici per ogni piano.",
-    "basis": "Seguito da AEC Magazine. I tempi risparmiati sono dichiarati dall’azienda, e non abbiamo trovato indicazioni che segua le norme italiane."
+    "basis": "Seguito da AEC Magazine. I tempi risparmiati sono dichiarati dall’azienda, e non ho trovato indicazioni che segua le norme italiane."
    },
    "kind": "app",
    "pic": "oneline"
@@ -10172,7 +10172,7 @@
     "Turn on Show Slope Tooltip while you draw, and check the slope before you connect the next pipe.",
     "To change pipes already drawn, select the main pipe together with the fittings of its branches, and set the new slope in the Slope Editor."
    ],
-   "rule": "UNI EN 12056 covers gravity drainage inside buildings. One public summary gives a recommended minimum of 1% from DN 100 and 2% for smaller pipes. We have not read the standard itself, so the designer’s value always comes first.",
+   "rule": "UNI EN 12056 covers gravity drainage inside buildings. One public summary gives a recommended minimum of 1% from DN 100 and 2% for smaller pipes. I have not read the standard itself, so the designer’s value always comes first.",
    "help": [
     {
      "name": "Autodesk: working with sloped piping",
@@ -10214,8 +10214,8 @@
      "Una breve lezione ufficiale su come disegnare e modificare le pendenze.",
      "Propone un percorso attorno a travi e canali con le pendenze del progetto, uno alla volta."
     ],
-    "rule": "La UNI EN 12056 riguarda gli scarichi a gravità dentro gli edifici. Un riassunto pubblico indica una pendenza minima raccomandata dell’1% da DN 100 e del 2% per i diametri inferiori. Non abbiamo letto la norma, quindi il valore del progettista viene sempre prima.",
-    "src": "8fbe7a2ca30a"
+    "rule": "La UNI EN 12056 riguarda gli scarichi a gravità dentro gli edifici. Un riassunto pubblico indica una pendenza minima raccomandata dell’1% da DN 100 e del 2% per i diametri inferiori. Non ho letto la norma, quindi il valore del progettista viene sempre prima.",
+    "src": "eb604e7db211"
    }
   },
   {
@@ -10289,7 +10289,7 @@
    "help": [
     {
      "tool": "Geberit BIM plug-in",
-     "text": "The most complete free set we found, with fittings. Choose Italy as the country. Geberit products only."
+     "text": "The most complete free set I found, with fittings. Choose Italy as the country. Geberit products only."
     },
     {
      "name": "Wavin Italia: Revit libraries",
@@ -10316,11 +10316,11 @@
      "Tieni quelle che funzionano in un unico file di progetto pulito, e copia da lì."
     ],
     "help": [
-     "Il gruppo gratuito più completo che abbiamo trovato, con i raccordi. Scegli l’Italia come paese. Solo prodotti Geberit.",
+     "Il gruppo gratuito più completo che ho trovato, con i raccordi. Scegli l’Italia come paese. Solo prodotti Geberit.",
      "Sistemi di scarico venduti in Italia, come SiTech+, AS+ ed ED-Tech (PP) e PE a saldare. Gratuito, con un account. La pagina non indica la versione di Revit.",
      "File Revit per tubi da DN 32 a DN 200, con un account gratuito. La pagina non elenca raccordi."
     ],
-    "src": "e53da11e8fbe"
+    "src": "dc10b768381e"
    }
   },
   {
@@ -10994,8 +10994,9 @@
    ],
    "help": [
     {
-     "name": "Our guide: why can’t I see the clashes?",
+     "name": "My guide: why can’t I see the clashes?",
      "url": "https://biviobim.com/cde-acdat/#forma",
+     "urlIt": "https://biviobim.com/it/acdat-cde/#forma",
      "price": "free",
      "text": "How product access and folder permission work together in Autodesk Forma."
     }
@@ -11090,6 +11091,37 @@
   ]
  },
  "sourceIt": {
+  "Find an accredited body for BIM role certification (UNI/PdR 78)": "Trova un ente accreditato per la certificazione dei ruoli BIM (UNI/PdR 78)",
+  "BIM role certification rules: prerequisites and exam (RP01 rev. 15)": "Regole per la certificazione dei ruoli BIM: requisiti ed esame (RP01 rev. 15)",
+  "UNI 11337-7 certification: BIM Specialist, Coordinator, Manager, CDE Manager": "Certificazione UNI 11337-7: BIM Specialist, Coordinator, Manager, CDE Manager",
+  "UNI (on LavoriPubblici.it)": "UNI (su LavoriPubblici.it)",
+  "Accredia: circular DC 20/2026": "Accredia: circolare DC 20/2026",
+  "LavoriPubblici, Annex I.9 before and after D.Lgs. 209/2024": "LavoriPubblici: l’allegato I.9 prima e dopo il D.Lgs. 209/2024",
+  "Bivio BIM method": "Il metodo di Bivio BIM",
+  "Bivio BIM: BIM consultant in Italy": "Bivio BIM: il consulente BIM in Italia",
+  "Bivio BIM: what Italian BIM employers ask for": "Bivio BIM: che cosa chiedono gli annunci di lavoro BIM in Italia",
+  "EDWartens UK: BIM coordination course": "EDWartens UK: corso sul coordinamento BIM",
+  "IQUA: UNI 11337-8:2026 course": "IQUA: corso sulla UNI 11337-8:2026",
+  "D.Lgs. 36/2023, Annex I.9": "D.Lgs. 36/2023, allegato I.9",
+  "European Commission: C(2025) 7085": "Commissione europea: C(2025) 7085",
+  "LinkedIn Jobs search “BIM”, Italy (sample of 25 ads, 22 Dec 2026)": "Ricerca “BIM” su LinkedIn Jobs, Italia (campione di 25 annunci, 22 dicembre 2026)",
+  "Autodesk Learning: Learn Revit in 90 minutes": "Autodesk Learning: Revit in 90 minuti",
+  "BSI Group on YouTube": "BSI Group su YouTube",
+  "Autodesk help: Revit Public MCP Server": "Guida Autodesk: Revit Public MCP Server",
+  "Forma Data Management trial": "Versione di prova di Forma Data Management",
+  "Transfer Project Standards in Revit": "Trasferisci standard di progetto in Revit",
+  "Lareter PVC pipes, UNI EN 1329": "Tubi in PVC Lareter, UNI EN 1329",
+  "Reviews in Forma Data Management": "Le revisioni in Forma Data Management",
+  "Wavin Italia: Revit libraries": "Wavin Italia: librerie per Revit",
+  "Ministry of Defence: capitolato informativo": "Ministero della Difesa: capitolato informativo",
+  "Autodesk: working with sloped piping": "Autodesk: lavorare con le tubazioni in pendenza",
+  "IDS, by buildingSMART": "IDS, di buildingSMART",
+  "Autodesk: construction courses for education": "Autodesk: corsi sulle costruzioni per la formazione",
+  "Interference Check in Revit": "Verifica interferenze in Revit",
+  "My guide: why can’t I see the clashes?": "La mia guida: perché non vedo i clash?",
+  "Dynamo (open source, started by Autodesk)": "Dynamo (open source, avviato da Autodesk)",
+  "PNRR Task force digitalizzazione (Regione Siciliana website)": "PNRR Task force digitalizzazione (sito della Regione Siciliana)",
+  "BSI Training Academy (Italy)": "BSI Training Academy (Italia)",
   "ACPV Architects: BIM Technician job advert (read 25 Dec 2026)": "ACPV Architects: annuncio per BIM Technician (letto il 25 dicembre 2026)",
   "AEC Magazine: AI write access in Revit": "AEC Magazine: l’IA che può scrivere in Revit",
   "AEC Magazine: BIM for smaller practices": "AEC Magazine: il BIM per gli studi più piccoli",

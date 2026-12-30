@@ -1,10 +1,10 @@
 {
  "what-is-bim": {
-  "hash": "bf7d87c3b5c835f5",
+  "hash": "9475b4836f9135df",
   "date": "2026-12-30"
  },
  "it/cos-e-il-bim": {
-  "hash": "ab2f47d3deceea0d",
+  "hash": "4f9adc87a539c536",
   "date": "2026-12-30"
  },
  "iso-19650": {
@@ -12,7 +12,7 @@
   "date": "2026-12-30"
  },
  "it/iso-19650": {
-  "hash": "457dbff557d75a7e",
+  "hash": "1c0f5ca223572f51",
   "date": "2026-12-30"
  },
  "uni-11337": {
@@ -56,19 +56,19 @@
   "date": "2026-12-30"
  },
  "bim-consultant-italy": {
-  "hash": "b0c4f97b72726428",
+  "hash": "17bec04831142330",
   "date": "2026-12-30"
  },
  "it/consulente-bim": {
-  "hash": "6de755845d0eabaa",
+  "hash": "a4a1d10a49865890",
   "date": "2026-12-30"
  },
  "which-bim-certificate": {
-  "hash": "257177b3c4c85dee",
+  "hash": "c9146d507f214677",
   "date": "2026-12-30"
  },
  "it/quale-certificazione-bim": {
-  "hash": "5c97414d431d0f04",
+  "hash": "9bd06ab45bdd4507",
   "date": "2026-12-30"
  },
  "ai-revit-dynamo": {
@@ -76,7 +76,7 @@
   "date": "2026-12-30"
  },
  "it/ai-revit-dynamo": {
-  "hash": "6d2b73c4f8c68145",
+  "hash": "ae2425b3831d25fe",
   "date": "2026-12-30"
  }
 }
