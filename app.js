@@ -2436,17 +2436,22 @@ function bldCam(){
   return [[box, A], [cu, B]];
 }
 function bldFly(back, ms){ const way = bldCam(); bldA.forEach(x => x.cancel()); bldA = way.map(([el, k]) => el.animate(k, {duration: ms, fill: 'both', direction: back ? 'reverse' : 'normal'})); if (!ms) bldA.forEach(x => x.finish()); }
-// the cube of "Explore in 3D" makes one turn around its upright axis: once when the film has ended, and when a mouse comes to the line or clicks it. Only the faces that look at the visitor are drawn; the turn begins and ends in the drawn icon
-let cubeOn = false;
-function cubeTurn(){
-  const p = [...document.querySelectorAll('#heroGo path')], rest = p.map(x => x.getAttribute('d')); if (cubeOn || !p.length || bldCalm()) return; cubeOn = true; let t0 = 0;
-  const step = t => { t0 = t0 || t; const k = Math.min(1, (t - t0) / 1000);
-    if (k === 1) { p.forEach((x, i) => x.setAttribute('d', rest[i])); cubeOn = false; return; }
-    const r = Math.PI * (.25 + 1 - Math.cos(Math.PI * k)), v = [0, 1, 2, 3].map(i => [12 + 8.5 * Math.cos(r + i * Math.PI / 2), 4.8 * Math.sin(r + i * Math.PI / 2)]), q = (i, y) => v[i % 4][0].toFixed(2) + ' ' + (v[i % 4][1] + y).toFixed(2), face = c => 'M' + c.join('L') + 'z';
-    p[0].setAttribute('d', face([0, 1, 2, 3].map(i => q(i, 7.2)))); p[1].setAttribute('d', [0, 1, 2, 3].filter(i => v[i][1] + v[(i + 1) % 4][1] > .01).map(i => face([q(i, 7.2), q(i + 1, 7.2), q(i + 1, 16.8), q(i, 16.8)])).join(''));
-    requestAnimationFrame(step); };
+// the cube of "Explore in 3D". cubeOpen: its nine edges move a little apart and close again, two cycles in 3.6 s, each time the line comes into view. cubeTurn: one turn around its upright axis when a mouse comes to the line or clicks it; only the faces that look at the visitor are drawn. Both begin and end in the drawn icon
+let cubeRun = 0, cubeRest = null, cubeSeen = false;
+function cubeMove(ms, draw){
+  const p = [...document.querySelectorAll('#heroGo path')]; if (!p.length || bldCalm()) return;
+  cubeRest = cubeRest || p.map(x => x.getAttribute('d')); const me = ++cubeRun; let t0 = 0;
+  const step = t => { if (me !== cubeRun) return; t0 = t0 || t; const k = (t - t0) / ms, d = k < 1 ? draw(k) : cubeRest; p.forEach((x, i) => x.setAttribute('d', d[i])); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
+function cubeTurn(){ cubeMove(1000, k => {
+  const r = Math.PI * (.25 + 1 - Math.cos(Math.PI * k)), v = [0, 1, 2, 3].map(i => [12 + 8.5 * Math.cos(r + i * Math.PI / 2), 4.8 * Math.sin(r + i * Math.PI / 2)]), q = (i, y) => v[i % 4][0].toFixed(2) + ' ' + (v[i % 4][1] + y).toFixed(2), face = c => 'M' + c.join('L') + 'z';
+  return [face([0, 1, 2, 3].map(i => q(i, 7.2))), [0, 1, 2, 3].filter(i => v[i][1] + v[(i + 1) % 4][1] > .01).map(i => face([q(i, 7.2), q(i + 1, 7.2), q(i + 1, 16.8), q(i, 16.8)])).join('')]; }); }
+function cubeOpen(){ cubeMove(3600, k => {
+  const s = (1 - Math.cos(4 * Math.PI * k)) / 2, o = [[12, 2.5], [20.5, 7.2], [20.5, 16.8], [12, 21.5], [3.5, 16.8], [3.5, 7.2]], c = [12, 12];
+  const edge = ([p, q]) => { const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, l = Math.hypot(mx - 12, my - 12), g = 1 - .3 * s, f = 1 + 1.7 * s / l, at = e => (12 + (mx - 12) * f + (e[0] - mx) * g).toFixed(2) + ' ' + (12 + (my - 12) * f + (e[1] - my) * g).toFixed(2); return 'M' + at(p) + 'L' + at(q); };
+  return [o.map((p, i) => edge([p, o[(i + 1) % 6]])).join(''), [o[1], o[3], o[5]].map(p => edge([p, c])).join('')]; }); }
+if ('IntersectionObserver' in window && $('#heroGo')) new IntersectionObserver(x => { const on = x[x.length - 1].intersectionRatio >= .9; if (on && !cubeSeen && !$('#heroPic.wait')) cubeOpen(); cubeSeen = on; }, {threshold: [0, .9]}).observe($('#heroGo'));
 document.addEventListener('pointerover', e => { const l = e.pointerType === 'mouse' && e.target.closest && e.target.closest('#heroGo a'); if (l && !l.contains(e.relatedTarget)) cubeTurn(); });
 // closed, or the three layers apart with their names
 function layBuilding(open){ const b = $('#heroPic'); bldStop(); b.style.setProperty('--d', '.9s'); b.classList.toggle('xo', open); b.classList.toggle('nam', open); $('#heroLay .lay').setAttribute('aria-expanded', String(open)); }
@@ -2458,8 +2463,8 @@ async function bldPlay(move){
   if (!calm) $('#heroLay .lay').setAttribute('aria-expanded', 'true');
   if (!move || document.hidden) { b.style.setProperty('--d', '0s'); c.remove('wait'); c.add('xo'); if (!calm) c.add('nam'); else { void b.offsetWidth; c.add('crd', 'still'); bldFly(false, 0); } return; }
   b.style.setProperty('--d', '1.3s'); void b.offsetWidth; c.add('wait', 'xo');
-  at(900, () => c.add('nam')); at(1800, () => c.remove('nam')); at(2000, () => bldFly(false, 1200)); at(3100, () => c.add('crd'));
-  at(6900, () => c.remove('crd')); at(7150, () => bldFly(true, 1100)); at(8250, () => { bldA.forEach(x => x.cancel()); bldA = []; c.add('nam'); c.remove('wait'); }); at(8600, () => { cubeTurn(); $('#heroGo').classList.add('hi'); });
+  at(900, () => c.add('nam')); at(1800, () => c.remove('nam')); at(2000, () => bldFly(false, 700)); at(2600, () => c.add('crd'));
+  at(6850, () => c.remove('crd')); at(7100, () => bldFly(true, 600)); at(7750, () => { bldA.forEach(x => x.cancel()); bldA = []; c.add('nam'); c.remove('wait'); }); at(8100, () => { if (cubeSeen) cubeOpen(); $('#heroGo').classList.add('hi'); });
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#heroPic.nam') && e.target.closest && e.target.closest('.b3')) { layBuilding(false); $('#heroLay .lay').focus(); } });
 document.addEventListener('click', async e => {

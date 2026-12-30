@@ -675,7 +675,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .crd .btag::before{opacity:1;transition-delay:0s}.crd .ldr{clip-path:inset(0);transition:clip-path .45s .15s ease-out}.crd .bdw{clip-path:inset(0 0 0 0 round 12px);transition:clip-path .95s .55s ease-out}.crd .bdw :is(dt,dd){opacity:1;transition:opacity .25s calc(.75s + var(--i)*.16s)}
 @media(max-width:1200px){.btag{--g:20px}.bdw{font-size:14px;line-height:20px}.bdw b{padding:3px 10px}.bdw dl{padding:3px 10px 5px;gap:0 10px}}
 /* the way into the 3D model: one slim line, never over the model */
-.bgo{margin:0}#v-start .bgo a{position:relative;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#7fb2f5;font-size:var(--f1);font-weight:600;text-decoration:none!important}.bgo svg{flex:none}.bgo{transition:opacity .4s}.wait~.bgo:not(:focus-within){opacity:0}.bgo .tx{text-decoration:underline 1px;text-underline-offset:5px;text-decoration-color:#7fb2f5a0}.bgo .ar{transition:transform .2s}.bgo.hi .ar{animation:nudge .7s ease-in-out}@keyframes nudge{45%{transform:translateX(6px)}}@media(hover:hover){.bgo a:hover .ar,.b3d:hover~.wrap .bgo .ar{transform:translateX(3px)}}
+.bgo{margin:0}#v-start .bgo a{position:relative;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#7fb2f5;font-size:var(--f1);font-weight:600;text-decoration:none!important}.bgo svg{flex:none;overflow:visible;stroke-linecap:round}.bgo{transition:opacity .4s}.wait~.bgo:not(:focus-within){opacity:0}.bgo .tx{text-decoration:underline 1px;text-underline-offset:5px;text-decoration-color:#7fb2f5a0}.bgo .ar{transition:transform .2s}.bgo.hi .ar{animation:nudge .7s ease-in-out}@keyframes nudge{45%{transform:translateX(6px)}}@media(hover:hover){.bgo a:hover .ar,.b3d:hover~.wrap .bgo .ar{transform:translateX(3px)}}
 /* going in: the camera moves on and the panel turns into the white page of the model */
 .b3::after{content:"";position:absolute;inset:0;z-index:4;background:#fff;opacity:0;pointer-events:none}.goin.b3::after{opacity:1;transition:opacity .25s .15s}
 /* the 3D panel: like a framed drawing, navy, with a faint drawing grid and a soft shadow under the building. The picture and the button open the model page; app.js plays the short movement once */
@@ -1242,7 +1242,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30zh"></script>
+<script src="app.js?v=2026-12-30zi"></script>
 <script src="game.js?v=2026-12-30b"></script>
 </body>
 </html>
