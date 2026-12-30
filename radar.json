@@ -1945,32 +1945,6 @@
    }
   },
   {
-   "date": "2026-12-30",
-   "topic": "New mid-level exercises",
-   "kind": "Plans",
-   "text": "Tekla, point clouds, Dynamo and UNI 11337 (BIM manager) had the same exercise at junior and mid level. The mid level now has its own exercise, result and test. The steps, their order and the courses do not change, and neither do the junior and senior plans.",
-   "effect": "Mid-level plans",
-   "topics": [
-    "tekla",
-    "scan2bim",
-    "dynamo",
-    "uni11337"
-   ],
-   "roles": [
-    "mod-arc",
-    "mod-str",
-    "mod-mep",
-    "spec",
-    "mgr"
-   ],
-   "it": {
-    "src": "50b4fe32711b",
-    "topic": "Nuovi esercizi per il livello intermedio",
-    "text": "Tekla, nuvole di punti, Dynamo e UNI 11337 (BIM manager) avevano lo stesso esercizio a livello junior e intermedio. Il livello intermedio ha ora esercizio, risultato e prova propri. I passi, il loro ordine e i corsi non cambiano, e nemmeno i piani junior e senior.",
-    "effect": "Piani di livello intermedio"
-   }
-  },
-  {
    "date": "2026-12-29",
    "topic": "MEP modeler, mid-level: clash detection before openings",
    "kind": "Plans",
