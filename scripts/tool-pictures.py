@@ -95,6 +95,7 @@ def room(x,y,h,t=.14):                  # floor and the two back walls
 # ---------- parts
 V=Vector
 for n,h in(("b0","#123f7d"),("b1","#1a56a8"),("b2","#4a80c6"),("b3","#82abdc"),("b4","#b9d2ee"),("pale","#dde2e6")):M[n]=mat(n,h,.5)
+M["concrete"]=mat("concrete","#7f8991",.8)
 M["orange"]=mat("orange2","#e2600f",.45,emit=.18);M["blue"]=mat("blue2","#1a56a8",.4,emit=.12)
 flat("f_pale","#b9d2ee");flat("f_grey","#8f989f");flat("f_lg","#c3c9ce")
 def at(h,z=0,d=0):return V((h/2**.5+d,-h/2**.5+d,z))      # h = left/right on the picture, d = away from the camera
@@ -214,7 +215,7 @@ def done(out,pad=1.05,ground=0):
     if GLASS:
         from PIL import Image
         for o in GLASS:o.hide_render=False
-        sc.render.filepath=out;bpy.ops.render.render(write_still=True);b=clean(out);a=np.array(Image.open(A_).convert("RGB")).astype(float);k=.32
+        sc.render.filepath=out;bpy.ops.render.render(write_still=True);b=clean(out);a=np.array(Image.open(A_).convert("RGB")).astype(float);k=np.full(a.shape[:2]+(1,),.62);k[(a[...,0]-a[...,2])>70]=.14          # bars stay clear inside the concrete
         Image.fromarray((np.array(b).astype(float)*k+a*(1-k)).round().astype("uint8")).save(out);os.remove(A_)
 
 # ---------- scenes
@@ -257,10 +258,9 @@ def find():
 # ---------- architecture
 @s
 def walls():
-    floor((-.4,-2.0,0),4.6,5.2)
-    bx((0,2.0,0),(3.8,.45,2.2),"mid");bx((1.1,1.84,0),(2.7,.16,2.2),"orange")            # new position: core and finish together
-    ghost((0,-.95,.02),(3.8,-.5,2.2),.035,"f_navy");ghost((1.1,-1.13,.02),(3.8,-.97,2.2),.035)   # old position of both
-    arrow((.55,-.35,.1),(.55,1.75,.1),.11,.32)
+    for h,y in((-1.95,1.75),(1.95,.35)):                       # before and after: core and finish move together
+        o=at(h)+V((-.95,-1.25,0));floor(o,2.0,2.6,"light");bx(o+V((.05,y,0)),(1.9,.38,1.9),"mid");bx(o+V((.6,y-.17,0)),(1.35,.17,1.9),"orange",.01)
+    flow(-.55,.6,.6)
 @s
 def storeys():
     for z in(0,2.1):bx((0,0,z-.18),(3.2,2.6,.18),"light")
@@ -287,12 +287,14 @@ def agent():
     q=at(2.2);frame3(q.x-1.3,q.y-1.0,2.6,2.1,3,.95,"b3","b1")
 @s
 def ifc():
-    floor((-.3,-1.2,0),4.6,2.2);wx(0,4,.5,.3,0,2.7,"light",[(1.1,2.9,.75,2.1)])
-    for a,b in((1.1,1.2),(2.8,2.9),(1.95,2.05)):bx((a,.55,.75),(b-a,.12,1.35),"mid",0)
-    for z in(.75,2.0):bx((1.1,.55,z),(1.8,.12,.1),"mid",0)
-    ghost((1.1,.42,.75),(3.5,.44,2.1),.03)
-    for x,z in((1.1,.75),(1.1,2.1),(3.5,.75),(3.5,2.1)):ball((x,.42,z),.13,"orange")
-    arrow((2.55,.1,1.42),(3.7,.1,1.42),.09,.28)
+    for h,w in((-1.8,.8),(1.8,1.9)):                           # before and after: same wall, the window gets wider by its handles
+        o=at(h);x,y=o.x-1.4,o.y;a=x+.45;b=a+w;floor((x-.1,y-.75,0),3.0,1.3,"light");wx(x,x+2.8,y,.3,0,2.5,"light",[(a,b,.75,2.0)])
+        for u in(a,b-.12):bx((u,y-.03,.75),(.12,.2,1.25),"orange",0)
+        for z in(.75,1.88):bx((a,y-.03,z),(w,.2,.12),"orange",0)
+        bx((a+.1,y+.12,.85),(w-.2,.05,1.05),"b3",0)
+        for u in(a,b):
+            for z in(.75,2.0):ball((u,y-.08,z),.13,"blue")
+    flow(-.5,.5,.9)
 @s
 def finish_():
     X,Y=4.2,3.4;room(X,Y,2.3)
@@ -379,27 +381,28 @@ def align():
 # ---------- structure
 @s
 def analytic():
-    H=2.6;a,b,c=0,2.3,4.4
-    floor((-.7,-.7,0),5.9,1.5)
-    for x in(a,c):ib((x,0,.0),(x,0,H),"mid",.62,.56,(1,0,0),.09);cb((x,0,0),(.85,.8,.08),"mid")
-    ib((a-.3,0,H+.25),(c+.3,0,H+.25),"mid",.5,.5,t=.08);ghost((b-.3,-.28,.02),(b+.3,.28,H-.02),.035,"f_grey")
-    for p,q in(((a,0,0),(a,0,H+.25)),((c,0,0),(c,0,H+.25)),((a,0,H+.25),(c,0,H+.25))):rod(V(p)+D*3,V(q)+D*3,.055,"f_blue")
-    for p in((a,0,0),(c,0,0),(a,0,H+.25),(c,0,H+.25)):bill(V(p),circ(.15),"f_blue")
-    arrow((b+.45,-.1,.9),(c-.5,-.1,.9),.09,.28)
+    H=1.9
+    for h,c in((-2.05,1.35),(2.05,2.5)):                       # before and after: the column moves, its analytical line with it
+        o=at(h)+V((-1.35,0,0));floor(o+V((-.4,-.5,0)),3.4,1.0,"light")
+        for x in(0,c):ib(o+V((x,0,0)),o+V((x,0,H)),"mid",.46,.42,(1,0,0),.08)
+        ib(o+V((-.24,0,H+.2)),o+V((c+.24,0,H+.2)),"mid",.4,.4,t=.08);P=[o+V(q) for q in((0,0,0),(0,0,H+.2),(c,0,H+.2),(c,0,0))]
+        for p,q in zip(P,P[1:]):rod(p+D*3,q+D*3,.055,"f_blue")
+        for p in P:bill(p,circ(.14),"f_blue")
+    flow(-.62,.42,.45)
 def cage(x0,x1,y,z,w,h,ns,m="orange",ml=None,r=.045,ext0=0,ext1=0):
     for yy in(y+.14,y+w-.14):
         for zz in(z+.14,z+h-.14):rod((x0-ext0,yy,zz),(x1+ext1,yy,zz),r*1.15,ml or m,True)
     for x in np.linspace(x0+.08,x1-.08,ns):tube([(x,y+.09,z+.09),(x,y+w-.09,z+.09),(x,y+w-.09,z+h-.09),(x,y+.09,z+h-.09),(x,y+.09,z+.09)],r,m)
 @s
 def rebar():
-    w,h=.95,1.2
-    for q,L_,n_,m in((-2.1,1.7,5,"dark"),(1.75,3.4,9,"orange")):
-        o=at(q);x,y=o.x-L_/2,o.y-w/2;gl(bx((x,y,0),(L_,w,h),"light"));cage(x+.06,x+L_-.06,y,0,w,h,n_,m)
-    flow(-1.15,.1,.5)
+    w,h=.95,1.15
+    for y,L_,n_,m in((1.35,1.9,4,"dark"),(-1.35,3.5,7,"orange")):   # before and after: a longer beam, the bars follow
+        gl(bx((0,y-w/2,0),(L_,w,h),"concrete"));cage(.16,L_-.16,y-w/2+.08,.08,w-.16,h-.16,n_,m,r=.055)
+    arrow((.95,.62,.55),(.95,-.72,.55),.11,.32)
 @s
 def stirrups():
     for k in range(3):
-        y=k*1.7;gl(bx((0,y,0),(3.8,.9,1.15),"light"));cage(.06,3.74,y,0,.9,1.15,10)
+        y=k*1.55;gl(bx((0,y,0),(3.1,.95,1.15),"concrete"));cage(.16,2.94,y+.08,.08,.79,.99,5,r=.055)
 @s
 def exchange():
     for h in(-1.95,1.95):
@@ -433,9 +436,9 @@ def duct(x0,x1,y,z,w,h,m,f=True):
     raw([(x0-.03,y-w/2+.05,z-h/2+.05),(x0-.03,y+w/2-.05,z-h/2+.05),(x0-.03,y+w/2-.05,z+h/2-.05),(x0-.03,y-w/2+.05,z+h/2-.05)],[(0,1,2,3)],'dark')
 @s
 def duct_():
-    z=.8;duct(0,2.2,0,z,1.3,1.1,"mid");v=[(2.2,s_*.65,z+t*.55) for s_,t in((-1,-1),(1,-1),(1,1),(-1,1))]+[(2.9,s_*.4,z+t*.33) for s_,t in((-1,-1),(1,-1),(1,1),(-1,1))];ob=raw(v,[(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],"mid",True);ob.visible_diffuse=True
-    duct(2.9,5.6,0,z,.8,.66,"orange");ghost((2.95,-.65,z-.55),(5.6,.65,z+.55),.035,"f_navy")
-    tag((1.1,-.65,z),"400",.46,"f_blue");tag((4.3,-.4,z),"250",.46,"f_blue");arrow((-1.35,0,z),(-.15,0,z),.12,.34)
+    for h,a,t,m in((-1.95,1.25,"400","mid"),(1.95,.8,"250","orange")):   # before and after: the calculated size is applied
+        o=at(h);duct(o.x-1.15,o.x+1.15,o.y,.7,a,a*.9,m);tag((o.x+.15,o.y-a/2,.7),t,.46,"f_blue")
+    flow(-.5,.62,.55)
 @s
 def connector():
     floor((-.6,-1.9,0),4.6,3.7);bx((0,0,.12),(3.0,1.5,1.9),"mid",.03);bx((-.02,.1,.3),(.04,1.3,1.5),"light",.01)
