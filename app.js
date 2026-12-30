@@ -2529,7 +2529,7 @@ function cubeOpen(){ cubeMove(3600, k => {
   const s = (1 - Math.cos(4 * Math.PI * k)) / 2, o = [[12, 2.5], [20.5, 7.2], [20.5, 16.8], [12, 21.5], [3.5, 16.8], [3.5, 7.2]], c = [12, 12];
   const edge = ([p, q]) => { const mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, l = Math.hypot(mx - 12, my - 12), g = 1 - .3 * s, f = 1 + 1.7 * s / l, at = e => (12 + (mx - 12) * f + (e[0] - mx) * g).toFixed(2) + ' ' + (12 + (my - 12) * f + (e[1] - my) * g).toFixed(2); return 'M' + at(p) + 'L' + at(q); };
   return [o.map((p, i) => edge([p, o[(i + 1) % 6]])).join(''), [o[1], o[3], o[5]].map(p => edge([p, c])).join('')]; }, 30); }
-if ('IntersectionObserver' in window && $('#heroGo')) new IntersectionObserver(x => { const on = x[x.length - 1].intersectionRatio >= .9; if (on && !cubeSeen && !$('#heroPic.wait')) cubeOpen(); cubeSeen = on; }, {threshold: [0, .9]}).observe($('#heroGo'));
+if ('IntersectionObserver' in window && $('#heroGo')) new IntersectionObserver(x => { const on = x[x.length - 1].intersectionRatio >= .9; if (on && !cubeSeen && !$('#heroPic.wait') && performance.now() - shownAt > 400) cubeOpen(); cubeSeen = on; }, {threshold: [0, .9]}).observe($('#heroGo'));
 document.addEventListener('pointerover', e => { const l = e.pointerType === 'mouse' && e.target.closest && e.target.closest('#heroGo a'); if (l && !l.contains(e.relatedTarget)) cubeTurn(); });
 // closed, or the three layers apart with their names
 function layBuilding(open){ const b = $('#heroPic'); bldStop(); b.style.setProperty('--d', '.9s'); b.classList.toggle('xo', open); b.classList.toggle('nam', open); $('#heroLay .lay').setAttribute('aria-expanded', String(open)); }
@@ -2690,7 +2690,7 @@ function gcCount(o){
 }
 let lastPath = '';
 // The way back: a link inside a page that opens another view leaves "Back to …" at the top of it, and going back returns to the same place
-let here = '', click = null; // click: the last click on the page, {from, y, menu}; without one the visitor used the back or forward button
+let here = '', shownAt = -1e4, click = null; // click: the last click on the page, {from, y, menu}; without one the visitor used the back or forward button
 const places = {}; // for each view: how far it was scrolled when left, and the view that opened it
 document.addEventListener('click', e => { click = {from: here, y: scrollY, menu: !!e.target.closest('.tabs, .sub, .seg, .brand'), at: Date.now()}; }, true);
 // My plan has four tabs: the plan, the courses (free, paid, videos), the radar and the saved courses and skills
@@ -2750,7 +2750,7 @@ function route(keepScroll){
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.v === v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
   document.querySelectorAll('#v-' + v + ' .sub a').forEach(a => a.dataset.s === (v === 'plan' && PLAN_TAB[s] || s) ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
   if (v === 'plan') { planHead(s); const k = s === 'courses' ? 'all' : s; if (['courses','free','paid'].includes(s) && ctype !== k) { ctype = k; cshow = false; turned = true; if (DATA) renderCourses(); } }
-  { const view = part(''), panel = part(' .panel:not([hidden])'); if (here) { if (view !== was[0]) fadeIn(view); else if (turned || panel !== was[1]) fadeIn(panel); } }
+  const view = part(''), panel = part(' .panel:not([hidden])'), fresh = !here ? null : view !== was[0] ? view : turned || panel !== was[1] ? panel : null;
   requestAnimationFrame(revealSub);
   const now = mine ? 'mine' : v + (s ? '/' + s : ''), c = click && Date.now() - click.at < 1000 ? click : null; click = null;
   if (now !== here) {
@@ -2760,6 +2760,8 @@ function route(keepScroll){
   }
   showBack(); newsBox();
   if (!keepScroll) { const y = c ? 0 : (places[now] || {}).y || 0; window.scrollTo(0, y); }
+  // the place on the page is set; now the new view fades in once, and nothing in it starts again
+  if (fresh) { shownAt = performance.now(); fresh.querySelectorAll('.rv:not(.in)').forEach(e => { if (e.getBoundingClientRect().top < innerHeight) e.classList.remove('rv'); }); noReplay(fresh); fadeIn(fresh, .4); }
   const p = location.pathname + '#' + now;
   if (p !== lastPath) { lastPath = p; gcCount({path: p, title: 'Bivio BIM – ' + now.replace('/', ' / ')}); }
 }

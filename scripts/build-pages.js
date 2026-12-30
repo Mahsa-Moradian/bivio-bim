@@ -108,8 +108,8 @@ a{color:var(--accent)}h1,h2,h3{font-family:"Source Sans 3",sans-serif;font-weigh
 .top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}[id]{scroll-margin-top:70px}.wrap{max-width:900px;margin:0 auto;padding:12px 16px}.top .in{max-width:1200px;box-sizing:content-box;min-height:64px;margin:0 auto;padding:0 max(5vw,16px)}
 .top .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .brand{font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:10px}
-.brand img{width:28px;height:28px;border-radius:6px}.lang{display:flex;gap:4px;margin-left:auto}.lang a{display:flex;align-items:center;justify-content:center;min-width:36px;min-height:40px;padding:0 6px;font-size:17px;font-weight:500;color:var(--ink);text-decoration:none}.lang a[aria-current]{font-weight:600;box-shadow:inset 0 -3px 0 var(--accent)}.lang a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
-.tabs{display:flex;gap:4px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}.tabs a[aria-current]{box-shadow:inset 0 -3px 0 var(--accent);font-weight:600}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
+.brand img{width:28px;height:28px;border-radius:6px}.lang{display:flex;gap:4px;margin-left:auto}.lang a{display:flex;align-items:center;justify-content:center;min-width:36px;min-height:40px;padding:0 6px;font-size:17px;font-weight:500;color:var(--ink);text-decoration:none}.lang a[aria-current]{font-weight:600;box-shadow:inset 0 -3px 0 var(--ink)}.lang a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.tabs{display:flex;gap:4px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}.tabs a[aria-current]{box-shadow:inset 0 -3px 0 var(--ink);font-weight:600}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
 .backto{margin:6px 0 -14px}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}
 @media(max-width:860px){.top{top:-46px}.brand{font-size:19px}.top .in{gap:0 12px;min-height:0;padding:6px max(5vw,16px);box-sizing:border-box}.wrap{padding-inline:max(5vw,16px)}.lang a{font-size:16px;min-height:34px}.tabs a{font-size:14px;min-height:38px;padding:0 11px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
 @media(max-width:380px){.tabs a{padding:0 7px;font-size:13px}}
@@ -185,7 +185,7 @@ function shell({lang, page, title, desc, h1, lead, body, modified, planCard = tr
 <link rel="icon" href="${up}icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="${up}apple-touch-icon.png">
 <link rel="preload" href="${up}fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="${up}fonts/fonts.css?v=2026-12-30d" rel="stylesheet">
+<link href="${up}fonts/fonts.css?v=2026-12-30e" rel="stylesheet">
 <style>${CSS}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 </head>
@@ -201,7 +201,7 @@ ${planCard ? `<div class="card"><h2>${l.tr('Get a plan for your role','Ottieni u
 <div class="card"><h2>${l.tr('Other articles','Altri articoli')}</h2><div class="guides">${guides}</div></div>
 </main>
 <footer><div class="wrap">Bivio BIM · ${l.tr('by','di')} Mahsa Moradian · ${l.tr('last review','ultima revisione')} ${esc(l.date(data.lastReview))}${lastChange > data.lastReview ? ` · ${l.tr('last correction','ultima correzione')} ${esc(l.date(lastChange))}` : ''} · <a href="../#about">${l.tr('about','chi sono')}</a> · <a href="../#about/privacy">privacy</a><br>${l.tr('The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”.','I giudizi sono mie valutazioni, secondo un metodo pubblicato; i fatti rimandano alle fonti, e ciò che non è stato possibile verificare è indicato come “non verificato”.')} <a href="../#ref/method">${l.tr('How we score','Come valutiamo')}</a></div></footer>
-<script src="${up}motion.js?v=2026-12-30a"></script>
+<script src="${up}motion.js?v=2026-12-30b"></script>
 <script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
