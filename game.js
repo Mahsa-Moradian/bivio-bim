@@ -93,7 +93,8 @@
   // the card scene: a town at night, a staircase of bricks and the snake climbing to its pizza
   const PIZZA = ['.cccccccccc.','cddddddddddc','.yyrryyyyyy.','.yyrryyrryy.','..yyyyyrry..','..yyyyyyyy..','...yrryyy...','...yrryyy...','....yyyy....','....yyyy....','.....yy.....','.....y......'];
   const PCOL = {c: '#f0b264', d: '#c97a35', y: '#ffd76a', r: '#e2503f'};
-  function scene(g){
+  // "head" is where the head of the snake stands; without it the snake stands on the stairs as in the start window of the game. Each brick goes up while its front touches the next step
+  function scene(g, head){
     const box = (c, x, y, w, h) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
     [[0,18,11],[13,10,10],[25,20,9],[36,6,12],[50,2,9]].forEach(([x, y, w], n) => {
       box(BOARD, x, y, w, 38 - y);
@@ -107,8 +108,9 @@
     }
     box(SKY, 0, 38, 88, 2);
     const bit = (x, y, c) => { box(c, x, y, 8, 8); box(shade(c, .5), x, y, 8, 1); box(shade(c, -.4), x, y + 7, 8, 1); };
-    [[3,30,SKY],[12,30,SKY],[21,30,SKY],[33,24,SKY]].forEach(([x, y, c]) => { bit(x, y, c); box(shade(c, -.3), x + 2, y + 3, 4, 3); box(shade(c, .35), x + 2, y + 2, 4, 2); });
-    bit(46, 18, SKY); [48, 51].forEach(x => { box('#fff', x, 20, 2, 3); box(INK, x + 1, 21, 1, 1); }); box(INK, 50, 24, 3, 1);
+    const up = x => 30 - [30, 44, 58].reduce((s, w) => s + Math.round(6*Math.max(0, Math.min(1, (x + 8 - w)/4))), 0), hx = head === undefined ? 46 : head, hy = head === undefined ? 18 : up(head);
+    (head === undefined ? [[3,30,SKY],[12,30,SKY],[21,30,SKY],[33,24,SKY]] : [27, 18, 9].map(n => [head - n, up(head - n), SKY])).forEach(([x, y, c]) => { bit(x, y, c); box(shade(c, -.3), x + 2, y + 3, 4, 3); box(shade(c, .35), x + 2, y + 2, 4, 2); });
+    bit(hx, hy, SKY); [2, 5].forEach(x => { box('#fff', hx + x, hy + 2, 2, 3); box(INK, hx + x + 1, hy + 3, 1, 1); }); box(INK, hx + 4, hy + 6, 3, 1);
     PIZZA.forEach((r, j) => [...r].forEach((c, i) => { if (PCOL[c]) box(PCOL[c], 74 + i, 2 + j, 1, 1); }));
   }
   // the title in real pixels; the text stays in the page for screen readers
@@ -120,7 +122,9 @@
     t.forEach((ch, n) => { const b = GLYPH[ch]; if (b) [...b].forEach((v, i) => { if (v === '1'){ g.fillStyle = i < 20 ? '#ffffff' : SKY; g.fillRect(n*6 + i % 5, Math.floor(i/5), 1, 1); } }); });
     el.replaceChildren(s, c);
   }
+  let walk = () => {};
   function drawArt(c){
+    if (c.dataset.art === 'walk') return walk();
     const g = c.getContext('2d'); g.imageSmoothingEnabled = false; g.clearRect(0, 0, c.width, c.height);
     if (c.dataset.art === 'card') return scene(g);
     const y = 8;
@@ -357,18 +361,19 @@
   }
   texts();
   const arts = () => document.querySelectorAll('canvas.pmart').forEach(drawArt);
-  // the snake of the card: it comes in from the right when the card is first seen, stops beside the Play button and stays
-  { const lane = document.querySelector('.pmlane'), g = lane && lane.firstElementChild.getContext('2d');
-    if (g){
-      const box = (c, x, y, w, h) => { g.fillStyle = c; g.fillRect(x, y, w, h); }, bit = x => { box(SKY, x, 1, 8, 8); box(shade(SKY, .5), x, 1, 8, 1); box(shade(SKY, -.4), x, 8, 8, 1); };
-      [9, 18, 27].forEach(x => { bit(x); box(shade(SKY, -.3), x + 2, 4, 4, 3); box(shade(SKY, .35), x + 2, 3, 4, 2); });
-      bit(0); [1, 4].forEach(x => { box('#fff', x, 3, 2, 3); box(INK, x, 4, 1, 1); }); box(INK, 2, 7, 3, 1);
-      let seen = false; try { seen = !!sessionStorage.getItem('aecSnake'); } catch(e) {}
+  // the card on the first page: one scene from the Play button to the pizza, and one snake. When the card is first seen in a visit, the snake walks right, climbs the stairs and stops before the pizza; later, or without movement, it stands there from the start
+  { const c = document.querySelector('.promocard .pmart'), END = 63;   // END: where the head stops, in the pixels of the town
+    if (c){
+      let seen = false, at = 1; try { seen = !!sessionStorage.getItem('aecSnake'); } catch(e) {}
+      walk = () => { const w = Math.max(88, Math.floor(c.clientWidth)); if (c.width !== w) c.width = w;
+        const g = c.getContext('2d'), o = w - 88, x0 = 27 - o; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, 40); g.fillStyle = SKY; g.fillRect(0, 38, w, 2); g.translate(o, 0); scene(g, Math.round(x0 + (END - x0)*at)); };
       if (!seen && !reduce && 'IntersectionObserver' in window){
-        lane.classList.add('off');
-        const o = new IntersectionObserver(x => { if (!x.some(e => e.isIntersecting)) return; o.disconnect(); try { sessionStorage.setItem('aecSnake', '1'); } catch(e) {} lane.style.setProperty('--go', lane.clientWidth + 'px'); lane.classList.replace('off', 'in'); }, {threshold: .9});
-        o.observe(document.querySelector('.promocard'));
+        at = 0;
+        const o = new IntersectionObserver(x => { if (!x.some(e => e.isIntersecting)) return; o.disconnect(); try { sessionStorage.setItem('aecSnake', '1'); } catch(e) {}
+          let t0 = 0; const go = t => { t0 = t0 || t; const k = Math.max(0, Math.min(1, (t - t0 - 300)/3000)); at = k < .12 ? k*k/.2112 : k > .88 ? 1 - (1 - k)*(1 - k)/.2112 : (k - .06)/.88; walk(); if (k < 1) requestAnimationFrame(go); }; requestAnimationFrame(go); }, {threshold: .9});
+        o.observe(c.parentNode);
       }
+      addEventListener('resize', walk);
     } }
   arts(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(arts);
   { const cup = $g('#pmCup'), g = cup.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(sprite('🏆', 24), 0, 0); }
