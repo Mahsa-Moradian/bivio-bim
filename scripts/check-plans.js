@@ -64,6 +64,10 @@ const DAILY = {'mod-arc':['revit','qaqc','cde'], 'mod-str':['revit','qaqc','cde'
 for (const lang of ['en','it']) for (const [role, own] of Object.entries(DAILY)){ const jr = {};
   for (const goal of ['grow','next','cert','data']) for (const t of textsFor(role, 'junior', goal, 'all', lang)) jr[t.id] = t;
   for (const t of textsFor(role, 'senior', 'grow', 'all', lang)) if (own.includes(t.id) && jr[t.id] && (jr[t.id].next === t.next || jr[t.id].out === t.out)) errors.push(`${role}/senior: ${t.id} repeats the junior exercise or result (${lang})`); }
+// The method page names the lowest and the highest total of the skills that were not checked in every advert: it must follow jobs.json
+{ const J = require('../jobs.json'), of = J.skills.map(s => s.of).filter(n => n < J.n), lo = Math.min(...of), hi = Math.max(...of), read = f => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8');
+  if (of.length && !read('index.html').includes(`(${lo} to ${hi})`)) errors.push(`index.html, method: the lower totals are now "(${lo} to ${hi})"`);
+  if (of.length && !read('app.js').includes(`(da ${lo} a ${hi})`)) errors.push(`app.js, Italian method: the lower totals are now "(da ${lo} a ${hi})"`); }
 // The mid level does not repeat the junior exercise either. SAME_MID: new also at mid level (first automation, a second program, point clouds) or the same for everybody (certification, law)
 const SAME_MID = ['dynamo','tekla','scan2bim','uni11337','art43'];
 for (const lang of ['en','it']) for (const [role, sys] of [['mod-arc','all'],['mod-str','all'],['mod-mep','all'],['spec','all'],['spec','arc'],['spec','str'],['spec','mep'],['coord','all'],['mgr','all'],['cde','all'],['dm','all']]){
