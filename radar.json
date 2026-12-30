@@ -411,7 +411,7 @@
   },
   {
    "id": "qaqc",
-   "topic": "Data governance and model quality (QA/QC)",
+   "topic": "Model checking (QA/QC)",
    "cat": "Data management",
    "demand": 3,
    "maturity": "Established",
@@ -1949,6 +1949,23 @@
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-30",
+   "topic": "Clearer main courses",
+   "kind": "Correction",
+   "text": "The skill “Data governance and model quality” is now called “Model checking (QA/QC)”, which is what its main course teaches. In the junior and mid CDE manager plans it has its own main course. Junior plans say what the short Revit course and the clash detection course leave out. All courses starts with the main courses of your plan.",
+   "effect": "Scores and the skills of the plans do not change",
+   "topics": [
+    "qaqc",
+    "clash"
+   ],
+   "it": {
+    "src": "4e140bcbe7d2",
+    "topic": "Corsi principali più chiari",
+    "text": "La competenza “Governance dei dati e qualità del modello” ora si chiama “Controllo dei modelli (QA/QC)”, cioè quello che insegna il suo corso principale. Nei piani junior e mid del CDE manager ha un corso principale suo. I piani junior dicono che cosa manca nel corso breve di Revit e in quello sulla clash detection. Tutti i corsi parte dai corsi principali del tuo piano.",
+    "effect": "Punteggi e competenze dei piani non cambiano"
+   }
+  },
   {
    "date": "2026-12-30",
    "topic": "My plan: where next?",
@@ -5675,15 +5692,15 @@
    "url": "https://edwartens.co.uk/free/bim-coordination-iso-19650-clash-detection",
    "cost": "Free",
    "lang": "EN",
-   "notes": "About 7 h, self-paced, 14 modules, updated Oct 2026. Federated models, clash tests and tolerances, clash matrix, BCF issues and reports, in Navisworks or the free Bonsai. Optional certificate: £19 including VAT; it is the provider’s own. The Navisworks videos are by other authors. One module is on the CDE (states, status codes, revisions, naming) and one on IDS: checking IFC models with the free Bonsai and IfcTester.",
-   "checked": "2026-12-26",
+   "notes": "About 7 h, self-paced, 14 modules, updated Oct 2026. Federated models, clash tests and tolerances, clash matrix, BCF issues and reports, in Navisworks or the free Bonsai. About 12 h of video are optional and not in the 7 h. Clash tests need Navisworks Manage, which has a time-limited trial, or Bonsai. Optional certificate: £19 including VAT; it is the provider’s own. The Navisworks videos are by other authors. One module is on the CDE (states, status codes, revisions, naming) and one on IDS: checking IFC models with the free Bonsai and IfcTester.",
+   "checked": "2026-12-30",
    "rating": null,
    "ratingCount": null,
    "kind": "course",
    "length": "7 h",
    "it": {
-    "src": "6cb2e6f8f1ab",
-    "notes": "Circa 7 h, studio autonomo, 14 moduli, aggiornato ott 2026. Modelli federati, test delle interferenze e tolleranze, matrice delle interferenze, issue BCF e report, in Navisworks o nel gratuito Bonsai. Certificato facoltativo: 19 £ IVA inclusa; è rilasciato dall’ente stesso. I video su Navisworks sono di altri autori. Un modulo è sull’ACDat (stati, codici di stato, revisioni, codifica) e uno sull’IDS: controllo di modelli IFC con i gratuiti Bonsai e IfcTester."
+    "src": "26de1c2d4534",
+    "notes": "Circa 7 h, studio autonomo, 14 moduli, aggiornato ott 2026. Modelli federati, test delle interferenze e tolleranze, matrice delle interferenze, issue BCF e report, in Navisworks o nel gratuito Bonsai. Circa 12 h di video sono facoltative e non comprese nelle 7 h. Per i clash test serve Navisworks Manage, che ha una prova a tempo, oppure Bonsai. Certificato facoltativo: 19 £ IVA inclusa; è rilasciato dall’ente stesso. I video su Navisworks sono di altri autori. Un modulo è sull’ACDat (stati, codici di stato, revisioni, codifica) e uno sull’IDS: controllo di modelli IFC con i gratuiti Bonsai e IfcTester."
    },
    "startFor": [
     "clash"
@@ -6044,6 +6061,9 @@
      "qaqc"
     ]
    },
+   "startForRoleLevel": [
+    "senior"
+   ],
    "gap": [
     "It covers versions, reviews and permissions. Its page does not mention file names or metadata: for those, use the rules of your project.",
     "Copre versioni, revisioni e permessi. La sua pagina non cita la codifica dei file né i metadati: per questi usa le regole del tuo progetto."

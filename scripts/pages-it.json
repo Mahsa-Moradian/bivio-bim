@@ -77,7 +77,7 @@
   "uni11337": "Serie UNI 11337 e certificazione dei ruoli",
   "art43": "Obbligo BIM nei lavori pubblici (D.Lgs. 36/2023, art. 43)",
   "python": "Python per i dati BIM",
-  "qaqc": "Governance dei dati e qualità del modello (QA/QC)",
+  "qaqc": "Controllo dei modelli (QA/QC)",
   "powerbi": "Power BI per dashboard BIM",
   "sql": "SQL e modellazione di database relazionali",
   "pyrevit": "Revit API e pyRevit",
