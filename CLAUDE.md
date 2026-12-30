@@ -45,7 +45,7 @@ Adding a tool: follow docs/tool-pictures.md
 
 ## Publishing
 
-- A merge to `main` publishes the site (`.github/workflows/check.yml`). Never merge without Mahsa's yes for that update; a yes covers that update only.
+- A merge to `main` publishes the site (`.github/workflows/check.yml`), without `CLAUDE.md`, `README.md`, `package.json`, `scripts/` and `docs/`: a new internal file must be added to that list. Never merge without Mahsa's yes for that update; a yes covers that update only.
 - Work on a branch and open a pull request. For a visible change, show Mahsa before and after pictures first: phone and computer, English and Italian. The site has a light theme only.
 
 ## Design rules (Mahsa, 30 Dec 2026)
