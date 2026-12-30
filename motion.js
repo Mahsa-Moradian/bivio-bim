@@ -24,7 +24,9 @@ function grow(el, from, back, end){
 const unfold = (el, from) => grow(el, from), foldUp = (el, to, end) => grow(el, to, true, end);
 document.addEventListener('click', e => {
   const s = e.target.closest('summary'), d = s && s.parentElement; if (!d || d.tagName !== 'DETAILS' || e.defaultPrevented || e.target.closest('a,button') || still()) return;
-  if (d.anim) { d.anim.cancel(); d.anim = null; d.style.position = ''; d.classList.remove('shut'); return; } // a second tap while it moves: the browser's own way
+  if (d.anim) { // a second tap while it moves: it turns back from where it is
+    e.preventDefault(); const shut = d.classList.toggle('shut'); d.anim.reverse();
+    d.anim.onfinish = () => { d.anim = null; d.style.position = ''; if (shut) { d.open = false; d.classList.remove('shut'); } }; return; }
   const h = d.getBoundingClientRect().height; e.preventDefault();
   if (!d.open) { d.open = true; unfold(d, h); }
   else { d.open = false; const low = d.getBoundingClientRect().height; d.open = true; d.classList.add('shut'); foldUp(d, low, () => { d.open = false; d.classList.remove('shut'); }); }
