@@ -48,11 +48,6 @@ Get a UNI 11337 role certification
 Move toward BIM data and automation
 I already model in Revit in another discipline
 See my plan
-MEP
-Structure
-Architecture
-Open the model in 3D
-IFC model: Medical-Dental Clinic, buildingSMART, CC BY 4.0, modified
 ## Example plan
 - 1
 ### Phase 1
@@ -89,6 +84,13 @@ Start with BIM Dynamo for Revit – Time-Saving & Automation Workflows (Udemy, p
 Open the full plan
 First course Revit Template Masterclass – For Revit Users and BIM Modelers (opens in a new tab) Udemy, paid, account needed · About this course
 All 26 courses
+## A real BIM model
+MEP
+Structure
+Architecture
+Explore the 3D model
+Tap any part to see its data
+IFC model: Medical-Dental Clinic, buildingSMART, CC BY 4.0, modified
 Certificates
 Courses
 Software and tools
@@ -179,8 +181,8 @@ Your roadmap and the courses are the main recommendation. These free YouTube vid
 Videos are linked, not embedded, so no YouTube player or Google tracking loads on this site. A step without a video that is good enough says so and gives a YouTube search instead. Titles and channels are shown as YouTube lists them.
 # At work
 Problems at work Tools and plugins Italy now
-The problems of your role come first: why each one matters, what you can do without buying anything, and which tools can help. We have not installed or tested the tools: try them on a copy of your file first.
-New tools, plugins and methods from around the world, chosen for the repetitive work they save. Those for your role come first. We have not installed or tested them: each card says why it is listed and where the information comes from. Try them on a copy of your file first, and on a company computer ask IT before you install anything.
+The problems of your role come first, with what you can do now and which tools can help. We have not installed or tested the tools: try them on a copy of your file first.
+Tools and plugins for repetitive work, those for your role first. We have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.
 What changed in the Italian BIM market in the last weeks: rules, tenders and events. Plus a few chosen articles on where BIM is going, also from abroad. Every item has a date and a source. What job adverts ask for is on its own page, linked here.
 What Italian BIM employers ask for
 Software, standards and experience counted in public job adverts, updated every two weeks. A small sample, not market statistics.
@@ -214,11 +216,10 @@ Disciplines Architecture, structures and MEP learn some of the same skills, but 
 Tools and plugins Listed when an official vendor page confirms them. A date or price that could not be confirmed says “not verified”.
 Download all the data: radar.json.
 # About
+Mahsa Moradian, MSc Building and Architectural Engineering, Politecnico di Milano.
 My story How it is made and privacySite and privacy Editorial policy
 ### Why I built this
-Mahsa Moradian
-MSc Building and Architectural Engineering, Politecnico di Milano
-Ciao! I'm Mahsa Moradian, and I'm building my career toward BIM data management in Italy.
+Ciao! I'm building my career toward BIM data management in Italy.
 When I started in AEC, I felt a constant fear of missing out: new tools, plugins and standards every week, and no clear answer to "what should I learn next?". Later, in my daily work, I kept asking how to stay up to date and do my tasks more professionally.
 This site is the guide I wished I had: free, sourced and clearly scored, so you can see what is worth your time for your role and goal. I hope it saves you time too, and your feedback is very welcome.
 Share your feedback (2 minutes)
@@ -241,8 +242,6 @@ Your choices in the form (role, level, discipline or main system, goal, the Revi
 Newsletter. If you subscribe, Mahsa Moradian (data controller, newsletter@biviobim.com) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)). You are added only after you click the link in a confirmation email. The address, and the date and proof of your consent, are held by Brevo, the service that sends the emails; they are not sold or used for anything else. Brevo counts opens and clicks as totals; I do not track what you, personally, open or click. You can withdraw your consent at any time with the link in every email; your address is then kept only so that you are not emailed again, until you ask me to delete it. You can ask to see, correct, delete or receive your data by writing to the address above, and you can complain to the Garante per la protezione dei dati personali.
 Feedback goes through a Google Form. Answers are stored by Google and read only by the author. Your email is optional.
 Contact and feedback
-Mahsa Moradian, MSc Building and Architectural Engineering, Politecnico di Milano.
-Read my story
 ## Get the Bivio BIM newsletter
 Details and privacy
 What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian.
@@ -252,6 +251,7 @@ Mini game
 ## Promoted!
 Need a break? Eat pizza. Get promoted.
 Play
+Built by Mahsa Moradian, from my own search for what to learn next. Read my story
 ### Was this site useful for you?
 Yes
 Not really

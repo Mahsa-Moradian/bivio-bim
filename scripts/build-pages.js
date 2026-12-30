@@ -102,7 +102,7 @@ function courseList(ids, l){
     return `<li><a href="${esc(safeUrl(c.url))}" rel="noopener">${esc(c.name)}</a><span class="m">${esc(c.provider)} · ${esc(cost)} · ${esc(l.lang(c.lang))}${len ? ' · ' + esc(l.tr('Length: ','Durata: ') + (l.it ? len.replace('months','mesi') : len)) : ''}${c.softwareCo ? ' · ' + esc(c.softwareCo === 'reseller' ? l.tr('By a software reseller.','Di un rivenditore di software.') : l.tr('By a software company. The course may also show its own product.','Di un’azienda di software. Il corso può mostrare anche il suo prodotto.')) : ''}</span></li>`; }).join('')}</ul>`;
 }
 
-const CSS = `:root{color-scheme:only light;--bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);--line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);--now:light-dark(#1a56a8,#7fb2f5);--later:light-dark(#0b7a75,#5cc8c1);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);--on:light-dark(#ffffff,#0b1f2a)}
+const CSS = `:root{color-scheme:only light;--bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);--line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);--now:light-dark(#1a56a8,#7fb2f5);--later:#2f4358;--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);--on:light-dark(#ffffff,#0b1f2a)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
 a{color:var(--accent)}h1,h2,h3{font-family:"Source Sans 3",sans-serif;font-weight:700;line-height:1.25}
 .top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}[id]{scroll-margin-top:70px}.wrap{max-width:900px;margin:0 auto;padding:12px 16px}.top .in{max-width:1200px;box-sizing:content-box;min-height:64px;margin:0 auto;padding:0 max(5vw,16px)}
@@ -110,7 +110,7 @@ a{color:var(--accent)}h1,h2,h3{font-family:"Source Sans 3",sans-serif;font-weigh
 .brand{font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:10px}
 .brand img{width:28px;height:28px;border-radius:6px}.lang{display:flex;gap:4px;margin-left:auto}.lang a{display:flex;align-items:center;justify-content:center;min-width:36px;min-height:40px;padding:0 6px;font-size:17px;font-weight:500;color:var(--ink);text-decoration:none}.lang a[aria-current]{font-weight:600;box-shadow:inset 0 -3px 0 var(--accent)}.lang a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .tabs{display:flex;gap:4px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}.tabs a[aria-current]{box-shadow:inset 0 -3px 0 var(--accent);font-weight:600}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
-.backto{margin:6px 0 -14px}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.backto a:hover{text-decoration:underline}
+.backto{margin:6px 0 -14px}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}
 @media(max-width:860px){.top{top:-46px}.brand{font-size:19px}.top .in{gap:0 12px;min-height:0;padding:6px max(5vw,16px);box-sizing:border-box}.wrap{padding-inline:max(5vw,16px)}.lang a{font-size:16px;min-height:34px}.tabs a{font-size:14px;min-height:38px;padding:0 11px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
 @media(max-width:380px){.tabs a{padding:0 7px;font-size:13px}}
 h1{font-size:42px;line-height:50px;font-weight:700;margin:32px 0 12px}@media(max-width:640px){h1{font-size:30px;line-height:36px}}.lead{font-size:19px;line-height:28px;max-width:36em;color:var(--soft);margin:0 0 20px}
@@ -185,7 +185,7 @@ function shell({lang, page, title, desc, h1, lead, body, modified, planCard = tr
 <link rel="icon" href="${up}icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="${up}apple-touch-icon.png">
 <link rel="preload" href="${up}fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="${up}fonts/fonts.css?v=2026-12-30b" rel="stylesheet">
+<link href="${up}fonts/fonts.css?v=2026-12-30c" rel="stylesheet">
 <style>${CSS}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 </head>
@@ -346,7 +346,7 @@ try {
   out['it/index.html'] = withDate(italianHome({html: indexHtml, appJs, base: BASE, texts: IT.home}), 'it');
 } catch(e) { problems.push('Italian home page: ' + e.message); }
 // the 3D model page: model/index.html is written by hand, it/model/index.html is made from it
-const MODEL_DATE = '2026-12-29'; // date of the last change to the page
+const MODEL_DATE = '2026-12-30'; // date of the last change to the page
 const modelAlt = {en: BASE + 'model/', it: BASE + 'it/model/'};
 {
   let h = fs.readFileSync(path.join(root, 'model/index.html'), 'utf8');
