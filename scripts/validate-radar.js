@@ -64,6 +64,7 @@ for (const topic of data.topics || []){
   for (const k of ['next','nextSenior','nextCheck']) if (!!topic[k] !== !!topic[k + 'It']) errors.push(`${topic.id}: ${k} and ${k}It are needed together (English and Italian)`);
   if (Object.keys(topic.nextBy || {}).join() !== Object.keys(topic.nextByIt || {}).join()) errors.push(`${topic.id}: nextBy and nextByIt need the same roles`);
   if (['iso19650','uni11337','art43'].includes(topic.id) && !topic.nextCheck) errors.push(`${topic.id}: nextCheck is needed (senior "Check what changed")`);
+  if (topic.std && !(/^\d{4}-\d{2}-\d{2}$/.test(topic.std.date) && topic.std.text && topic.std.it?.text && /^https:/.test(topic.std.source?.[1]))) errors.push(`${topic.id}: std needs date, text, Italian text and source`);
   if (topic.only !== undefined && (!Array.isArray(topic.only) || !topic.only.length || topic.only.some(r => !['mod-arc','mod-str','mod-mep','spec','coord','mgr','cde','dm'].includes(r)))) errors.push(`${topic.id}: only must list roles`);
   if (!isDate(topic.sourceDate)) errors.push(`${topic.id}: invalid sourceDate`);
   if (!isDate(topic.reviewed)) errors.push(`${topic.id}: invalid reviewed date`);
