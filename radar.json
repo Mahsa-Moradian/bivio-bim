@@ -1947,6 +1947,20 @@
  "changes": [
   {
    "date": "2026-12-30",
+   "topic": "My plan: where next?",
+   "kind": "New",
+   "text": "Under the six steps, My plan now shows where they can lead: the next level of the same role, and the next role. Each opens its plan, and your own choice stays saved.",
+   "effect": "The steps of the plans do not change",
+   "topics": [],
+   "it": {
+    "src": "043fe53adaa7",
+    "topic": "Il mio piano: e dopo?",
+    "text": "Sotto i sei passi, Il mio piano mostra ora dove possono portare: il livello successivo dello stesso ruolo e il ruolo successivo. Ognuno apre il suo piano, e la tua scelta resta salvata.",
+    "effect": "I passi dei piani non cambiano"
+   }
+  },
+  {
+   "date": "2026-12-30",
    "topic": "ElectroBIM price, and one EU item removed",
    "kind": "Correction",
    "text": "The price shown for ElectroBIM belonged to an American plugin of the same name: the maker, Electro Graphics, publishes no price. In Italy now, the item on an EU threshold of €25 million for BIM is removed until an official EU source confirms the figure.",
