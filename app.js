@@ -262,6 +262,9 @@ const SPEC_PATHS = {
   mep: {junior: {grow:'revit revitmep mepparams mepopenings qaqc clash', next:'revit revitmep mepopenings qaqc clash solibri', cert:'revit revitmep uni11337 iso19650 mepparams qaqc', data:'revit revitmep mepparams dynamo powerbi python'}, mid: {grow:'mepparams mepopenings qaqc clash ifc43 infoplans', data:'mepparams dynamo qaqc powerbi python sql'}, senior: {grow:'revit mepparams mepopenings qaqc infoplans dynamo', data:'mepparams dynamo qaqc powerbi python ids'}}
 };
 const pathsOf = st => ({...PATHS[st.role][st.level], ...(st.role === 'spec' && SPEC_PATHS[st.sys] ? SPEC_PATHS[st.sys][st.level] : {})});
+// One skill outside the six steps, for who has time: no number, no tick, not in the progress or in the months. Senior coordinators do not get it
+const OPTIONAL = {coord: {junior: {grow: 'dynamo'}, mid: {grow: 'dynamo'}}};
+const optionalOf = st => ((OPTIONAL[st.role] || {})[st.level] || {})[st.goal];
 const pathOf = st => { const r = pathsOf(st); const p = (r[isGrow(st) ? 'grow' : st.goal] || r.grow).split(' '); return st.moved ? [...new Set(SWITCH_BASE[workDisc(st)].split(' ').concat(p))].filter(id => !st.known.has(id)).slice(0, 6) : p; };
 // After the path: the other steps of the same role and level, then a side skill: AutoCAD for modelers, asset information for the data manager. They take the place of a skill marked as known
 const reserveOf = st => Object.values(pathsOf(st)).flatMap(p => p.split(' ')).concat(ROLEGRP(st.role) === 'mod' ? 'autocad' : st.role === 'dm' ? 'assetinfo' : []);
@@ -653,6 +656,11 @@ const DISC_TEXT = {
 };
 // The same, for the roles that work across disciplines
 const ROLE_TEXT = {
+  // no b, q or w here: they would also change the texts that a senior coordinator reads
+  dynamo: {
+    coord: {n:['Choose one rule of your entry check, such as level names or empty required parameters. Build a Dynamo graph that finds the elements that break it in a Revit model and writes the list to Excel, without changing the model.','Scegli una regola del tuo controllo in ingresso, come i nomi dei livelli o i parametri obbligatori vuoti. Costruisci un grafo Dynamo che trova in un modello Revit gli elementi che non la rispettano e scrive l’elenco in Excel, senza modificare il modello.'],
+      o:['a Dynamo graph that checks one rule on a Revit model and writes the elements to correct to Excel','un grafo Dynamo che controlla una regola su un modello Revit e scrive in Excel gli elementi da correggere'],
+      t:['run your graph on the model of another discipline, and prove by hand on five elements that the list is right','usare il grafo sul modello di un’altra disciplina, e dimostrare a mano su cinque elementi che l’elenco è corretto']}},
   clash: {
     coord: {b:['bringing the models together and solving their clashes','unire i modelli e risolvere le loro interferenze'], n:['Bring the architectural, structural and MEP models of one floor together in Navisworks. Test them in pairs, group the clashes by cause, give each group an owner and a date, and lead one meeting on them.','Unisci in Navisworks i modelli architettonico, strutturale e MEP di un piano. Controllali a coppie, raggruppa le interferenze per causa, assegna a ogni gruppo un responsabile e una data, e guida una riunione.'],
       o:['a clash report on three disciplines, grouped by cause, with owners, dates and BCF issues','un report delle interferenze tra tre discipline, raggruppate per causa, con responsabili, date e segnalazioni BCF'],
@@ -778,6 +786,10 @@ const SENIOR_TEXT = {
 // or ask everybody the same (laws, certification), so they keep the general exercise on purpose: see SAME_MID in scripts/check-plans.js
 // work: true = the exercise is done on a real project with other people, so its CV line is not called a practice project
 const MID_TEXT = {
+  dynamo: {
+    coord: {n:["Automate one check that you repeat at every delivery. Run the same Dynamo graph on the Revit models of three disciplines, send each team its own list, and write a one-page guide so that a colleague can run it.", "Automatizza un controllo che ripeti a ogni consegna. Usa lo stesso grafo Dynamo sui modelli Revit di tre discipline, manda a ogni team il suo elenco e scrivi una guida di una pagina, così anche un collega può usarlo."],
+      o:["one Dynamo check used on the Revit models of three disciplines, with a list for each team and a one-page guide", "un controllo Dynamo usato sui modelli Revit di tre discipline, con un elenco per ogni team e una guida di una pagina"],
+      t:["let a colleague run your graph on a new delivery with only the guide, and explain every element that it lists", "far usare il grafo a un collega su una nuova consegna con la sola guida, e spiegare ogni elemento dell’elenco"]}},
   qaqc: {
     arc: {n:["Check an architectural model that a colleague made: rooms, doors, wall types and levels. Correct it together, then save the five most frequent errors as schedules or filters that the next project can reuse.", "Controlla un modello architettonico fatto da un collega: locali, porte, tipi di muro e livelli. Correggetelo insieme, poi salva i cinque errori più frequenti come abachi o filtri da riusare nel prossimo progetto."],
       o:["a colleague’s architectural model checked and corrected, with five schedules or filters to reuse", "un modello architettonico di un collega controllato e corretto, con cinque abachi o filtri da riusare"],
@@ -2136,6 +2148,14 @@ function pathStart(){
   new IntersectionObserver((es, o) => { if (pathSeen || !es.some(e => e.isIntersecting)) return; pathSeen = true; o.disconnect(); box.classList.replace('wait', 'draw'); }, {rootMargin: '0px 0px -15% 0px'}).observe(box);
 }
 pathStart();
+// The optional skill under the steps (OPTIONAL): closed, with the same parts as a step. It goes away when the visitor knows it or already has it as a step
+function renderOptional(sc, ids, st){
+  const id = optionalOf(st), t = id && sc[id], box = $('#planOpt'), show = !!t && !t.known && !!ids.length && !ids.includes(id), open = openIn('#planOpt').has(id), c = show && bestCourse(id, st);
+  box.hidden = !show;
+  box.innerHTML = !show ? '' : `<h3 class="rw">${tr('Optional, if you have time','Facoltativo, se hai tempo')}</h3><ul><li><details data-skill="${esc(id)}"${open ? ' open' : ''}><summary><span class="sn" aria-hidden="true">+</span><span class="rn">${esc(t.topic)}<span class="rd">${esc(shortOf(t))}</span></span><span class="chev" aria-hidden="true"></span></summary>
+      <p class="mk">${tr('Your plan is complete without it. It helps when you coordinate Revit models: a graph repeats the same check on every delivery.','Il tuo piano è completo anche senza. Aiuta quando coordini modelli Revit: un grafo ripete lo stesso controllo a ogni consegna.')}</p>
+      ${c ? mainCourse(id, st) : ''}${watchedBox(id, t)}<p class="mk"><b>${tr('Then make:','Poi realizza:')}</b> ${esc(outputFor(t))}. ${st.level === 'junior' ? tr('No model of your own? A sample model is fine.','Non hai un modello tuo? Va bene anche un modello di esempio.') : tr('No models of your own? Sample models of three disciplines are fine.','Non hai modelli tuoi? Vanno bene anche modelli di esempio di tre discipline.')}</p>${jobLine(id)}${otherFold(id, st)}<details class="crank why"><summary>${tr('What it is, and how to test yourself','Cos’è, e come verificarti')}</summary><p>${tr('What it is:','Cos’è:')} ${esc(defOf(t))}. <a href="#skill/${esc(id)}">${tr('Full score','Punteggio completo')}</a></p><p>${testLine(t)}</p></details></details></li></ul>`;
+}
 function renderPlan(list, st){
   if (!$('#topList')) return;
   const sc = Object.fromEntries(list.map(t => [t.id, t])), here = roadHere(st), ids = here ? ROAD.ids.filter(id => sc[id]) : planIds(list, st), key = ids.join();
@@ -2161,6 +2181,7 @@ function renderPlan(list, st){
   $('#topList').innerHTML = phasesOf(ids).map((p, i) => `<li><h3 class="rw">${phaseL(i, len[i])}</h3><ul>${p.map(row).join('')}</ul></li>`).join('');
   $('#pathKey').innerHTML = ids.length ? `<span><i class="f"></i>${tr('course watched or step done','corso seguito o passo fatto')}</span><span><i></i>${tr('do this next','da fare adesso')}</span>` : '';
   pathLine();
+  renderOptional(sc, ids, st);
   $('#tieNote').textContent = '';
   const nk = list.filter(t => t.known).length;
   if (nk) $('#tieNote').insertAdjacentHTML('beforeend', ` ${tr(`${nk} ${nk === 1 ? 'skill' : 'skills'} marked as known.`, nk === 1 ? '1 competenza segnata come già nota.' : `${nk} competenze segnate come già note.`)} <button type="button" class="linkbtn" data-known-reset>${tr('Reset','Azzera')}</button>`);
@@ -2560,7 +2581,7 @@ document.addEventListener('click', e => {
 // "I've already watched this" and its Undo
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-watched]'); if (!b) return; e.preventDefault();
-  const k = b.dataset.watched, box = b.closest('#topList,#todoList,#courseList'), row = b.closest('[data-skill]'), y = window.scrollY, on = !WATCHED.has(k);
+  const k = b.dataset.watched, box = b.closest('#topList,#planOpt,#todoList,#courseList'), row = b.closest('[data-skill]'), y = window.scrollY, on = !WATCHED.has(k);
   on ? WATCHED.add(k) : WATCHED.delete(k); const kept = storeWatched(); if (ROAD) roadOpen = openIn('#todoList');
   render(); window.scrollTo(0, y);
   toast(!kept ? tr('This browser blocks saving: it lasts until you close the page.','Questo browser blocca il salvataggio: vale finché non chiudi la pagina.') : on ? tr('Marked as watched. The skill stays in your plan.','Segnato come già seguito. La competenza resta nel piano.') : tr('The course is back.','Il corso è di nuovo al suo posto.'));
