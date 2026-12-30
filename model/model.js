@@ -1,5 +1,8 @@
 // Model page. Each discipline has two gzip files: x-data.bin holds the values as they are in the IFC file, x.bin the shapes. A discipline is loaded when it is switched on.
 'use strict';
+// The focus ring is for keyboard users only: off until a key moves the focus, off again after a tap or click.
+{ const r = document.documentElement.classList; r.add('ptr'); addEventListener('pointerdown', () => r.add('ptr'), true);
+  addEventListener('keydown', e => { if (!e.ctrlKey && !e.metaKey && !e.altKey && (e.key === 'Tab' || !e.target.matches?.('input,textarea'))) r.remove('ptr'); }, true); }
 {
 const $=q=>document.querySelector(q),T=T3,calm=matchMedia('(prefers-reduced-motion:reduce)'),phone=matchMedia('(max-width:800px)');
 const TX={en:{title:'Model',intro:'This is BIM: every part carries data',how:'Tap a wall, beam or pipe to see its data.',next:'See what to learn for your role',tree:'Categories and search',find:'Search name, class, GlobalId, tag or code',fit:'Fit the whole building',all:'Show all',credit:'About this model and credit',load:'Loading the model…',dis:{a:'Architecture',s:'Structure',m:'MEP',h:'HVAC',p:'Plumbing',e:'Electrical'},busy:'Loading…',bad:'Not loaded. Try again.',prev:'Back',deep:'Section depth (d)',tap:'tap to load',mini:'Show or hide the values',sys:'System',nou:'no unit in the file',
