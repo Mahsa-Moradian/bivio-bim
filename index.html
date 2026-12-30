@@ -297,7 +297,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .kchips button[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);font-weight:600}
 .kchips .kd{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
 .kchips .kr .ic{width:14px;height:14px;color:var(--accent)}
-#radar .dot.sel .core{stroke:var(--ink);stroke-width:4}
+#radar .dot.sel .core{stroke:#b9602b;stroke-width:6}
 #radar .dot{transition:transform .15s}
 #radar .dn{font:700 14px "Source Sans 3",sans-serif;fill:#fff;pointer-events:none}#radar .inr .dn{font-size:17px}
 #radar .dn.dk{fill:var(--ink)}
@@ -673,7 +673,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 /* the beam of the animation: a dot, a short thin line, two lines of white text, in the free corner between two layers */
 .call{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;visibility:hidden}.call path{fill:none;stroke:#fff;stroke-opacity:.6;vector-effect:non-scaling-stroke;stroke-width:1px}.dat .call{visibility:visible}
 .slow .L canvas{transition-duration:.9s}.slow :is(.call,.dot,.card3){animation:cl 1s 1s both}@keyframes cl{from{opacity:0}}
-.dot{position:absolute;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff;pointer-events:none}
+.bld .dot{position:absolute;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff;pointer-events:none}
 .card3{position:absolute;color:#fff;font-size:16px;line-height:20px;pointer-events:none}.card3:empty{display:none}.card3 dl,.card3 dt,.card3 dd{margin:0}.card3 dt,.card3 dd{display:inline}.card3 dt{color:#c9d6e6}.card3 dd{font-weight:600}
 .L .card3{left:calc(var(--u)*822);top:calc(var(--u)*193 - 20px);white-space:nowrap}
 .bld>.card3{font-size:14px;line-height:19px;left:calc(59cqw + 130px);right:0;top:50%;transform:translateY(-50%)}#heroData{display:none}
@@ -1244,7 +1244,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30zb"></script>
+<script src="app.js?v=2026-12-30zc"></script>
 <script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>

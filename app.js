@@ -1240,7 +1240,12 @@ function selectSkill(id, focusCard){
     <p class="cact">${nC ? `<a href="#plan/courses">${ic('course')}${tr(`Courses (${nC})`, `Corsi (${nC})`)}</a>` : ''}<a href="#ref/topics" data-open="${esc(t.id)}">${ic('info')}${tr('Status and sources','Stato e fonti')}</a></p>
     <div class="rcbtns">${knownBtn(t.id)}${saveBtn('skills', t.id)}<button type="button" class="savebtn ghost" data-copy="${esc(t.id)}">${ic('link')}${tr('Copy link to this card','Copia il link a questa scheda')}</button></div>
     <p class="small" id="rcMsg" role="status" aria-live="polite"></p>`;
-  if (focusCard) $('#rcard h3').focus({preventScroll:false});
+  if (focusCard) { $('#rcard h3').focus({preventScroll: true}); showCard(); }
+}
+// After a tap the card must be in sight at once: the page moves only as much as needed, so that the radar stays in reach for the next tap
+function showCard(){
+  const r = $('#rcard').getBoundingClientRect(), top = 84, need = Math.min(r.height + 12, Math.max(320, innerHeight*.45)), y = Math.max(top, Math.min(r.top, innerHeight - need));
+  if (Math.abs(r.top - y) > 1) window.scrollBy({top: r.top - y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
 }
 
 // The five reasons behind a verdict, shown as plain rows (the total score is shown only on the method page)
@@ -2583,11 +2588,12 @@ $('#pfilters').addEventListener('click', e => { const b = e.target.closest('butt
 $('#cplanNote').addEventListener('click', e => { if (!e.target.closest('[data-call]')) return; cfilter = cfilter === 'plan' ? 'all' : 'plan'; cshow = false; renderCourses(); $('#cplanNote [data-call]').focus({preventScroll: true}); });
 $('#vfilters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vfilter = b.dataset.f; renderVideos(); });
 $('#topList').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (a) { e.preventDefault(); openTopic(a.dataset.id); } });
-$('#radarKey').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const small = matchMedia('(max-width: 900px)').matches; selectSkill(b.dataset.id, small);
-  // the list is under the radar: bring the card back into view when it is scrolled away
-  if (!small && $('#rcard').getBoundingClientRect().top < 70) $('#rcard').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'}); });
+$('#radarKey').addEventListener('click', e => { const b = e.target.closest('button'); if (b) selectSkill(b.dataset.id, true); });
 $('#rcard').addEventListener('click', async e => { const a = e.target.closest('a[data-open]'); if (a) { e.preventDefault(); openTopic(a.dataset.open); } const c = e.target.closest('[data-copy]'); if (c) $('#rcMsg').textContent = await copyText(skillLink(c.dataset.copy), tr('Link copied. Anyone who opens it sees this card.','Link copiato. Chi lo apre vede questa scheda.')); });
-$('#radar').addEventListener('click', e => { const d = e.target.closest('.dot'); if (d) selectSkill(d.dataset.id, matchMedia('(max-width: 900px)').matches); });
+// the tap areas of small dots overlap on a phone: the dot closest to the finger wins, not the one drawn last
+$('#radar').addEventListener('click', e => { let d = e.target.closest('.dot'); if (!d) return;
+  if (e.detail) { let best = 1e9; document.querySelectorAll('#radar .dot').forEach(x => { const q = x.querySelector('.core').getBoundingClientRect(), m = Math.hypot(e.clientX - q.x - q.width/2, e.clientY - q.y - q.height/2) - q.width/2; if (m < best) { best = m; d = x; } }); }
+  selectSkill(d.dataset.id, true); });
 $('#radar').addEventListener('keydown', e => { const d = e.target.closest('.dot'); if (d && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectSkill(d.dataset.id, true); } });
 
 const VIEWS = {start:[], mine:[], plan:['road','courses','free','paid','videos','saved','radar','roadmap'], new:['problems','tools','italy'], ref:['topics','guides','cert','method','week'], about:['story','privacy','policy']};
