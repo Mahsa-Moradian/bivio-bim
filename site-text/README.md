@@ -172,7 +172,7 @@ Separate programs. They work next to your modelling software.
 - DIALux evo 14Saves you from recalculating the whole building after changing one room.Free
 A few examples from the site. I have not installed or tested them.
 See all the tools
-# My to-do list
+# My saved plan
 Plan All courses Radar Save plan
 Saved courses and skills · Certificates · Tools
 # My plan
@@ -186,7 +186,7 @@ How courses are ranked and checked
 In your plan, each step shows one main course to start with: the one we chose for that skill or, when none is chosen, the first free course in the order below, or the first course when none is free. A course that needs another skill first, such as Python, is never the one to start with when there is another. The others are folded under the main course. Every course shows the same facts in the same order: level, language, cost, length, account. A fact that the official page does not state is left out. For the cost and the account, “Not verified” means that the official page did not confirm it.
 The order: courses rated on an independent platform (Udemy, Coursera, LinkedIn Learning) come first, higher rating first; then all others: official bodies, universities and vendors’ own learning first, then the rest. Ratings that a provider publishes about its own courses are shown with the label “rating from the provider’s own site” and do not count for the order; in the lists of other courses, free courses are not moved up because they are free. For junior level, in the ISO 19650 and IFC lists, the free buildingSMART Entry Level course is marked “Suggested start for juniors”, never above Revit or Navisworks courses. Courses and guides by software companies carry the note “By a software company. The course may also show its own product.”; those by resellers “By a software reseller.” University masters go last, because they take longer than one roadmap phase. "Watch preview" appears only where the official page shows a free preview; it opens that page, and nothing is embedded here. Course descriptions are in English.
 ### Saved courses and skills
-The courses and skills you want to find again, saved with ☆ Save. They stay in this browser and are not sent anywhere. The skills to tick are in my to-do list.
+The courses and skills you want to find again, saved with ☆ Save. They stay in this browser and are not sent anywhere. The skills to tick are in my saved plan.
 Optional. Short free videos to get a first idea of a skill. Start with the courses.
 How videos are chosen and checked
 Your roadmap and the courses are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the step from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; the videos were not watched in full, and they are not ranked by popularity.
@@ -340,7 +340,7 @@ These stay only in your own browser, so the site remembers them next time:
 - the skills you mark as known, and the skills and courses you save;
 - whether you closed the newsletter offer, the date of your last visit and which news was already on the site then.
 They are not sent anywhere. A link or email you make from “Saved” contains only the names of the saved items.
-The link of your list contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
+The link of your saved plan contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
 Newsletter. If you subscribe, Mahsa Moradian (data controller, newsletter@biviobim.com) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)).
 You are added only after you click the link in a confirmation email.
 The address, and the date and proof of your consent, are held by Brevo, the service that sends the emails; they are not sold or used for anything else.
@@ -381,7 +381,7 @@ How it works
 - Sources: facts link to their sources. Anything that could not be checked says “not verified”.
 - Only Italy: laws, certifications and job demand are researched for Italy only.
 - Updates: the site is reviewed every two weeks. See the latest review
-- Saving: your choices, ticks and ☆ items are saved automatically, in this browser only. To continue in another browser or on another device, use the link in My to-do list.
+- Saving: your choices, ticks and ☆ items are saved automatically, in this browser only. To continue in another browser or on another device, use the link in My saved plan.
 About Privacy Editorial policy Source on GitHub
 Made by Mahsa Moradian. I review the site every two weeks.
 Latest review 23 Dec 2026 · last correction 30 Dec 2026.
