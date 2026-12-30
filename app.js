@@ -2391,7 +2391,7 @@ function reviewDates(){
   const c = DATA.changes.filter(x => x.kind === 'Correction').map(x => x.date).sort().pop();
   return fmtDate(DATA.lastReview) + (c && c !== DATA.lastReview ? ` · ${tr('last correction','ultima correzione')} ${fmtDate(c)}` : '');
 }
-// The building of the first page: one IFC model in three layers. States of #heroPic: closed; "xo hold" = the architecture went down and the structure up, MEP still stands where it was; "xo" = MEP went up too; "dat" = one part is lit and its data are shown.
+// The building of the first page: one IFC model in three layers. States of #heroPic: closed; "xo" = MEP went up and the architecture down, the structure stays; "dat" = one part is lit and its data are shown.
 // pictures/clinic-parts-*.json say which part of the model stands at each pixel of the layer pictures, and its data as the model page shows them (values from the IFC file)
 const BLD = ['mep','str','arc'], BEAM = '2t9idiDlv0ZBWxqSNhKbZv', PARTS = {}, bldCalm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const PART_IT = {'Type name': 'Nome tipo', 'IFC class': 'Classe IFC', 'Level (in IFC)': 'Livello (in IFC)', Material: 'Materiale', System: 'Sistema', 'Section depth (d)': 'Altezza della sezione (d)'};
@@ -2404,10 +2404,10 @@ const bldParts = n => PARTS[n] = PARTS[n] || fetch(ROOT + 'pictures/clinic-parts
 const bldRows = (d, e) => { const o = []; for (let i = 2; i < e.length; i += 2) { const v = d.s[e[i + 1]]; o.push([LANG === 'it' ? PART_IT[d.s[e[i]]] || d.s[e[i]] : d.s[e[i]], LANG === 'it' && /^-?\d+\.\d+ \S+$/.test(v) ? v.replace('.', ',') : v]); } return o; };
 function bldStop(){ bldT.forEach(t => clearTimeout(t)); bldT = []; }
 function bldName(n){ const b = $('#heroPic'); b.dataset.sel = n; b.classList.toggle('pk', !!n); b.querySelectorAll('.L,.K').forEach(l => { const on = l.classList.contains(n || '-'), t = l.querySelector('.lb'); l.classList.toggle('sel', on); if (t) t.setAttribute('aria-pressed', String(on)); }); }
-// closed, or the three layers apart; step = MEP waits
-function layBuilding(open, step){
+// closed, or the three layers apart
+function layBuilding(open){
   const b = $('#heroPic'); bldStop(); bldData(); bldName('');
-  b.classList.toggle('xo', open); b.classList.toggle('hold', !!(open && step)); $('#heroLay .lay').setAttribute('aria-expanded', String(open)); b.querySelectorAll('.lb').forEach(l => { l.tabIndex = open ? 0 : -1; });
+  b.classList.toggle('xo', open); b.classList.remove('slo'); $('#heroLay .lay').setAttribute('aria-expanded', String(open)); b.querySelectorAll('.lb').forEach(l => { l.tabIndex = open ? 0 : -1; });
 }
 // lights up part e of layer n and shows its data; without n all of it goes away. beam: the beam of the animation, with a short line and two values beside it. Any other part gets a dot; its data stand beside the model on a computer and in the place of the credit line on a phone, until the next tap
 function bldData(n, d, e, beam, slow){
@@ -2418,13 +2418,13 @@ function bldData(n, d, e, beam, slow){
   const L = b.querySelector('.L.' + n), x = L.querySelector('canvas').getContext('2d'), im = x.createImageData(820, 516), k = d.e.indexOf(e) + 1; let size = 0, sx = 0, sy = 0, X = 0, Y = 0, best = 1e9;
   for (let i = 0; i < d.m.length; i++) if (d.m[i] === k) { size++; sx += i % 820; sy += i / 820 | 0; }
   sx /= size; sy /= size;
-  const r = beam ? 1 : size < 60 ? 5 : size < 1500 ? 2 : 1; // a thin part gets a wider edge, to be seen on a phone
+  const r = beam ? (innerWidth > 700 ? 2 : 3) : size < 60 ? 5 : size < 1500 ? 2 : 1; // a thin part gets a wider edge, to be seen on a phone
   for (let i = 0; i < d.m.length; i++) if (d.m[i] === k) { const z = (i % 820 - sx) ** 2 + ((i / 820 | 0) - sy) ** 2; if (z < best) { best = z; X = i % 820; Y = i / 820 | 0; }
     for (let v = -r; v <= r; v++) for (let u = -r; u <= r; u++) { const q = i + v * 820 + u; if (q >= 0 && q < d.m.length) im.data.set([233, 240, 250, 255], q * 4); } }
   x.putImageData(im, 0, 0);
   const dot = document.createElement('i'); dot.className = 'dot'; dot.style.cssText = `left:${X / 8.2}%;top:${Y / 5.16}%`; L.append(dot); // the dot stands on the part, close to its middle
   const rows = bldRows(d, e), txt = (r, tag) => r.map(([a, v], i) => `<${tag} style="--n:${i}"><dt>${esc(a)}:</dt> <dd>${esc(v)}</dd></${tag}>`);
-  if (beam) { const v2 = k => (rows.find(x => x[0] === k) || [])[1]; v.innerHTML = `<path pathLength="1" d="M${X} ${Y}V128H744"/>`; near.innerHTML = `<dl>${txt([[tr('Section','Sezione'), v2(tr('Type name','Nome tipo'))], [tr('Length','Lunghezza'), v2('Length')]], 'div').join('')}</dl>`; }
+  if (beam) { const v2 = k => (rows.find(x => x[0] === k) || [])[1]; v.innerHTML = `<path d="M${X} ${Y}${innerWidth > 700 ? 'H814' : 'V140H744'}"/>`; near.innerHTML = `<dl>${txt([[tr('Section','Sezione'), v2(tr('Type name','Nome tipo'))], [tr('Length','Lunghezza'), v2('Length')]], 'div').join('')}</dl>`; }
   else {
     const name = tr(...(PART_L[e[1]] || [e[1], e[1]]));
     if (innerWidth > 700) part.innerHTML = `<b>${esc(name)}</b><dl>${txt(rows, 'div').join('')}</dl>`;
@@ -2445,22 +2445,22 @@ $('#heroPic').addEventListener('pointerenter', () => BLD.forEach(bldParts), {onc
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && e.target.closest && e.target.closest('.b3') && $('#heroPic.xo')) { layBuilding(false); $('#heroLay .lay').focus(); } });
 document.addEventListener('click', async e => {
   const b = $('#heroPic'), on = b.classList.contains('xo'), lay = e.target.closest('#heroLay');
-  if (lay) { b.style.setProperty('--d', '.9s'); if (on) return layBuilding(false); if (!await bldLoad()) return; layBuilding(true, !bldCalm()); bldT.push(setTimeout(() => b.classList.remove('hold'), 1000)); return; }
+  if (lay) { b.style.setProperty('--d', '.9s'); if (on) return layBuilding(false); if (!await bldLoad()) return; layBuilding(true); return; }
   if (!e.target.closest('#heroPic') || e.target.closest('.b3d') || !on) return; // the closed picture opens the model page
-  if (bldT.length) { bldStop(); b.style.setProperty('--d', '0s'); b.classList.remove('hold'); b.getAnimations({subtree: true}).forEach(x => x.finish()); }
+  if (bldT.length) { bldStop(); b.style.setProperty('--d', '0s'); b.getAnimations({subtree: true}).forEach(x => x.finish()); }
   const l = e.target.closest('.lb'); if (l) { const n = b.dataset.sel === l.dataset.n ? '' : l.dataset.n; bldData(); return bldName(n); }
   bldTap(e);
 });
-// The building shows by itself what the model holds: once per visit, when it comes into view, 6 s. Each layer makes one eased movement: first the structure goes up while the architecture settles below it, a short pause, then MEP goes up.
-// Then one steel beam lights up gently and its section and length stand beside it (values of that beam in the IFC file). It stays until the next tap. Later in the same visit and with "reduce motion" the end is there from the start
+// The building shows by itself what the model holds: once per visit, when it comes into view, 6 s. All three layers separate together in one eased movement of 2.5 s: MEP goes up, the architecture down, the structure stays in the middle.
+// Then one steel beam lights up gently and its section and length fade in beside it (values of that beam in the IFC file). It stays until the next tap. Later in the same visit and with "reduce motion" the end is there from the start
 async function bldPlay(move){
   const b = $('#heroPic'), [d, ok] = await Promise.all([bldParts('str'), bldLoad()]), beam = d && d.e.find(e => e[0] === BEAM);
   if (!ok || b.classList.contains('xo')) return;
   const show = slow => { if (beam) bldData('str', d, beam, true, slow); };
   try { sessionStorage.setItem('aecTurn', '1'); } catch(e) {}
   if (!move || document.hidden) { b.style.setProperty('--d', '0s'); layBuilding(true); show(); return; }
-  b.style.setProperty('--d', '1.7s'); void b.offsetWidth; layBuilding(true, true);
-  bldT = [setTimeout(() => b.classList.remove('hold'), 2200), setTimeout(() => { bldT = []; show(true); }, 4100)];
+  b.style.setProperty('--d', '2.5s'); void b.offsetWidth; layBuilding(true); b.classList.add('slo');
+  bldT = [setTimeout(() => { bldT = []; show(true); }, 3000)];
 }
 { let seen = false; try { seen = !!sessionStorage.getItem('aecTurn'); } catch(e) {}
   const after = f => document.readyState === 'complete' ? f() : addEventListener('load', f, {once: true});

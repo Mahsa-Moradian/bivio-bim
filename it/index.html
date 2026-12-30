@@ -659,31 +659,30 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 @media(prefers-reduced-motion:reduce){.pick>.ddl,.ddl *,.dd>svg{transition:none!important}}
 .pick .small{font-size:var(--f0);line-height:var(--h0)}
 /* the building of the first page: three layers that rise straight up, never bigger or smaller, in a panel of fixed height. .L is a layer (its pixels in front of the architecture, its name, the canvas that lights up a part), .K the rest of the same layer, behind the architecture.
-   Lengths follow the 820 px pictures (--u); --s is the step from one layer to the next, as large as the panel allows */
-.bld{--top:24px;--ext:24px;position:relative;aspect-ratio:1915/1204;container-type:inline-size;cursor:pointer;touch-action:manipulation}
-.box{--w:55.6cqw;--x:10cqw;--u:calc(var(--w)/820);--H:calc(100cqw*1204/1915 + var(--top) + var(--ext));--s:calc((var(--H) - var(--u)*476)/2);--y0:calc(var(--u)*-27 - var(--top));--y3:calc(var(--y0) + 2*var(--s));--yc:calc(var(--y3) - .6*var(--s));position:absolute;inset:0}
+   Lengths follow the 820 px pictures (--u); --s is the step from one layer to the next, as large as the panel allows; closed, all stand where the structure stays */
+.bld{--top:42px;--ext:40px;position:relative;aspect-ratio:1915/1204;container-type:inline-size;cursor:pointer;touch-action:manipulation}
+.box{--w:64cqw;--x:4cqw;--u:calc(var(--w)/820);--H:calc(100cqw*1204/1915 + var(--top) + var(--ext));--s:calc((var(--H) - var(--u)*476)/2);--y0:calc(var(--u)*-27 - var(--top));--yc:calc(var(--y0) + var(--s));position:absolute;inset:0}
 .box>:is(.L,.K,.full){position:absolute;left:var(--x);top:0;width:var(--w);aspect-ratio:820/516;height:auto;transform:translateY(var(--yc));pointer-events:none}.box>:is(.L,.K){visibility:hidden;will-change:transform;transition:transform var(--d,1.6s) cubic-bezier(.45,0,.2,1)}
 .rdy .full{display:none}.rdy :is(.L,.K){visibility:visible}
 :is(.L,.K) :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;transition:filter .5s}.K .shd{inset:auto;left:-9.62%;top:-9.17%;width:119.23%;height:auto;max-width:none}
-.xo .arc{transform:translateY(var(--y3))!important}.xo .str{transform:translateY(calc(var(--y0) + var(--s)))!important}.xo:not(.hold) .mep{transform:translateY(var(--y0))!important}
+.xo .arc{transform:translateY(calc(var(--yc) + var(--s)))}.xo .mep{transform:translateY(var(--y0))}
 .L canvas{opacity:0;transition:opacity .5s}.dat .L canvas{opacity:1}.dat:not(.beam) :is(.L,.K) img{filter:brightness(.78)}.pk :is(.L,.K):not(.sel) img{filter:brightness(.45)}
-.lb{position:absolute;left:calc(var(--ax)*var(--u));top:calc(var(--ay)*var(--u) - 22px);display:flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:#fff;font:600 var(--f0)/20px "Source Sans 3",sans-serif;white-space:nowrap;cursor:pointer;pointer-events:auto;visibility:hidden;opacity:0;transition:opacity .4s}
+.lb{position:absolute;left:calc(var(--ax)*var(--u));top:calc(var(--ay)*var(--u) - 22px);display:flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:#fff;font:600 16px/20px "Source Sans 3",sans-serif;white-space:nowrap;cursor:pointer;pointer-events:auto;visibility:hidden;opacity:0;transition:opacity .4s}
 .lb::before{content:"";width:16px;height:1px;margin-right:6px;background:var(--c)}.lb i{position:absolute;left:-3px;width:6px;height:6px;border-radius:50%;background:var(--c)}
 .mep{--c:#c48c6a;--ax:640;--ay:131}.str{--c:#8fb0dc;--ax:705;--ay:397}.arc{--c:#fff;--ax:700;--ay:386}
-.xo .lb{visibility:visible;opacity:1;transition-delay:.9s}.xo.hold :is(.mep,.str) .lb{opacity:0;transition-delay:0s}.pk .L:not(.sel) .lb{opacity:.6;transition-delay:0s}
+.xo .lb{visibility:visible;opacity:1;transition-delay:.9s}.slo .lb{transition-delay:1.9s}.pk .L:not(.sel) .lb{opacity:.6;transition-delay:0s}
 .lay{position:absolute;right:16px;top:16px;z-index:2;width:44px;height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:#0b1f2a;box-shadow:inset 0 0 0 1px #5f7a94;color:#fff;cursor:pointer}.lay[aria-expanded=true]{background:#fff;color:var(--ink)}
 /* the beam of the animation: a dot, a short thin line, two lines of white text, in the free corner between two layers */
-.call{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;visibility:hidden}.call path{fill:none;stroke:#fff;stroke-opacity:.6;stroke-width:2;vector-effect:non-scaling-stroke;stroke-width:1px;stroke-dasharray:1}.dat .call{visibility:visible}
-.beam .call path{animation:cl .5s .3s ease-in-out both}@keyframes cl{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.call{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;visibility:hidden}.call path{fill:none;stroke:#fff;stroke-opacity:.6;vector-effect:non-scaling-stroke;stroke-width:1px}.dat .call{visibility:visible}
+.slow .L canvas,.slow .str img{transition-duration:.9s}.slow :is(.call,.dot,.card3){animation:cl 1s 1s both}@keyframes cl{from{opacity:0}}
 .dot{position:absolute;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff;pointer-events:none}
-.card3{position:absolute;color:#fff;font-size:var(--fs);line-height:20px;pointer-events:none}.card3:empty{display:none}.card3 dl,.card3 dt,.card3 dd{margin:0}.card3 dt,.card3 dd{display:inline}.card3 dt{color:#c9d6e6}.card3 dd{font-weight:600}
-.L .card3{left:calc(var(--u)*750);bottom:calc(100% - var(--u)*190);white-space:nowrap}
-.beam.slow .card3 dl>div{animation:c3 .4s both;animation-delay:calc(var(--n)*.5s + .8s)}@keyframes c3{from{opacity:0}}
-.bld>.card3{left:calc(75cqw + 16px);right:0;top:50%;transform:translateY(-50%)}#heroData{display:none}
+.card3{position:absolute;color:#fff;font-size:16px;line-height:20px;pointer-events:none}.card3:empty{display:none}.card3 dl,.card3 dt,.card3 dd{margin:0}.card3 dt,.card3 dd{display:inline}.card3 dt{color:#c9d6e6}.card3 dd{font-weight:600}
+.L .card3{left:calc(var(--u)*822);top:calc(var(--u)*193 - 20px);white-space:nowrap}.beam .str img{filter:brightness(.68)}
+.bld>.card3{font-size:14px;line-height:19px;left:calc(59cqw + 130px);right:0;top:50%;transform:translateY(-50%)}#heroData{display:none}
 /* the 3D panel: like a framed drawing, navy, with a faint drawing grid and a soft shadow under the building. The picture and the button open the model page; app.js plays the short movement (.tn) once */
 .b3{max-width:1200px;margin:0 auto var(--gap);padding:48px;border-radius:12px;background:#0b1f2a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M.5 32V.5H32' fill='none' stroke='%23fff' stroke-opacity='.055'/%3E%3C/svg%3E") 50% 50%;color:#fff}
 .b3>.wrap{display:grid;grid-template:1fr auto auto auto 1fr/minmax(232px,1fr) minmax(0,720px);column-gap:48px}.b3>.wrap>*{grid-column:1}#v-start .b3 h2{color:#fff;align-self:end;font-size:var(--f1);line-height:var(--h1);font-weight:600}.b3 .bld{grid-area:1/2/6/3;align-self:center}
-.b3{position:relative}.b3d{position:absolute;inset:0;border-radius:12px}.xo .b3d{display:none}
+.b3{position:relative;clip-path:inset(0 round 12px)}.b3d{position:absolute;inset:0;border-radius:12px}.xo .b3d{display:none}
 .bgo{margin:24px 0 0!important}.bgo .btn2{min-height:44px;padding:0 20px;background:#fff;color:#0b1f2a;font-size:var(--f0);font-weight:600}.b3 :focus-visible{outline-color:#fff!important}
 .btip{margin:24px 0 0!important;font-size:var(--fs);line-height:var(--hs);color:#b9c8d8}
 @media(min-width:1001px){#v-start .b3 h2{font-size:var(--f2);line-height:var(--h2)}.bgo .btn2{min-height:52px;padding:0 24px;font-size:var(--f1)}.btip{font-size:18px;line-height:28px}.pick{row-gap:8px}}
@@ -735,13 +734,13 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 /* everything you can tap is at least 44 px high: links inside a text get the room without moving the lines */
 .top .brand{min-height:44px}.lang button{min-height:44px;min-width:44px}.tabs a{min-height:44px;min-width:44px;justify-content:center}
 :is(.lead,.bcap,.nlmore p,.hiw li,.credit,#startSum,#usefulThanks) a{padding-block:12px}
-@media(max-width:1000px){.b3>.wrap{grid-template:none/minmax(0,1fr)}.b3 .bld{grid-area:2/1/3/-1;margin-top:48px;width:100%;max-width:720px;justify-self:center}}
+@media(max-width:1000px){.b3>.wrap{grid-template:none/minmax(0,1fr)}.b3 .bld{grid-area:2/1/3/-1;margin-top:48px;width:100%;max-width:720px;justify-self:center;--top:24px;--ext:24px}}
 @media(max-width:1000px){.hero>.wrap{gap:32px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px;margin-top:-9px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}}
 @media(max-width:700px){:root{--f2:22px;--h2:30px;--f1:16px;--h1:24px;--f0:16px;--h0:24px;--fs:14px;--hs:20px;--mx:24px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
 .hero{padding:16px 0 var(--gap)}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:16px}#v-start h1{font-size:30px;line-height:35px;margin-top:0}#v-start .lead{margin-top:8px}
 .pick{gap:8px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.dd{height:54px;padding:21px 14px 3px 16px}.dd>svg{margin-top:-18px}.pick:is(.three,.sys2) :is(#levelW,#sysW) .dd{padding-right:10px;gap:4px}.pick .go .btn{min-height:56px;font-size:var(--f2)}
-.b3{padding:24px 20px}.b3>.wrap{grid-template-columns:auto minmax(0,1fr);column-gap:12px}.b3>.wrap>*{grid-column:1/-1}#v-start .b3 h2{align-self:start;margin-top:-8px;margin-bottom:8px}.b3 .bld{--top:50px;--ext:0px;aspect-ratio:auto;height:calc((100vw - 64px)*1204/1915 + 32px);margin:40px -12px 0}
-.box{--w:min(72cqw,(100cqw - 112px)/.885);--x:3px;--H:calc(100cqw*1204/1915 + 92px)}.L .card3{line-height:17px;bottom:calc(100% - var(--u)*200)}.bld>.card3{display:none}
+.b3{padding:24px 20px 16px}.b3>.wrap{grid-template-columns:auto minmax(0,1fr);column-gap:12px}.b3>.wrap>*{grid-column:1/-1}#v-start .b3 h2{align-self:start;margin-top:-8px;margin-bottom:8px}.b3 .bld{--top:50px;--ext:0px;aspect-ratio:auto;height:calc((100vw - 64px)*1204/1915 + 40px);margin:40px -12px 0}
+.box{--w:min(67cqw,(100cqw - 112px)/.885);--x:3px;--H:calc(100cqw*1204/1915 + 112px)}.lb,.L .card3{font-size:14px}.L .card3{line-height:17px;left:calc(var(--u)*750);top:auto;bottom:calc(100% - var(--u)*205)}.bld>.card3{display:none}
 .b3 .bgo{grid-area:3/1}.b3 .btip{grid-area:3/2;align-self:center;margin:16px 0 0!important;line-height:18px;max-height:44px;display:grid;align-content:center}
 .b3 #heroCap,#heroData{grid-row:4;margin-top:8px!important}.b3 .bgo .btn2{padding:0 16px}#heroData{position:static;display:block;visibility:hidden;color:#fff;max-height:40px;overflow:hidden}.pdata #heroData{visibility:visible}.pdata #heroCap{visibility:hidden}.b3 .lay{right:12px;top:12px}.b3 .lb{font-size:var(--fs)}
 .bgo{margin-top:16px!important}
@@ -1186,7 +1185,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-30y"></script>
+<script src="../app.js?v=2026-12-30z"></script>
 <script src="../game.js?v=2026-12-29a"></script>
 </body>
 </html>
