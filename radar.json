@@ -9361,6 +9361,28 @@
    }
   },
   {
+   "id": "SaRtOFpW0zk",
+   "title": "IDS in Practice: Defining and Checking BIM Information Requirements",
+   "channel": "buildingSMART International",
+   "official": true,
+   "webinar": true,
+   "lang": "EN",
+   "topics": [
+    "ids"
+   ],
+   "checked": "2026-12-30",
+   "stats": [
+    11025,
+    153
+   ],
+   "length": "1 h",
+   "published": "2024-07-03",
+   "teaches": "What IDS is as a final buildingSMART standard: information requirements that software can read, automatic checks of IFC models, and the types of tools that support it.",
+   "it": {
+    "teaches": "Che cos’è l’IDS come standard definitivo di buildingSMART: requisiti informativi che il software può leggere, controllo automatico dei modelli IFC e tipi di strumenti che lo supportano."
+   }
+  },
+  {
    "id": "ZYwtz841XEU",
    "title": "How to create an IDS (buildingSMART Information Delivery Specification)",
    "channel": "Plannerly - The BIM Management Platform",
