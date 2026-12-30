@@ -85,9 +85,9 @@ Open the full plan
 First course Revit Template Masterclass – For Revit Users and BIM Modelers (opens in a new tab) Udemy, paid, account needed · About this course
 All 26 courses
 ## A real BIM model
-MEP
-Structure
 Architecture
+Structure
+MEP
 Explore the 3D model
 Tap any part to see its data
 IFC model: Medical-Dental Clinic, buildingSMART, CC BY 4.0, modified
