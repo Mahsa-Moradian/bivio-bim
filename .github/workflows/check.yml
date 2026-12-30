@@ -36,9 +36,15 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # Only the files of the site go on the domain: no notes, scripts or settings
+      - name: Collect the site files
+        run: |
+          mkdir _site && git archive HEAD | tar -x -C _site
+          (cd _site && rm -rf .github CLAUDE.md README.md package.json scripts docs)
+          test -f _site/index.html && test -f _site/it/index.html && test ! -e _site/CLAUDE.md && test ! -e _site/scripts && test ! -e _site/docs
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v5
