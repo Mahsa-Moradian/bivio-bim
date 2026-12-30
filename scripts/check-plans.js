@@ -68,8 +68,8 @@ for (const lang of ['en','it']) for (const [role, own] of Object.entries(DAILY))
 { const J = require('../jobs.json'), of = J.skills.map(s => s.of).filter(n => n < J.n), lo = Math.min(...of), hi = Math.max(...of), read = f => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8');
   if (of.length && !read('index.html').includes(`(${lo} to ${hi})`)) errors.push(`index.html, method: the lower totals are now "(${lo} to ${hi})"`);
   if (of.length && !read('app.js').includes(`(da ${lo} a ${hi})`)) errors.push(`app.js, Italian method: the lower totals are now "(da ${lo} a ${hi})"`); }
-// The mid level does not repeat the junior exercise either. SAME_MID: new also at mid level (first automation, a second program, point clouds) or the same for everybody (certification, law)
-const SAME_MID = ['dynamo','tekla','scan2bim','uni11337','art43'];
+// The mid level does not repeat the junior exercise either. SAME_MID: the same for everybody (law)
+const SAME_MID = ['art43'];
 for (const lang of ['en','it']) for (const [role, sys] of [['mod-arc','all'],['mod-str','all'],['mod-mep','all'],['spec','all'],['spec','arc'],['spec','str'],['spec','mep'],['coord','all'],['mgr','all'],['cde','all'],['dm','all']]){
   const jr = {}, sr = {};
   for (const goal of ['grow','next','cert','data']) for (const t of textsFor(role, 'junior', goal, sys, lang)) jr[t.id] = t;

@@ -3,7 +3,7 @@
 Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 30 December 2026.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total; about 8-14 months at 5 hours a week, and the visitor chooses 3, 5 or 8 hours). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser as a to-do list, one skill at a time. My plan has four tabs: Plan, All courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now), Reference (skills, guides, certificates, method, changes) and a 3D model page.
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total; about 8-14 months at 5 hours a week, and the visitor chooses 3, 5 or 8 hours). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser under “My saved plan”, one skill at a time. My plan has four tabs: Plan, All courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now), Reference (skills, guides, certificates, method, changes) and a 3D model page.
 
 More detail, each a plain-text page:
 - [Part 1: all plans and every step in detail](https://biviobim.com/site-text/1-plans.md)
@@ -101,7 +101,7 @@ Level
 Second Floor
 Material
 Metal - Steel - 345 MPa
-Explore in 3D→
+Tap a beam, see who builds its model →
 IFC model: Medical-Dental Clinic, buildingSMART, CC BY 4.0, modified
 Certificates
 Courses
@@ -172,7 +172,7 @@ Separate programs. They work next to your modelling software.
 - DIALux evo 14Saves you from recalculating the whole building after changing one room.Free
 A few examples from the site. I have not installed or tested them.
 See all the tools
-# My to-do list
+# My saved plan
 Plan All courses Radar Save plan
 Saved courses and skills · Certificates · Tools
 # My plan
@@ -186,7 +186,7 @@ How courses are ranked and checked
 In your plan, each step shows one main course to start with: the one we chose for that skill or, when none is chosen, the first free course in the order below, or the first course when none is free. A course that needs another skill first, such as Python, is never the one to start with when there is another. The others are folded under the main course. Every course shows the same facts in the same order: level, language, cost, length, account. A fact that the official page does not state is left out. For the cost and the account, “Not verified” means that the official page did not confirm it.
 The order: courses rated on an independent platform (Udemy, Coursera, LinkedIn Learning) come first, higher rating first; then all others: official bodies, universities and vendors’ own learning first, then the rest. Ratings that a provider publishes about its own courses are shown with the label “rating from the provider’s own site” and do not count for the order; in the lists of other courses, free courses are not moved up because they are free. For junior level, in the ISO 19650 and IFC lists, the free buildingSMART Entry Level course is marked “Suggested start for juniors”, never above Revit or Navisworks courses. Courses and guides by software companies carry the note “By a software company. The course may also show its own product.”; those by resellers “By a software reseller.” University masters go last, because they take longer than one roadmap phase. "Watch preview" appears only where the official page shows a free preview; it opens that page, and nothing is embedded here. Course descriptions are in English.
 ### Saved courses and skills
-The courses and skills you want to find again, saved with ☆ Save. They stay in this browser and are not sent anywhere. The skills to tick are in my to-do list.
+The courses and skills you want to find again, saved with ☆ Save. They stay in this browser and are not sent anywhere. The skills to tick are in my saved plan.
 Optional. Short free videos to get a first idea of a skill. Start with the courses.
 How videos are chosen and checked
 Your roadmap and the courses are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the step from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; the videos were not watched in full, and they are not ranked by popularity.
@@ -331,16 +331,16 @@ Mistakes are still possible. The scores and role weights are my judgement. The m
 The site is reviewed every two weeks; the date of the last review is on the start page.
 ### Privacy
 Visits are counted with GoatCounter, which states that it uses no cookies and does not track visitors with unique identifiers.
-It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill or copying a CV line, not your choices.
+It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill, copying a CV line or opening a plan from the 3D model, not your choices.
 It can also record the site you came from and your browser, screen size, language and country, but it does not store your IP address.
 The font (Source Sans 3) is served from this site, so opening a page sends no request to Google or other font services.
 These stay only in your own browser, so the site remembers them next time:
 - your choices in the form (role, level, discipline or main system, goal, the Revit tick) and your hours a week;
 - your saved plan and your ticks;
 - the skills you mark as known, and the skills and courses you save;
-- whether you closed the newsletter offer, the date of your last visit and which news was already on the site then.
+- whether you closed the newsletter offer, whether you have already tapped the 3D model, the date of your last visit and which news was already on the site then.
 They are not sent anywhere. A link or email you make from “Saved” contains only the names of the saved items.
-The link of your list contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
+The link of your saved plan contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
 Newsletter. If you subscribe, Mahsa Moradian (data controller, newsletter@biviobim.com) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)).
 You are added only after you click the link in a confirmation email.
 The address, and the date and proof of your consent, are held by Brevo, the service that sends the emails; they are not sold or used for anything else.
@@ -381,7 +381,7 @@ How it works
 - Sources: facts link to their sources. Anything that could not be checked says “not verified”.
 - Only Italy: laws, certifications and job demand are researched for Italy only.
 - Updates: the site is reviewed every two weeks. See the latest review
-- Saving: your choices, ticks and ☆ items are saved automatically, in this browser only. To continue in another browser or on another device, use the link in My to-do list.
+- Saving: your choices, ticks and ☆ items are saved automatically, in this browser only. To continue in another browser or on another device, use the link in My saved plan.
 About Privacy Editorial policy Source on GitHub
 Made by Mahsa Moradian. I review the site every two weeks.
 Latest review 23 Dec 2026 · last correction 30 Dec 2026.

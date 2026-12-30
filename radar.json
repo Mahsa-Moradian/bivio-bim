@@ -1925,6 +1925,32 @@
  "changes": [
   {
    "date": "2026-12-30",
+   "topic": "New mid-level exercises",
+   "kind": "Plans",
+   "text": "Tekla, point clouds, Dynamo and UNI 11337 (BIM manager) had the same exercise at junior and mid level. The mid level now has its own exercise, result and test, with a closed line for the goal, the files and the software, and a way to do the Dynamo ones alone. The steps, their order and the courses do not change, and neither do the junior and senior plans.",
+   "effect": "Mid-level plans",
+   "topics": [
+    "tekla",
+    "scan2bim",
+    "dynamo",
+    "uni11337"
+   ],
+   "roles": [
+    "mod-arc",
+    "mod-str",
+    "mod-mep",
+    "spec",
+    "mgr"
+   ],
+   "it": {
+    "src": "3b394c24fe45",
+    "topic": "Nuovi esercizi per il livello intermedio",
+    "text": "Tekla, nuvole di punti, Dynamo e UNI 11337 (BIM manager) avevano lo stesso esercizio a livello junior e intermedio. Il livello intermedio ha ora esercizio, risultato e prova propri, con una riga da aprire per obiettivo, file e software, e un modo per svolgere da soli quelli di Dynamo. I passi, il loro ordine e i corsi non cambiano, e nemmeno i piani junior e senior.",
+    "effect": "Piani di livello intermedio"
+   }
+  },
+  {
+   "date": "2026-12-30",
    "topic": "AI guide: how firms use it",
    "kind": "New",
    "text": "The page on AI in Revit and Dynamo now shows four cases from three large firms and one city, each marked in use, in-house tool or pilot, with its sources and limits. The six cases of single people and small teams are now under Experiments.",
