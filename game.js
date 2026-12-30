@@ -357,6 +357,19 @@
   }
   texts();
   const arts = () => document.querySelectorAll('canvas.pmart').forEach(drawArt);
+  // the snake of the card: it comes in from the right when the card is first seen, stops beside the Play button and stays
+  { const lane = document.querySelector('.pmlane'), g = lane && lane.firstElementChild.getContext('2d');
+    if (g){
+      const box = (c, x, y, w, h) => { g.fillStyle = c; g.fillRect(x, y, w, h); }, bit = x => { box(SKY, x, 1, 8, 8); box(shade(SKY, .5), x, 1, 8, 1); box(shade(SKY, -.4), x, 8, 8, 1); };
+      [9, 18, 27].forEach(x => { bit(x); box(shade(SKY, -.3), x + 2, 4, 4, 3); box(shade(SKY, .35), x + 2, 3, 4, 2); });
+      bit(0); [1, 4].forEach(x => { box('#fff', x, 3, 2, 3); box(INK, x, 4, 1, 1); }); box(INK, 2, 7, 3, 1);
+      let seen = false; try { seen = !!sessionStorage.getItem('aecSnake'); } catch(e) {}
+      if (!seen && !reduce && 'IntersectionObserver' in window){
+        lane.classList.add('off');
+        const o = new IntersectionObserver(x => { if (!x.some(e => e.isIntersecting)) return; o.disconnect(); try { sessionStorage.setItem('aecSnake', '1'); } catch(e) {} lane.style.setProperty('--go', lane.clientWidth + 'px'); lane.classList.replace('off', 'in'); }, {threshold: .9});
+        o.observe(document.querySelector('.promocard'));
+      }
+    } }
   arts(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(arts);
   { const cup = $g('#pmCup'), g = cup.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(sprite('🏆', 24), 0, 0); }
   new MutationObserver(texts).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
