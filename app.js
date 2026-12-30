@@ -89,16 +89,18 @@ function syncGoals(){
   y.replaceChildren(...['all'].concat(own).map(k => new Option(k === 'all' ? (role === 'spec' ? tr('All / not sure','Tutte / non so') : tr('All / not sure','Tutti / non so')) : tr(...(role === 'spec' ? SPEC_DISC_L[k] : MEP_SYS[k].l)), k))); y.value = was;
   ddSync();
 }
-// The lists of the form. One button and one list are drawn over each select; the select stays in the page and keeps the value, so the rest of the form does not know about them.
-// A list always opens downward, joined to its field; when the window is too short the page scrolls just enough
-const DD = ['role','level','sys','goal'], DD_TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500 9.500-10.500"/></svg>';
+// Every dropdown of the site: the four fields of the form and, on phones, the filters. One button and one list are drawn over each select; the select stays in the page and keeps the value, so the rest of the site does not know about them.
+// A list opens joined to its field, downward, or upward when there is little room below. The page never scrolls: a list longer than the room scrolls inside and says so
+const DD = ['role','level','sys','goal','filterSel','hSel','tSel','pSel','vSel'], DD_TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500 9.500-10.500"/></svg>';
 let ddOpen = '';
 const ddBtn = k => document.getElementById('dd-' + k), ddList = k => document.getElementById('ddl-' + k);
 function ddSync(){
   if (typeof document === 'undefined' || !document.getElementById || !ddBtn('role')) return;
   DD.forEach(k => { const s = $('#' + k), b = ddBtn(k), l = ddList(k), o = [...s.options], key = o.map(x => x.value + x.text).join('|');
     b.firstElementChild.textContent = o[s.selectedIndex] ? o[s.selectedIndex].text : '';
-    if (l.dataset.key !== key) { l.dataset.key = key; l.innerHTML = o.map(x => `<li role="option" tabindex="-1" data-v="${esc(x.value)}"><span>${esc(x.text)}</span>${DD_TICK}</li>`).join(''); }
+    if (l.dataset.key !== key && l.children.length === o.length) o.forEach((x, i) => { l.children[i].dataset.v = x.value; l.children[i].firstElementChild.textContent = x.text; }); // the counts changed: the list can still be folding
+    else if (l.dataset.key !== key) l.innerHTML = o.map(x => `<li role="option" tabindex="-1" data-v="${esc(x.value)}"><span>${esc(x.text)}</span>${DD_TICK}</li>`).join('');
+    l.dataset.key = key;
     [...l.children].forEach((x, i) => x.setAttribute('aria-selected', String(i === s.selectedIndex))); });
 }
 function ddClose(focus){
@@ -106,15 +108,22 @@ function ddClose(focus){
   ddBtn(k).setAttribute('aria-expanded', 'false'); ddList(k).classList.remove('op');
   if (focus) ddBtn(k).focus({preventScroll: true});
 }
-function ddPlace(k){ const p = $('#pick').getBoundingClientRect(), q = ddBtn(k).getBoundingClientRect(), t = ddList(k).style; t.left = q.left - p.left + 'px'; t.width = q.width + 'px'; t.top = q.bottom - p.top - 1 + 'px'; ddList(k).classList.toggle('nar', q.width < 200); }
+const ddHost = k => ddBtn(k).closest('.pick,.fsel');
+function ddPlace(k){
+  const l = ddList(k), p = ddHost(k).getBoundingClientRect(), q = ddBtn(k).getBoundingClientRect(), t = l.style, bar = $('.top') ? Math.max(0, $('.top').getBoundingClientRect().bottom) : 0;
+  l.classList.toggle('nar', q.width < 200); t.left = q.left - p.left + 'px'; t.width = q.width + 'px'; t.maxHeight = 'none';
+  const below = innerHeight - q.bottom - 4, above = q.top - bar - 4, need = l.offsetHeight, up = below < Math.min(need, 180) && above > below;
+  l.classList.toggle('up', up); ddBtn(k).classList.toggle('up', up);
+  t.top = up ? 'auto' : q.bottom - p.top - 1 + 'px'; t.bottom = up ? p.bottom - q.top - 1 + 'px' : 'auto'; t.maxHeight = Math.max(140, up ? above : below) + 'px'; ddMore(l);
+}
+// a list longer than the room: a strip with an arrow says that more rows follow (or stand above); a tap on it moves on
+function ddMore(l){ l.classList.toggle('more', l.scrollTop + l.clientHeight < l.scrollHeight - 4); l.classList.toggle('less', l.scrollTop > 4); }
 function ddShow(k){
   if (ddOpen === k) return; ddClose();
-  const b = ddBtn(k), l = ddList(k), calm = matchMedia('(prefers-reduced-motion:reduce)').matches; ddOpen = k;
-  ddPlace(k); l.style.cssText += `max-height:${Math.max(180, innerHeight - b.offsetHeight - 24)}px`;
-  b.setAttribute('aria-expanded', 'true'); l.classList.add('op');
-  const over = b.getBoundingClientRect().bottom + l.offsetHeight + 12 - innerHeight;
-  if (over > 0) scrollBy({top: over, behavior: calm ? 'auto' : 'smooth'});
-  (l.querySelector('[aria-selected=true]') || l.firstElementChild).focus({preventScroll: true});
+  const l = ddList(k), li = l.querySelector('[aria-selected=true]') || l.firstElementChild; ddOpen = k;
+  ddPlace(k); l.scrollTop = li.offsetTop + li.offsetHeight + 22 > l.clientHeight ? li.offsetTop - l.clientHeight / 2 : 0; ddMore(l);
+  ddBtn(k).setAttribute('aria-expanded', 'true'); l.classList.add('op');
+  li.focus({preventScroll: true});
 }
 function ddPick(k, li){
   const s = $('#' + k), had = s.value; s.value = li.dataset.v;
@@ -123,16 +132,18 @@ function ddPick(k, li){
 }
 function ddMake(){
   if (typeof document === 'undefined' || !document.createElement) return;
-  DD.forEach(k => { const s = $('#' + k), w = s.closest('label'); if (!w) return;
+  DD.forEach(k => { const s = $('#' + k), w = s.closest('.pick label,.fsel'), form = w && w.matches('label'); if (!w) return;
     const b = document.createElement('button'), l = document.createElement('ul');
     b.type = 'button'; b.className = 'dd'; b.id = 'dd-' + k; b.innerHTML = `<span id="ddv-${k}"></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500l5 5 5-5"/></svg>`;
     [['aria-haspopup','listbox'],['aria-expanded','false'],['aria-controls','ddl-' + k],['aria-labelledby',`l-${k} ddv-${k}`]].forEach(x => b.setAttribute(...x));
     l.className = 'ddl'; l.id = 'ddl-' + k; l.setAttribute('role', 'listbox'); l.setAttribute('aria-labelledby', 'l-' + k);
-    s.tabIndex = -1; s.setAttribute('aria-hidden', 'true'); w.classList.add('ddw'); s.after(b); w.after(l);
+    s.tabIndex = -1; s.setAttribute('aria-hidden', 'true'); w.classList.add('ddw'); s.after(b); (form ? w : b).after(l);
+    if (!form) w.querySelector('label').id = 'l-' + k;
     b.addEventListener('click', e => { e.preventDefault(); ddOpen === k ? ddClose() : ddShow(k); });
     b.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); ddShow(k); } });
     s.addEventListener('focus', () => b.focus());
-    l.addEventListener('click', e => { const li = e.target.closest('li'); if (li) ddPick(k, li); });
+    l.addEventListener('click', e => { const li = e.target.closest('li'); if (li) ddPick(k, li); else if (e.target === l) l.scrollBy({top: (e.clientY > l.getBoundingClientRect().top + 40 ? 1 : -1) * (l.clientHeight - 88), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); });
+    l.addEventListener('scroll', () => ddMore(l), {passive: true});
     let typed = '', at = 0;
     l.addEventListener('keydown', e => { const o = [...l.children], i = o.indexOf(document.activeElement), go = {ArrowDown: Math.min(i + 1, o.length - 1), ArrowUp: Math.max(i - 1, 0), Home: 0, End: o.length - 1}[e.key];
       if (go !== undefined) { e.preventDefault(); o[go].focus(); }
@@ -142,8 +153,10 @@ function ddMake(){
       else if (e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) { typed = (e.timeStamp - at < 600 ? typed : '') + e.key.toLowerCase(); at = e.timeStamp; const f = o.find(x => x.textContent.toLowerCase().startsWith(typed)) || o.find(x => x.textContent.toLowerCase().includes(' ' + typed)); if (f) f.focus(); } });
   });
   document.addEventListener('pointerdown', e => { if (ddOpen && !e.target.closest('#dd-' + ddOpen + ',#ddl-' + ddOpen)) ddClose(); });
-  document.addEventListener('focusin', e => { if (ddOpen && !e.target.closest('#dd-' + ddOpen + ',#ddl-' + ddOpen)) ddClose(); });
-  addEventListener('resize', () => { if (ddOpen) ddPlace(ddOpen); });
+  // Safari gives the focus of a tapped button to the part of the page around it: that is not leaving the list
+  document.addEventListener('focusin', e => { if (ddOpen && !e.target.contains(ddBtn(ddOpen)) && !e.target.closest('#dd-' + ddOpen + ',#ddl-' + ddOpen)) ddClose(); });
+  document.addEventListener('keydown', e => { if (ddOpen && e.key === 'Escape' && !e.defaultPrevented) { e.preventDefault(); ddClose(true); } });
+  addEventListener('resize', () => { if (ddOpen) ddBtn(ddOpen).offsetWidth ? ddPlace(ddOpen) : ddClose(); });
   ddSync();
 }
 // Work experience needed before a UNI 11337-7 exam: general technical work and BIM work. "now" is the same in the rules of two certification bodies (ICMQ, PS DOC 02 BIM of 15 April 2026;
@@ -1588,6 +1601,7 @@ function drawFilter(box, sel, opts, now, attr = 'f'){
   if (old.length === o.length && old.every((b, i) => b.dataset[attr] === o[i][0])) old.forEach((b, i) => { b.textContent = o[i][1]; b.setAttribute('aria-pressed', String(now === o[i][0])); });
   else $(box).innerHTML = o.map(([k, l]) => `<button type="button" data-${attr}="${esc(k)}" aria-pressed="${now === k}">${esc(l)}</button>`).join('');
   $(sel).innerHTML = opts.map(([k, l, , short]) => `<option value="${esc(k)}"${now === k ? ' selected' : ''}>${esc(short || l)}</option>`).join('');
+  ddSync();
 }
 function renderProblems(){
   const box = $('#probList'); if (!box) return;
@@ -2567,8 +2581,7 @@ if ('ResizeObserver' in window) new ResizeObserver(() => { if ($('#heroPic.still
     else { $('#heroPic').classList.add('wait'); after(() => { near(bldLoad); const need = Math.min(.9, innerHeight * .8 / Math.max(1, $('#heroPic').offsetHeight)), o = new IntersectionObserver(x => { if (x.some(e => e.intersectionRatio >= need)) { o.disconnect(); bldPlay(true); } }, {threshold: [need, Math.min(1, need + .01)]}); o.observe($('#heroPic')); }); } } }
 // "Read my story" on the first page goes to the text in About
 document.addEventListener('click', e => { if (!e.target.closest('#byLine a')) return; setTimeout(() => { const h = $('#v-about .story h3'); h.scrollIntoView({block: 'start'}); h.focus({preventScroll: true}); }, 60); });
-// small answers to a tap, drawn by the style sheet: the field that was chosen, the icon that was tapped
-document.addEventListener('change', e => { const l = e.target.matches('.pick select') && e.target.closest('label'); if (!l) return; document.querySelectorAll('.pick .chosen').forEach(x => x.classList.remove('chosen')); void l.offsetWidth; l.classList.add('chosen'); });
+// a small answer to a tap, drawn by the style sheet: the icon that was tapped
 document.querySelectorAll('#topics .li path').forEach(p => p.setAttribute('pathLength', 1));
 document.addEventListener('click', e => { const b = e.target.closest('#topics button'), i = b && b.querySelector('.li'); if (!i) return; i.classList.remove('draw'); void i.getBoundingClientRect(); i.classList.add('draw'); i.addEventListener('animationend', () => i.classList.remove('draw'), {once: true}); });
 // Certificates, Courses, Software and tools on the first page: one of the three is open at a time

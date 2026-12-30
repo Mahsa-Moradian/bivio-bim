@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/","inLanguage":["en","it"],"description":"Free guide for BIM professionals in Italy: which skills to learn next, in what order, and which courses fit.","author":{"@type":"Person","name":"Mahsa Moradian"}}</script>
 <link rel="preload" href="fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="fonts/fonts.css?v=2026-12-30e" rel="stylesheet">
+<link href="fonts/fonts.css?v=2026-12-30f" rel="stylesheet">
 <script>/* the data start to load with the page, not after app.js, which reads them from here */window.RADAR=fetch((document.documentElement.getAttribute('data-root')||'')+'radar.json',{cache:'no-cache'}).then(function(r){return r.json()});RADAR.catch(function(){})</script>
 <style>
 :root{color-scheme:only light;
@@ -617,7 +617,7 @@ main .band{padding-top:16px}
 /* phones: small links that open something are at least 32 px high */
 .crank>summary,.cdet>summary,#topList details.why summary{padding-block:5px}.linkbtn{padding-block:5px}
 /* ---------- first page and footer, final round, 29 Dec 2026: white, navy text, thin lines; light blue only on small things you can tap; light theme only ---------- */
-:root{--text:#0b1f2a;--field:#75869b;--card:#fff;--rail:#a9c4ee;--btn2:#e9f0fa;--btn2t:#0b1f2a;--shadow:0 0 0 1px var(--line);--f2:26px;--h2:34px;--f1:20px;--h1:30px;--f0:16px;--h0:24px;--fs:16px;--hs:24px;--gap:32px;--mx:max(5vw,20px);--mv:cubic-bezier(.3,.7,.2,1)}
+:root{--text:#0b1f2a;--field:#75869b;--card:#fff;--rail:#a9c4ee;--btn2:#e9f0fa;--sel:#f1f2f3;--btn2t:#0b1f2a;--shadow:0 0 0 1px var(--line);--f2:26px;--h2:34px;--f1:20px;--h1:30px;--f0:16px;--h0:24px;--fs:16px;--hs:24px;--gap:32px;--mx:max(5vw,20px);--mv:cubic-bezier(.3,.7,.2,1)}
 .top{background:var(--bg)}.top .in{min-height:64px}.brand{font-size:21px;gap:10px}.lang{border:0;border-radius:0;gap:4px}.lang button{font-size:17px;font-weight:500;min-width:36px;padding:0 6px}.lang button[aria-pressed=true]{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--ink)}
 .btn{background:var(--ink)}
 :is(#v-start,#madeby,footer){color:var(--text);font-size:var(--f1);line-height:var(--h1)}
@@ -634,21 +634,22 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 #v-start h1{font-size:48px;line-height:56px;margin-top:-10px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:24px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0;padding:0;border:0;background:none}.pick>*{grid-column:1/-1}.pick.three :is(#levelW,#sysW),.pick.sys2 :is(#levelW,#sysW){grid-column:auto}.pick p{margin:0}
 .pick label:not(.chk){position:relative;display:block}.pick label:not(.chk)>span{position:absolute;left:17px;top:6px;font-size:var(--fs);line-height:20px;font-weight:400;color:var(--soft);pointer-events:none}
-.pick label.chosen::after{content:'';position:absolute;left:10px;right:10px;bottom:0;height:2px;border-radius:1px;background:#B9602B;opacity:0;transform-origin:0 50%;pointer-events:none}
 .pick select{width:100%;height:60px;padding:25px 38px 3px 16px;border:1px solid var(--field);border-radius:12px;background-color:#fff;background-position:right 16px center;font-size:var(--f1);line-height:26px;font-weight:600;color:var(--ink)}
 .pick .chk{display:flex;align-items:center;gap:12px;min-height:44px;font-size:var(--f1);font-weight:600}.pick .chk[hidden]{display:none}.pick .chk input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:0;border:1.5px solid var(--field);border-radius:6px;background:#fff;cursor:pointer;transition:background-color var(--tap) var(--ease),border-color var(--tap) var(--ease)}.pick .chk input:checked{border-color:var(--ink);background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.500 12.500l4.500 4.500 8.500-10'/%3E%3C/svg%3E") 50%/22px no-repeat}@media(forced-colors:active){.pick .chk input{appearance:auto;-webkit-appearance:auto}}
 .pick .go .btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:12px;font-size:var(--f1);font-weight:650}
-/* the four lists: app.js draws the button and the list over the select, which stays the form's value and works alone without JavaScript */
-.pick{position:relative}.ddw select{position:absolute;inset:0;opacity:0;pointer-events:none}
+/* every dropdown (form, and filters on phones): app.js draws the button and the list over the select, which stays the form's value and works alone without JavaScript */
+.pick{position:relative}.ddw select{position:absolute!important;inset:0;opacity:0;pointer-events:none}
 .dd{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;height:60px;padding:25px 14px 3px 16px;border:1px solid var(--field);border-radius:12px;background:#fff;color:var(--ink);font:600 var(--f1)/26px "Source Sans 3",sans-serif;text-align:left;cursor:pointer}
 .dd>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dd>svg{flex:none;width:16px;height:16px;margin-top:-22px;transition:transform var(--open) var(--ease)}
-.ddw>span{z-index:1}.dd[aria-expanded=true]{border-radius:12px 12px 0 0;border-bottom-color:var(--line)}.dd[aria-expanded=true]>svg{transform:rotate(180deg)}
-.pick>.ddl{grid-area:auto;position:absolute;z-index:20;margin:0;padding:4px 0;list-style:none;border:1px solid var(--field);border-top:0;border-radius:0 0 12px 12px;background:#fff;box-shadow:0 12px 24px rgba(11,31,42,.14);overflow:auto;overscroll-behavior:contain;clip-path:inset(0 -28px 100% -28px);visibility:hidden;transition:clip-path var(--open) var(--ease),visibility 0s var(--open)}
-.pick>.ddl.op{clip-path:inset(0 -28px -40px -28px);visibility:visible;transition:clip-path var(--open) var(--ease)}
+.dd{transition:border-radius var(--open) var(--ease),border-color var(--open) var(--ease)}.ddw>:is(span,label){z-index:1}.dd[aria-expanded=true]{border-radius:12px 12px 0 0;border-bottom-color:var(--line)}.dd.up[aria-expanded=true]{border-radius:0 0 12px 12px;border-color:var(--line) var(--field) var(--field)}.dd[aria-expanded=true]>svg{transform:rotate(180deg)}
+:is(.pick,.fsel)>.ddl{grid-area:auto;box-sizing:border-box;position:absolute;z-index:4;margin:0;padding:2px 0;scroll-padding:28px 0;list-style:none;border:1px solid var(--field);border-top:0;border-radius:0 0 12px 12px;background:#fff;box-shadow:0 12px 24px rgba(11,31,42,.14);overflow:auto;overscroll-behavior:contain;clip-path:inset(0 -28px 100% -28px);visibility:hidden;transition:clip-path var(--open) var(--ease),visibility 0s var(--open)}
+:is(.pick,.fsel)>.ddl.up{border:1px solid var(--field);border-bottom:0;border-radius:12px 12px 0 0;box-shadow:0 -8px 24px rgba(11,31,42,.12);clip-path:inset(100% -28px 0 -28px)}:is(.pick,.fsel)>.ddl.op{clip-path:inset(0 -28px -40px -28px);visibility:visible;transition:clip-path var(--open) var(--ease)}:is(.pick,.fsel)>.ddl.up.op{clip-path:inset(-40px -28px 0 -28px)}
+/* a list longer than the room: strips with an arrow, below and above, over the first and last row in view */
+.ddl:is(.more,.less)::before,.ddl:is(.more,.less)::after{content:'';display:block;position:sticky;z-index:1;height:26px;box-sizing:border-box;visibility:hidden;cursor:pointer}.ddl:is(.more,.less)::before{top:-2px;margin-bottom:-26px;border-bottom:1px solid var(--line);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 6.5l5-5 5 5'/%3E%3C/svg%3E") no-repeat center}.ddl:is(.more,.less)::after{bottom:-2px;margin-top:-26px;border-top:1px solid var(--line);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat center}.op.less::before,.op.more::after{visibility:visible!important}
+.fsel .dd{height:48px;padding:0 14px 0 68px}.fsel .dd>svg{margin-top:0}:lang(it) .fsel .dd{padding-left:78px}
 .ddl li{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 14px 8px 16px;font-size:var(--f1);line-height:22px;color:var(--ink);cursor:pointer;opacity:0;transition:opacity var(--open) var(--ease)}.op>li{opacity:1}
-.ddl svg{flex:none;width:18px;height:18px;opacity:0}.ddl [aria-selected=true]{font-weight:600}.ddl [aria-selected=true] svg{opacity:1}.ddl li:focus{outline:none;background:var(--btn2)}@media(hover:hover){.ddl li:hover{background:var(--btn2)}}html:not(.ptr) .ddl li:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.ddl svg{flex:none;width:18px;height:18px;opacity:0}.ddl [aria-selected=true] svg{opacity:1}.ddl [aria-selected=true]{font-weight:700;background:var(--sel)}.ddl li{-webkit-tap-highlight-color:transparent}.ddl li:focus{outline:none}@media(hover:hover){.ddl li:hover{background:var(--sel)}}html:not(.ptr) .ddl li:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}.dd:focus-visible{outline-color:var(--ink)}
 .ddl.nar li{padding:8px 8px 8px 16px;gap:2px}.ddl.nar svg{width:15px}
-@media(prefers-reduced-motion:reduce){.pick>.ddl,.ddl *,.dd>svg{transition:none!important}}
 .pick .small{font-size:var(--f0);line-height:var(--h0)}
 /* the building of the first page: three layers that separate in a panel of fixed height. .L is a layer (its pixels in front of the architecture, its name), .K the rest of the same layer, behind the architecture.
    Lengths follow the 820 px pictures (--u); --s is the step from one layer to the next, as large as the panel allows; closed, all stand where the structure stays */
@@ -763,7 +764,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 @media(prefers-reduced-motion:no-preference){.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
 :is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button){transition:transform var(--tap) var(--ease),background-color var(--tap) var(--ease)}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button):active{transform:scale(.98)}
 /* a field that was just chosen: a thin line draws in. An icon that was tapped: its lines draw once. A watched course: the tick draws, then the next course slides in. Nothing waits for these */
-.pick label.chosen::after{animation:line1 1.4s ease-out}@keyframes line1{0%{opacity:1;transform:scaleX(0)}14%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:none}}
+@keyframes line1{0%{opacity:1;transform:scaleX(0)}14%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:none}}
 .li.draw path{stroke-dasharray:1;animation:draw1 var(--open) var(--ease)}@keyframes draw1{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .just .ic{stroke-dasharray:40;animation:tick1 var(--tap) var(--ease)}@keyframes tick1{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
 .slid{animation:slide1 var(--tap) var(--ease) backwards}@keyframes slide1{from{opacity:0;transform:translateX(18px)}}}
@@ -1277,8 +1278,8 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="motion.js?v=2026-12-30b"></script>
-<script src="app.js?v=2026-12-30zzz"></script>
+<script src="motion.js?v=2026-12-30c"></script>
+<script src="app.js?v=2026-12-30zzzb"></script>
 <script src="game.js?v=2026-12-30f"></script>
 </body>
 </html>

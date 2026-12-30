@@ -12,4 +12,6 @@ summary::before,summary::after,summary .chev,summary svg.dn,.ptool .pf2 button::
 /* A tap on a phone: no grey box of the browser over tabs, buttons and icons, but a soft pressed state (Safari needs the empty listener in motion.js for :active). Not in the game, which has its own */
 .tabs a,.sub a,.seg a,.brand,.lang a,.btn,.btn2,button,summary,label,select,input{-webkit-tap-highlight-color:transparent}
 :is(.tabs,.sub) a:active{background-color:var(--a2)}
-:where(.brand,.lang a,.btn,.btn2,summary,button:not(#pmDlg *)):active{opacity:.75}
+:where(.brand,.lang a,.btn,.btn2,button:not(.dd,#pmDlg *)):active{opacity:.75}
+/* what opens and closes: no flash on a tap, an ink ring for the keyboard */
+html body summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
