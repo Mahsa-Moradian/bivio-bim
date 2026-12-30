@@ -106,6 +106,7 @@ The full method, with every rule for goals and levels, is on the site under Guid
 |---|---|
 | `index.html` | Page layout and design |
 | `app.js` | Scoring, roadmap and rendering logic |
+| `motion.js` | Motion of all pages: tabs, views and ticks fade in, parts open and close by their height. Its times (`--tap` 180 ms, `--open` 240 ms) and the ease are in `fonts/fonts.css`; none with “reduce motion” |
 | `radar.json` | The data: topics, facts, sources, role weights and change history |
 | `game.js` | The optional game “Promoted!”: four levels (`LEVELS`), each a little harder, and the cup (`cupArt`, `celebrate`) |
 | `scripts/build-pages.js` | Builds the static guide pages (English and Italian) and `sitemap.xml` from `radar.json` |

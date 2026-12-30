@@ -4,3 +4,8 @@
 /* Site colours for all pages (home and guides), light theme only: white page, navy text and buttons, one line colour; --a2, the light blue, is for small things you can tap and for thin bars. "html:root" is stronger than the older ":root" colours inside the pages. */
 html:root{color-scheme:only light;--bg:#ffffff;--panel:#ffffff;--ink:#0b1f2a;--soft:#43566a;--line:#c9d6e6;--a2:#e9f0fa;--accent:#1a56a8;--now:#1a56a8;--later:#2f4358;--onIgnore:#0b1f2a;--on:#ffffff}
 html .cchip.paid{border-color:#8fb0dc}
+/* One motion for the whole site: --tap for a tap, a choice, a tick, a tab or a view; --open for what opens and closes; one ease. motion.js reads the same values. Zero with "reduce motion". The game, the 3D panel and /model/ keep their own times. */
+html:root{--tap:180ms;--open:240ms;--ease:cubic-bezier(.25,.1,.25,1)}
+@media(prefers-reduced-motion:reduce){html:root{--tap:0s;--open:0s}}
+summary::before,summary::after,summary .chev,summary svg.dn,.ptool .pf2 button::after{transition:transform var(--open) var(--ease),margin var(--open) var(--ease)}
+.tabs a,.sub a,.seg a,.seg button,.filters button,.savebtn,.kt button{transition:color var(--tap) var(--ease),background-color var(--tap) var(--ease),border-color var(--tap) var(--ease),box-shadow var(--tap) var(--ease)}

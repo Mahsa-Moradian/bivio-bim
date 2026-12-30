@@ -1,0 +1,26 @@
+// Motion of all pages: a tab, a view or a tick fades in (--tap), a part opens and closes by its height (--open).
+// The times and the ease are in fonts/fonts.css; nothing moves with "reduce motion"
+const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motion = k => { const c = getComputedStyle(document.documentElement), v = c.getPropertyValue(k).trim(); return {duration: parseFloat(v) * (v.endsWith('ms') ? 1 : 1000) || 0, easing: c.getPropertyValue('--ease').trim() || 'ease'}; };
+function fadeIn(el){ if (el && el.animate && !still()) el.animate([{opacity: 0}, {opacity: 1}], motion('--tap')); }
+// a part grows from its height "from" (0: it was hidden) or shrinks to it; what stands under it moves along and does not jump at the end
+const under = el => { for (let n = el; n && n !== document.body; n = n.parentElement) for (let x = n.nextElementSibling; x; x = x.nextElementSibling) if (x.getClientRects().length) return x.getBoundingClientRect().top; return 0; };
+function grow(el, from, back, end){
+  if (el.anim) { el.anim.cancel(); el.style.position = ''; }
+  if (still() || !el.animate || !el.offsetHeight) { if (end) end(); return; }
+  // the margin of the last line can stand outside the part: with a fixed height it is added to the margin of the part
+  const to = el.getBoundingClientRect().height, y = under(el), s = el.style, css = getComputedStyle(el), m = parseFloat(css.marginBottom); s.boxSizing = 'border-box'; s.height = to + 'px';
+  const out = y - under(el); s.height = s.boxSizing = '';
+  const none = from ? {} : {paddingTop: 0, paddingBottom: 0}, all = from ? {} : {paddingTop: css.paddingTop, paddingBottom: css.paddingBottom}, box = {boxSizing: 'border-box', overflow: 'clip'};
+  const k = [{height: from + 'px', marginBottom: (from ? m : 0) + 'px', ...none, ...box}, {height: to + 'px', marginBottom: m + out + 'px', ...all, ...box}];
+  if (css.position === 'static') s.position = 'relative'; // so that hidden words for screen readers are clipped too
+  const x = el.anim = el.animate(back ? k.reverse() : k, motion('--open')); x.onfinish = () => { el.anim = null; s.position = ''; if (end) end(); };
+}
+const unfold = (el, from) => grow(el, from), foldUp = (el, to, end) => grow(el, to, true, end);
+document.addEventListener('click', e => {
+  const s = e.target.closest('summary'), d = s && s.parentElement; if (!d || d.tagName !== 'DETAILS' || e.defaultPrevented || e.target.closest('a,button') || still()) return;
+  if (d.anim) { d.anim.cancel(); d.anim = null; d.style.position = ''; d.classList.remove('shut'); return; } // a second tap while it moves: the browser's own way
+  const h = d.getBoundingClientRect().height; e.preventDefault();
+  if (!d.open) { d.open = true; unfold(d, h); }
+  else { d.open = false; const low = d.getBoundingClientRect().height; d.open = true; d.classList.add('shut'); foldUp(d, low, () => { d.open = false; d.classList.remove('shut'); }); }
+});
