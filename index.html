@@ -538,7 +538,7 @@ main .band{padding-top:16px}
 .road summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 0;cursor:pointer;list-style:none}
 .road summary::-webkit-details-marker{display:none}
 @media(hover:hover){.road summary:hover .rn{color:var(--accent)}}
-:is(.road,.ptool) .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}:is(.road details,.ptool)[open]>summary .chev{transform:rotate(225deg);margin-bottom:-4px}
+.road .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.road details[open]>summary .chev{transform:rotate(225deg);margin-bottom:-4px}
 .road .rn{font-weight:600}.road .cn{flex:none;display:inline-flex;align-items:center;gap:5px}.road .cn .ic,.route .cn .ic{color:var(--accent)}
 .road details>p{margin:0 0 4px}
 .road details a{color:var(--accent);text-decoration:underline}
@@ -602,7 +602,10 @@ main .band{padding-top:16px}
 .starthere{display:block;width:max-content;font:600 14px "Source Sans 3",sans-serif;color:var(--accent);margin-bottom:2px}
 .cinfo{margin-top:26px}.plist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.plist b{font-weight:600}#certMine .rbox{max-width:720px}#certMine h3{margin:0}
 .tgrp{margin:22px 0 4px}.tgrp h4{margin:0;font:600 18px "Source Sans 3",sans-serif}.tgrp>p{margin:2px 0 8px}
-.ptool{border-top:1px solid var(--line)}.ptool:last-child{border-bottom:1px solid var(--line)}.ptool>summary{list-style:none;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 0;min-height:44px;cursor:pointer}.ptool>summary::-webkit-details-marker{display:none}.ptool .pn{font-weight:600}.ptool .pd{display:block;font-weight:400;font-size:14px;color:var(--soft)}.ptool>summary .tag{flex:none;margin:0}.ptool .badges .tag{white-space:normal}.ptool .tool{border:0;padding:0 0 16px;background:none;box-shadow:none}.ptool .thead h3,.ptool .tico,.ptool .tool>.thead+.badges+p{display:none}.ptool summary>.pn{flex:1}
+#tquick,.pftog{display:none}@media(max-width:640px){#tquick{display:flex;margin:16px 0 0}#tquick button{font-size:14px;font-weight:600;padding:0 11px}#tquick button.ftog::after{content:none}.pftog{display:inline-flex;align-items:center;min-height:44px;margin:8px 0 0;padding:0;border:0;background:none;font-family:inherit;font-size:14px;font-weight:600;color:var(--accent);cursor:pointer}#twrap .filters,#pwrap .filters{margin:8px 0}}
+#toolList{border-top:1px solid var(--line);margin-top:4px}.ptool{display:grid;grid-template-columns:124px minmax(0,1fr);gap:0 16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}.ptool[hidden]{display:none}.ptool>img{display:block;width:100%;height:auto;border-radius:8px}.ptool h3{font-size:18px;line-height:24px;margin:0}.ptool .pt p{margin:4px 0 0;font-size:16px;line-height:24px}.ptool .pt .pr{margin:0;font-size:14px;line-height:20px;font-weight:700;color:var(--accent)}
+.ptool .pf2{display:flex;justify-content:space-between;align-items:center;gap:8px}.ptool .pf2>*{min-height:44px;display:inline-flex;align-items:center;font-family:inherit;font-weight:600;font-size:16px;color:var(--accent)}.ptool .pf2 button{border:0;background:none;padding:0;gap:10px;cursor:pointer}.ptool .pf2 button::after{content:"";width:7px;height:7px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 3px 4px 0}.ptool .pf2 button[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:-4px}
+.ptool .pdet{grid-column:1/-1;padding-top:8px}.ptool .pdet>p{margin:0 0 8px}.ptool .badges .tag{white-space:normal}.ptool .tool{border:0;padding:0;background:none;box-shadow:none}.ptool .thead h3,.ptool .tico,.ptool .tool>.thead+.badges+p{display:none}.tall{margin:16px 0 0;min-height:44px}@media(min-width:801px){#toolList{max-width:860px}.ptool{grid-template-columns:176px minmax(0,1fr);gap:0 24px}.ptool .pdet{grid-column:2}.ptool .pf2{justify-content:flex-start;gap:32px}}
 #ovText:empty{display:none}
 .route .ds,.road .rd{display:block;font-size:14px;font-weight:400;color:var(--soft)}
 .road details[open] .rd{display:none}
@@ -782,7 +785,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .view .tabq{font:700 24px/30px "Source Sans 3",sans-serif}
 .view:not(#v-start) .small{font-size:15px;line-height:1.5}.view:not(#v-start) .intro{font-size:17px;max-width:62ch}
 .btn,.savebtn,.filters button,.cact a.cmain,.seg,.pmplay{border-radius:8px}.profile{border-radius:8px;font-size:15px}
-.ccard,.rbox,.icard,.prob,.rcard,.fact,.story,.ptool[open],#knowBox,.simport{border-radius:12px}
+.ccard,.rbox,.icard,.prob,.rcard,.fact,.story,#knowBox,.simport{border-radius:12px}
 .ccard,.rbox:not(.next),.prob,.rcard{border-color:transparent;background:var(--card);box-shadow:var(--shadow)}
 .story,.certreq{background:#fff;border:1px solid var(--line)}.fact,.ktest,#knowDlg .kq{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px}
 :is(.note,.pbrief,.watched,.mex,.sendin,.simport,.gives,.mcourse,.rbox.next){background:#fff;border:1px solid var(--line)}
@@ -1119,9 +1122,10 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
     </div>
     <div class="panel" data-sub="tools" hidden>
       <p class="muted intro">Tools and plugins for repetitive work, those for your role first. I have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.</p>
-      <button type="button" class="savebtn ftog" data-ftog="twrap" aria-expanded="false" aria-controls="twrap"></button>
-      <div class="fwrap" id="twrap"><div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div>
-      <div class="filters pf" id="pfilters" role="group" aria-label="Price"></div></div>
+      <div class="filters" id="tquick" role="group" aria-label="Discipline"><button type="button" data-f="arc"></button><button type="button" data-f="str"></button><button type="button" data-f="mep"></button><button type="button" class="ftog" data-ftog="twrap" aria-expanded="false" aria-controls="twrap"></button></div>
+      <div class="fwrap" id="twrap"><div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div></div>
+      <button type="button" class="pftog" data-ftog="pwrap" aria-expanded="false" aria-controls="pwrap"></button>
+      <div class="fwrap" id="pwrap"><div class="filters pf" id="pfilters" role="group" aria-label="Price"></div></div>
       <div id="toolList"></div>
     </div>
     <div class="panel" data-sub="italy" hidden>
@@ -1286,7 +1290,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30zz"></script>
+<script src="app.js?v=2026-12-30zzb"></script>
 <script src="game.js?v=2026-12-30f"></script>
 </body>
 </html>
