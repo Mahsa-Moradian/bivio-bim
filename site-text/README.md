@@ -306,7 +306,8 @@ When I started in building design and construction, I felt a constant fear of mi
 Later, at work, I kept asking myself how to stay up to date and do my job better.
 This site is the guide I wish I'd had. It is free, it shows its sources and it scores each skill, so you can see what is worth your time for your role and goal.
 I hope it saves you time too. If something is wrong or missing, please tell me.
-Share your feedback (2 minutes) LinkedIn
+Share your feedback (2 minutes)
+LinkedIn
 ### How sources are chosen
 For each skill I look for the most authoritative source first:
 - the law text or the standard (ISO, UNI, buildingSMART),
