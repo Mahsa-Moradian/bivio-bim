@@ -122,7 +122,7 @@ The full method, with every rule for goals and levels, is on the site under Refe
 
 1. Open `radar.json`; `inFocus` is near the top, with an `en` part and an `it` part.
 2. In both, write `title` (70 characters at most), `text` (one sentence, 110 at most) and `link` (`ai-revit-dynamo/` for a page of the site, `it/ai-revit-dynamo/` in Italian, or an https address).
-3. Save: the strip on the first page and the card at the top of At work both show it (`renderFocus` in `app.js`); no rebuild is needed. The check stops if a text or a language is missing, or a page does not exist. Without `inFocus` both disappear.
+3. Save: the strip on the first page shows it (`renderFocus` in `app.js`); no rebuild is needed. The check stops if a text or a language is missing, or a page does not exist. Without `inFocus` it disappears.
 
 ## Update (every two weeks, on the 1st and 15th)
 

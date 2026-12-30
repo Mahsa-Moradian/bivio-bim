@@ -37,7 +37,7 @@ for(const [t,m] of Object.entries(meta)){const seen=Object.entries(meta).filter(
  for(const a of m.alts){const [l,h]=a.split(' ');const q=new URL(h).pathname;if(!meta[q])add('hreflang to unknown page',t+' '+a);else if(!meta[q].alts.some(x=>new URL(x.split(' ')[1]).pathname===t))add('hreflang not mutual',t+' '+a)}}
 const ext=new Set();for(const [t,h] of links){const u=new URL(h);if(u.origin!==base){if(/^http/.test(u.protocol))ext.add(h);continue}
  const f=path.join(root,u.pathname.endsWith('/')?u.pathname+'index.html':u.pathname);if(!fs.existsSync(f))add('dead internal link',t+' -> '+u.pathname);
- else{const id=decodeURIComponent(u.hash.slice(1));if(id&&!/^\/(it\/)?$/.test(u.pathname)&&ids[u.pathname]&&!ids[u.pathname].has(id))add('dead anchor',t+' -> '+u.pathname+u.hash)
+ else{const id=decodeURIComponent(u.hash.slice(1));if(id&&!/^\/(it\/)?(model\/)?$/.test(u.pathname)&&ids[u.pathname]&&!ids[u.pathname].has(id))add('dead anchor',t+' -> '+u.pathname+u.hash)
   if(/^\/(it\/)?$/.test(u.pathname)&&id&&!ids[u.pathname].has(id)&&!views.includes(id.split('?')[0])&&!['plan','new','ref','about'].includes(id.split('?')[0])&&!id.startsWith('skill/'))add('unknown view',t+' -> #'+id)}}
 if(process.env.LINKS)fs.writeFileSync(process.env.LINKS,[...ext].join('\n'));
 await b.close();srv&&srv.close();

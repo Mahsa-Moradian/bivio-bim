@@ -24,12 +24,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/","inLanguage":["en","it"],"description":"Free guide for BIM professionals in Italy: which skills to learn next, in what order, and which courses fit.","author":{"@type":"Person","name":"Mahsa Moradian"}}</script>
 <link rel="preload" href="fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="fonts/fonts.css?v=2026-12-30b" rel="stylesheet">
+<link href="fonts/fonts.css?v=2026-12-30c" rel="stylesheet">
 <style>
 :root{color-scheme:only light;
 --bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
 --line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);
---now:light-dark(#1a56a8,#7fb2f5);--later:light-dark(#0b7a75,#5cc8c1);--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
+--now:light-dark(#1a56a8,#7fb2f5);--later:#2f4358;--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
 --on:light-dark(#ffffff,#0b1f2a);--onIgnore:light-dark(#0b1f2a,#ffffff)}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip}
@@ -37,7 +37,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3
 h1,h2,h3{font-family:"Source Sans 3",sans-serif;font-weight:700;line-height:1.2;margin:0}
 h1{font-size:clamp(34px,5vw,52px)}.vhead h1,.view>.wrap>h1{font-size:clamp(24px,3vw,32px);margin-bottom:6px}h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}h3{font-size:18px}
 a{color:var(--accent)}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:var(--mx)}
 .wrap{max-width:1200px;margin:0 auto}
 .alt{background:var(--panel)}
 .muted{color:var(--soft)}.small{font-size:14px}
@@ -58,11 +58,11 @@ select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px soli
 #radar .num{font:700 12px "Source Sans 3",sans-serif;fill:var(--on);pointer-events:none}
 #radar .num.dark{fill:var(--onIgnore)}
 #radar .dot{cursor:pointer}
-#radar .dot:hover circle,#radar .dot:focus-visible circle{stroke:var(--ink);stroke-width:3}
+#radar .dot:focus-visible circle{stroke:var(--ink);stroke-width:3}@media(hover:hover){#radar .dot:hover circle{stroke:var(--ink);stroke-width:3}}
 #radar .dot:focus{outline:none}
 .rkey{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;font-size:14px}
 .rkey button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;min-height:32px;border-bottom:1px solid var(--line)}
-.rkey button:hover .kt{color:var(--accent)}
+@media(hover:hover){.rkey button:hover .kt{color:var(--accent)}}
 .rkey button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .rkey .kn{width:20px;height:20px;border-radius:50%;background:var(--c);color:var(--on);font:700 10px "Source Sans 3",sans-serif;display:grid;place-items:center}
 .rkey .kn.dark{color:var(--onIgnore)}
@@ -135,16 +135,16 @@ details.topic summary::-webkit-details-marker{display:none}
 @media(prefers-reduced-motion:no-preference){.fill{transition:width .4s}}
 
 /* tabs */
-.backto{max-width:calc(1200px + 10vw);margin:0 auto;padding:12px max(5vw,16px) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}.backto a:hover{text-decoration:underline}
+.backto{max-width:calc(1200px + 10vw);margin:0 auto;padding:12px var(--mx) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}
 #refGuides ul{list-style:none;margin:0;padding:0}#refGuides li{padding:10px 0;border-bottom:1px solid var(--line);max-width:75ch}#refGuides a{display:flex;align-items:center;min-height:32px;font-weight:600}#refGuides p{margin:0;color:var(--soft)}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.top .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:calc(1200px + 10vw);margin:0 auto}
+.top .in{display:flex;align-items:center;gap:20px;padding:10px var(--mx);max-width:calc(1200px + 10vw);margin:0 auto}
 .tagline{font-family:"Source Sans 3",sans-serif;font-size:22px;font-weight:600;color:var(--accent);margin:-6px 0 10px}
 .bivio{margin:-12px 0 20px}
 .brand{font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;flex:none;display:inline-flex;align-items:center;gap:8px}.brand img{display:block;border-radius:6px}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .tabs a{flex:none;display:flex;align-items:center;min-height:40px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
-.tabs a:hover{color:var(--accent)}
+@media(hover:hover){.tabs a:hover{color:var(--accent)}}
 .tabs a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--accent);font-weight:600}
 .tabs a:focus-visible,.sub a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .lang{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:18px;overflow:hidden;flex:none}
@@ -155,7 +155,7 @@ details.topic summary::-webkit-details-marker{display:none}
 .vhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 24px;margin-bottom:6px}
 .sub{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);margin:14px 0 22px;scrollbar-width:none}
 .sub a{flex:none;padding:10px 4px;margin-right:14px;color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
-.sub a:hover{color:var(--ink)}
+@media(hover:hover){.sub a:hover{color:var(--ink)}}
 .sub a[aria-current]{color:var(--ink);border-bottom-color:var(--accent)}
 .profile{font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:6px 14px}
 .profile a{font-weight:600}
@@ -182,7 +182,7 @@ details.topic summary::-webkit-details-marker{display:none}
 .story::after{content:"";display:block;clear:both}
 @media(max-width:420px){.story .me{float:none;display:block;margin:12px 0 4px}}
 #newsletter[hidden],#nlPrivacy[hidden]{display:none}
-#usefulBtns button:hover{border-color:var(--accent)}
+@media(hover:hover){#usefulBtns button:hover{border-color:var(--accent)}}
 #usefulBtns button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 main .band{padding-top:clamp(22px,3vw,40px)}
 
@@ -209,7 +209,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .clist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:6px}
 .ccard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px;align-content:start}
 .ccard .cname{font-family:"Source Sans 3",sans-serif;font-weight:600;font-size:18px;line-height:1.25;text-decoration:none;color:var(--ink)}
-.ccard .cname:hover,.ccard .cname:focus-visible{color:var(--accent);text-decoration:underline}
+.ccard .cname:focus-visible{color:var(--accent);text-decoration:underline}@media(hover:hover){.ccard .cname:hover{color:var(--accent);text-decoration:underline}}
 .ccard .prov{font-size:14px;color:var(--soft);margin-top:-6px}
 .cfacts{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0;padding:0;list-style:none}
 .cfacts li{display:inline-flex;align-items:center;gap:6px}
@@ -219,7 +219,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .cfacts li:first-child .small{min-width:0;padding-top:2px}
 .cact a.cmain{background:var(--accent);color:var(--on);padding:7px 14px;min-height:36px;border-radius:999px;text-decoration:none}
 .cact a.cmain .ic{color:currentColor}
-.cact a.cmain:hover{filter:brightness(1.08);text-decoration:underline}
+@media(hover:hover){.cact a.cmain:hover{filter:brightness(1.08);text-decoration:underline}}
 .ccard .savebtn:not([aria-pressed=true]){border-color:var(--line);color:var(--ink)}
 .cfit{font-size:14px;margin:0;display:flex;gap:8px;align-items:flex-start}
 .cfit .ic{color:var(--later);margin-top:3px}
@@ -253,11 +253,10 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .yslist{display:grid;gap:8px;margin-top:6px}
 .ysl{display:flex;gap:8px;align-items:flex-start;font-size:14px;text-decoration:none}
 .ysl .ic{margin-top:3px;flex:none}
-.ysl:hover b,.ysl:focus-visible b{text-decoration:underline}
+.ysl:focus-visible b{text-decoration:underline}@media(hover:hover){.ysl:hover b{text-decoration:underline}}
 .inow h3{display:flex;align-items:center;gap:8px;margin:22px 0 10px}
 .inow .ilist{display:grid;gap:12px}
 .icard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:6px}
-.icard.topic{border-left:4px solid var(--accent);margin:0 0 18px}
 .icard .imeta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;color:var(--soft)}
 .icard .imeta>span:first-child{display:inline-flex;align-items:center;gap:6px}
 .icard h4{margin:0;font-size:17px}
@@ -265,7 +264,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .icard .iwhy{font-size:14px}
 .icard .itags{display:flex;flex-wrap:wrap;gap:6px}
 .icard .itags a{font-size:13px;padding:2px 9px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink)}
-.icard .itags a:hover,.icard .itags a:focus-visible{border-color:var(--accent)}
+.icard .itags a:focus-visible{border-color:var(--accent)}@media(hover:hover){.icard .itags a:hover{border-color:var(--accent)}}
 .icard .isrc{font-size:14px}
 .rcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0 18px;display:grid;gap:8px}
 .rcard{scroll-margin-top:84px}
@@ -294,7 +293,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .kchips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px 12px}
 .kchips button{width:auto;grid-template-columns:none}
 .kchips button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;line-height:1.35;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;min-height:32px;text-align:left}
-.kchips button:hover{border-color:var(--accent)}
+@media(hover:hover){.kchips button:hover{border-color:var(--accent)}}
 .kchips button[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);font-weight:600}
 .kchips .kd{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
 .kchips .kr .ic{width:14px;height:14px;color:var(--accent)}
@@ -352,7 +351,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 #otherSkill p{margin:0}
 .pmhead h2,.pmlv b,.pmlead,#pm-end h3,.pmmsg,.pmbtn,.pmx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Courier New",monospace;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
 .pmbtn{font-size:15px;letter-spacing:0;cursor:pointer;border-radius:0;padding:10px 18px;min-height:44px;border:0;background:#7fb2f5;color:#0b1f2a;box-shadow:inset 0 -5px 0 rgba(0,0,0,.35);transition:none}
-.pmbtn:hover{background:#fff}
+@media(hover:hover){.pmbtn:hover{background:#fff}}
 .pmbtn:active,.pmx:active,.pmpad button:active,.pmpad button.down{transform:translateY(3px);box-shadow:inset 0 -2px 0 rgba(0,0,0,.35)}
 .pmbtn.ghost{background:#17303f;color:#fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,.45),inset 0 0 0 2px #fff}
 .pmbtn.ghost:active{box-shadow:inset 0 -2px 0 rgba(0,0,0,.45),inset 0 0 0 2px #fff}
@@ -420,7 +419,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 @keyframes cf{to{transform:translateY(520px);opacity:.3}}
 @media (prefers-reduced-motion: reduce){.trophy .rays,.tbig,.trophy .pmart,.sp,.cf,#pmDlg.dead .pmboard{animation:none}.sp{opacity:1}}
 #v-about .story{margin-top:0}
-#v-about .story h3{margin:0;font-size:20px}
+#v-about .story h3{margin:0;font-size:20px;scroll-margin-top:84px;outline-offset:4px}
 .vchip{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid var(--accent);color:var(--ink);background:var(--a2);white-space:nowrap}
 .schip{display:inline-flex;align-items:center;gap:5px;font-size:13px;white-space:nowrap}.cchip+.schip{margin-left:4px;align-self:center}.vbeside{display:flex;gap:10px;align-items:flex-start}.vbeside>.ic{flex:none;margin-top:3px}
 .cchip.unknown{background:transparent;border-style:dashed;border-color:var(--soft)}
@@ -429,7 +428,7 @@ main .band{padding-top:clamp(22px,3vw,40px)}
 .cdet p{margin:0 0 6px}
 .ccard{scroll-margin-top:90px}.ccard .inplan,.csame .inplan{background:light-dark(var(--a2),var(--bg))}
 .ccard.flash{outline:3px solid var(--accent);outline-offset:2px}
-.ccard:focus{outline:3px solid var(--accent);outline-offset:2px}
+.ccard:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .step .courses{gap:6px}
 .step .courses .cl{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
 .pbrand{display:inline-flex;align-items:center;font-size:13px;font-weight:600;line-height:1.4;padding:1px 8px 1px 7px;border-radius:6px;border:1px solid var(--line);border-left:4px solid var(--b,var(--soft));background:var(--bg);color:var(--ink);margin-right:6px;white-space:nowrap}
@@ -527,7 +526,7 @@ main .band{padding-top:16px}
 .route .cn{font-size:14px;color:var(--soft)}
 .route ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px}
 .route a{color:var(--ink);font-weight:600;text-decoration:none}
-.route a:hover,.route a:focus-visible{color:var(--accent);text-decoration:underline}
+.route a:focus-visible{color:var(--accent);text-decoration:underline}@media(hover:hover){.route a:hover{color:var(--accent);text-decoration:underline}}
 .route .todo::before{background:var(--panel);border:3px solid var(--accent);z-index:1}
 /* My road: the plan as a route with steps to tick, 24 Dec 2026 */
 #roadMsg:empty,#planMsg:empty,#mineKnown:empty{display:none}
@@ -539,7 +538,7 @@ main .band{padding-top:16px}
 .road details{border:1px solid var(--line);border-radius:12px;padding:0 14px}
 .road summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 0;cursor:pointer;list-style:none}
 .road summary::-webkit-details-marker{display:none}
-.road summary:hover .rn{color:var(--accent)}
+@media(hover:hover){.road summary:hover .rn{color:var(--accent)}}
 :is(.road,.ptool) .chev{flex:none;width:9px;height:9px;margin:0 3px 4px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}:is(.road details,.ptool)[open]>summary .chev{transform:rotate(225deg);margin-bottom:-4px}
 .road .rn{font-weight:600}.road .cn{flex:none;display:inline-flex;align-items:center;gap:5px}.road .cn .ic,.route .cn .ic{color:var(--accent)}
 .road details>p{margin:0 0 4px}
@@ -593,7 +592,7 @@ main .band{padding-top:16px}
 #knowBox label{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;cursor:pointer}#knowBox input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--accent)}#knowBox label b,#knowBox label span span{display:block}#knowBox label span span{font-size:14px;color:var(--soft)}
 #knowBox .btn{border:0;font:inherit;font-weight:600;cursor:pointer}#knowMsg{margin:0 0 10px}#knowMsg:empty{display:none}
 /* phones: the next step comes before the long list */
-@media(max-width:820px){.roadgrid{display:flex;flex-direction:column;align-items:stretch;gap:0}.roadgrid>div{display:contents}.roadgrid>div>*{order:3}#sumTitle,#knowBox,#paceBox,#sumText,#roadBar{order:1}#roadNext{order:2;margin:14px 0 0}#roadKeep{margin-top:20px}}
+@media(max-width:820px){.roadgrid{display:flex;flex-direction:column;align-items:stretch;gap:0}.roadgrid>div{display:contents}.roadgrid>div>*{order:3}#sumTitle,#knowBox,#paceBox,#sumText,#roadBar,#startNew{order:1}#roadNext{order:2;margin:14px 0 0}#roadKeep{margin-top:20px}}
 /* simpler My plan: other views under "More detail", one course per skill, a short meaning under each skill, 25 Dec 2026 */
 .starthere{display:block;width:max-content;font:600 14px "Source Sans 3",sans-serif;color:var(--accent);margin-bottom:2px}
 .cinfo{margin-top:26px}.plist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.plist b{font-weight:600}#certMine .rbox{max-width:720px}#certMine h3{margin:0}
@@ -614,108 +613,126 @@ main .band{padding-top:16px}
 @media(max-width:820px){:is(#courseList,#videoList).byskill{grid-template-columns:minmax(0,1fr)}#roadNews{margin:14px 0 0}}
 /* what changed for a returning visitor, 25 Dec 2026 */
 .since{border:1px solid var(--accent);border-radius:14px;padding:18px 20px;margin:0 0 22px}.since ul{list-style:none;margin:10px 0 0;padding:0}
-.since li{border-top:1px solid var(--line)}.since details{padding:10px 0}.since summary{cursor:pointer;font-weight:600}.since summary:hover{color:var(--accent)}
+.since li{border-top:1px solid var(--line)}.since details{padding:10px 0}.since summary{cursor:pointer;font-weight:600}@media(hover:hover){.since summary:hover{color:var(--accent)}}
 .since .sm2{display:block;font-size:14px;font-weight:400;color:var(--soft);padding-left:18px}.since li p{margin:6px 0 0;padding-left:18px;font-size:14px;max-width:80ch}
 .since>p{margin:10px 0 0}#roadNext{margin-top:16px}#mineEnd,#planNews{margin-top:18px}.mlinks{margin-top:14px}#sinceMore .since{margin:12px 0 0}
 .std li>p{padding-left:0;margin:10px 0}
 #topList details.why,#topList details.why[open]{border:0;padding:0;margin:0 0 10px;background:none}#topList details.why summary{list-style:none;display:block;padding:0;min-height:0}#topList details.why p{padding:0}
-.snew{margin:10px 0 4px;padding:10px 14px;border-radius:10px;background:#fff}
+.snew{margin:0;font-size:15px;line-height:22px;color:var(--soft)}.snew a{display:inline-flex;align-items:center;min-height:44px}@media(max-width:700px){.snew .sd{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 .certreq{margin:0;padding:10px 12px;border-left:4px solid var(--accent,#1a56a8);background:var(--a2);font-size:14px}
 /* phones: small links that open something are at least 32 px high */
 .crank>summary,.cdet>summary,#topList details.why summary{padding-block:5px}.linkbtn{padding-block:5px}
 /* ---------- first page and footer, final round, 29 Dec 2026: white, navy text, thin lines; light blue only on small things you can tap; light theme only ---------- */
-:root{--text:#0b1f2a;--field:#5a6775;--card:#fff;--rail:#a9c4ee;--btn2:#e2eaf6;--btn2t:#0b1f2a;--shadow:0 0 0 1px var(--line);--f1:18px;--h1:27px;--f0:16px;--h0:24px;--mv:cubic-bezier(.3,.7,.2,1)}
+:root{--text:#0b1f2a;--field:#75869b;--card:#fff;--rail:#a9c4ee;--btn2:#e9f0fa;--btn2t:#0b1f2a;--shadow:0 0 0 1px var(--line);--f2:26px;--h2:34px;--f1:20px;--h1:30px;--f0:16px;--h0:24px;--fs:16px;--hs:24px;--gap:32px;--mx:max(5vw,20px);--mv:cubic-bezier(.3,.7,.2,1)}
 .top{background:var(--bg)}.top .in{min-height:64px}.brand{font-size:21px;gap:10px}.lang{border:0;border-radius:0;gap:4px}.lang button{font-size:17px;font-weight:500;min-width:36px;padding:0 6px}.lang button[aria-pressed=true]{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -3px 0 var(--accent)}
 .btn{background:var(--ink)}
 :is(#v-start,#madeby,footer){color:var(--text);font-size:var(--f1);line-height:var(--h1)}
-:where(#v-start,#madeby,footer) :is(h1,h2,h3){color:var(--ink);font-weight:650;margin:0}
+:where(#v-start,#madeby,footer) :is(h1,h2,h3){color:var(--ink);font-weight:650;margin:0}#v-start :is(.focus,.b3) h2,#madeby h2{font-size:var(--f2);line-height:var(--h2);font-weight:650}
 :where(#v-start,#madeby,footer) :is(p,ul){margin:0}
 :is(#v-start,#madeby,footer) a:not(.btn,.btn2){color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px}
-#v-start,#madeby,footer{padding-inline:max(5vw,20px)}#v-start>.hero>.wrap,#v-start>.wrap,#madeby>.wrap,footer .wrap{max-width:1200px}
-.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:8px;background:var(--btn2);color:var(--btn2t);font:600 17px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}.btn2:hover{text-decoration:underline}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#v-start,#madeby,footer{padding-inline:var(--mx)}#v-start>.hero>.wrap,#v-start>.wrap,#madeby>.wrap,footer .wrap{max-width:1200px}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:12px;background:var(--btn2);color:var(--btn2t);font:600 17px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}@media(hover:hover){.btn2:hover{text-decoration:underline}}.btn2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .btn2.go{background:var(--ink);color:#fff}
 svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]>summary svg.dn{transform:rotate(180deg)}
 /* the form and the building */
-.hero{display:block;padding:44px 0 32px}.hero>.wrap{display:grid;grid-template-columns:minmax(0,500px) minmax(0,560px);justify-content:space-between;gap:40px;align-items:center}
-#v-start h1{font-size:46px;line-height:52px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:14px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
-.pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;padding:0;border:0;background:none}.pick>*{grid-column:1/-1}.pick.three :is(#levelW,#sysW),.pick.sys2 :is(#levelW,#sysW){grid-column:auto}.pick p{margin:0}
-.pick label:not(.chk){position:relative;display:block}.pick label:not(.chk)>span{position:absolute;left:17px;top:7px;font-size:15px;line-height:20px;font-weight:400;color:var(--soft);pointer-events:none}
-.pick select{width:100%;height:60px;padding:24px 38px 5px 16px;border:1px solid var(--field);border-radius:10px;background-color:#fff;background-position:right 16px center;font-size:var(--f1);line-height:26px;font-weight:600;color:var(--ink)}
+.hero{display:block;padding:var(--gap) 0}.hero>.wrap{display:grid;grid-template-columns:minmax(0,560px) minmax(0,480px);justify-content:space-between;gap:48px;align-items:start}
+#v-start h1{font-size:48px;line-height:56px;margin-top:-10px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:24px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0;padding:0;border:0;background:none}.pick>*{grid-column:1/-1}.pick.three :is(#levelW,#sysW),.pick.sys2 :is(#levelW,#sysW){grid-column:auto}.pick p{margin:0}
+.pick label:not(.chk){position:relative;display:block}.pick label:not(.chk)>span{position:absolute;left:17px;top:6px;font-size:var(--fs);line-height:20px;font-weight:400;color:var(--soft);pointer-events:none}
+.pick label.chosen::after{content:'';position:absolute;left:10px;right:10px;bottom:0;height:2px;border-radius:1px;background:#B9602B;opacity:0;transform-origin:0 50%;pointer-events:none}
+.pick select{width:100%;height:60px;padding:25px 38px 3px 16px;border:1px solid var(--field);border-radius:12px;background-color:#fff;background-position:right 16px center;font-size:var(--f1);line-height:26px;font-weight:600;color:var(--ink)}
 .pick .chk{display:flex;align-items:center;gap:12px;min-height:44px;font-size:var(--f1);font-weight:600}.pick .chk[hidden]{display:none}.pick .chk input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--ink)}
-.pick .go .btn{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:10px;font-size:20px;font-weight:650}
+.pick .go .btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:12px;font-size:var(--f1);font-weight:650}
 .pick .small{font-size:var(--f0);line-height:var(--h0)}
 /* three layers of one building; app.js opens them */
-.bld{position:relative;--sc:.8;--gap:.32;--tx:11%;cursor:pointer;touch-action:manipulation;transition:height .45s var(--mv)}
+.bld{position:relative;--sc:.68;--gap:.3;--tx:14%;cursor:pointer;touch-action:manipulation;transition:height .45s var(--mv)}
 .bld .box{position:absolute;left:0;top:0;width:100%;aspect-ratio:1915/1204;transition:top .45s var(--mv)}.bld:not([style]){height:auto}.bld:not([style]) .box{position:relative}
 .bld img{position:absolute;inset:0;width:100%;height:100%}.bld .ly{opacity:0;transform-origin:50% 0;transition:transform .45s var(--mv),opacity .2s .25s}.bld .full{transition:opacity .2s .2s}.bld .ly:not([src]){visibility:hidden}
-.xo .full{opacity:0!important}.xo .ly{opacity:1!important;transform:translate(var(--tx),calc(var(--i)*var(--gap)*var(--sc)*100%)) scale(var(--sc));transition-delay:0s!important}.ly.mep{--i:0}.ly.str{--i:1}.ly.arc{--i:2}.xo.pk .ly:not(.sel){opacity:.2!important}
-.ld{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.ld path{fill:none;stroke:var(--soft);stroke-width:1;opacity:0}.xo .ld path{opacity:.8}.xo.pk .ld g:not(.sel) path{opacity:.25}
-.lb{position:absolute;left:0;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:650 var(--f0)/var(--h0) "Source Sans 3",sans-serif;cursor:pointer;visibility:hidden;opacity:0}.xo .lb{visibility:visible;opacity:1;transition:opacity .2s .25s}.xo.pk .lb:not(.sel){opacity:.75}
-.lay{position:absolute;right:0;bottom:0;width:44px;height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--btn2);color:var(--ink);cursor:pointer}.xo .lay{background:var(--ink);color:#fff}
-.b3d{margin:6px 0 0!important}.b3d+.bcap{margin-top:0!important}
-.bcap{margin-top:12px!important;font-size:14px;line-height:20px;color:var(--soft);text-wrap:balance}.bcap a{white-space:nowrap;color:inherit}
+.xo .full{opacity:0!important}.xo .ly{opacity:1!important;transform:translate(var(--tx),calc(var(--i)*var(--gap)*var(--sc)*100%)) scale(var(--sc));transition-delay:0s!important}.ly.mep{--i:0}.wait .ly.mep{--i:2}.ly.str{--i:2}.ly.arc{--i:3}.xo.pk .ly:not(.sel){opacity:.2!important}
+.ld{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.ld path{fill:none;stroke:#b9c8d8;stroke-width:1;opacity:0}.xo .ld path{opacity:.8}.xo.pk .ld g:not(.sel) path{opacity:.25}
+.lb{position:absolute;left:0;min-height:44px;padding:0;border:0;background:none;color:#fff;font:650 var(--f0)/var(--h0) "Source Sans 3",sans-serif;cursor:pointer;visibility:hidden;opacity:0}.xo .lb{visibility:visible;opacity:1;transition:opacity .2s .25s}.xo.pk .lb:not(.sel){opacity:.75}
+.lay{position:absolute;right:0;bottom:0;width:44px;height:44px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:#0b1f2a;box-shadow:inset 0 0 0 1px #5f7a94;color:#fff;cursor:pointer}.xo .lay{background:#fff;color:var(--ink)}
+/* the 3D panel: like a framed drawing, navy, with a faint drawing grid and a soft shadow under the building. The picture and the button open the model page; app.js plays the short movement (.tn) once */
+.b3{max-width:1200px;margin:0 auto var(--gap);padding:48px;border-radius:12px;background:#0b1f2a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M.5 32V.5H32' fill='none' stroke='%23fff' stroke-opacity='.055'/%3E%3C/svg%3E") 50% 50%;color:#fff}
+.b3>.wrap{display:grid;grid-template:1fr auto auto auto 1fr/minmax(0,1fr) minmax(0,720px);column-gap:48px}.b3>.wrap>*{grid-column:1}#v-start .b3 h2{color:#fff;align-self:end;font-size:var(--f1);line-height:var(--h1);font-weight:600}.b3 .bld{grid-area:1/2/6/3;align-self:center}
+.b3d{position:absolute;inset:0;border-radius:12px}.xo .b3d{display:none}
+.bgo{margin:24px 0 0!important}.bgo .btn2{min-height:44px;padding:0 20px;background:#fff;color:#0b1f2a;font-size:var(--f0);font-weight:600}.b3 :focus-visible{outline-color:#fff!important}
+.btip{margin:24px 0 0!important;font-size:var(--fs);line-height:var(--hs);color:#b9c8d8}
+.bld .tn{position:absolute;inset:0;transition:opacity .2s}.bld .frame{transform:translateY(-11%)}.bld .mep:not(.ly){transform:translateY(-33%)}.bld .tn .beam{inset:auto;left:45.59%;top:56.28%;width:6.79%;height:7.81%}.sep .full,.xo .tn,.xo .shd{opacity:0}.bld .shd{inset:auto;left:-9.62%;top:-9.17%;width:119.23%;height:124.46%;max-width:none;transition:opacity .2s}
+@media(min-width:1001px){#v-start .b3 h2{font-size:var(--f2);line-height:var(--h2)}.bgo .btn2{min-height:52px;padding:0 24px;font-size:var(--f1)}.btip{font-size:18px;line-height:28px}.pick{row-gap:8px}}
+.tg{position:absolute;inset:0;opacity:0}.tg i{position:absolute;left:48.9%;top:62%;height:10.5%;border-left:1.5px solid var(--accent)}
+.tag{position:absolute;left:48.9%;top:72%;transform:translateX(-50%);padding:5px 11px;border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:12px;background:rgba(255,255,255,.94);box-shadow:0 4px 18px rgba(11,31,42,.12);color:var(--ink);font-size:var(--fs);line-height:20px;font-weight:650;white-space:nowrap}
+.bcap{margin-top:4px!important;font-size:var(--fs);line-height:var(--hs);color:#b9c8d8;text-wrap:balance}#v-start .bcap a{white-space:nowrap;color:inherit}
 :is(.lb,.lay,.row button,.o>button,.kt button,.go3,.fbk):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* a returning visitor: the way back to the list. A new visitor sees this block only without JavaScript, as an example plan */
-.glance{display:none}.glance.mine{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 32px;margin-bottom:20px;padding:16px 0;border-block:1px solid var(--line)}.glance.mine .tlw,.glance.mine #startFirst{display:none}.glance h2{font-size:21px;line-height:30px}.sprof{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.sprof:empty{display:none}
-#v-start .snew{margin:0 0 16px;padding:0;border-radius:0;background:none;font-size:14px;line-height:20px;color:var(--soft)}#v-start .snew a{display:inline-flex;align-items:center;min-height:44px}.glance.mine:has(+.snew:not([hidden])){margin-bottom:0;padding-bottom:4px;border-bottom:0}.glance.mine+.snew{border-bottom:1px solid var(--line)}@media(max-width:700px){.glance.mine{margin-top:14px}.snew .sd{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
-.tl{list-style:none;margin:20px 0!important;padding:0}.st{padding:0 0 16px}.st .no{display:none}.st h3{font-size:21px;line-height:30px}.st .ptime,.sk .d,.sk .n{display:block;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.sk{margin-top:8px}.sk>a{font-weight:600}
+.glance{display:none}.glance.mine{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;margin-bottom:var(--gap)}.glance.mine .tlw,.glance.mine #startFirst{display:none}.glance h2{font-size:var(--f2);line-height:var(--h2)}.sprof{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.sprof:empty{display:none}
+.tl{list-style:none;margin:20px 0!important;padding:0}.st{padding:0 0 16px}.st .no{display:none}.st h3{font-size:var(--f1);line-height:var(--h1)}.st .ptime,.sk .d,.sk .n{display:block;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.sk{margin-top:8px}.sk>a{font-weight:600}
 /* certificates, courses, tools: one row, each opens below */
 .li{width:44px;height:44px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.5}.li .h{stroke:#b9602b}
-.topics button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}.row{display:flex;gap:12px 20px;margin-left:-14px}.row button{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 18px 10px 14px;border-radius:10px;font-weight:650;white-space:nowrap}
-:is(.row button,.o>button)[aria-expanded=true]{background:var(--btn2)}
+.topics button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px;margin:-10px auto}.row button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:10px 0;border-radius:12px;font-weight:650;white-space:nowrap}
+@media(hover:hover){:is(.row button,.o>button)[aria-expanded=true]{background:var(--btn2)}}
 .fold2{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--mv)}.fold2>div{overflow:hidden;visibility:hidden}.op>.fold2,.fold2.op{grid-template-rows:1fr}.op>.fold2>div,.fold2.op>div{visibility:visible}
 .tp>div>:nth-child(2){padding-top:16px}.tp p{color:var(--soft)}.ops{display:grid;grid-template-columns:repeat(4,1fr);gap:0 10px;margin:10px 0 0}.o{display:contents}
-.o>button{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;align-content:start;padding:14px;border-radius:10px}.o .li{width:36px;height:36px}.o b{font-weight:650}.o>button>small{grid-column:1/-1;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.o>button>svg:last-of-type{transition:transform .3s}.o.op>button>svg:last-of-type{transform:rotate(180deg)}.o>.fold2{grid-column:1/-1;grid-row:2}
+.o>button{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;align-content:start;padding:14px;border-radius:12px}.o .li{width:36px;height:36px}.o b{font-weight:650}.o>button>small{grid-column:1/-1;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}.o>button>svg:last-of-type{transition:transform .3s}.o.op>button>svg:last-of-type{transform:rotate(180deg)}.o>.fold2{grid-column:1/-1;grid-row:2}
 .lk{list-style:none;padding:12px 14px 0;columns:2;column-gap:44px}.lk li{break-inside:avoid}.lk a{display:grid;grid-template-columns:1fr 20px;gap:2px 14px;align-items:center;min-height:48px;padding:9px 0;text-decoration:none;font-weight:650;line-height:24px}.lk small{grid-column:1;font-weight:400;font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
 :is(.lk,.tmore,.go3) svg{width:20px;height:20px;flex:none}.lk svg{grid-column:2;grid-row:1/span 2}#tp1 .lk{padding-inline:0}
 .tmore{display:flex;flex-wrap:wrap;gap:0 26px;padding:8px 0}.tmore a,.go3{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:650;text-decoration:none!important}
-.kt{display:flex;width:max-content;max-width:100%;margin:12px 0 10px;gap:4px;padding:4px!important;border:1px solid var(--line);border-radius:12px}.kt button{min-height:44px;padding:0 18px;border-radius:8px;font-weight:600}.kt [aria-pressed=true]{background:var(--btn2)}.kh{display:none}
+.kt{display:flex;width:max-content;max-width:100%;margin:12px 0 10px;gap:4px;padding:4px!important;border:1px solid var(--line);border-radius:12px}.kt button{min-height:44px;padding:0 18px;border-radius:12px;font-weight:600}.kt [aria-pressed=true]{background:var(--btn2)}.kh{display:none}
 .tls{list-style:none;padding:0}.tls li{display:grid;grid-template-columns:250px 1fr auto;gap:2px 24px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}.tls b{font-weight:650}.tls span{color:var(--soft)}.tls em{font-style:normal;font-weight:600;font-size:var(--f0)}.tkd+p{margin-top:10px}
+/* focus ring: only for people who use the keyboard (class "ptr" is taken off by the first key, see app.js), never on a heading that a script focused */
+.ptr :focus,:is(h1,h2,h3)[tabindex="-1"]:focus{outline:none!important}
+.bld img{pointer-events:none}
 /* "In focus": one topic at a time */
-.focus{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 60px;margin-top:22px;padding:22px 0;border-block:1px solid var(--line)}.focus[hidden]{display:none}.focus .fl{display:block;font-size:var(--f1);line-height:var(--h1);font-weight:600;color:#1d3c63}.focus h2{font-size:21px;line-height:30px;margin-bottom:2px}.focus p{color:var(--soft)}.focus .btn{color:#fff;min-height:48px;display:inline-flex;align-items:center}
+.focus{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 60px;margin-top:var(--gap)}.focus[hidden]{display:none}.focus .fl{display:block;font-size:var(--f0);line-height:var(--h0);font-weight:600;color:var(--accent)}.focus h2{margin:4px 0}.focus p{color:var(--soft)}.focus .btn{color:#fff;min-height:48px;display:inline-flex;align-items:center}
 /* who makes it, newsletter, game */
 :is(.onlystart,#newsletter,#game)[hidden]{display:none!important}
-.meintro{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:0 18px;align-items:center;margin:16px 0}.meintro img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}.meintro p{font-size:var(--f0);line-height:var(--h0)}
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:20px}.duo:not(:has(>:not([hidden]))){display:none}#madeby:not(:has(.meintro:not([hidden]))) .duo{margin-top:24px}
-.duo>*{border:1px solid var(--line);border-radius:12px;padding:12px 20px}#madeby h2{font-size:18px;line-height:26px}.duo p{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
+.byline{display:flex;align-items:center;gap:16px;margin:0 0 var(--gap)}.byline[hidden]{display:none}.byline img{flex:none;border-radius:50%}.byline p{text-wrap:pretty}@media(max-width:700px){.byline{align-items:flex-start}.byline img{margin-top:3px}}.byline a{padding-block:12px;white-space:nowrap}
+.mecard{display:flex;align-items:flex-start;gap:16px;max-width:72ch;margin:0 0 24px}.mecard img{flex:none;width:72px;height:72px;margin-top:4px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}.mecard p{margin:0;font-size:17px;line-height:26px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-block:var(--gap)}.duo:not(:has(>:not([hidden]))){display:none}
+.duo>*{border:1px solid var(--line);border-radius:12px}.duo p{font-size:var(--f0);line-height:var(--h0);color:var(--soft)}
 .nlcard{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;gap:0 12px}#nlText{display:contents}.nlh{grid-column:1/-1;display:flex;align-items:center;gap:10px}.nlh .li{width:32px;height:32px;margin-left:-4px}.nlcard #nlGo{grid-area:2/2;z-index:1}.nlcard .btn2,.promocard .btn2{min-height:44px;padding:0 18px;font-size:var(--f0)}
 .nlmore{grid-area:2/1/3/3;font-size:var(--f0);line-height:var(--h0)}.nlmore>summary{max-width:calc(100% - 104px)}:is(.nlmore,footer details)>summary{display:flex;align-items:center;gap:8px;width:fit-content;min-height:44px;font-weight:600;cursor:pointer;list-style:none}:is(.nlmore,footer details)>summary::-webkit-details-marker{display:none}.nlmore p{padding-top:8px}
-.promocard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;height:100%;align-items:center;justify-content:start}.promocard .pmart{width:132px;height:60px;margin:0}#game #pmCardP{font-size:15px;line-height:20px}
-#game .pmtag{font-weight:600;color:#1d3c63}
+.promocard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;height:100%;align-items:center;justify-content:start}.promocard .pmart{width:132px;height:60px;margin:0}
+#game .pmtag{font-weight:600;color:var(--accent)}
 /* footer: feedback, then guides and facts about the site */
-#foot{padding:0;font-size:var(--f0);line-height:var(--h0)}.fa{border-top:1px solid var(--line);padding:8px max(5vw,20px)}#useful{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#useful h3{font-size:var(--f0);line-height:var(--h0);margin-right:8px}#usefulBtns{display:flex;gap:8px;margin:0}#usefulBtns[hidden]{display:none}
-#usefulBtns button,footer .fbk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--btn2);color:var(--ink);font:600 var(--f0) "Source Sans 3",sans-serif;text-decoration:none!important;cursor:pointer}.th{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5}[data-v=no] .th{transform:rotate(180deg)}
-.fb{box-sizing:content-box;display:grid;grid-template-columns:1fr 1fr;gap:0 64px;padding:6px max(5vw,20px) 24px;position:relative}.fb::before{content:"";position:absolute;top:0;left:50%;width:100vw;transform:translateX(-50%);border-top:1px solid var(--line)}footer{overflow-x:clip}
-.fguides{list-style:none;padding:0 0 8px;columns:2;column-gap:24px}.fguides a{display:inline-flex;align-items:center;min-height:44px}.fb>div:first-child{display:flex;flex-wrap:wrap;gap:0 28px;align-content:start}.fb details[open],.flinks{flex:1 0 100%}.hiw ul{padding:0 0 10px 20px;display:grid;gap:8px}.flinks{display:flex;flex-wrap:wrap;gap:0 24px}.flinks a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.trust,.credit{color:var(--soft)}.trust{padding-top:10px}.fb>div:last-child{font-size:14px;line-height:20px}.fcred>summary{font-weight:400;color:var(--soft)}
+#foot{padding:0;font-size:var(--f0);line-height:var(--h0)}.fa{border-top:1px solid var(--line);padding:8px var(--mx)}#useful{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#useful h3{font-size:var(--f0);line-height:var(--h0);margin-right:8px}#usefulBtns{display:flex;gap:8px;margin:0}#usefulBtns[hidden]{display:none}
+#usefulBtns button,footer .fbk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:600 var(--f0) "Source Sans 3",sans-serif;text-decoration:none!important;cursor:pointer}
+.fb{box-sizing:content-box;display:grid;grid-template-columns:1fr 1fr;gap:0 64px;padding:6px var(--mx) 24px;position:relative}footer{overflow-x:clip}
+.fguides{list-style:none;padding:0 0 8px;columns:2;column-gap:24px}.fguides a{display:inline-flex;align-items:center;min-height:44px}.fb>div:first-child{display:flex;flex-wrap:wrap;gap:0 28px;align-content:start}.fb details[open],.flinks{flex:1 0 100%}.hiw ul{padding:0 0 10px 20px;display:grid;gap:8px}.flinks{display:flex;flex-wrap:wrap;gap:0 24px}.flinks a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}.trust,.credit{color:var(--soft)}.trust{padding-top:10px}.fb>div:last-child{font-size:var(--fs);line-height:var(--hs)}.fcred>summary{font-weight:400;color:var(--soft)}
 /* lower part: every button on the same left edge as the text above it; only Subscribe is filled. The two boxes reach a little past the text column so that their content keeps that edge */
-.focus .btn,.promocard .btn2{justify-self:start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--ink);font-size:var(--f0);font-weight:600}.focus .btn:hover,.promocard .btn2:hover{background:#e2eaf6}
-.focus{grid-template-columns:minmax(0,1fr);gap:10px}
-.meintro{grid-template-columns:64px minmax(0,1fr);align-items:start}.meintro img{grid-row:1/3;margin-top:5px}.meintro .go3{grid-column:2;justify-self:start}
-.duo{margin-inline:-21px}.duo>*{padding:12px 20px}
-.nlcard{align-content:start}.nlh{grid-column:1/-1}.nlcard #nlGo{grid-area:2/1;margin:0}.nlcard .btn2{min-width:104px}.nlmore{grid-area:2/1/3/3}.nlmore>summary{margin-left:120px;max-width:none}
-.promocard{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}.promocard>div{grid-area:1/1}.promocard .btn2{grid-area:2/1}.promocard .pmart{grid-area:1/2/3/3;align-self:center;width:176px;height:80px}
-.nlcard{grid-template-rows:1fr auto;row-gap:4px}.nlh{align-self:start}.promocard>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}#pmCardP{flex-basis:100%}
-/* phone: the two boxes are twins: title line, then the button on the left and its detail on the right, on one centre line */
-@media(max-width:700px){#madeby .duo{margin-inline:0;gap:16px}#madeby .duo>*{padding:12px 16px}#madeby .nlcard,#madeby .promocard{grid-template:28px 44px/112px minmax(0,1fr);gap:8px 12px;height:auto}#madeby .nlcard{grid-template-rows:28px auto}#madeby .nlh,#madeby .promocard>div{grid-area:1/1/2/3;align-self:center}#madeby .btn2{width:112px;min-width:0;padding:0}#madeby .nlmore>summary{margin-left:auto}#game .pmart{grid-area:2/2;justify-self:end;width:88px;height:40px}}
+.focus .btn,.promocard .btn2{justify-self:start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:12px;background:#fff;color:var(--ink);font-size:var(--f0);font-weight:600}@media(hover:hover){.focus .btn:hover,.promocard .btn2:hover{background:var(--btn2)}}
+.focus{grid-template-columns:minmax(0,1fr);gap:8px}
+/* newsletter and game are twins: a title line, then the button on the left and its detail on the right, on one centre line */
+.duo>*{padding:16px}#madeby :is(.nlcard,.promocard){display:grid;grid-template:var(--h2) auto/112px minmax(0,1fr) auto;gap:8px 16px;height:auto;align-items:center;align-content:start;justify-content:stretch}
+#madeby :is(.nlh,.promocard>div){grid-area:1/1/2/4;display:flex;align-items:baseline;gap:8px}#madeby .nlcard .nlh{align-items:center}
+#madeby :is(#nlGo,.promocard .btn2){grid-area:2/1/3/2;align-self:start;margin:0}#madeby .btn2{width:112px;min-height:44px;padding:0;font-size:var(--f0)}
+#madeby .nlmore{grid-area:2/1/3/4}#madeby .nlmore>summary{margin-left:auto;max-width:none}
+#madeby #pmCardP{grid-area:2/2/3/3}#madeby .pmart{grid-area:2/3/3/4;width:88px;height:40px;margin:0}
 /* everything you can tap is at least 44 px high: links inside a text get the room without moving the lines */
 .top .brand{min-height:44px}.lang button{min-height:44px;min-width:44px}.tabs a{min-height:44px;min-width:44px;justify-content:center}
 :is(.lead,.bcap,.nlmore p,.hiw li,.credit,#startSum,#usefulThanks) a{padding-block:12px}
-@media(max-width:1000px){.hero>.wrap{gap:28px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}}
-@media(max-width:700px){:root{--f1:17px;--h1:26px;--f0:15px;--h0:22px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
-.hero{padding:14px 0 6px}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:24px}#topics{margin-top:10px;padding-top:5px;border-top:1px solid var(--line)}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
-.pick{gap:8px;margin-top:14px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:54px}
-.bld{--sc:.78;--gap:.33;--tx:13%}
-.row{justify-content:space-between;gap:0;margin:0 -10px}.row button{flex-direction:column;gap:6px;min-height:0;padding:10px;font-size:15px;line-height:22px}.li{width:40px;height:40px}
+@media(max-width:1000px){.hero>.wrap{gap:32px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px;margin-top:-9px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}.b3>.wrap{grid-template:none/minmax(0,1fr)}.b3 .bld{grid-area:auto;margin-top:48px}}
+@media(max-width:700px){:root{--f2:22px;--h2:30px;--f1:16px;--h1:24px;--f0:16px;--h0:24px;--fs:14px;--hs:20px;--mx:24px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
+.hero{padding:16px 0 var(--gap)}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:16px}#v-start h1{font-size:30px;line-height:35px;margin-top:0}#v-start .lead{margin-top:8px}
+.pick{gap:8px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:56px;font-size:var(--f2)}
+.b3{padding:24px 20px}.b3 .bld{--sc:.68;--gap:.31;--tx:14%;margin:40px -12px 0}.b3 .lay{right:12px}.b3 .lb{left:12px;font-size:var(--fs)}.bgo{margin-top:16px!important}.btip{margin-top:16px!important}
+.row{width:clamp(264px,150% - 194px,100%);margin-block:-8px}.row button{flex-direction:column;justify-content:flex-start;gap:4px;min-height:0;padding:8px 0;text-align:center!important;font-size:var(--fs);line-height:24px}.li{width:40px;height:40px}
 .ops{grid-template-columns:1fr;gap:2px;margin:8px -8px 0}.o{display:block}.o>button{width:100%;padding:12px 10px;gap:0 14px;grid-template-columns:32px 1fr auto}.o>button>.li{grid-row:1/span 2}.o>button>svg:last-of-type{grid-column:3;grid-row:1/span 2}.o>button>small{grid-column:2}.lk{columns:1;padding:4px 10px 12px 56px}#tp1 .lk{padding:4px 0 8px}
-.kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:15px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
-.focus{grid-template-columns:minmax(0,1fr);margin-top:12px;padding:18px 0}.focus .btn{justify-self:start}.focus h2{font-size:20px;line-height:27px}#madeby h2{font-size:17px;line-height:24px}
-.meintro{gap:0 8px;margin:14px 0 16px;padding-bottom:6px;border-bottom:1px solid var(--line);grid-template-columns:56px minmax(0,1fr)}.meintro img{width:56px;height:56px;margin-top:4px}.meintro p{font-size:14px;line-height:20px;letter-spacing:-.015em;text-wrap:wrap}.meintro img{grid-row:1/3}.meintro .go3{grid-column:2;justify-self:start}.duo{gap:8px;margin-bottom:12px}.duo>*{padding:8px 14px}
-.promocard{gap:12px}.promocard .pmart{width:88px;height:40px}#pmCardP{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 11px;gap:7px}.fguides{column-gap:16px}.flinks{gap:0 12px;font-size:14px}.fb{padding-block:0 20px}.trust{padding-top:6px}
+.kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:14px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
+#pmCardP{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 14px;min-width:48px;justify-content:center}.fguides{column-gap:16px}.flinks{gap:0 12px;font-size:14px}.fb{padding-block:0 20px}.trust{padding-top:6px}
 .top{top:-44px}.top .in{padding-block:0;row-gap:0}.top .brand,.top .lang{height:44px}}
+@media(max-width:389px){:root{--f2:20px;--h2:28px}#madeby .nlh .li{display:none}}@media(max-width:359px){:root{--f2:18px;--mx:20px}.b3 .bld{--tx:16%;--sc:.66}#madeby .btn2,.nlmore{font-size:14px}#madeby .btn2{width:88px}#madeby :is(.nlcard,.promocard){grid-template-columns:88px minmax(0,1fr) auto;column-gap:8px}}
+/* the page is white; only the footer is a cool light grey with a thin line on top */
+#foot{background:#f4f6f9}.fa{padding-top:var(--gap)}
 /* motion: short, and only as an answer to a tap or once on arrival; nothing with "reduce motion" */
 @media(prefers-reduced-motion:no-preference){.rv{opacity:0}.rv.in{opacity:1;transition:opacity .4s ease-out}
-:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,#usefulBtns button){transition:transform .2s ease-out,background-color .2s}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,#usefulBtns button):active{transform:scale(.975)}}
+:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button){transition:transform .12s ease-out,background-color .2s}:is(.btn,.btn2,.lay,.row button,.o>button,.kt button,.go3,.fbk,.linkbtn,#usefulBtns button):active{transform:scale(.98)}
+/* a field that was just chosen: a thin line draws in. An icon that was tapped: its lines draw once. A watched course: the tick draws, then the next course slides in. Nothing waits for these */
+.pick label.chosen::after{animation:line1 1.4s ease-out}@keyframes line1{0%{opacity:1;transform:scaleX(0)}14%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:none}}
+.li.draw path{stroke-dasharray:1;animation:draw1 .4s ease-out}@keyframes draw1{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.just .ic{stroke-dasharray:40;animation:tick1 .2s ease-out}@keyframes tick1{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+.slid{animation:slide1 .26s ease-out .2s backwards}@keyframes slide1{from{opacity:0;transform:translateX(18px)}}}
 @media(prefers-reduced-motion:reduce){.bld,.bld *,.fold2,.o svg{transition:none!important}}
 @media(hover:hover){:is(.row button,.o>button,.kt button):hover{background:var(--btn2)}}
 /* inner pages: light blue stays on buttons and chosen items; blocks of text are white with a thin line */
@@ -726,7 +743,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .btn,.savebtn,.filters button,.cact a.cmain,.seg,.pmplay{border-radius:8px}.profile{border-radius:8px;font-size:15px}
 .ccard,.rbox,.icard,.prob,.rcard,.fact,.story,.ptool[open],#knowBox,.simport{border-radius:12px}
 .ccard,.rbox:not(.next),.prob,.rcard{border-color:transparent;background:var(--card);box-shadow:var(--shadow)}
-.icard.topic,.story,.certreq{background:#fff;border:1px solid var(--line)}.fact,.ktest,#knowDlg .kq{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.story,.certreq{background:#fff;border:1px solid var(--line)}.fact,.ktest,#knowDlg .kq{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px}
 :is(.note,.pbrief,.watched,.mex,.sendin,.simport,.gives,.mcourse,.rbox.next){background:#fff;border:1px solid var(--line)}
 .deg{color:var(--soft)}.deg b{color:var(--ink);font-weight:600}.certreq{border-radius:8px}
 :is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary{list-style:none}:is(.prob,.crank,.fold,.certbox details,.view .rbox details,.ccard details,.todoitem details,.cdet)>summary::-webkit-details-marker{display:none}
@@ -741,7 +758,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .psteps li>details{padding:0 16px;background:var(--panel)}.psteps li.now>details{border:2px solid var(--accent);box-shadow:var(--shadow);padding:0 15px}.psteps li>details>summary{min-height:64px;padding:12px 0;gap:14px}
 .psteps .sn{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;font-weight:700;font-size:16px;color:var(--accent)}.psteps .done .sn{background:var(--accent);color:var(--on)}.psteps .rn{flex:1;font-size:18px;line-height:1.35}.psteps .rd{font-size:16px;margin-top:2px}
 .road.psteps details[open]>summary .rd{display:none}.road.psteps .done details[open]>summary .rd{display:block}
-.mcourse{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:4px 0 14px}.mcourse p{margin:0}.mcourse .ml{font-size:14px;font-weight:600;color:var(--soft)}#topList .mcourse .fc{margin:2px 0;font-size:19px;line-height:1.3;font-weight:600}#topList .mcourse .fc a{color:var(--ink);text-decoration:none}#topList .mcourse .fc a:hover{color:var(--accent);text-decoration:underline}.mcourse .prov{color:var(--soft)}.mcourse .mnote{margin:0 0 14px}
+.mcourse{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:4px 0 14px}.mcourse p{margin:0}.mcourse .ml{font-size:14px;font-weight:600;color:var(--soft)}#topList .mcourse .fc{margin:2px 0;font-size:19px;line-height:1.3;font-weight:600}#topList .mcourse .fc a{color:var(--ink);text-decoration:none}@media(hover:hover){#topList .mcourse .fc a:hover{color:var(--accent);text-decoration:underline}}.mcourse .prov{color:var(--soft)}.mcourse .mnote{margin:0 0 14px}
 .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 14px}.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font-weight:600;font-size:16px}.ccard .facts{margin:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px 24px}
 #topList .cbtn{font-size:16px;margin:0}.mcourse .wline{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:6px}.mcourse .wline>*{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
 .road.psteps details .crank{border:0;border-top:1px solid var(--line);border-radius:0;padding:0;margin:0}.road.psteps .crank>summary{display:block;min-height:0;padding:12px 0;font-size:16px;font-weight:600;color:var(--accent)}.others ul{gap:0}.others li{display:grid!important;gap:2px;padding:10px 0;border-top:1px solid var(--line)}.others li>a{justify-self:start;min-height:24px}.others .csame{margin:8px 0 12px}
@@ -755,7 +772,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 @media(max-width:380px){.sub{gap:0}.sub a{font-size:14px;padding:8px 0;letter-spacing:-.01em}}
 @media(max-width:350px){.sub{flex-wrap:wrap}.sub a{padding:8px 4px}}
 /* course cards: one main button, as in My plan; save, preview and "already watched" are plain links */
-.ccard .cact{gap:0 20px}.ccard .cact a.cmain{background:none;border:1.5px solid var(--ink);color:var(--ink);flex:1 0 100%;justify-content:center;min-height:44px;font-size:16px;margin-bottom:4px}.ccard .cact .savebtn,.ccard .cact a:not(.cmain){background:none;border:0;border-radius:0;padding:0;min-height:44px;font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.ccard .cact .savebtn[aria-pressed=true] .ic{fill:currentColor}.ccard .cact a.cmain:hover{background:var(--a2);filter:none}.ccard .cact .na{flex:1 0 100%;font-size:15px}
+.ccard .cact{gap:0 20px}.ccard .cact a.cmain{background:none;border:1.5px solid var(--ink);color:var(--ink);flex:1 0 100%;justify-content:center;min-height:44px;font-size:16px;margin-bottom:4px}.ccard .cact .savebtn,.ccard .cact a:not(.cmain){background:none;border:0;border-radius:0;padding:0;min-height:44px;font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.ccard .cact .savebtn[aria-pressed=true] .ic{fill:currentColor}@media(hover:hover){.ccard .cact a.cmain:hover{background:var(--a2);filter:none}}.ccard .cact .na{flex:1 0 100%;font-size:15px}
 .ccard .facts{display:flex;flex-wrap:wrap;gap:2px 16px}.ccard .facts div{display:flex;gap:5px}.ccard .facts dt,.ccard .facts dd{font-size:15px;line-height:1.5}.ccard .inplan,.ccard .prov .pbrand{font-size:14px}.ccard .cdet{font-size:15px}
 /* lists that open: the arrow on the right, the date on its own line */
 .prob>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}.prob>summary>*{grid-column:1}.prob .pq{margin:0}.prob.prob.prob>summary::before{grid-column:2;grid-row:1/span 2;margin:-4px 4px 0 0;width:8px;height:8px;transform:rotate(45deg)}.prob.prob.prob[open]>summary::before{transform:rotate(225deg);margin-top:4px}.inp{display:block}.ilist .prob{margin:0}
@@ -822,6 +839,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
     <div class="htext">
     <h1>What should you learn next in your role?</h1>
     <p class="lead">A free plan for work in Italy with data-rich 3D building models: <a href="what-is-bim/">that is BIM</a>.</p>
+    </div>
     <form class="pick" id="pick" onsubmit="return false">
           <label id="roleW"><span id="l-role">Role</span>
             <select id="role">
@@ -861,12 +879,6 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
           <p class="small certreq" id="certNote" hidden></p>
           <p class="small muted" id="dmNote" hidden></p>
     </form>
-    </div>
-    <div>
-      <div class="bld" id="heroPic"><div class="box"><img class="full" src="pictures/clinic-layers-full.webp" srcset="pictures/clinic-layers-full-820.webp 820w, pictures/clinic-layers-full.webp 1600w" sizes="(max-width:700px) calc(100vw - 40px), 560px" width="1600" height="1006" fetchpriority="high" alt="3D model of a two-storey clinic, cut open to show its structure, ducts, pipes and lights"><img class="ly arc" data-n="arc" alt=""><img class="ly str" data-n="str" alt=""><img class="ly mep" data-n="mep" alt=""></div><svg class="ld" aria-hidden="true" focusable="false"></svg><button type="button" class="lb" data-n="mep" aria-pressed="false" tabindex="-1">MEP</button><button type="button" class="lb" data-n="str" aria-pressed="false" tabindex="-1">Structure</button><button type="button" class="lb" data-n="arc" aria-pressed="false" tabindex="-1">Architecture</button><button type="button" class="lay" aria-expanded="false" aria-label="Show the building in layers" title="Show the building in layers"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 4.500-9 4.500-9-4.500z"/><path d="M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500"/></svg></button></div>
-      <p class="b3d" id="open3d"><a class="go3" href="model/">Open the model in 3D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p>
-      <p class="bcap" id="heroCap">IFC model: <a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Clinic</a>, buildingSMART, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modified</p>
-    </div>
   </div></div>
   <div class="wrap">
     <!-- a returning visitor sees a line with the next step; without JavaScript this is the example plan (scripts/quality/example.js) -->
@@ -876,7 +888,16 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
       <div class="tlw"><ol class="tl" id="startPreview"><li class="st"><span class="no" aria-hidden="true">1</span><h3>Phase 1</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/revit">Advanced Revit</a><span class="d">Revit beyond modelling: templates, families, teamwork</span><span class="n">6 courses, 1 free</span></div><div class="sk"><a href="#skill/qaqc">Data governance and model quality</a><span class="d">Checks that keep model data correct</span><span class="n">6 courses, 3 free</span></div><details><summary>Details and courses<span class="sr">, phase 1</span></summary><p><b>Advanced Revit (templates, shared families, worksharing set-up)</b><br>Start with <a href="#plan/courses">Revit Template Masterclass – For Revit Users and BIM Modelers</a> (Udemy, paid, account needed)</p><p><b>Data governance and model quality (QA/QC)</b><br>Start with <a href="#plan/courses">BIMcollab Zoom basic course</a> (BIMcollab Academy, free, account needed)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">2</span><h3>Phase 2</h3><p class="ptime">about 3 months</p><div class="sk"><a href="#skill/ifc43">IFC and openBIM exchange</a><span class="d">The open format for exchanging BIM models</span><span class="n">4 courses, 2 free</span></div><div class="sk"><a href="#skill/clash">Clash detection and model coordination</a><span class="d">Finding where building elements collide</span><span class="n">5 courses, 2 free</span></div><details><summary>Details and courses<span class="sr">, phase 2</span></summary><p><b>IFC and openBIM exchange</b><br>Start with <a href="https://autodesk.ifc-manual.com/" target="_blank" rel="noopener">Autodesk Revit IFC Manual<span class="sr"> (opens in a new tab)</span></a> (Autodesk, free guide, no sign-up)</p><p><b>Clash detection and model coordination (Navisworks)</b><br>Start with <a href="#plan/courses">BIM Coordination with ISO 19650: Clash Detection and IFC</a> (EDWartens UK, free)</p><p><a href="#plan/road">Open the full plan</a></p></details></li><li class="st"><span class="no" aria-hidden="true">3</span><h3>Phase 3</h3><p class="ptime">about 4 months</p><div class="sk"><a href="#skill/infoplans">Information requirements and plans</a><span class="d">What the client asks of your model</span><span class="n">3 courses</span></div><div class="sk"><a href="#skill/dynamo">Dynamo</a><span class="d">Visual programming that automates Revit tasks</span><span class="n">3 courses</span></div><details><summary>Details and courses<span class="sr">, phase 3</span></summary><p><b>Information requirements and plans (capitolato informativo, oGI, pGI)</b><br>Start with <a href="#plan/courses">Gestione Informativa dei Dati: normativa, appalti e processi BIM avanzati</a> (IQUA NQA Italia, paid, in Italian)</p><p><b>Dynamo</b><br>Start with <a href="#plan/courses">BIM Dynamo for Revit – Time-Saving &amp; Automation Workflows</a> (Udemy, paid, account needed)</p><p><a href="#plan/road">Open the full plan</a></p></details></li></ol></div>
       <div><p id="startFirst"><span class="k">First course</span> <a href="https://www.udemy.com/course/revit-template-masterclass-for-revit-users-and-bim-modelers/" target="_blank" rel="noopener">Revit Template Masterclass – For Revit Users and BIM Modelers<span class="sr"> (opens in a new tab)</span></a> <span class="k">Udemy, paid, account needed · <a href="#plan/courses">About this course</a></span></p><p id="startSum"><a href="#plan/courses">All 26 courses</a></p></div>
     </div>
-    <p class="snew" id="startNew" hidden></p>
+  </div>
+  <!-- the 3D band -->
+  <div class="b3" role="group" aria-labelledby="heroTap"><div class="wrap">
+    <h2 id="heroTap">A real BIM model</h2>
+    <div class="bld" id="heroPic"><div class="box"><img class="shd" src="pictures/clinic-shadow.webp" width="620" height="407" alt=""><img class="full" src="pictures/clinic-layers-full.webp" srcset="pictures/clinic-layers-full-820.webp 820w, pictures/clinic-layers-full.webp 1600w" sizes="(max-width:700px) calc(100vw - 40px), 560px" width="1600" height="1006" fetchpriority="high" alt="3D model of a two-storey clinic, cut open to show its structure, ducts, pipes and lights"><img class="ly arc" data-n="arc" alt=""><img class="ly str" data-n="str" alt=""><img class="ly mep" data-n="mep" alt=""></div><svg class="ld" aria-hidden="true" focusable="false"></svg><a class="b3d" href="model/#2t9idiDlv0ZBWxqSNhKbbs" tabindex="-1" aria-hidden="true"></a><button type="button" class="lb" data-n="mep" aria-pressed="false" tabindex="-1">MEP</button><button type="button" class="lb" data-n="str" aria-pressed="false" tabindex="-1">Structure</button><button type="button" class="lb" data-n="arc" aria-pressed="false" tabindex="-1">Architecture</button><button type="button" class="lay" aria-expanded="false" aria-label="Show the building in layers" title="Show the building in layers"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 4.500-9 4.500-9-4.500z"/><path d="M3 12l9 4.500 9-4.500M3 16.500l9 4.500 9-4.500"/></svg></button></div>
+    <p class="bgo" id="heroGo"><a class="btn2" href="model/#2t9idiDlv0ZBWxqSNhKbbs">Explore the 3D model</a></p>
+    <p class="btip" id="heroTip">Tap any part to see its data</p>
+    <p class="bcap" id="heroCap">IFC model: <a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Clinic</a>, buildingSMART, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modified</p>
+  </div></div>
+  <div class="wrap">
     <div class="topics" id="topics"><div class="row"><button type="button" data-t="0" aria-expanded="false" aria-controls="tp0"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M9 5.500h18l7 7V24M9 5.500v33h13.500M27 5.500v7h7M14.500 17.500h14M14.500 22.500h9M14.500 27.500h7"/><path class="h" d="M36 31a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM28 35.500v5.500l3-2 3 2v-5.500"/></svg><span>Certificates</span></button><button type="button" data-t="1" aria-expanded="false" aria-controls="tp1"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 11.500v25M22 11.500C18.500 9.300 13 8.500 5.500 8.500v25c7.500 0 13 .8 16.500 3 3.500-2.200 9-3 16.500-3v-25c-7.500 0-13 .8-16.500 3zM10 15.500h7M10 20.500h7M10 25.500h7"/><path class="h" d="M27.500 16.500v10l8-5z"/></svg><span>Courses</span></button><button type="button" data-t="2" aria-expanded="false" aria-controls="tp2"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M5.500 7.500h33v29h-33zM5.500 13.500h33M22 17l8 4.500v8.500l-8 4.500-8-4.500v-8.500zM14 21.500l8 4.500 8-4.500M22 26v8.500"/><path class="h" d="M9 10.500h2M14 10.500h2M19 10.500h2"/></svg><span>Software and tools</span></button></div><div class="tp fold2"><div id="tp0"><h2 class="sr">Certificates</h2><p class="tq">A certificate is optional. What do you want to show?</p><div class="ops"><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc0"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 7.500l12.500 7.200v14.600L22 36.500 9.500 29.300V14.700zM9.500 14.700L22 22l12.500-7.300M22 22v14.500"/><path class="h" d="M19.500 19.500h5v5h-5z"/></svg><b>buildingSMART and IFC</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You want to show the basics of openBIM.</small></button><div class="fold2"><div id="tc0"><ul class="lk"><li><a href="https://www.ibimi.it/certificazione/badge-entry-level/" target="_blank" rel="noopener"><span>Entry Level<span class="sr"> (opens in a new tab)</span></span><small>Free badge with an online exam</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://education.buildingsmart.org/foundation/" target="_blank" rel="noopener"><span>Foundation<span class="sr"> (opens in a new tab)</span></span><small>Personal certificate on the basics</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://education.buildingsmart.org/openbim-practitioner/" target="_blank" rel="noopener"><span>openBIM Practitioner<span class="sr"> (opens in a new tab)</span></span><small>Official page of buildingSMART</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc1"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M14 6.500h15l5.500 5.500v19H14zM29 6.500V12h5.500M9.500 11.500v25H29M19 16.500h10M19 21h10"/><path class="h" d="M19 25.500h6"/></svg><b>ISO 19650</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You coordinate, or work with international teams.</small></button><div class="fold2"><div id="tc1"><ul class="lk"><li><a href="https://plannerly.com/courses/expert/" target="_blank" rel="noopener"><span>ISO 19650 Expert, Plannerly<span class="sr"> (opens in a new tab)</span></span><small>Free course, in English</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.bsigroup.com/en-GB/training-courses/bim-iso-19650-part-1-fundamentals-on-demand-training-course/" target="_blank" rel="noopener"><span>Part 1 Fundamentals, BSI<span class="sr"> (opens in a new tab)</span></span><small>Course in English, £600 plus VAT (seen on 27 Dec 2026, during an offer)</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://bregroup.com/services/standards/information-management/iso-19650-individuals" target="_blank" rel="noopener"><span>BRE<span class="sr"> (opens in a new tab)</span></span><small>Certifies you as a person; price on request</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="iso-19650/"><span>What ISO 19650 says</span><small>Our guide, in plain words</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc2"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 37.500v-6l5.500-4.500h11l5.500 4.500v6zM11.500 13.500h12v5.500a6 6 0 0 1-12 0zM9 13.500h17M14.500 13.500v-4h6v4"/><path class="h" d="M29 17.500l3.500 3.500 6.500-7.500"/></svg><b>UNI 11337-7</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You want proof of a BIM role in Italy.</small></button><div class="fold2"><div id="tc2"><ul class="lk"><li><a href="which-bim-certificate/#uni"><span>Which role fits you?</span><small>Specialist, Coordinator, Manager, CDE Manager</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.certificazioneprofessionistibim.it/tariffario/" target="_blank" rel="noopener"><span>Fees at GCERTI<span class="sr"> (opens in a new tab)</span></span><small>€450 to €1,000, then €100–200 a year, plus VAT</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.nqa.com/getmedia/9758cd0b-fcbb-49ac-b500-bb25cd7d578b/RP01_REGOL-TECNICO-certificazione-persone-BIM-rev-15.pdf" target="_blank" rel="noopener"><span>Exam rules, NQA Italia<span class="sr"> (opens in a new tab)</span></span><small>Who can apply, and how the exam works</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.tuvsud.com/it-it/servizi/certificazione-del-personale/figure-professionali-bim-uni-11337-7" target="_blank" rel="noopener"><span>TÜV Italia<span class="sr"> (opens in a new tab)</span></span><small>Certification body</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.icmq.it/certificazione-personale/esperti-bim.php" target="_blank" rel="noopener"><span>ICMQ<span class="sr"> (opens in a new tab)</span></span><small>Certification body</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.accredia.it/servizio-accreditato/professionisti-bim/" target="_blank" rel="noopener"><span>Check a body on Accredia<span class="sr"> (opens in a new tab)</span></span><small>Is it accredited for your role?</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div><div class="o"><button type="button" data-o aria-expanded="false" aria-controls="tc3"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M5.500 7.500h33v24h-33zM15.500 37.500h13M22 31.500v6M22 12.500l7 4v7l-7 4-7-4v-7zM15 16.500l7 4M22 20.500v7"/><path class="h" d="M22 20.500l7-4"/></svg><b>Autodesk (Revit)</b><svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg><small>You want to show that you use the software well.</small></button><div class="fold2"><div id="tc3"><ul class="lk"><li><a href="which-bim-certificate/"><span>Compare it with the others</span><small>Exam in English, valid 3 years, $200 list price</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div></div></div><p class="tmore"><a href="which-bim-certificate/">Not sure? Answer three questions<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a href="#ref/cert">All certificates<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p></div></div><div class="tp fold2"><div id="tp1"><h2 class="sr">Courses</h2><p class="tq">A checked list, with free options.</p><ul class="lk"><li><a href="#plan/courses"><span>All courses</span><small>By skill, with level, language, cost and length.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="bim-jobs-italy/"><span>What do Italian employers ask for?</span><small id="homeJobsP">Software, standards and experience counted in public job adverts.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li><li><a href="bim-consultant-italy/"><span>Can I work in BIM without modelling all day?</span><small>What a BIM consultant does, and how to get there.</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li></ul></div></div><div class="tp fold2"><div id="tp2"><h2 class="sr">Software and tools</h2><p class="tq">Which repetitive work do you want to avoid?</p><div class="kt"><button type="button" data-kd="0" aria-pressed="true">Plugins</button><button type="button" data-kd="1" aria-pressed="false">In your software</button><button type="button" data-kd="2" aria-pressed="false">Separate programs</button></div><div class="tkd"><p><b class="kh">Plugins. </b>You add them to Revit or another program.</p><ul class="tls"><li><b>DiRootsOne</b><span>Saves you from creating sheets and renumbering element by element.</span><em>Free</em></li><li><b>pyRevit 7.1</b><span>Saves you from checking view settings one by one to find a missing element.</span><em>Free</em></li><li><b>IFC exporter for Revit 2027</b><span>Saves you from correcting the same export errors by hand before each delivery.</span><em>Free</em></li></ul></div><div class="tkd" hidden><p><b class="kh">In your software. </b>Nothing to install, if you have the right version.</p><ul class="tls"><li><b>Tag by Example</b><span>Saves you from re-setting tag options.</span><em>Included</em></li><li><b>MEP Sizing Calculator</b><span>Saves you from sizing with external charts or spreadsheets.</span><em>Included</em></li><li><b>Isolate Annotations</b><span>Saves you from grabbing walls or pipes by accident while moving tags.</span><em>Included</em></li></ul></div><div class="tkd" hidden><p><b class="kh">Separate programs. </b>They work next to your modelling software.</p><ul class="tls"><li><b>Solibri</b><span>Saves you from exporting to IFC again before each internal check.</span><em>Paid</em></li><li><b>IDEA StatiCa Checkbot</b><span>Saves you from re-entering each steel connection by hand.</span><em>Free</em></li><li><b>DIALux evo 14</b><span>Saves you from recalculating the whole building after changing one room.</span><em>Free</em></li></ul></div><p>A few examples from the site. We have not installed or tested them.</p><p class="tmore"><a href="#new/tools">See all the tools<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p></div></div></div>
     <!-- one topic at a time: "inFocus" in radar.json, filled by renderFocus() in app.js -->
     <aside class="focus" id="inFocus" aria-labelledby="focusL"></aside>
@@ -899,6 +920,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
     <div class="grid2 roadgrid">
       <div>
         <div id="roadBar"></div>
+        <p class="snew" id="startNew" hidden></p>
         <div class="rbox next" id="roadNext"></div>
         <ol class="route road" id="todoList"></ol>
         <div class="small muted" id="mineKnown"></div>
@@ -1014,14 +1036,13 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
     </nav>
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="problems">
-      <p class="icard topic" id="topicCard"></p>
-      <p class="muted intro">The problems of your role come first: why each one matters, what you can do without buying anything, and which tools can help. <b>We have not installed or tested the tools:</b> try them on a copy of your file first.</p>
+      <p class="muted intro">The problems of your role come first, with what you can do now and which tools can help. We have not installed or tested the tools: try them on a copy of your file first.</p>
       <button type="button" class="savebtn ftog" data-ftog="hwrap" aria-expanded="false" aria-controls="hwrap"></button>
       <div class="fwrap" id="hwrap"><div class="filters" id="hfilters" role="group" aria-label="Role or discipline"></div></div>
       <div id="probList"></div>
     </div>
     <div class="panel" data-sub="tools" hidden>
-      <p class="muted intro">New tools, plugins and methods from around the world, chosen for the repetitive work they save. Those for your role come first. <b>We have not installed or tested them:</b> each card says why it is listed and where the information comes from. Try them on a copy of your file first, and on a company computer ask IT before you install anything.</p>
+      <p class="muted intro">Tools and plugins for repetitive work, those for your role first. We have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.</p>
       <button type="button" class="savebtn ftog" data-ftog="twrap" aria-expanded="false" aria-controls="twrap"></button>
       <div class="fwrap" id="twrap"><div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div>
       <div class="filters pf" id="pfilters" role="group" aria-label="Price"></div></div>
@@ -1103,6 +1124,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 <section class="view band" id="v-about" hidden>
   <div class="wrap">
     <h1>About</h1>
+    <div class="mecard" id="meText"><img src="mahsa-moradian.jpg" width="96" height="96" alt="Portrait of Mahsa Moradian"><p>Mahsa Moradian, MSc Building and Architectural Engineering, Politecnico di Milano.</p></div>
     <nav class="sub" aria-label="About">
       <a href="#about/story" data-s="story">My story</a>
       <a href="#about/privacy" data-s="privacy"><span class="lg">How it is made and privacy</span><span class="sm">Site and privacy</span></a>
@@ -1111,10 +1133,8 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="story">
     <div class="story">
-      <h3>Why I built this</h3>
-      <img class="me" src="mahsa-moradian.jpg" width="140" height="140" alt="Portrait of Mahsa Moradian">
-      <p class="deg"><b>Mahsa Moradian</b><br>MSc Building and Architectural Engineering, Politecnico di Milano</p>
-      <p>Ciao! I'm Mahsa Moradian, and I'm building my career toward BIM data management in Italy.</p>
+      <h3 tabindex="-1">Why I built this</h3>
+      <p>Ciao! I'm building my career toward BIM data management in Italy.</p>
       <p>When I started in AEC, I felt a constant fear of missing out: new tools, plugins and standards every week, and no clear answer to "what should I learn next?". Later, in my daily work, I kept asking how to stay up to date and do my tasks more professionally.</p>
       <p>This site is the guide I wished I had: free, sourced and clearly scored, so you can see what is worth your time for your role and goal. I hope it saves you time too, and your feedback is very welcome.</p>
       <p style="margin-top:14px"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p>
@@ -1147,7 +1167,6 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </main>
 
 <section id="madeby" aria-label="Bivio BIM"><div class="wrap">
-  <div class="meintro onlystart" id="meText"><img src="mahsa-moradian-round.jpg" width="56" height="56" loading="lazy" alt="Portrait of Mahsa Moradian"><p>Mahsa Moradian, MSc Building and Architectural Engineering, Politecnico di Milano.</p><a class="go3" href="#about">Read my story<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
   <div class="duo">
   <div class="nlcard" id="newsletter" role="group" aria-label="Newsletter">
     <div id="nlText"><div class="nlh"><svg class="li" viewBox="0 0 44 44" aria-hidden="true"><path d="M6.500 11.500h31v22h-31zM6.500 11.500L22 25l15.500-13.500M6.500 33.500l11.500-12M37.500 33.500L26 21.500"/><path class="h" d="M19 29.500h6"/></svg><h2>Get the Bivio BIM newsletter</h2></div><details class="nlmore"><summary>Details and privacy<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p>What changed in BIM for Italy: rules, tools and what job ads ask for. Free, in English or Italian.</p><p>I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email. Your address is used only for this newsletter. <a href="#about/privacy">Privacy</a></p></details></div>
@@ -1156,13 +1175,14 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
   <div class="onlystart" id="game">
   <div class="promocard" role="group" aria-label="Optional game">
     <canvas class="pmart scene" width="88" height="40" data-art="card" aria-hidden="true"></canvas>
-    <div><p class="pmtag" id="pmTag">Mini game</p><h2 id="pmCardT">Promoted!</h2><p id="pmCardP">Need a break? Eat pizza. Get promoted.</p></div>
+    <div><p class="pmtag" id="pmTag">Mini game</p><h2 id="pmCardT">Promoted!</h2></div><p id="pmCardP">Need a break? Eat pizza. Get promoted.</p>
     <button type="button" class="btn2 go pmopen" id="pmCardB" data-open-promo>Play</button>
   </div></div>
   </div>
+  <div class="byline onlystart" id="byLine"><img src="mahsa-moradian-round.jpg" width="48" height="48" loading="lazy" alt="Mahsa Moradian"><p>Built by Mahsa Moradian, from my own search for what to learn next. <a href="#about/story">Read my story</a></p></div>
 </div></section>
 
-<footer id="foot"><div class="fa"><div class="wrap" id="useful"><h3 id="usefulQ">Was this site useful for you?</h3><div id="usefulBtns"><button type="button" data-v="yes"><svg class="th" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 10.500h4v10h-4zM7.500 11.500l4-8c1.700 0 2.700 1.100 2.500 2.800l-.6 3.200h5.600c1.200 0 2 1 1.700 2.200l-1.700 7c-.2.900-.9 1.500-1.800 1.500H7.500"/></svg>Yes</button><button type="button" data-v="no"><svg class="th" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 10.500h4v10h-4zM7.500 11.500l4-8c1.700 0 2.700 1.100 2.500 2.800l-.6 3.200h5.600c1.200 0 2 1 1.700 2.200l-1.700 7c-.2.900-.9 1.500-1.800 1.500H7.500"/></svg>Not really</button></div><p id="usefulThanks" hidden>Thank you. Want to say more? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p><a class="fbk" href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Give feedback</a></div></div><div class="wrap fb"><div><details class="gfold"><summary>Guides (10)<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><ul class="fguides"><li><a href="iso-19650/">ISO 19650</a></li><li><a href="uni-11337/">UNI 11337</a></li><li><a href="cde-acdat/">CDE (ACDat)</a></li><li><a href="bim-mandatory-italy/">BIM obligation in Italy</a></li><li><a href="capitolato-informativo/">Capitolato informativo, oGI, pGI</a></li><li><a href="bim-coordinator-italy/">BIM coordinator in Italy</a></li><li><a href="bim-consultant-italy/">BIM consultant in Italy</a></li><li><a href="which-bim-certificate/">Which BIM certificate?</a></li><li><a href="ai-revit-dynamo/">AI in Revit and Dynamo</a></li><li><a href="bim-jobs-italy/">What BIM employers ask for</a></li></ul></details><details class="hiw"><summary>How it works<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><ul><li><b>Name:</b> <i>Bivio</i> is Italian for a fork in the road.</li><li><b>Scores:</b> every skill is scored with the same method. <a href="#ref/method">See the method</a></li><li><b>Sources:</b> facts link to their sources. Anything that could not be checked says “not verified”.</li><li><b>Only Italy:</b> laws, certifications and job demand are researched for Italy only.</li><li><b>Updates:</b> the site is reviewed every two weeks. <a href="#ref/week">See the latest review</a></li><li><b>Saving:</b> your choices, your ticks and what you save with ☆ are saved by themselves, in this browser only. <a href="#mine">My to-do list</a> gives you a link to continue elsewhere.</li></ul></details><p class="flinks"><a href="#about">About</a><a href="#about/privacy">Privacy</a><a href="#about/policy">Editorial policy</a><a href="https://github.com/Mahsa-Moradian/bivio-bim">Source on GitHub</a></p></div><div><p class="trust">By Mahsa Moradian, reviewed every two weeks.<br>Latest review <span id="lastReview">23 Dec 2026 · last correction 29 Dec 2026</span>.<br>Scores are judgments based on sources, not facts.</p><details class="fcred"><summary>Image credits<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p class="credit">Building image: made from the Medical-Dental Clinic IFC models, BSI (2020) “<a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Test Files</a>”, buildingSMART International, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: colours, part of the roof and walls cut away, some elements left out or drawn thicker.</p></details></div></div></footer>
+<footer id="foot"><div class="fa"><div class="wrap" id="useful"><h3 id="usefulQ">Was this site useful for you?</h3><div id="usefulBtns"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">Not really</button></div><p id="usefulThanks" hidden>Thank you. Want to say more? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Share your feedback (2 minutes)</a></p><a class="fbk" href="https://docs.google.com/forms/d/e/1FAIpQLSf-yd_MGCUNgLLi4n1z4sXxIT5Dbux_o_kN7b2n-jPgO1uKEw/viewform" target="_blank" rel="noopener">Give feedback</a></div></div><div class="wrap fb"><div><details class="gfold"><summary>Guides (10)<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><ul class="fguides"><li><a href="iso-19650/">ISO 19650</a></li><li><a href="uni-11337/">UNI 11337</a></li><li><a href="cde-acdat/">CDE (ACDat)</a></li><li><a href="bim-mandatory-italy/">BIM obligation in Italy</a></li><li><a href="capitolato-informativo/">Capitolato informativo, oGI, pGI</a></li><li><a href="bim-coordinator-italy/">BIM coordinator in Italy</a></li><li><a href="bim-consultant-italy/">BIM consultant in Italy</a></li><li><a href="which-bim-certificate/">Which BIM certificate?</a></li><li><a href="ai-revit-dynamo/">AI in Revit and Dynamo</a></li><li><a href="bim-jobs-italy/">What BIM employers ask for</a></li></ul></details><details class="hiw"><summary>How it works<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><ul><li><b>Name:</b> <i>Bivio</i> is Italian for a fork in the road.</li><li><b>Scores:</b> every skill is scored with the same method. <a href="#ref/method">See the method</a></li><li><b>Sources:</b> facts link to their sources. Anything that could not be checked says “not verified”.</li><li><b>Only Italy:</b> laws, certifications and job demand are researched for Italy only.</li><li><b>Updates:</b> the site is reviewed every two weeks. <a href="#ref/week">See the latest review</a></li><li><b>Saving:</b> your choices, your ticks and what you save with ☆ are saved by themselves, in this browser only. <a href="#mine">My to-do list</a> gives you a link to continue elsewhere.</li></ul></details><p class="flinks"><a href="#about">About</a><a href="#about/privacy">Privacy</a><a href="#about/policy">Editorial policy</a><a href="https://github.com/Mahsa-Moradian/bivio-bim">Source on GitHub</a></p></div><div><p class="trust">By Mahsa Moradian, reviewed every two weeks.<br>Latest review <span id="lastReview">23 Dec 2026 · last correction 29 Dec 2026</span>.<br>Scores are judgments based on sources, not facts.</p><details class="fcred"><summary>Image credits<svg class="dn" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500l5 5 5-5"/></svg></summary><p class="credit">Building image: made from the Medical-Dental Clinic IFC models, BSI (2020) “<a href="https://github.com/buildingsmart-community/Community-Sample-Test-Files/tree/main/IFC%202.3.0.1%20(IFC%202x3)/Medical-Dental%20Clinic" target="_blank" rel="noopener">Medical-Dental Test Files</a>”, buildingSMART International, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changed: colours, part of the roof and walls cut away, some elements left out or drawn thicker.</p></details></div></div></footer>
 
 <script>window.goatcounter = {no_onload: true};</script>
 <script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -1190,7 +1210,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30h"></script>
+<script src="app.js?v=2026-12-30v"></script>
 <script src="game.js?v=2026-12-29a"></script>
 </body>
 </html>
