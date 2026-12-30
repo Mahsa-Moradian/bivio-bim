@@ -66,7 +66,7 @@ Every new entry in `changes` needs `topics`: the ids of the skills it affects, o
 
 ## Videos
 
-`videos` in `radar.json`: fewer and good is better than one for every step. Add a video only when its page (description, chapters, date) or its publisher's page was read and it covers the step. `length`, `published`, `teaches` (with `it.teaches`) and `stats` (`[views, likes]` on the `checked` date) come from there; leave out what was not read. `disc` limits a video to disciplines (`arc`, `str`, `mep`); roles without a discipline get the `arc` ones. Never write that a video was watched. A step without a good video shows a YouTube search (`ytSearch`).
+`videos` in `radar.json`: fewer and good is better than one for every step. Add a video only when its page (description, chapters, date) or its publisher's page was read and it covers the step. `length`, `published`, `teaches` (with `it.teaches`) and `stats` (`[views, likes]` on the `checked` date) come from there; leave out what was not read. `disc` limits a video to disciplines (`arc`, `str`, `mep`); roles without a discipline get the `arc` ones. `webinar: true` labels a recording “Webinar, 2024”. Never write that a video was watched. A step without a good video shows a YouTube search (`ytSearch`).
 
 ## At work: problems and tools
 

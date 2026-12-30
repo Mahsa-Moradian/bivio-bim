@@ -1676,7 +1676,9 @@ const accountL = c => c.signup === 'none' ? tr('Not needed','Non serve') : c.sig
 const factsOf = c => [[tr('Level','Livello'), levelL(c)], [tr('Language','Lingua'), courseLang(c)], [tr('Cost','Costo'), costL(c)], [tr('Length','Durata'), lengthL(c)], ['Account', accountL(c)]].filter(f => f[1]);
 const factsBox = c => `<dl class="facts">${factsOf(c).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
 const factsLine = c => factsOf(c).map(([k, v]) => ![tr('Language','Lingua'), tr('Cost','Costo')].includes(k) ? `${esc(k)}: ${esc(v.toLowerCase())}` : esc(v)).join(' · ');
-const videoBeside = (id, c) => { const v = freeVideo(id, c); return v ? `<p class="csame vbeside">${ic('play')}<span>${tr('Beside the course, a video with no sign-up:','Accanto al corso, un video senza registrazione:')} <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.title)}<span class="sr">${tr(' (YouTube, opens in a new tab)',' (YouTube, si apre in una nuova scheda)')}</span></a> (${[esc(v.channel), v.length ? esc(v.length) : '', v.lang === 'IT' && LANG !== 'it' ? 'in Italian' : v.lang === 'EN' && LANG === 'it' ? 'in inglese' : ''].filter(Boolean).join(', ')}).</span></p>` : ''; };
+// a recorded webinar says so, with its year: it is not a course
+const webinarL = v => v.webinar ? `Webinar, ${v.published.slice(0, 4)}` : '';
+const videoBeside = (id, c) => { const v = freeVideo(id, c); return v ? `<p class="csame vbeside">${ic('play')}<span>${tr('Beside the course, a video with no sign-up:','Accanto al corso, un video senza registrazione:')} <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.title)}<span class="sr">${tr(' (YouTube, opens in a new tab)',' (YouTube, si apre in una nuova scheda)')}</span></a> (${[webinarL(v), esc(v.channel), v.length ? esc(v.length) : '', v.lang === 'IT' && LANG !== 'it' ? 'in Italian' : v.lang === 'EN' && LANG === 'it' ? 'in inglese' : ''].filter(Boolean).join(', ')}).</span></p>` : ''; };
 const costDetail = c => ['Free','Paid','_'].includes(c.cost) ? '' : /^(Up to )?[£€$]/.test(c.cost) ? tr('Fee: ','Costo: ') + COST(c.cost) : LANG === 'it' && c.it && c.it.cost ? c.it.cost : COST(c.cost);
 // Phones: the same content, but shorter. Details open with one tap; from 641 px the page is unchanged.
 const PHONE = matchMedia('(max-width:640px)');
@@ -1806,7 +1808,7 @@ function renderVideos(){
         <li>${v.official ? `<span class="vchip">${ic('std')}${tr('Official channel','Canale ufficiale')}</span>` : `<span class="small">${tr('Industry channel','Canale del settore')}</span>`}</li>
         <li>${ic('globe')}${esc(langL(v.lang))}</li>
         ${v.length ? `<li>${ic('play')}${esc(v.length)}</li>` : ''}
-        ${v.published ? `<li>${ic('cal')}${esc(v.published.slice(0, 4))}</li>` : ''}
+        ${v.published ? `<li>${ic('cal')}${esc(webinarL(v) || v.published.slice(0, 4))}</li>` : ''}
       </ul>
       ${v.teaches ? `<p class="small" style="margin:0">${esc(LANG === 'it' ? v.it.teaches : v.teaches)}</p>` : ''}
       ${main ? `<p class="cfit">${ic('fit')}<span><b>${tr('Supports:','Utile per:')}</b> ${esc(main.topic)} <span class="muted">(${esc(VL(main.v))})</span>${v.topics.length > 1 ? ` <span class="muted">${tr('+ ' + (v.topics.length - 1) + ' more','+ altre ' + (v.topics.length - 1))}</span>` : ''}</span></p>` : ''}
