@@ -1925,6 +1925,25 @@
  "changes": [
   {
    "date": "2026-12-30",
+   "topic": "BIM coordinator: Dynamo as an optional skill",
+   "kind": "Plans",
+   "text": "The junior and mid-level plans for the goal “Get stronger in my current role” now show Dynamo under the six steps, as an optional skill with its own exercise. It is not a step: the six steps, their order and the study time stay the same. The senior plans do not change.",
+   "effect": "Junior and mid-level BIM coordinator plans",
+   "topics": [
+    "dynamo"
+   ],
+   "roles": [
+    "coord"
+   ],
+   "it": {
+    "src": "ee41630ca2ed",
+    "topic": "BIM coordinator: Dynamo come competenza facoltativa",
+    "text": "I piani junior e di livello intermedio per l’obiettivo «Rafforzarmi nel ruolo attuale» mostrano ora Dynamo sotto i sei passi, come competenza facoltativa con un esercizio proprio. Non è un passo: i sei passi, il loro ordine e il tempo di studio restano gli stessi. I piani senior non cambiano.",
+    "effect": "Piani BIM coordinator junior e di livello intermedio"
+   }
+  },
+  {
+   "date": "2026-12-30",
    "topic": "UNI 11337-8: two deadlines, not one",
    "kind": "Correction",
    "text": "The site gave only 8 January 2027 as the transition deadline from UNI/PdR 74:2019. That date is for the certification bodies. Company certificates must move to UNI 11337-8 by 8 April 2028.",
