@@ -185,7 +185,7 @@ function shell({lang, page, title, desc, h1, lead, body, modified, planCard = tr
 <link rel="icon" href="${up}icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="${up}apple-touch-icon.png">
 <link rel="preload" href="${up}fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="${up}fonts/fonts.css?v=2026-12-30d" rel="stylesheet">
+<link href="${up}fonts/fonts.css?v=2026-12-30e" rel="stylesheet">
 <style>${CSS}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 </head>
@@ -201,7 +201,7 @@ ${planCard ? `<div class="card"><h2>${l.tr('Get a plan for your role','Ottieni u
 <div class="card"><h2>${l.tr('Other articles','Altri articoli')}</h2><div class="guides">${guides}</div></div>
 </main>
 <footer><div class="wrap">Bivio BIM · ${l.tr('by','di')} Mahsa Moradian · ${l.tr('last review','ultima revisione')} ${esc(l.date(data.lastReview))}${lastChange > data.lastReview ? ` · ${l.tr('last correction','ultima correzione')} ${esc(l.date(lastChange))}` : ''} · <a href="../#about">${l.tr('about','chi sono')}</a> · <a href="../#about/privacy">privacy</a><br>${l.tr('The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”.','I giudizi sono mie valutazioni, secondo un metodo pubblicato; i fatti rimandano alle fonti, e ciò che non è stato possibile verificare è indicato come “non verificato”.')} <a href="../#ref/method">${l.tr('How we score','Come valutiamo')}</a></div></footer>
-<script src="${up}motion.js?v=2026-12-30a"></script>
+<script src="${up}motion.js?v=2026-12-30b"></script>
 <script data-goatcounter="https://mahsamoradian.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

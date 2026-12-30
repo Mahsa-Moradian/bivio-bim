@@ -9,3 +9,7 @@ html:root{--tap:180ms;--open:240ms;--ease:cubic-bezier(.25,.1,.25,1)}
 @media(prefers-reduced-motion:reduce){html:root{--tap:0s;--open:0s}}
 summary::before,summary::after,summary .chev,summary svg.dn,.ptool .pf2 button::after{transition:transform var(--open) var(--ease),margin var(--open) var(--ease)}
 .tabs a,.sub a,.seg a,.seg button,.filters button,.savebtn,.kt button{transition:color var(--tap) var(--ease),background-color var(--tap) var(--ease),border-color var(--tap) var(--ease),box-shadow var(--tap) var(--ease)}
+/* A tap on a phone: no grey box of the browser over tabs, buttons and icons, but a soft pressed state (Safari needs the empty listener in motion.js for :active). Not in the game, which has its own */
+.tabs a,.sub a,.seg a,.brand,.lang a,.btn,.btn2,button,summary,label,select,input{-webkit-tap-highlight-color:transparent}
+:is(.tabs,.sub) a:active{background-color:var(--a2)}
+:where(.brand,.lang a,.btn,.btn2,summary,button:not(#pmDlg *)):active{opacity:.75}

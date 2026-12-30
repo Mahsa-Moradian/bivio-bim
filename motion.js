@@ -2,7 +2,11 @@
 // The times and the ease are in fonts/fonts.css; nothing moves with "reduce motion"
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const motion = k => { const c = getComputedStyle(document.documentElement), v = c.getPropertyValue(k).trim(); return {duration: parseFloat(v) * (v.endsWith('ms') ? 1 : 1000) || 0, easing: c.getPropertyValue('--ease').trim() || 'ease'}; };
-function fadeIn(el){ if (el && el.animate && !still()) el.animate([{opacity: 0}, {opacity: 1}], motion('--tap')); }
+// "from" 0 leaves one white frame, so a whole view starts at .4
+function fadeIn(el, from = 0){ if (el && el.animate && !still()) el.animate([{opacity: from}, {opacity: 1}], motion('--tap')); }
+// CSS animations start again whenever a hidden part is shown: end them at once, so that only the fade is seen
+const noReplay = el => { if (el.getAnimations) el.getAnimations({subtree: true}).forEach(x => { if (x.animationName) try { x.finish(); } catch(e) {} }); };
+document.addEventListener('touchstart', () => {}, {passive: true});
 // a part grows from its height "from" (0: it was hidden) or shrinks to it; what stands under it moves along and does not jump at the end
 const under = el => { for (let n = el; n && n !== document.body; n = n.parentElement) for (let x = n.nextElementSibling; x; x = x.nextElementSibling) if (x.getClientRects().length) return x.getBoundingClientRect().top; return 0; };
 function grow(el, from, back, end){
