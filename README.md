@@ -38,7 +38,7 @@ A finished skill gives a CV line, a piece of work to show and a question to prac
 
 Until the visitor chooses a profile, presses “See my plan” or saves a plan, the plan is labelled as an example (`isExample` in `app.js`). A saved plan shows one newsletter offer until the visitor answers it (`aecNews` in localStorage); the click is counted as `newsletter-road-en` or `newsletter-road-it`.
 
-Every course and guide shows the same facts in the same order, on the plan and on the All courses tab: level, language, cost, length, account (`factsOf` in `app.js`). A fact that the official page does not state is not shown; a cost or account that we could not check says “Not verified”. Never fill one with a guess. The All courses tab shows all of them, with the skills of the plan first; “Show them by skill of my plan” groups them (`cfilter`).
+Every course and guide shows the same facts in the same order, on the plan and on the All courses tab: level, language, cost, length, account (`factsOf` in `app.js`). A fact that the official page does not state is not shown; a cost or account that I could not check says “Not verified”. Never fill one with a guess. The All courses tab shows all of them, with the skills of the plan first; “Show them by skill of my plan” groups them (`cfilter`).
 
 “I’ve already watched this” is on every course card and in every step of the plan and of the saved plan (`aecWatched` in localStorage, `w` in the private link). The course folds to one line with “Undo”, and `nextCourse` in `app.js` shows the next one: `nextCourses` in `radar.json` gives the order for each skill (by level; a pair is the same step in English and in Italian). When you add a course, decide if it belongs there. When nothing is left, the site says so and points to the practice task. The skill stays in the plan, with its test and “I already know this”.
 
@@ -50,7 +50,7 @@ For structure and MEP (modeler or BIM specialist) the form has a tick, "I alread
 
 Names of sources: `sources` in `radar.json` has the English name; `sourceIt` (at the end of the file) has the Italian one, used in the Italian page. Leave out titles of articles and product names, which stay as they are. The validator warns when an English name has no Italian one. Page titles have at most 65 characters: when a heading is longer, write the short title in `TITLES` in `scripts/build-pages.js`; the build stops otherwise. Text on a phone is at least 14 px, labels at least 13 px.
 
-Long reading texts (About, How we score) sit in a panel with the class `prose`: 16/24 px text, 14/20 px notes, lines of about 60 to 75 characters, left-aligned. Keep each paragraph to five lines on a phone (about 220 characters), and use `h3` headings and lists. English is in `index.html`, Italian in `IT_STATIC`.
+Long reading texts (About, How I score) sit in a panel with the class `prose`: 16/24 px text, 14/20 px notes, lines of about 60 to 75 characters, left-aligned. Keep each paragraph to five lines on a phone (about 220 characters), and use `h3` headings and lists. English is in `index.html`, Italian in `IT_STATIC`.
 
 Font: Source Sans 3 for all text, headings in weight 700 with normal letter spacing, SIL OFL 1.1, served from `fonts/`. "Source" is a reserved name, so that file must stay as it is. It has two pictures and the portrait; source, licence and changes of each are in `pictures/LICENSE.txt`, and the required credit is in the footer (`.credit`): change both when a picture changes. `#startFirst` links straight to the first course. The example plan is also written in `index.html` and `app.js` for visitors without JavaScript; when `visitor.js` says that it is old, run `node scripts/quality/example.js .` and rebuild. Movement (“motion” in the styles, and the block before `Static page texts` in `app.js`): the building fades in, a section fades in the first time it is seen, the line of the phases is drawn once, cards lift a little; each under half a second, no loops, only opacity and transform, nothing with “reduce motion”.
 
@@ -98,7 +98,7 @@ Score = 3 × Role value + Job demand + Legal weight + Settled − Time + Level. 
 - Equal scores: stronger evidence, shorter time, higher role value, then alphabetical order (English name).
 - `only` in a topic or a course limits it to some roles. `DISC_TEXT` in `app.js` gives a shared skill its own exercise, result, test, question and reason for architecture, structures and MEP, and `ROLE_TEXT` does it for coordinator, manager, CDE manager and data manager; `npm run check` fails when two disciplines share a result for Revit, QA/QC, clash, IFC or Dynamo. A BIM specialist can choose a discipline (`SPEC_PATHS`). Junior modelers of architecture and structures have their own Revit exercise (`REVIT_DISC`), MEP modelers one per system (`MEP_SYS`); MEP juniors can tick that they already model in Revit.
 
-The full method, with every rule for goals and levels, is on the site under Guides → How we score.
+The full method, with every rule for goals and levels, is on the site under Guides → How I score.
 
 ## Files
 

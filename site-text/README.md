@@ -126,7 +126,7 @@ Course in English, £600 plus VAT (seen on 27 Dec 2026, during an offer)
 - BRE (opens in a new tab)
 Certifies you as a person; price on request
 - What ISO 19650 says
-Our guide, in plain words
+My guide, in plain words
 UNI 11337-7
 You want proof of a BIM role in Italy.
 - Which role fits you?
@@ -180,9 +180,9 @@ For your role: certificates · tools and plugins
 Learn nowCheck what changedLearn laterWatchIgnoreLarger dot: in your roadmap
 The ring says when to learn a skill, the direction says what it is about. The numbers are the six skills of your plan. Tap a dot or a name to see why.
 The ring says when to learn a skill, the slice says what it is about. Tap a dot or a name to see why it got its verdict. Numbers 1 to 6 follow the order of your roadmap; the others only match a dot to its name.
-Cost and language are from the official page on the date checked. We show prices only for ISO 19650 and UNI 11337; for the other paid courses, see the course page.
+Cost and language are from the official page on the date checked. I show prices only for ISO 19650 and UNI 11337; for the other paid courses, see the course page.
 How courses are ranked and checked
-In your plan, each skill shows one main course to start with: the one we chose for that skill or, when none is chosen, the first free course in the order below, or the first course when none is free. A course that needs another skill first, such as Python, is never the one to start with when there is another. The others are folded under the main course. Every course shows the same facts in the same order: level, language, cost, length, account. A fact that the official page does not state is left out. For the cost and the account, “Not verified” means that the official page did not confirm it.
+In your plan, each skill shows one main course to start with: the one I chose for that skill or, when none is chosen, the first free course in the order below, or the first course when none is free. A course that needs another skill first, such as Python, is never the one to start with when there is another. The others are folded under the main course. Every course shows the same facts in the same order: level, language, cost, length, account. A fact that the official page does not state is left out. For the cost and the account, “Not verified” means that the official page did not confirm it.
 The order: courses rated on an independent platform (Udemy, Coursera, LinkedIn Learning) come first, higher rating first; then all others: official bodies, universities and vendors’ own learning first, then the rest. Ratings that a provider publishes about its own courses are shown with the label “rating from the provider’s own site” and do not count for the order; in the lists of other courses, free courses are not moved up because they are free. For junior level, in the ISO 19650 and IFC lists, the free buildingSMART Entry Level course is marked “Suggested start for juniors”, never above Revit or Navisworks courses. Courses and guides by software companies carry the note “By a software company. The course may also show its own product.”; those by resellers “By a software reseller.” University masters go last, because they take longer than one roadmap phase. "Watch preview" appears only where the official page shows a free preview; it opens that page, and nothing is embedded here. Course descriptions are in English.
 Courses and skills you marked with ☆ Save. They stay in this browser.
 Optional. Short free videos to get a first idea of a skill. Start with the courses.
@@ -205,7 +205,7 @@ The basics: obligation, tenders and certified roles
 638 tendersBIM tender procedures in 2025, worth €1,496 million: 27% of engineering and architecture service tenders, up from 13.2% in 2024 (OICE 9th report). Source
 4 certifiable rolesUNI 11337-7 defines BIM Specialist, BIM Coordinator, BIM Manager and CDE Manager, certified under UNI/PdR 78:2020. Modeler and data manager are not UNI roles. A draft revision, not in force, has six roles. Source
 # Guides
-Skills Articles Certificates How we scoreScoring What changedChanges
+Skills Articles Certificates How I scoreScoring What changedChanges
 Show:
 One page for each question, with its sources.
 ### Which certificate is useful for me?
@@ -317,7 +317,7 @@ I use a news article only when a primary source confirms what it says.
 Every link in a skill card is labelled with its type.
 ### How recommendations are reviewed
 The site is reviewed every month. Each skill card shows the date of its source and the date it was last checked.
-Scores and role weights are my assessment of the evidence, following the method in How we score; they are not objective facts.
+Scores and role weights are my assessment of the evidence, following the method in How I score; they are not objective facts.
 Research is done with an AI assistant. I check facts against the linked source wherever I can; what could not be checked says "not verified".
 Mistakes are still possible, so please tell me if you find one.
 ### Corrections
@@ -330,7 +330,7 @@ Before you act on a legal or certification topic, check the current official sou
 I’m Mahsa Moradian, and I am building my career toward BIM data management in Italy. This is my own project, independent and free. No vendor sponsors it, and I earn nothing from the links to courses and tools.
 ### How it is made
 An AI assistant helps me with the research. Where I can, I check each fact against the source linked next to it. Where I cannot, the page says "not verified".
-Mistakes are still possible. The scores and role weights are my judgement. The method is in How we score.
+Mistakes are still possible. The scores and role weights are my judgement. The method is in How I score.
 The site is reviewed every month; the date of the last review is on the start page.
 ### Privacy
 Visits are counted with GoatCounter, which states that it uses no cookies and does not track visitors with unique identifiers.

@@ -64,6 +64,13 @@ function italianHome({html, appJs, base, texts}){
     if (!el || el.innerEnd === undefined) throw new Error('Italian text without a place in index.html: ' + sel);
     html = html.slice(0, el.innerStart) + text + html.slice(el.innerEnd);
   }
+  const lab = /^const IT_LABEL = (\{.*\});$/m.exec(appJs);
+  if (!lab) throw new Error('could not find IT_LABEL in app.js');
+  for (const [sel, text] of Object.entries(JSON.parse(lab[1]))){
+    const el = find(parse(html), sel.split(/\s+/)), open = el ? html.lastIndexOf('<' + el.tag, el.innerStart - 1) : -1, tag = html.slice(open, el ? el.innerStart : 0);
+    if (!el || !/ aria-label="/.test(tag)) throw new Error('Italian label without a place in index.html: ' + sel);
+    html = html.slice(0, open) + tag.replace(/ aria-label="[^"]*"/, () => ` aria-label="${text}"`) + html.slice(el.innerStart);
+  }
   const {title, desc, ogDesc, ogAlt} = texts, a = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   html = once(html, /<html lang="en">/, '<html lang="it" data-root="../">', '<html lang="en">');
   html = once(html, /<title>[^<]*<\/title>/, `<title>${a(title)}</title>`, 'the title');
