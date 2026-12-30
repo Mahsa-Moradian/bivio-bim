@@ -831,7 +831,7 @@ Demos and tutorials, not project use.
 ## How to connect it
 The connection often uses MCP, an open standard that lets an AI app use another program.
 - Autodesk Assistant is inside Revit 2027 and is still a preview. From 2027.3 it also builds Dynamo graphs (Autodesk).
-- Autodesk’s own MCP server connects apps such as Claude Desktop or Cursor. It is a separate add-on (Autodesk), also a preview. On 1 December 2026, revit.news reported Revit 2027.2 as the only supported version.
+- Autodesk’s own MCP server connects apps such as Claude Desktop or Cursor. It is a separate add-on (Autodesk), a Technical Preview for Revit 2027.2 and later (Autodesk help).
 - Through pyRevit, with open-source connectors made by users. Some can run any code in the model. The creator of one calls that its most dangerous tool, and the interviewer says never to use it on live projects until you understand it (LearnRevitAPI).
 Before you connect a company model, ask your company. What the AI reads usually leaves your office and goes to the company that runs the AI.
 ## How useful is it for your role?
@@ -855,7 +855,7 @@ To understand the scripts it writes, start from the free pyRevit course for begi
 Sources
 - Autodesk: Revit 2027.3 and 2027.4
 - Autodesk: Revit Public MCP Server
-- revit.news: supported version, read, write and experimental tools
+- Autodesk help: Revit Public MCP Server
 - Dynamo blog: Dynamo 4.2, Autodesk Assistant and Dynamo MCP
 - LearnRevitAPI: interview with the creator of a pyRevit connector, on its limits
 - LearnRevitAPI: free pyRevit course for beginners

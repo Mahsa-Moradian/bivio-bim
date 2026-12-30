@@ -1,7 +1,7 @@
 'use strict';
-// The drawings of the site, one file each in drawings/: the tool list (At work, Tools and plugins; `pic` in radar.json) and the page "New to BIM?".
+// The drawings of the site, one file each in drawings/: the page "New to BIM?". The tool list has its own pictures: scripts/tool-pictures.py.
 // Own drawings, one style: pale blue ground, white and blue faces, navy lines, one orange accent. Tools: x 42 to 277, page: x 0 to 320; y 0 to 176.
-// Run: node scripts/drawings.js. Nothing else rebuilds them; validate-radar.js checks that every tool has its drawing.
+// Run: node scripts/drawings.js. Nothing else rebuilds them.
 const N='#0b1f2a',B='#1a56a8',P='#e9f0fa',L='#c9d6e6',M='#9db8da',O='#d9661f',W='#fff';
 const C=.866,S=.5;let ox=160,oy=100,k=1;const at=(x,y,s=1)=>{ox=x;oy=y;k=s};
 const pt=(x,y,z)=>[(ox+(x-y)*C*k).toFixed(1),(oy+(x+y)*S*k-z*k).toFixed(1)].join(' ');
@@ -169,5 +169,5 @@ A.roles=()=>{at(76,108,.6);let s='';for(const z of [0,34,68]){s+=box(-44,-36,z,8
 
 const fs=require('fs'),path=require('path'),dir=path.join(__dirname,'..','drawings');
 const svg=n=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${TOOLS.includes(n)?'42 0 235':'0 0 320'} 176" font-family="'Source Sans 3',Arial,Helvetica,sans-serif" stroke-linejoin="round"><rect width="320" height="176" fill="${P}"/>${A[n]()}</svg>\n`;
-if(require.main===module){fs.mkdirSync(dir,{recursive:true});for(const n of Object.keys(A))fs.writeFileSync(path.join(dir,n+'.svg'),svg(n))}
+if(require.main===module){fs.mkdirSync(dir,{recursive:true});for(const n of Object.keys(A).filter(n=>!TOOLS.includes(n)))fs.writeFileSync(path.join(dir,n+'.svg'),svg(n))}
 module.exports={names:Object.keys(A),svg};

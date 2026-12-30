@@ -1548,7 +1548,7 @@ function toolCard(t){
 }
 // How a tool reaches you: a plugin, already in the software, or a separate program
 const TOOL_KINDS = () => [['plugin', tr('Plugins','Plugin'), tr('You add them to Revit or another program.','Li aggiungi a Revit o a un altro programma.')], ['builtin', tr('Already in your software','Già nel tuo software'), tr('Nothing to install, if you have the right version.','Niente da installare, se hai la versione giusta.')], ['app', tr('Separate programs','Programmi a sé'), tr('They work next to your modelling software.','Lavorano accanto al software di modellazione.')]];
-// The tools as a compact list: drawing (drawings/, scripts/drawings.js), name, price, the work it saves; "Details" opens the card.
+// The tools as a compact list: picture (tool-pictures/, scripts/tool-pictures.py), name, price, the work it saves; "Details" opens the card.
 // TOP: the first ones for each discipline. Six are visible, the others follow after one tap.
 const TOP = {arc: ['Walls hosted by other walls','Forma analyses in Revit: daylight, wind, microclimate','Forma Carbon Insights','Bonsai','FreeCAD 26.3','DiRootsOne (free tier)'],
   str: ['Rebar adaptation and 3D rebar placement','IDEA StatiCa Checkbot','pyRevit 7.1','Solibri opens Revit files'],
@@ -1560,7 +1560,7 @@ function toolRows(list){
   const top = TOP[tfilter] || [], at = t => { const i = top.indexOf(t.name); return i < 0 ? top.length : i; }, all = tmore || list.length <= TFIRST + 2, nt = `<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span>`;
   const kinds = Object.fromEntries(TOOL_KINDS().map(([k, title, text]) => [k, `${title}: ${text.replace(/^./, c => c.toLowerCase())}`]));
   return list.slice().sort((a, b) => at(a) - at(b)).map((t, i) => { const name = itOf(t, 'name').replace(/ \((free tier|versione gratuita)\)$/, ''), open = topen.has(t.name), id = 'td-' + t.pic;
-    return `<article class="ptool" data-tool="${esc(t.name)}"${all || i < TFIRST ? '' : ' hidden'}><img src="${ROOT}drawings/${esc(t.pic)}.svg" width="235" height="176" alt="" loading="lazy"><div class="pt"><h3>${esc(name)}</h3><p class="pr">${esc(priceLabel(t))}</p><p><b>${tr('Saves you from:','Ti evita di:')}</b> ${esc(itOf(t, 'instead').replace(/^./, c => c.toLowerCase()))}</p>
+    return `<article class="ptool" data-tool="${esc(t.name)}"${all || i < TFIRST ? '' : ' hidden'}><img src="${ROOT}tool-pictures/${esc(t.pic)}.webp" width="235" height="176" alt="" loading="lazy"><div class="pt"><h3>${esc(name)}</h3><p class="pr">${esc(priceLabel(t))}</p><p><b>${tr('Saves you from:','Ti evita di:')}</b> ${esc(itOf(t, 'instead').replace(/^./, c => c.toLowerCase()))}</p>
       <div class="pf2"><a href="${esc(safeUrl(t.sources[0][1]))}" target="_blank" rel="noopener">${t.community ? tr('Community page','Pagina della community') : tr('Official page','Pagina ufficiale')}<span class="sr">: ${esc(name)}</span>${nt}</a><button type="button" data-tdet="${id}" aria-expanded="${open}" aria-controls="${id}">${tr('Details','Dettagli')}<span class="sr">: ${esc(name)}</span></button></div></div>
       <div class="pdet" id="${id}"${open ? '' : ' hidden'}><p class="small muted">${esc(kinds[t.kind])}</p>${toolCard(t)}</div></article>`; }).join('') + (all ? '' : `<button type="button" class="savebtn tall" data-tall>${tr(`Show all ${list.length} tools`,`Mostra tutti i ${list.length} strumenti`)}</button>`);
 }
