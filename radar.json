@@ -9,7 +9,7 @@
   },
   "it": {
    "title": "AI in Revit e Dynamo: che cosa aiuta davvero oggi?",
-   "text": "Che cosa funziona, che cosa no, che cosa ho provato io e che cosa hanno fatto gli altri.",
+   "text": "Che cosa funziona e che cosa no, con le mie prove e quelle di altri.",
    "link": "it/ai-revit-dynamo/"
   }
  },
@@ -307,7 +307,7 @@
    "maturity": "Standard",
    "effort": "Medium",
    "evidence": "Strong",
-   "status": "IFC is the open format for exchanging BIM models. The current ISO version is IFC 4.3, published in March 2024 as ISO 16739-1:2024; its main additions are for infrastructure (roads, rail, alignment), with small changes for buildings. In the site's sample (Dec 2026), 16 of 106 Italian BIM job ads name IFC or openBIM; the version was not counted.",
+   "status": "IFC is the open format for exchanging BIM models. The current ISO version is IFC 4.3, published in March 2024 as ISO 16739-1:2024; its main additions are for infrastructure (roads, rail, alignment), with small changes for buildings. In the site's sample (Dec 2026), 16 of 106 Italian BIM job adverts name IFC or openBIM; the version was not counted.",
    "next": "Learn the entity / property set / classification structure; inspect an IFC export of your own model.",
    "nextIt": "Impara la struttura di entità, property set e classificazioni; esamina un export IFC di un tuo modello.",
    "sources": [
@@ -342,7 +342,7 @@
    "nextSenior": "Define your company's IFC export settings and property mapping, then test them on models of two disciplines in a free viewer.",
    "nextSeniorIt": "Definisci le impostazioni di export IFC e la mappatura delle proprietà della tua azienda, poi provale su modelli di due discipline in un visualizzatore gratuito.",
    "it": {
-    "src": "31db7c932813",
+    "src": "db3a29255a7a",
     "status": "L’IFC è il formato aperto per scambiare modelli BIM. La versione ISO attuale è IFC 4.3, pubblicata a marzo 2024 come ISO 16739-1:2024; le aggiunte principali riguardano le infrastrutture (strade, ferrovie, tracciati), con poche modifiche per gli edifici. Nel campione del sito (dic 2026), 16 annunci BIM italiani su 106 citano IFC o openBIM; la versione non è stata contata."
    }
   },
@@ -354,7 +354,7 @@
    "maturity": "Established",
    "effort": "High",
    "evidence": "Medium",
-   "status": "Python (often with SQL and Power BI) is a requirement in BIM data roles abroad, for example BIM data engineer ads that ask for Python data analysis. Italian demand: 10 of 107 Italian BIM job ads in the site's sample (Dec 2026) name Python, mostly as a plus. This is a small sample, not market statistics.",
+   "status": "Python (often with SQL and Power BI) is a requirement in BIM data roles abroad, for example BIM data engineer ads that ask for Python data analysis. Italian demand: 10 of 107 Italian BIM job adverts in the site's sample (Dec 2026) name Python, mostly as a plus. This is a small sample, not market statistics.",
    "next": "pandas: read a Revit schedule export, check rules, output a report.",
    "nextIt": "pandas: leggi un export di un abaco di Revit, controlla le regole e produci un report.",
    "sources": [
@@ -363,7 +363,7 @@
      "https://www.autodesk.com/blogs/aec/2026/06/29/bim-data-specialists/"
     ],
     [
-     "Itransition job ad (Austria, Germany, Poland, Switzerland)",
+     "Itransition job advert (Austria, Germany, Poland, Switzerland)",
      "https://www.itransition.com/careers/uz/bim-data-engineer-geodata-automation",
      "foreignad"
     ]
@@ -383,7 +383,7 @@
    "demandBasis": "ads",
    "legal": "none",
    "it": {
-    "src": "91d10ac46ad3",
+    "src": "d854d511694e",
     "status": "Python (spesso con SQL e Power BI) è un requisito nei ruoli BIM sui dati all’estero, per esempio negli annunci per BIM data engineer che chiedono analisi dei dati con Python. Domanda in Italia: 10 annunci BIM italiani su 107 nel campione del sito (dic 2026) citano Python, per lo più come titolo preferenziale. È un piccolo campione, non una statistica di mercato."
    }
   },
@@ -395,7 +395,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
-   "status": "In the site's sample of public Italian BIM job ads (Dec 2026), 25 of 106 ask to check, validate or control the quality of models. Tools ship validation features (Speckle Model Validation beta, May 2026; IDS checkers).",
+   "status": "In the site's sample of public Italian BIM job adverts (Dec 2026), 25 of 106 ask to check, validate or control the quality of models. Tools ship validation features (Speckle Model Validation beta, May 2026; IDS checkers).",
    "next": "Write your company's parameter and naming rules as a checklist, then automate 3 checks.",
    "nextIt": "Scrivi le regole aziendali per parametri e codifica come checklist, poi automatizza 3 controlli.",
    "sources": [
@@ -433,7 +433,7 @@
    "nextSenior": "Check the data quality of 3 recent models, agree the parameter and naming rules with the teams, then automate the 3 checks that catch the most errors.",
    "nextSeniorIt": "Controlla la qualità dei dati di 3 modelli recenti, concorda con i team le regole per parametri e codifica, poi automatizza i 3 controlli che trovano più errori.",
    "it": {
-    "src": "d176ff0cae13",
+    "src": "3675f92f27be",
     "status": "Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 25 su 106 chiedono di verificare, validare o controllare la qualità dei modelli. Gli strumenti offrono funzioni di validazione (Speckle Model Validation in beta, maggio 2026; strumenti di controllo IDS)."
    }
   },
@@ -445,12 +445,12 @@
    "maturity": "Established",
    "effort": "Low",
    "evidence": "Medium",
-   "status": "2 of 106 public Italian BIM job ads in the site's sample (Dec 2026) name Power BI: a consultant and a BIM expert role.",
+   "status": "2 of 106 public Italian BIM job adverts in the site's sample (Dec 2026) name Power BI: a consultant and a BIM expert role.",
    "next": "Build one dashboard from a model export (quantities, missing parameters by category).",
    "nextIt": "Costruisci una dashboard da un export del modello (quantità, parametri mancanti per categoria).",
    "sources": [
     [
-     "Bivio BIM: count of public Italian BIM job ads (2 of 106 name Power BI)",
+     "Bivio BIM: count of public Italian BIM job adverts (2 of 106 name Power BI)",
      "https://biviobim.com/bim-jobs-italy/",
      "listings"
     ]
@@ -475,7 +475,7 @@
     "qaqc"
    ],
    "it": {
-    "src": "1349fec2343a",
+    "src": "d0d644e49754",
     "status": "2 annunci BIM italiani pubblici su 106 nel campione del sito (dic 2026) citano Power BI: un ruolo di consulente e uno di BIM expert."
    }
   },
@@ -487,12 +487,12 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
-   "status": "SQL is required in BIM data engineer and data platform roles abroad. Italian demand: 0 of 103 Italian BIM job ads in the site's sample (Dec 2026) name SQL; no Italian source showing demand was found. It is in the plans for data goals because the author judges it useful for the BIM data manager role (extra points for data skills), not because Italian job ads ask for it.",
+   "status": "SQL is required in BIM data engineer and data platform roles abroad. Italian demand: 0 of 103 Italian BIM job adverts in the site's sample (Dec 2026) name SQL; no Italian source showing demand was found. It is in the plans for data goals because the author judges it useful for the BIM data manager role (extra points for data skills), not because Italian job adverts ask for it.",
    "next": "Learn SELECT / JOIN / GROUP BY; load two model exports into SQLite and compare them.",
    "nextIt": "Impara SELECT / JOIN / GROUP BY; carica due export del modello in SQLite e confrontali.",
    "sources": [
     [
-     "Itransition job ad (Austria, Germany, Poland, Switzerland)",
+     "Itransition job advert (Austria, Germany, Poland, Switzerland)",
      "https://www.itransition.com/careers/uz/bim-data-engineer-geodata-automation",
      "foreignad"
     ]
@@ -513,7 +513,7 @@
    "demandBasis": "ads",
    "legal": "none",
    "it": {
-    "src": "1787ee1aeecc",
+    "src": "fd301526aa3e",
     "status": "SQL è richiesto all’estero nei ruoli da BIM data engineer e nelle piattaforme dati. Domanda in Italia: 0 annunci BIM italiani su 103 nel campione del sito (dic 2026) citano SQL; non è stata trovata nessuna fonte italiana che mostri domanda. È nei piani per gli obiettivi sui dati perché l’autrice lo ritiene utile per il ruolo di BIM data manager (punti extra per le competenze sui dati), non perché lo chiedano gli annunci italiani."
    }
   },
@@ -616,7 +616,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
-   "status": "ISO 19650-3:2020 covers the operational phase; in the revision Part 3 becomes implementation guidelines for the new Part 2. Job ads list AIR, EIR and digital handover.",
+   "status": "ISO 19650-3:2020 covers the operational phase; in the revision Part 3 becomes implementation guidelines for the new Part 2. Job adverts list AIR, EIR and digital handover.",
    "next": "Learn the OIR / AIR / EIR chain; map one handover deliverable to fields.",
    "nextIt": "Impara la catena OIR / AIR / EIR; collega un documento di consegna ai campi dei dati.",
    "sources": [
@@ -647,7 +647,7 @@
     "iso19650"
    ],
    "it": {
-    "src": "e77e6135c0ba",
+    "src": "324a02b3e270",
     "status": "La ISO 19650-3:2020 riguarda la fase di esercizio; nella revisione la Parte 3 diventa una linea guida per applicare la nuova Parte 2. Gli annunci di lavoro citano AIR, EIR e consegna digitale."
    }
   },
@@ -701,7 +701,7 @@
    "maturity": "Standard",
    "effort": "Low",
    "evidence": "Strong",
-   "status": "Published June 2024: how to specify the geometry, information and documentation needed per purpose and milestone. Referenced by the ISO 19650 revision. In the site's sample, 5 of 106 Italian BIM job ads name levels of detail or development; none names this standard.",
+   "status": "Published June 2024: how to specify the geometry, information and documentation needed per purpose and milestone. Referenced by the ISO 19650 revision. In the site's sample, 5 of 106 Italian BIM job adverts name levels of detail or development; none names this standard.",
    "next": "Compare with LOG / LOI in UNI 11337-4.",
    "nextIt": "Confrontalo con LOG / LOI della UNI 11337-4.",
    "sources": [
@@ -734,7 +734,7 @@
     "iso19650"
    ],
    "it": {
-    "src": "94248f5db82e",
+    "src": "b7f7c18e4c3f",
     "status": "Pubblicata a giugno 2024: come specificare geometria, informazioni e documentazione necessarie per ogni scopo e fase. È richiamata dalla revisione della ISO 19650. Nel campione del sito, 5 annunci BIM italiani su 106 citano livelli di dettaglio o di sviluppo; nessuno cita questa norma."
    }
   },
@@ -836,7 +836,7 @@
    "maturity": "Established",
    "effort": "High",
    "evidence": "Medium",
-   "status": "Bonsai 0.8.5 released April 2026; IfcOpenShell added command-line and AI tools (ifcquery, ifcedit, ifcopenshell-mcp). Rare in Italian job ads.",
+   "status": "Bonsai 0.8.5 released April 2026; IfcOpenShell added command-line and AI tools (ifcquery, ifcedit, ifcopenshell-mcp). Rare in Italian job adverts.",
    "next": "Open an IFC with ifcopenshell and list elements missing a property.",
    "nextIt": "Apri un IFC con ifcopenshell ed elenca gli elementi a cui manca una proprietà.",
    "sources": [
@@ -869,7 +869,7 @@
     "python"
    ],
    "it": {
-    "src": "6c160e3ef316",
+    "src": "0d2e7710d96a",
     "status": "Bonsai 0.8.5 pubblicato ad aprile 2026; IfcOpenShell ha aggiunto strumenti da riga di comando e per l’AI (ifcquery, ifcedit, ifcopenshell-mcp). Raro negli annunci italiani."
    }
   },
@@ -1014,7 +1014,7 @@
    "maturity": "Emerging",
    "effort": "High",
    "evidence": "Weak",
-   "status": "Often cited in industry content; no single standard. In the site's sample, 2 of 106 Italian BIM job ads name digital twins.",
+   "status": "Often cited in industry content; no single standard. In the site's sample, 2 of 106 Italian BIM job adverts name digital twins.",
    "next": "Watch for real Italian projects or tenders that ask for it.",
    "nextIt": "Cerca progetti o gare italiane reali che lo richiedono.",
    "sources": [
@@ -1047,7 +1047,7 @@
     "ifc43"
    ],
    "it": {
-    "src": "f9300ff94c3d",
+    "src": "292286237a6a",
     "status": "Spesso citati nei contenuti di settore; nessuna norma unica. Nel campione del sito, 2 annunci BIM italiani su 106 citano i digital twin."
    }
   },
@@ -1105,7 +1105,7 @@
    "maturity": "Standard",
    "effort": "Medium",
    "evidence": "Strong",
-   "status": "DM 24 November 2025 (GU n. 281, 3 Dec 2025) replaces DM 23 June 2022 as amended by DM 5 August 2024. Mandatory in public design and works contracts under art. 57 of D.Lgs. 36/2023 from early February 2026 (most sources give 2 Feb 2026; another gives 1 Feb). Criterion 2.1.3, “Progettazione in BIM”, applies to projects under art. 43, c. 1 or 2: the awarded designer puts the environmental information linked to the chapter 2 specifications into the BIM data, proposes it in the information management offer (oGI) and, after the client approves it, in the information management plan (pGI). The criterion was read in a copy of the decree published by ANIT; not verified on the Gazzetta Ufficiale. Only 1 of 101 BIM job ads in the site's sample names CAM: its weight here comes from the law.",
+   "status": "DM 24 November 2025 (GU n. 281, 3 Dec 2025) replaces DM 23 June 2022 as amended by DM 5 August 2024. Mandatory in public design and works contracts under art. 57 of D.Lgs. 36/2023 from early February 2026 (most sources give 2 Feb 2026; another gives 1 Feb). Criterion 2.1.3, “Progettazione in BIM”, applies to projects under art. 43, c. 1 or 2: the awarded designer puts the environmental information linked to the chapter 2 specifications into the BIM data, proposes it in the information management offer (oGI) and, after the client approves it, in the information management plan (pGI). The criterion was read in a copy of the decree published by ANIT; not verified on the Gazzetta Ufficiale. Only 1 of 101 BIM job adverts in the site's sample names CAM: its weight here comes from the law.",
    "next": "Read criterion 2.1.3 and the criteria for your discipline, then check which environmental data (recycled content, product declarations) the oGI and pGI of your project ask for.",
    "nextIt": "Leggi il criterio 2.1.3 e i criteri della tua disciplina, poi verifica quali dati ambientali (contenuto di riciclato, dichiarazioni di prodotto) chiedono l’oGI e il pGI del tuo progetto.",
    "sources": [
@@ -1147,7 +1147,7 @@
     "mod": "Chiedi al tuo coordinatore quali proprietà CAM richiede il pGI del progetto per la tua disciplina, poi aggiungile a un tipo di materiale o prodotto e mostrale in un abaco."
    },
    "it": {
-    "src": "6ed32a509df1",
+    "src": "fcc90fd83a40",
     "status": "Il DM 24 novembre 2025 (GU n. 281, 3 dic 2025) sostituisce il DM 23 giugno 2022 modificato dal DM 5 agosto 2024. Obbligatorio negli appalti pubblici di progettazione e lavori ai sensi dell’art. 57 del D.Lgs. 36/2023 dall’inizio di febbraio 2026 (la maggior parte delle fonti indica il 2 feb 2026; un’altra il 1° feb). Il criterio 2.1.3, “Progettazione in BIM”, si applica ai progetti di cui all’art. 43, c. 1 o 2: il progettista aggiudicatario inserisce nei dati BIM le informazioni ambientali legate alle specifiche del capitolo 2, le propone nell’offerta di gestione informativa (oGI) e, dopo l’approvazione del committente, nel piano di gestione informativa (pGI). Il criterio è stato letto in una copia del decreto pubblicata da ANIT; non verificato sulla Gazzetta Ufficiale. Solo 1 annuncio BIM su 101 nel campione del sito cita i CAM: qui il loro peso viene dalla legge."
    }
   },
@@ -1159,7 +1159,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
-   "status": "Italian public clients ask for as-built models of existing assets: the Ministry of Defence capitolato informativo (Nov 2023) lists point-cloud processing software for existing-state modelling, and the CNR BIM document (May 2025) defines Scan to BIM by laser scanner or photogrammetry. ReCap Pro 2027 (30 Jul 2026) added mesh classification with IFC 4 export; Solibri 26.6 (30 Jun 2026) added point-cloud validation (.las, .laz, .e57). In the site's sample, 7 of 106 Italian BIM job ads name point clouds or laser scanning.",
+   "status": "Italian public clients ask for as-built models of existing assets: the Ministry of Defence capitolato informativo (Nov 2023) lists point-cloud processing software for existing-state modelling, and the CNR BIM document (May 2025) defines Scan to BIM by laser scanner or photogrammetry. ReCap Pro 2027 (30 Jul 2026) added mesh classification with IFC 4 export; Solibri 26.6 (30 Jun 2026) added point-cloud validation (.las, .laz, .e57). In the site's sample, 7 of 106 Italian BIM job adverts name point clouds or laser scanning.",
    "next": "Link a point cloud in Revit and model one room of an existing building; learn E57/RCP and how tolerance is stated in the client's specification.",
    "nextIt": "Collega una nuvola di punti in Revit e modella un locale di un edificio esistente; impara i formati E57/RCP e come il capitolato indica la tolleranza.",
    "sources": [
@@ -1194,7 +1194,7 @@
     "revit"
    ],
    "it": {
-    "src": "2b25e3c61f9e",
+    "src": "9f9a450e165c",
     "status": "I committenti pubblici italiani chiedono modelli as-built di edifici esistenti: il capitolato informativo del Ministero della Difesa (nov 2023) elenca software di elaborazione delle nuvole di punti per modellare lo stato di fatto, e il documento BIM del CNR (maggio 2025) definisce lo Scan to BIM con laser scanner o fotogrammetria. ReCap Pro 2027 (30 lug 2026) ha aggiunto la classificazione delle mesh con esportazione IFC 4; Solibri 26.6 (30 giu 2026) ha aggiunto la validazione delle nuvole di punti (.las, .laz, .e57). Nel campione del sito, 7 annunci BIM italiani su 106 citano nuvole di punti o laser scanner."
    }
   },
@@ -1343,7 +1343,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
-   "status": "Revit 2027 was launched in April 2026; updates 2027.1 to 2027.4 followed, the latest (Nov 2026) adding prompt-driven automation with Autodesk Assistant and Dynamo. In the site's sample of public Italian BIM job ads (Dec 2026), 92 of 107 name Revit; Jooble listed 181 Italian job offers for Revit (page of Oct 2026). Both are samples, not market statistics.",
+   "status": "Revit 2027 was launched in April 2026; updates 2027.1 to 2027.4 followed, the latest (Nov 2026) adding prompt-driven automation with Autodesk Assistant and Dynamo. In the site's sample of public Italian BIM job adverts (Dec 2026), 92 of 107 name Revit; Jooble listed 181 Italian job offers for Revit (page of Oct 2026). Both are samples, not market statistics.",
    "next": "Get fluent in your discipline's model: families and types, views and sheets, worksharing, and IFC export; then learn your company's template and naming rules.",
    "nextIt": "Diventa sicuro nel modello della tua disciplina: famiglie e tipi, viste e tavole, worksharing ed export IFC; poi impara il template e le regole di codifica della tua azienda.",
    "sources": [
@@ -1376,7 +1376,7 @@
    "demandBasis": "ads",
    "legal": "none",
    "it": {
-    "src": "39fc5b8d08ba",
+    "src": "7fc9693281e3",
     "status": "Revit 2027 è uscito ad aprile 2026; sono seguiti gli aggiornamenti da 2027.1 a 2027.4, l’ultimo dei quali (nov 2026) ha aggiunto l’automazione tramite richieste scritte con Autodesk Assistant e Dynamo. Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 92 su 107 citano Revit; Jooble elencava 181 offerte di lavoro italiane per Revit (pagina di ott 2026). Entrambi sono campioni, non statistiche di mercato."
    }
   },
@@ -1388,7 +1388,7 @@
    "maturity": "Established",
    "effort": "Low",
    "evidence": "Medium",
-   "status": "Navisworks 2027 redesigned the Clash Detective: test folders, a Clash Test Matrix to create many tests at once, and bulk renaming of results (the forum post does not give the release date). In the site's sample of public Italian BIM job ads (Dec 2026), 36 of 107 name Navisworks and 32 of 106 clash detection; Jooble listed 22 Italian job offers for Navisworks. Rule-based checking in Solibri is a separate skill on this radar.",
+   "status": "Navisworks 2027 redesigned the Clash Detective: test folders, a Clash Test Matrix to create many tests at once, and bulk renaming of results (the forum post does not give the release date). In the site's sample of public Italian BIM job adverts (Dec 2026), 36 of 107 name Navisworks and 32 of 106 clash detection; Jooble listed 22 Italian job offers for Navisworks. Rule-based checking in Solibri is a separate skill on this radar.",
    "next": "Run clash tests between your discipline and the others in Navisworks, group and assign the results, and report them as BCF issues.",
    "nextIt": "Esegui in Navisworks i controlli delle interferenze tra la tua disciplina e le altre, raggruppa e assegna i risultati, e segnalali in BCF.",
    "sources": [
@@ -1423,7 +1423,7 @@
    "nextSenior": "Write the clash strategy for one project: which tests, tolerances and priorities, and who solves what by when. Then follow the number of open clashes week by week.",
    "nextSeniorIt": "Scrivi la strategia di clash detection di un progetto: quali controlli, tolleranze e priorità, e chi risolve cosa ed entro quando. Poi segui ogni settimana il numero di interferenze aperte.",
    "it": {
-    "src": "d6a21f9f8a25",
+    "src": "91e94fd57a9f",
     "status": "Navisworks 2027 ha ridisegnato Clash Detective: cartelle di test, una Clash Test Matrix per creare molti test insieme e rinomina in blocco dei risultati (il post del forum non indica la data di uscita). Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 36 su 107 citano Navisworks e 32 su 106 la clash detection; Jooble elencava 22 offerte di lavoro italiane per Navisworks. Il controllo basato su regole in Solibri è una competenza separata in questo radar."
    }
   },
@@ -1445,12 +1445,12 @@
      "docs"
     ],
     [
-     "PSE Milano: BIM Specialist MEP job ad (14 Oct 2026, now closed)",
+     "PSE Milano: BIM Specialist MEP job advert (14 Oct 2026, now closed)",
      "https://www.glassdoor.it/job-listing/bim-specialist-mep-pse-milano-srl-JV_IC2828653_KO0,18_KE19,33.htm?jl=1010295078657",
      "listings"
     ],
     [
-     "Polistudio: BIM Specialist MEP job ad (page modified 10 Nov 2026)",
+     "Polistudio: BIM Specialist MEP job advert (page modified 10 Nov 2026)",
      "https://polistudio.net/lavora-con-noi/",
      "listings"
     ]
@@ -1488,7 +1488,7 @@
    "maturity": "Established",
    "effort": "Low",
    "evidence": "Medium",
-   "status": "BibLus lists project-required properties, classifications and schedules among the tasks of a MEP BIM modeler (updated 26 Nov 2026). Two Italian MEP job ads were opened on 23 Dec 2026: Politecna Europa asks for quantity schedules from the Revit model, and Polistudio asks for the family editor and prefers basic quantity extraction. Neither names parameters explicitly. Not measured in the site's job-ad sample.",
+   "status": "BibLus lists project-required properties, classifications and schedules among the tasks of a MEP BIM modeler (updated 26 Nov 2026). Two Italian MEP job adverts were opened on 23 Dec 2026: Politecna Europa asks for quantity schedules from the Revit model, and Polistudio asks for the family editor and prefers basic quantity extraction. Neither names parameters explicitly. Not measured in the site's job-ad sample.",
    "next": "Take one equipment family, fill the parameters your project requires, and build a schedule that shows which values are missing.",
    "nextIt": "Prendi una famiglia di apparecchiatura, compila i parametri richiesti dal progetto e crea un abaco che mostra i valori mancanti.",
    "sources": [
@@ -1497,7 +1497,7 @@
      "https://biblus.acca.it/chi-e-il-mep-bim-modeler/"
     ],
     [
-     "Polistudio: BIM Specialist MEP job ad (page modified 10 Nov 2026)",
+     "Polistudio: BIM Specialist MEP job advert (page modified 10 Nov 2026)",
      "https://polistudio.net/lavora-con-noi/",
      "listings"
     ],
@@ -1528,7 +1528,7 @@
     "revitmep"
    ],
    "it": {
-    "src": "3b2a4a7f8d02",
+    "src": "b22bf080b533",
     "status": "BibLus elenca proprietà richieste dal progetto, classificazioni e abachi tra i compiti di un modellatore BIM MEP (aggiornato il 26 nov 2026). Due annunci di lavoro MEP italiani sono stati aperti il 23 dic 2026: Politecna Europa chiede abachi delle quantità dal modello Revit, e Polistudio chiede l’editor di famiglie e preferisce chi sa estrarre quantità di base. Nessuno dei due cita esplicitamente i parametri. Non misurata nel campione di annunci del sito."
    }
   },
@@ -1540,7 +1540,7 @@
    "maturity": "Established",
    "effort": "Low",
    "evidence": "Medium",
-   "status": "Usual Italian workflow: the MEP designer requests the openings in walls and slabs, and the structural side approves or rejects them (Ingenio). BibLus lists openings and sleeves among the information a MEP BIM modeler provides. IFC 4.3 has a property set for this (Pset_ProvisionForVoid). No Italian job ad that names this skill was found.",
+   "status": "Usual Italian workflow: the MEP designer requests the openings in walls and slabs, and the structural side approves or rejects them (Ingenio). BibLus lists openings and sleeves among the information a MEP BIM modeler provides. IFC 4.3 has a property set for this (Pset_ProvisionForVoid). No Italian job advert that names this skill was found.",
    "next": "In a sample model, request the openings for one duct route through a wall and a slab, record size, level and status, and check them with the structural model.",
    "nextIt": "In un modello di prova, richiedi le forometrie per un percorso di canali attraverso una parete e un solaio, registra dimensioni, quota e stato, e verificale con il modello strutturale.",
    "sources": [
@@ -1581,7 +1581,7 @@
     "clash"
    ],
    "it": {
-    "src": "7634faab26f7",
+    "src": "8e571effc796",
     "status": "Prassi italiana abituale: il progettista MEP richiede i fori in muri e solai, e lo strutturista li approva o li respinge (Ingenio). BibLus elenca forometrie e manicotti tra le informazioni fornite da un modellatore BIM MEP. IFC 4.3 ha un gruppo di proprietà dedicato (Pset_ProvisionForVoid). Non è stato trovato nessun annuncio italiano che citi questa competenza."
    }
   },
@@ -1593,7 +1593,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Strong",
-   "status": "D.Lgs. 36/2023, Annex I.9, art. 1, c. 8–10: for public works in BIM the client writes the capitolato informativo; bidders answer with the oGI (information management offer) when the tender is awarded on the most economically advantageous offer; the winner writes the pGI (information management plan) after signing the contract and before the work starts, and submits it to the client. In the site's sample of public Italian BIM job ads (Dec 2026), 19 of 107 name these documents (EIR, BEP, capitolato, oGI or pGI).",
+   "status": "D.Lgs. 36/2023, Annex I.9, art. 1, c. 8–10: for public works in BIM the client writes the capitolato informativo; bidders answer with the oGI (information management offer) when the tender is awarded on the most economically advantageous offer; the winner writes the pGI (information management plan) after signing the contract and before the work starts, and submits it to the client. In the site's sample of public Italian BIM job adverts (Dec 2026), 19 of 107 name these documents (EIR, BEP, capitolato, oGI or pGI).",
    "next": "Take a real public capitolato informativo and write a 2-page oGI outline that answers it.",
    "nextIt": "Prendi un capitolato informativo pubblico reale e scrivi una bozza di oGI di 2 pagine che gli risponda.",
    "sources": [
@@ -1637,7 +1637,7 @@
     "uni11337"
    ],
    "it": {
-    "src": "f115eff13fc4",
+    "src": "1fae51ed5f90",
     "status": "D.Lgs. 36/2023, Allegato I.9, art. 1, c. 8–10: per i lavori pubblici in BIM il committente scrive il capitolato informativo; i concorrenti rispondono con l’oGI (offerta di gestione informativa) quando la gara è aggiudicata con l’offerta economicamente più vantaggiosa; l’aggiudicatario scrive il pGI (piano di gestione informativa) dopo la firma del contratto e prima dell’inizio dei lavori, e lo presenta al committente. Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 19 su 107 citano questi documenti (EIR, BEP, capitolato, oGI o pGI)."
    }
   },
@@ -1649,7 +1649,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Strong",
-   "status": "D.Lgs. 36/2023, Annex I.9, art. 1, c. 2: before using BIM, contracting authorities must have a training plan, a plan for hardware and software, and an organisational act with roles, responsibilities and standards. This duty is for contracting authorities, not for private companies. For companies the reference is UNI 11337-8:2026 (management system for digital processes): any organisation can ask for certification and no source checked makes it mandatory. In the site's sample of public Italian BIM job ads (Dec 2026), 21 of 106 ask to write or update company BIM standards, templates or procedures.",
+   "status": "D.Lgs. 36/2023, Annex I.9, art. 1, c. 2: before using BIM, contracting authorities must have a training plan, a plan for hardware and software, and an organisational act with roles, responsibilities and standards. This duty is for contracting authorities, not for private companies. For companies the reference is UNI 11337-8:2026 (management system for digital processes): any organisation can ask for certification and no source checked makes it mandatory. In the site's sample of public Italian BIM job adverts (Dec 2026), 21 of 106 ask to write or update company BIM standards, templates or procedures.",
    "next": "Write a one-page BIM organisation plan for your company: roles, standards, training and tools.",
    "nextIt": "Scrivi un piano di organizzazione BIM di una pagina per la tua azienda: ruoli, standard, formazione e strumenti.",
    "sources": [
@@ -1688,7 +1688,7 @@
     "uni11337"
    ],
    "it": {
-    "src": "ffdd429df915",
+    "src": "f424dbbb3d72",
     "status": "D.Lgs. 36/2023, Allegato I.9, art. 1, c. 2: prima di usare il BIM le stazioni appaltanti devono avere un piano di formazione, un piano per hardware e software e un atto di organizzazione con ruoli, responsabilità e standard. L’obbligo riguarda le stazioni appaltanti, non le aziende private. Per le aziende il riferimento è la UNI 11337-8:2026 (sistema di gestione dei processi digitali): qualsiasi organizzazione può chiedere la certificazione e nessuna fonte controllata la rende obbligatoria. Nel campione di annunci BIM italiani pubblici del sito (dic 2026), 21 su 106 chiedono di definire o aggiornare standard, template o procedure BIM aziendali."
    }
   },
@@ -1700,7 +1700,7 @@
    "maturity": "Established",
    "effort": "Low",
    "evidence": "Medium",
-   "status": "37 of 107 public Italian BIM job ads in the site's sample (Dec 2026) name AutoCAD, nearly always next to Revit and mostly for modelers and specialists. AutoCAD 2027 came out in March 2026. In Revit, the DWG export setup decides which layer and colour each category gets.",
+   "status": "37 of 107 public Italian BIM job adverts in the site's sample (Dec 2026) name AutoCAD, nearly always next to Revit and mostly for modelers and specialists. AutoCAD 2027 came out in March 2026. In Revit, the DWG export setup decides which layer and colour each category gets.",
    "next": "Export one Revit sheet to DWG with a layer setup you defined, open it in AutoCAD, correct layers and text, and plot it to PDF at the right scale.",
    "nextIt": "Esporta una tavola di Revit in DWG con layer definiti da te, aprila in AutoCAD, correggi layer e testi e stampala in PDF nella scala giusta.",
    "sources": [
@@ -1730,7 +1730,7 @@
    "demandBasis": "ads",
    "legal": "none",
    "it": {
-    "src": "4ac4d5f31c83",
+    "src": "add5fe21e15c",
     "status": "37 annunci BIM italiani pubblici su 107 nel campione del sito (dic 2026) citano AutoCAD, quasi sempre insieme a Revit e soprattutto per modellatori e specialist. AutoCAD 2027 è uscito a marzo 2026. In Revit, l’impostazione di esportazione DWG decide layer e colore di ogni categoria."
    }
   },
@@ -1742,7 +1742,7 @@
    "maturity": "Established",
    "effort": "Medium",
    "evidence": "Medium",
-   "status": "Trimble's software for detailed steel and concrete models, drawings and reports. 10 of 107 public Italian BIM job ads in the site's sample (Dec 2026) name it, and 7 of the 10 ads read for structural roles do, often as a plus or as an alternative to Revit. Ten ads are very few. Version 2026 improves IFC export, IFC4.3 included.",
+   "status": "Trimble's software for detailed steel and concrete models, drawings and reports. 10 of 107 public Italian BIM job adverts in the site's sample (Dec 2026) name it, and 7 of the 10 ads read for structural roles do, often as a plus or as an alternative to Revit. Ten ads are very few. Version 2026 improves IFC export, IFC4.3 included.",
    "next": "Model a small steel frame with footings, columns, beams and two connections, make one drawing and one material list, and export it to IFC.",
    "nextIt": "Modella un piccolo telaio in acciaio con plinti, pilastri, travi e due collegamenti, crea un disegno e una distinta materiali ed esportalo in IFC.",
    "sources": [
@@ -1775,7 +1775,7 @@
    "demandBasis": "ads",
    "legal": "none",
    "it": {
-    "src": "05487d648a79",
+    "src": "4e9de5d046c6",
     "status": "Il software di Trimble per modelli, disegni e report dettagliati di acciaio e calcestruzzo. Lo citano 10 annunci BIM italiani pubblici su 107 nel campione del sito (dic 2026), e 7 dei 10 annunci letti per ruoli strutturali, spesso come titolo preferenziale o in alternativa a Revit. Dieci annunci sono pochissimi. La versione 2026 migliora l’esportazione IFC, compreso IFC4.3."
    }
   },
@@ -1792,7 +1792,7 @@
    "nextIt": "Crea una famiglia di porta: larghezza e altezza come parametri, materiali di telaio e anta, e il simbolo corretto in pianta. Poi crea una finestra nello stesso modo.",
    "sources": [
     [
-     "ACPV Architects: BIM Technician job ad (read 25 Dec 2026)",
+     "ACPV Architects: BIM Technician job advert (read 25 Dec 2026)",
      "https://acpvarchitects.com/join-acpv/",
      "listings"
     ],
@@ -1891,7 +1891,7 @@
      "https://biblus.acca.it/disegni-strutturali-cosa-sono-come-leggerli-e-coordinarli-con-il-bim/"
     ],
     [
-     "Politecnica: BIM Modeler, structures (job ad)",
+     "Politecnica: BIM Modeler, structures (job advert)",
      "https://www.politecnica.it/en/work-with-us/modellatore-bim-strutture/",
      "listings"
     ]
@@ -10858,7 +10858,7 @@
   ]
  },
  "sourceIt": {
-  "ACPV Architects: BIM Technician job ad (read 25 Dec 2026)": "ACPV Architects: annuncio per BIM Technician (letto il 25 dicembre 2026)",
+  "ACPV Architects: BIM Technician job advert (read 25 Dec 2026)": "ACPV Architects: annuncio per BIM Technician (letto il 25 dicembre 2026)",
   "AEC Magazine: AI write access in Revit": "AEC Magazine: l’IA che può scrivere in Revit",
   "AEC Magazine: BIM for smaller practices": "AEC Magazine: il BIM per gli studi più piccoli",
   "AEC Magazine: building services automation, 8 Dec 2026": "AEC Magazine: automazione per gli impianti, 8 dicembre 2026",
@@ -10901,7 +10901,7 @@
   "BibLus: structural drawings and how to coordinate them with BIM (updated 2 Dec 2026)": "BibLus: gli elaborati strutturali e come coordinarli con il BIM (aggiornato il 2 dicembre 2026)",
   "BibLus: what a BIM modeler does (updated 26 Nov 2026)": "BibLus: che cosa fa un modellatore BIM (aggiornato il 26 novembre 2026)",
   "BibLus: what a MEP BIM modeler does (updated 26 Nov 2026)": "BibLus: che cosa fa un modellatore BIM MEP (aggiornato il 26 novembre 2026)",
-  "Bivio BIM: count of public Italian BIM job ads (2 of 106 name Power BI)": "Bivio BIM: conteggio degli annunci BIM pubblici in Italia (2 su 106 citano Power BI)",
+  "Bivio BIM: count of public Italian BIM job adverts (2 of 106 name Power BI)": "Bivio BIM: conteggio degli annunci BIM pubblici in Italia (2 su 106 citano Power BI)",
   "Blender extensions: versions and licence": "Estensioni di Blender: versioni e licenza",
   "CNI circular on DM CAM 2025": "Circolare CNI sul DM CAM 2025",
   "CNI: certifiable BIM roles": "CNI: i ruoli BIM certificabili",
@@ -10939,7 +10939,7 @@
   "ISO: ISO/DIS 19650-1 stage": "ISO: fase della ISO/DIS 19650-1",
   "IfcOpenShell and Bonsai releases on GitHub (Bonsai 0.9.1 alpha builds, Oct 2026)": "Versioni di IfcOpenShell e Bonsai su GitHub (versioni alfa di Bonsai 0.9.1, ottobre 2026)",
   "Ingenio: workflow to coordinate openings in BIM models": "Ingenio: workflow per il coordinamento delle forometrie nei modelli BIM",
-  "Itransition job ad (Austria, Germany, Poland, Switzerland)": "Annuncio di lavoro Itransition (Austria, Germania, Polonia, Svizzera)",
+  "Itransition job advert (Austria, Germany, Poland, Switzerland)": "Annuncio di lavoro Itransition (Austria, Germania, Polonia, Svizzera)",
   "Jooble: Navisworks job offers in Italy": "Jooble: offerte di lavoro Navisworks in Italia",
   "Jooble: Revit job offers in Italy": "Jooble: offerte di lavoro Revit in Italia",
   "Land F/X: Planting F/X for Revit": "Land F/X: Planting F/X per Revit",
@@ -10952,10 +10952,10 @@
   "Nordic BIM: buildingSMART standards": "Nordic BIM: gli standard di buildingSMART",
   "Normattiva: D.Lgs. 36/2023, art. 43 (text in force since 31 Dec 2024)": "Normattiva: D.Lgs. 36/2023, art. 43 (testo in vigore dal 31 dicembre 2024)",
   "OSArch: Speckle validation beta": "OSArch: la validazione di Speckle in versione beta",
-  "PSE Milano: BIM Specialist MEP job ad (14 Oct 2026, now closed)": "PSE Milano: annuncio per BIM Specialist MEP (14 ottobre 2026, ora chiuso)",
-  "Polistudio: BIM Specialist MEP job ad (page modified 10 Nov 2026)": "Polistudio: annuncio per BIM Specialist MEP (pagina modificata il 10 novembre 2026)",
+  "PSE Milano: BIM Specialist MEP job advert (14 Oct 2026, now closed)": "PSE Milano: annuncio per BIM Specialist MEP (14 ottobre 2026, ora chiuso)",
+  "Polistudio: BIM Specialist MEP job advert (page modified 10 Nov 2026)": "Polistudio: annuncio per BIM Specialist MEP (pagina modificata il 10 novembre 2026)",
   "Politecna Europa (Turin): BIM Specialist for mechanical systems (page modified 26 Feb 2026)": "Politecna Europa (Torino): BIM Specialist per impianti meccanici (pagina modificata il 26 febbraio 2026)",
-  "Politecnica: BIM Modeler, structures (job ad)": "Politecnica: BIM Modeler, strutture (annuncio di lavoro)",
+  "Politecnica: BIM Modeler, structures (job advert)": "Politecnica: BIM Modeler, strutture (annuncio di lavoro)",
   "PyPI: version, date and licence": "PyPI: versione, data e licenza",
   "QElectroTech: version 0.100": "QElectroTech: versione 0.100",
   "Regione Lombardia, 2027 international fair calendar": "Regione Lombardia, calendario delle fiere internazionali 2027",

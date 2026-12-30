@@ -21,7 +21,7 @@ const CASES = [
     t: ['Asked a model questions in plain language', 'Ha fatto domande al modello in linguaggio naturale'],
     did: ['Connected Claude to Revit 2026 on an Autodesk sample project.', 'Ha collegato Claude a Revit 2026 su un progetto di esempio Autodesk.'],
     ok: ['It counted the 35 doors of one level by block and type, and read areas from the model.', 'Ha contato le 35 porte di un livello per blocco e tipo e ha letto le aree dal modello.'],
-    no: ['Two cost estimates for the same floor differed by a factor of two, and a script on 1,128 walls cut the connection.', 'Due stime di costo dello stesso piano differivano di un fattore due, e uno script su 1.128 muri ha interrotto la connessione.']},
+    no: ['Of two cost estimates for the same floor, one was double the other, and a script on 1,128 walls cut the connection.', 'Di due stime di costo dello stesso piano, una era il doppio dell’altra, e uno script su 1.128 muri ha interrotto la connessione.']},
   {who: 'Chun-Lin Peng', role: ['architectural designer', 'progettista architettonico'], kind: 'own', url: 'https://aecmag.com/bim/giving-ai-actual-write-access-in-revit/',
     t: ['Let AI change the model, not only read it', 'Ha lasciato che l’AI modificasse il modello, non solo che lo leggesse'],
     did: ['Connected Claude to Revit through pyRevit, with permission to write.', 'Ha collegato Claude a Revit tramite pyRevit, con il permesso di scrivere.'],
@@ -31,7 +31,7 @@ const CASES = [
     t: ['Grouped clashes for a coordinator', 'Hanno raggruppato i clash per un coordinator'],
     did: ['Connected an AI assistant to the clash results of Navisworks, on a real residential project.', 'Hanno collegato un assistente AI ai risultati dei clash di Navisworks, su un progetto residenziale reale.'],
     ok: ['It turned 45 clashes into 20 groups in order of priority.', 'Ha trasformato 45 clash in 20 gruppi in ordine di priorità.'],
-    no: ['It mixed the right solution with others that were not used, and nobody measured the time. We read the abstract, not the full paper.', 'Ha mescolato la soluzione giusta con altre non adottate, e il tempo non è stato misurato. Abbiamo letto il riassunto, non l’articolo completo.']},
+    no: ['It mixed the right solution with others that were not used, and nobody measured the time. This summary is based on the abstract, not on the full paper.', 'Ha mescolato la soluzione giusta con altre non adottate, e il tempo non è stato misurato. Questa sintesi si basa sul riassunto, non sull’articolo completo.']},
   {who: 'Amer Agha', role: ['Artificial Modelling', 'Artificial Modelling'], kind: 'sells', url: 'https://www.artificialmodelling.com/blog/ai-dynamo-scripts-revit/',
     t: ['Wrote Dynamo scripts with AI for MEP drawings', 'Ha scritto script Dynamo con l’AI per elaborati MEP'],
     did: ['Claude wrote the Python inside Dynamo; a person set the rules and ran every script.', 'Claude ha scritto il Python dentro Dynamo; una persona ha definito le regole e lanciato ogni script.'],
@@ -40,8 +40,8 @@ const CASES = [
   {who: 'Parthiban Gopalakrishnan', role: ['BIM coordinator', 'BIM coordinator'], kind: 'own', url: 'https://bimminds.com/how-i-built-my-own-pyrevit-tools-with-claude-ai-and-cut-my-daily-bim-workload-in-half/',
     t: ['Built a personal set of pyRevit buttons', 'Ha creato una propria serie di pulsanti pyRevit'],
     did: ['Described each tool; Claude wrote the code.', 'Ha descritto ogni strumento; Claude ha scritto il codice.'],
-    ok: ['Says that it removed almost half of the daily work. The article gives no measurements.', 'Dichiara di aver eliminato quasi metà del lavoro quotidiano. L’articolo non riporta misure.'],
-    no: ['Each tool needed several rounds of errors on a dummy project first.', 'Ogni strumento ha richiesto prima diversi giri di errori su un progetto di prova.']},
+    ok: ['The article says that the buttons removed almost half of the daily work, but gives no measurements.', 'L’articolo dice che i pulsanti hanno eliminato quasi metà del lavoro quotidiano, ma non riporta misure.'],
+    no: ['Each tool failed several times on a test project before it worked.', 'Ogni strumento ha dato errori più volte, su un progetto di prova, prima di funzionare.']},
   {who: 'Kyle Bruxvoort', role: ['Fetch, Revit families', 'Fetch, famiglie Revit'], kind: 'sells', url: 'https://blog.fetchbim.com/i-onboarded-claude-as-a-revit-family-creator',
     t: ['Taught AI to make Revit families', 'Ha insegnato all’AI a creare famiglie Revit'],
     did: ['Wrote more than 800 lines of instructions on how a person builds a family.', 'Ha scritto più di 800 righe di istruzioni su come una persona costruisce una famiglia.'],
@@ -81,14 +81,14 @@ function aiTopicPage({page, lang, l, shell, changed, esc}){
   const caseCard = c => `<div><h3>${esc(c.t[i])}</h3><p class="small muted">${esc(c.who)}${c.role ? ' · ' + esc(c.role[i]) : ''}<br><span class="kind">${esc(KIND[c.kind])}</span></p><p>${esc(c.did[i])}</p><p><b>${tr('Result:','Risultato:')}</b> ${esc(c.ok[i])}</p><p><b>${tr('Limit:','Limite:')}</b> ${esc(c.no[i])}</p><p><a class="go" href="${esc(c.url)}" rel="noopener" aria-label="${esc(tr('Read the source','Leggi la fonte') + ': ' + c.who)}">${tr('Read the source','Leggi la fonte')}</a></p></div>`;
 
   const h1 = tr('AI in Revit and Dynamo: what really helps today?', 'AI in Revit e Dynamo: che cosa aiuta davvero oggi?');
-  const lead = tr('AI can already read your model, write small tools and do repeated changes. It cannot take responsibility for the result.',
-    'L’AI sa già leggere il modello, scrivere piccoli strumenti e fare modifiche ripetitive. Non può prendersi la responsabilità del risultato.');
+  const lead = tr('AI can already read your model, write small tools and make repeated changes. The responsibility for the result stays with you.',
+    'L’AI sa già leggere il modello, scrivere piccoli strumenti e fare modifiche ripetitive. La responsabilità del risultato resta tua.');
   const body = `
 <style>${CSS}</style>
 <div class="card note"><h2>${tr('The short answer','La risposta breve')}</h2><ul class="facts">
 <li>${tr('<b>Useful now:</b> questions about the model, small scripts, and one simple change on many elements.','<b>Utile oggi:</b> domande sul modello, piccoli script e una modifica semplice su molti elementi.')}</li>
-<li>${tr('<b>Not ready:</b> modelling a whole building, stairs, costs, and any design decision.','<b>Non ancora pronta:</b> modellare un edificio intero, scale, costi e qualsiasi scelta di progetto.')}</li>
-<li>${tr('<b>First condition:</b> you must know Revit well enough to see when the answer is wrong.','<b>Prima condizione:</b> devi conoscere Revit abbastanza da accorgerti quando la risposta è sbagliata.')}</li>
+<li>${tr('<b>Not ready:</b> modelling a whole building or stairs, estimating costs, or making any design decision.','<b>Non ancora pronta:</b> per modellare un edificio intero o le scale, stimare i costi o fare qualsiasi scelta di progetto.')}</li>
+<li>${tr('<b>Before you start:</b> you need to know Revit well enough to notice a wrong answer.','<b>Prima di iniziare:</b> devi conoscere Revit abbastanza bene da riconoscere una risposta sbagliata.')}</li>
 <li>${tr('<b>Always:</b> check the result with the designer before you use it in a project.','<b>Sempre:</b> controlla il risultato con il progettista prima di usarlo in un progetto.')}</li></ul></div>
 
 <div class="card"><h2>${tr('Which problem at work does it solve?','Quale problema risolve al lavoro?')}</h2>
@@ -105,14 +105,14 @@ ${row(tr('A long list of clashes','Un lungo elenco di clash'), tr('Put similar c
 <p>${tr('I connected Claude, ChatGPT and Codex to Revit through pyRevit. With them I:','Ho collegato Claude, ChatGPT e Codex a Revit tramite pyRevit. Con questi strumenti ho:')}</p><ul class="facts">
 <li>${tr('wrote my own plugins and prepared templates;','scritto i miei plugin e preparato template;')}</li>
 <li>${tr('filled parameters from the PDF sheets of products, such as lamps;','compilato i parametri a partire dalle schede PDF dei prodotti, per esempio le lampade;')}</li>
-<li>${tr('checked my model, looked at clashes, and compared a family with the model in its data sheet, to see if they match;','controllato il mio modello, esaminato i clash e confrontato una famiglia con il modello della sua scheda tecnica, per vedere se corrispondono;')}</li>
-<li>${tr('asked how to build a family that I could not understand, and how much detail it needs for the PFTE, the Italian feasibility design;','chiesto come costruire una famiglia che non riuscivo a capire e quanto dettaglio serve per il PFTE;')}</li>
+<li>${tr('checked my model, looked at clashes, and compared a family with the product model in its data sheet, to see if they match;','controllato il mio modello, esaminato i clash e confrontato una famiglia con il modello di prodotto indicato nella sua scheda tecnica, per vedere se corrispondono;')}</li>
+<li>${tr('asked how to build a family that I did not understand, and how detailed it must be for the PFTE, the Italian feasibility design;','chiesto come costruire una famiglia che non capivo, e quanto dettaglio serve per il PFTE, il progetto di fattibilità tecnico-economica;')}</li>
 <li>${tr('looked for the Italian construction standards that apply to my model.','cercato le norme italiane sulle costruzioni che riguardano il mio modello.')}</li></ul>
-<p>${tr('Reading an Italian data sheet in a second language, before you can start to model, takes time. Here AI was a big help.','Leggere una scheda tecnica in una seconda lingua, prima di poter iniziare a modellare, richiede tempo. Qui l’AI è stata di grande aiuto.')}</p>
+<p>${tr('Italian is not my first language, so I need time to read a data sheet before I can start to model. Here AI helped me a lot.','L’italiano non è la mia prima lingua, quindi mi serve tempo per leggere una scheda tecnica prima di iniziare a modellare. Qui l’AI è stata di grande aiuto.')}</p>
 <p class="small muted">Mahsa Moradian</p></div>
 
 <div class="card"><h2>${tr('What others did','Che cosa hanno fatto gli altri')}</h2>
-<p>${tr('Real people with a public source, also with what went wrong. The results are theirs: we did not repeat the tests.','Persone reali con una fonte pubblica, anche con ciò che è andato storto. I risultati sono loro: non abbiamo ripetuto le prove.')}</p>
+<p>${tr('Six real cases, each with a public source, including what went wrong. The results are theirs: I did not repeat the tests.','Sei casi reali, ognuno con una fonte pubblica, compreso ciò che è andato storto. I risultati sono di chi li ha pubblicati: non ho ripetuto le prove.')}</p>
 <figure class="shot"><a href="${up}pictures/claude-reads-revit-plan.jpg"><img src="${up}pictures/claude-reads-revit-plan.jpg" width="1500" height="884" loading="lazy" alt="${tr('Two windows side by side: in the chat a person asks Claude for the L2 floor plan and gets its picture with a list of areas; Revit shows the same plan.','Due finestre affiancate: nella chat una persona chiede a Claude la pianta L2 e riceve la sua immagine con un elenco di aree; Revit mostra la stessa pianta.')}"></a>
 <figcaption class="small muted">${tr('Claude reads a floor plan of an Autodesk sample project. An early example, from the pyRevit connector by','Claude legge una pianta di un progetto di esempio Autodesk. È uno dei primi esempi, dal connettore pyRevit di')} <a href="${PIC_SOURCE}" rel="noopener">Juan Rodriguez</a> (${tr('MIT licence','licenza MIT')}).</figcaption></figure>
 <div class="cases">${CASES.slice(0, 3).map(caseCard).join('')}</div>
@@ -120,11 +120,11 @@ ${row(tr('A long list of clashes','Un lungo elenco di clash'), tr('Put similar c
 <h3 class="vids">${tr('See it on video','Guardalo in video')}</h3><ul class="courses">${VIDEOS.map(v => `<li><a href="https://www.youtube.com/watch?v=${v.id}" rel="noopener">${esc(v.title)}</a><span class="m">YouTube · ${esc(v.by[i])} · ${esc(l.lang('EN'))}</span><span class="m">${esc(v.shows[i])}</span></li>`).join('')}</ul></div>
 
 <div class="card"><h2>${tr('How to connect it','Come si collega')}</h2>
-<p>${tr('The connection is often called MCP: a common way for an AI app to use another program.','Il collegamento si chiama spesso MCP: un modo comune con cui un’app di AI usa un altro programma.')}</p><ul class="facts">
-<li>${tr(`<b>Autodesk Assistant</b> is inside Revit 2027. From 2027.3 it also builds Dynamo graphs (${src('news','Autodesk')}). Preview.`,`<b>Autodesk Assistant</b> è dentro Revit 2027. Dalla 2027.3 crea anche grafi Dynamo (${src('news','Autodesk')}). Anteprima.`)}</li>
-<li>${tr(`<b>Autodesk’s own MCP server</b> connects apps such as Claude Desktop or Cursor. It is a separate add-on (${src('mcp','Autodesk')}); Revit 2027.2 was the only supported version reported on 1 December 2026 (${src('rnews','revit.news')}). Preview.`,`<b>Il server MCP di Autodesk</b> collega app come Claude Desktop o Cursor. È un componente separato (${src('mcp','Autodesk')}); al 1° dicembre 2026 l’unica versione supportata riportata era Revit 2027.2 (${src('rnews','revit.news')}). Anteprima.`)}</li>
+<p>${tr('The connection often uses MCP, an open standard that lets an AI app use another program.','Il collegamento usa spesso MCP, uno standard aperto che permette a un’app di AI di usare un altro programma.')}</p><ul class="facts">
+<li>${tr(`<b>Autodesk Assistant</b> is inside Revit 2027 and is still a preview. From 2027.3 it also builds Dynamo graphs (${src('news','Autodesk')}).`,`<b>Autodesk Assistant</b> è dentro Revit 2027 ed è ancora in anteprima. Dalla 2027.3 crea anche grafi Dynamo (${src('news','Autodesk')}).`)}</li>
+<li>${tr(`<b>Autodesk’s own MCP server</b> connects apps such as Claude Desktop or Cursor. It is a separate add-on (${src('mcp','Autodesk')}), also a preview. On 1 December 2026, ${src('rnews','revit.news')} reported Revit 2027.2 as the only supported version.`,`<b>Il server MCP di Autodesk</b> collega app come Claude Desktop o Cursor. È un componente separato (${src('mcp','Autodesk')}), anch’esso in anteprima. Il 1° dicembre 2026 ${src('rnews','revit.news')} indicava Revit 2027.2 come unica versione supportata.`)}</li>
 <li>${tr(`<b>Through pyRevit</b>, with open-source connectors made by users. Some can run any code in the model. The creator of one calls that its most dangerous tool, and the interviewer says never to use it on live projects until you understand it (${src('pod','LearnRevitAPI')}).`,`<b>Tramite pyRevit</b>, con connettori open source creati dagli utenti. Alcuni possono eseguire qualsiasi codice nel modello. L’autore di uno di questi lo definisce il suo strumento più pericoloso, e l’intervistatore dice di non usarlo mai su progetti reali finché non lo capisci (${src('pod','LearnRevitAPI')}).`)}</li></ul>
-<p>${tr('<b>Before you connect a company model, ask.</b> What the AI reads usually goes to the company that runs it, outside your office.','<b>Prima di collegare un modello aziendale, chiedi.</b> Di solito ciò che l’AI legge arriva all’azienda che la gestisce, fuori dal tuo studio.')}</p></div>
+<p>${tr('<b>Before you connect a company model, ask your company.</b> What the AI reads usually leaves your office and goes to the company that runs the AI.','<b>Prima di collegare un modello aziendale, chiedi il permesso alla tua azienda.</b> Di solito ciò che l’AI legge esce dallo studio e arriva alla società che gestisce l’AI.')}</p></div>
 
 <div class="card"><h2>${tr('How useful is it for your role?','Quanto è utile per il tuo ruolo?')}</h2>
 <table class="stack"><thead><tr><th>${tr('Role','Ruolo')}</th><th>${tr('Where to start','Da dove iniziare')}</th></tr></thead><tbody>
@@ -136,7 +136,7 @@ ${role('BIM coordinator', tr('Quick questions before a meeting, and groups of si
 ${role('BIM manager', tr('The rules: which tool, on which files, and who checks.','Le regole: quale strumento, su quali file e chi controlla.'))}
 ${role('CDE manager', tr('Little inside Revit. Decide which files may be shared with an AI service.','Poco dentro Revit. Decidi quali file si possono condividere con un servizio di AI.'))}
 ${role('BIM data manager', tr('Empty, wrong or inconsistent parameters across a model, exported to a table.','Parametri vuoti, sbagliati o incoerenti in un modello, esportati in una tabella.'))}
-</tbody></table><p class="small muted">${tr('This is the author’s judgement, not a measurement.','È un giudizio dell’autrice, non una misura.')}</p></div>
+</tbody></table><p class="small muted">${tr('This is my judgement, not a measurement.','È un mio giudizio, non una misura.')}</p></div>
 
 <div class="card"><h2>${tr('A safe exercise','Un esercizio sicuro')}</h2><ol class="steps">
 <li>${tr('Open an Autodesk sample project, or a detached copy of your own model. Never a company file without permission.','Apri un progetto di esempio Autodesk o una copia scollegata di un tuo modello. Mai un file aziendale senza permesso.')}</li>
