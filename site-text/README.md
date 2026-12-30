@@ -3,7 +3,7 @@
 Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 30 December 2026.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total; about 8-14 months at 5 hours a week, and the visitor chooses 3, 5 or 8 hours). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser under “My saved plan”, one skill at a time. My plan has four tabs: Plan, All courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now), Reference (skills, guides, certificates, method, changes) and a 3D model page.
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total; about 8-14 months at 5 hours a week, and the visitor chooses 3, 5 or 8 hours). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser under “My saved plan”, one skill at a time. My plan has four tabs: Plan, All courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now), Guides (skills, articles, certificates, method, changes) and a 3D model page.
 
 More detail, each a plain-text page:
 - [Part 1: all plans and every step in detail](https://biviobim.com/site-text/1-plans.md)
@@ -17,7 +17,7 @@ More detail, each a plain-text page:
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork Reference About
+Start hereStart My planPlan At workWork Guides About
 EN
 IT
 Loading…
@@ -200,8 +200,9 @@ The basics: obligation, tenders and certified roles
 €2 millionBIM is mandatory in public works above this estimated cost since 1 Jan 2025, for new works and for work on existing buildings. For protected heritage buildings the EU threshold applies (€5,404,000 from 1 Jan 2026). D.Lgs. 36/2023 art. 43, as amended by D.Lgs. 209/2024. Source
 638 tendersBIM tender procedures in 2025, worth €1,496 million: 27% of engineering and architecture service tenders, up from 13.2% in 2024 (OICE 9th report). Source
 4 certifiable rolesUNI 11337-7 defines BIM Specialist, BIM Coordinator, BIM Manager and CDE Manager, certified under UNI/PdR 78:2020. Modeler and data manager are not UNI roles. A draft revision, not in force, has six roles. Source
-# Reference
-Skills Guides Certificates How we scoreScoring What changedChanges
+# Guides
+Skills Articles Certificates How we scoreScoring What changedChanges
+Show:
 One page for each question, with its sources.
 ### Which certificate is useful for me?
 The plan comes first. Each role has its own path of learning, in study order: the core work of the role, then checking and exchanging it, then the work with others or the next role.
@@ -362,7 +363,7 @@ Yes
 Not really
 Thank you. Want to say more? Share your feedback (2 minutes)
 Give feedback
-Guides (10)
+Articles (10)
 - ISO 19650
 - UNI 11337
 - CDE (ACDat)
