@@ -635,8 +635,8 @@ main .band{padding-top:16px}
 .btn2.go{background:var(--ink);color:#fff}
 svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]>summary svg.dn{transform:rotate(180deg)}
 /* the form and the building */
-.hero{display:block;padding:var(--gap) 0}.hero>.wrap{display:grid;grid-template-columns:minmax(0,560px) minmax(0,480px);justify-content:space-between;gap:48px;align-items:center}
-#v-start h1{font-size:48px;line-height:56px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:14px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
+.hero{display:block;padding:var(--gap) 0}.hero>.wrap{display:grid;grid-template-columns:minmax(0,560px) minmax(0,480px);justify-content:space-between;gap:48px;align-items:start}
+#v-start h1{font-size:48px;line-height:56px;margin-top:-10px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:24px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0;padding:0;border:0;background:none}.pick>*{grid-column:1/-1}.pick.three :is(#levelW,#sysW),.pick.sys2 :is(#levelW,#sysW){grid-column:auto}.pick p{margin:0}
 .pick label:not(.chk){position:relative;display:block}.pick label:not(.chk)>span{position:absolute;left:17px;top:6px;font-size:var(--fs);line-height:20px;font-weight:400;color:var(--soft);pointer-events:none}
 .pick label.chosen::after{content:'';position:absolute;left:10px;right:10px;bottom:0;height:2px;border-radius:1px;background:#B9602B;opacity:0;transform-origin:0 50%;pointer-events:none}
@@ -659,6 +659,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .bgo{margin:24px 0 0!important}.bgo .btn2{min-height:44px;padding:0 20px;background:#fff;color:#0b1f2a;font-size:var(--f0);font-weight:600}.b3 :focus-visible{outline-color:#fff!important}
 .btip{margin:24px 0 0!important;font-size:var(--fs);line-height:var(--hs);color:#b9c8d8}
 .bld .tn{position:absolute;inset:0;transition:opacity .2s}.bld .frame{transform:translateY(-11%)}.bld .mep:not(.ly){transform:translateY(-33%)}.bld .tn .beam{inset:auto;left:45.59%;top:56.28%;width:6.79%;height:7.81%}.sep .full,.xo .tn,.xo .shd{opacity:0}.bld .shd{inset:auto;left:-9.62%;top:-9.17%;width:119.23%;height:124.46%;max-width:none;transition:opacity .2s}
+@media(min-width:1001px){#v-start .b3 h2{font-size:var(--f2);line-height:var(--h2)}.bgo .btn2{min-height:52px;padding:0 24px;font-size:var(--f1)}.btip{font-size:18px;line-height:28px}.pick{row-gap:8px}}
 .tg{position:absolute;inset:0;opacity:0}.tg i{position:absolute;left:48.9%;top:62%;height:10.5%;border-left:1.5px solid var(--accent)}
 .tag{position:absolute;left:48.9%;top:72%;transform:translateX(-50%);padding:5px 11px;border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:12px;background:rgba(255,255,255,.94);box-shadow:0 4px 18px rgba(11,31,42,.12);color:var(--ink);font-size:var(--fs);line-height:20px;font-weight:650;white-space:nowrap}
 .bcap{margin-top:4px!important;font-size:var(--fs);line-height:var(--hs);color:#b9c8d8;text-wrap:balance}#v-start .bcap a{white-space:nowrap;color:inherit}
@@ -710,9 +711,9 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 /* everything you can tap is at least 44 px high: links inside a text get the room without moving the lines */
 .top .brand{min-height:44px}.lang button{min-height:44px;min-width:44px}.tabs a{min-height:44px;min-width:44px;justify-content:center}
 :is(.lead,.bcap,.nlmore p,.hiw li,.credit,#startSum,#usefulThanks) a{padding-block:12px}
-@media(max-width:1000px){.hero>.wrap{gap:32px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}.b3>.wrap{grid-template:none/minmax(0,1fr)}.b3 .bld{grid-area:auto;margin-top:48px}}
+@media(max-width:1000px){.hero>.wrap{gap:32px;grid-template-columns:1fr 1fr}#v-start h1{font-size:38px;line-height:45px;margin-top:-9px}.ops{grid-template-columns:1fr 1fr}.o>.fold2{grid-row:auto}.fb{grid-template-columns:1fr}.b3>.wrap{grid-template:none/minmax(0,1fr)}.b3 .bld{grid-area:auto;margin-top:48px}}
 @media(max-width:700px){:root{--f2:22px;--h2:30px;--f1:16px;--h1:24px;--f0:16px;--h0:24px;--fs:14px;--hs:20px;--mx:24px}.top .in{min-height:0}.brand{font-size:19px}.lang button{font-size:16px}
-.hero{padding:16px 0 var(--gap)}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:16px}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
+.hero{padding:16px 0 var(--gap)}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:16px}#v-start h1{font-size:30px;line-height:35px;margin-top:0}#v-start .lead{margin-top:8px}
 .pick{gap:8px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:56px;font-size:var(--f2)}
 .b3{padding:24px 20px}.b3 .bld{--sc:.68;--gap:.31;--tx:14%;margin:40px -12px 0}.b3 .lay{right:12px}.b3 .lb{left:12px;font-size:var(--fs)}.bgo{margin-top:16px!important}.btip{margin-top:16px!important}
 .row{width:clamp(264px,150% - 194px,100%);margin-block:-8px}.row button{flex-direction:column;justify-content:flex-start;gap:4px;min-height:0;padding:8px 0;text-align:center!important;font-size:var(--fs);line-height:24px}.li{width:40px;height:40px}
