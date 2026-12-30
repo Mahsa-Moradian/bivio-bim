@@ -8,7 +8,7 @@ const out={};const add=(k,m)=>{(out[k]=out[k]||new Map()).set(m,((out[k].get(m))
 let srv;if(!base){srv=await serve(root);base=srv.base}
 const b=await chromium.launch();
 const pages=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>https:\/\/[^/]+([^<]*)<\/loc>/g)].map(m=>m[1]);
-const views=['start','mine','plan/road','plan/roadmap','plan/courses','plan/free','plan/paid','plan/videos','plan/radar','plan/saved','new/problems','new/tools','new/italy','ref/topics','ref/cert','ref/guides','ref/method','ref/week','about/story','about/policy','about/privacy'];
+const views=['start','mine','plan/road','plan/courses','plan/free','plan/paid','plan/videos','plan/radar','plan/saved','new/problems','new/tools','new/italy','ref/topics','ref/cert','ref/guides','ref/method','ref/week','about/story','about/policy','about/privacy'];
 const targets=[...pages,...['/','/it/'].flatMap(h=>views.map(v=>h+'#'+v))];
 const ids={},links=[],meta={};
 const mk=async(o)=>{const c=await b.newContext(o);await c.route(u=>!u.href.startsWith(base),r=>r.abort());return c};
