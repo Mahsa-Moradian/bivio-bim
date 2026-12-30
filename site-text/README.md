@@ -101,7 +101,7 @@ Level
 Second Floor
 Material
 Metal - Steel - 345 MPa
-Explore in 3D→
+Tap a beam, see who builds its model →
 IFC model: Medical-Dental Clinic, buildingSMART, CC BY 4.0, modified
 Certificates
 Courses
@@ -331,14 +331,14 @@ Mistakes are still possible. The scores and role weights are my judgement. The m
 The site is reviewed every two weeks; the date of the last review is on the start page.
 ### Privacy
 Visits are counted with GoatCounter, which states that it uses no cookies and does not track visitors with unique identifiers.
-It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill or copying a CV line, not your choices.
+It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill, copying a CV line or opening a plan from the 3D model, not your choices.
 It can also record the site you came from and your browser, screen size, language and country, but it does not store your IP address.
 The font (Source Sans 3) is served from this site, so opening a page sends no request to Google or other font services.
 These stay only in your own browser, so the site remembers them next time:
 - your choices in the form (role, level, discipline or main system, goal, the Revit tick) and your hours a week;
 - your saved plan and your ticks;
 - the skills you mark as known, and the skills and courses you save;
-- whether you closed the newsletter offer, the date of your last visit and which news was already on the site then.
+- whether you closed the newsletter offer, whether you have already tapped the 3D model, the date of your last visit and which news was already on the site then.
 They are not sent anywhere. A link or email you make from “Saved” contains only the names of the saved items.
 The link of your saved plan contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
 Newsletter. If you subscribe, Mahsa Moradian (data controller, newsletter@biviobim.com) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)).
