@@ -488,7 +488,7 @@ A clash: the rain-water pipe (green, 168 mm) goes through the steel beam (blue, 
 Model: Medical-Dental Clinic, buildingSMART International, CC BY 4.0. Rendered and labelled by Bivio BIM; some nearby parts left out.
 ## Skills by verdict
 ### Learn now (4)
-- Data governance and model quality (QA/QC)
+- Model checking (QA/QC)
 - Clash detection and model coordination (Navisworks)
 - IFC and openBIM exchange
 - ISO 19650 series (information management)
