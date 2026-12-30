@@ -87,7 +87,7 @@ function syncGoals(){
   ddSync();
 }
 // Every dropdown of the site: the four fields of the form and, on phones, the filters. One button and one list are drawn over each select; the select stays in the page and keeps the value, so the rest of the site does not know about them.
-// A list opens joined to its field, downward, or upward when there is little room below. The page never scrolls: a list longer than the room scrolls inside
+// A list opens joined to its field, downward, or upward when there is little room below. The page never scrolls: a list longer than the room scrolls inside and says so
 const DD = ['role','level','sys','goal','filterSel','hSel','tSel','pSel','vSel'], DD_TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500 9.500-10.500"/></svg>';
 let ddOpen = '';
 const ddBtn = k => document.getElementById('dd-' + k), ddList = k => document.getElementById('ddl-' + k);
@@ -109,14 +109,16 @@ const ddHost = k => ddBtn(k).closest('.pick,.fsel');
 function ddPlace(k){
   const l = ddList(k), p = ddHost(k).getBoundingClientRect(), q = ddBtn(k).getBoundingClientRect(), t = l.style, bar = $('.top') ? Math.max(0, $('.top').getBoundingClientRect().bottom) : 0;
   l.classList.toggle('nar', q.width < 200); t.left = q.left - p.left + 'px'; t.width = q.width + 'px'; t.maxHeight = 'none';
-  const below = innerHeight - q.bottom - 12, above = q.top - bar - 12, need = l.offsetHeight, up = below < Math.min(need, 200) && above > below;
+  const below = innerHeight - q.bottom - 4, above = q.top - bar - 4, need = l.offsetHeight, up = below < Math.min(need, 180) && above > below;
   l.classList.toggle('up', up); ddBtn(k).classList.toggle('up', up);
-  t.top = up ? 'auto' : q.bottom - p.top - 1 + 'px'; t.bottom = up ? p.bottom - q.top - 1 + 'px' : 'auto'; t.maxHeight = Math.max(140, up ? above : below) + 'px';
+  t.top = up ? 'auto' : q.bottom - p.top - 1 + 'px'; t.bottom = up ? p.bottom - q.top - 1 + 'px' : 'auto'; t.maxHeight = Math.max(140, up ? above : below) + 'px'; ddMore(l);
 }
+// a list longer than the room: a strip with an arrow says that more rows follow (or stand above); a tap on it moves on
+function ddMore(l){ l.classList.toggle('more', l.scrollTop + l.clientHeight < l.scrollHeight - 4); l.classList.toggle('less', l.scrollTop > 4); }
 function ddShow(k){
   if (ddOpen === k) return; ddClose();
   const l = ddList(k), li = l.querySelector('[aria-selected=true]') || l.firstElementChild; ddOpen = k;
-  ddPlace(k); l.scrollTop = li.offsetTop + li.offsetHeight + 22 > l.clientHeight ? li.offsetTop - l.clientHeight / 2 : 0;
+  ddPlace(k); l.scrollTop = li.offsetTop + li.offsetHeight + 22 > l.clientHeight ? li.offsetTop - l.clientHeight / 2 : 0; ddMore(l);
   ddBtn(k).setAttribute('aria-expanded', 'true'); l.classList.add('op');
   li.focus({preventScroll: true});
 }
@@ -137,7 +139,8 @@ function ddMake(){
     b.addEventListener('click', e => { e.preventDefault(); ddOpen === k ? ddClose() : ddShow(k); });
     b.addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); ddShow(k); } });
     s.addEventListener('focus', () => b.focus());
-    l.addEventListener('click', e => { const li = e.target.closest('li'); if (li) ddPick(k, li); });
+    l.addEventListener('click', e => { const li = e.target.closest('li'); if (li) ddPick(k, li); else if (e.target === l) l.scrollBy({top: (e.clientY > l.getBoundingClientRect().top + 40 ? 1 : -1) * (l.clientHeight - 88), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); });
+    l.addEventListener('scroll', () => ddMore(l), {passive: true});
     let typed = '', at = 0;
     l.addEventListener('keydown', e => { const o = [...l.children], i = o.indexOf(document.activeElement), go = {ArrowDown: Math.min(i + 1, o.length - 1), ArrowUp: Math.max(i - 1, 0), Home: 0, End: o.length - 1}[e.key];
       if (go !== undefined) { e.preventDefault(); o[go].focus(); }
