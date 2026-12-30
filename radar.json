@@ -6949,7 +6949,7 @@
    ],
    "date": "2026-11-10",
    "status": "Tech preview",
-   "cost": "Separate add-on for Revit 2027; price not stated",
+   "cost": "Separate add-on for Revit 2027; price not stated by the maker",
    "what": "Connects AI clients such as Claude Desktop or Cursor to Revit to query and report on the model; the Write and Experimental servers can also change it. Revit 2027.2 is the only supported version reported in December 2026.",
    "instead": "Writing every model query by hand.",
    "sources": [
@@ -6966,16 +6966,17 @@
      "https://www.autodesk.com/blogs/aec/2026/11/10/whats-new-in-revit-2027-3-and-2027-4/"
     ]
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-30",
    "dateNote": null,
    "it": {
-    "src": "73c883228d0b",
+    "src": "983b19718198",
     "status": "Anteprima (Tech Preview)",
-    "cost": "Componente aggiuntivo separato per Revit 2027; prezzo non indicato",
+    "cost": "Componente aggiuntivo separato per Revit 2027; prezzo non indicato dal produttore",
     "what": "Collega client AI come Claude Desktop o Cursor a Revit per interrogare il modello e creare report; i server Write ed Experimental possono anche modificarlo. Revit 2027.2 è l’unica versione supportata riportata a dicembre 2026.",
     "instead": "Scrivere a mano ogni interrogazione del modello."
    },
    "price": "unknown",
+   "notStated": true,
    "roles": [
     "mgr",
     "dm"

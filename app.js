@@ -1555,7 +1555,7 @@ const TOP = {arc: ['Walls hosted by other walls','Forma analyses in Revit: dayli
   mep: ['MEP Sizing Calculator','DIALux evo 14','Geberit BIM plug-in','pyRevit 7.1','DiRootsOne (free tier)','Solibri opens Revit files']};
 const TFIRST = 6;
 let tmore = false; const topen = new Set();
-const priceLabel = t => t.price === 'free' ? (t.partFree ? tr('Free in part','Gratuito in parte') : tr('Free','Gratuito')) : t.price === 'inc' ? itOf(t, 'cost') : t.price === 'paid' ? tr('Paid','A pagamento') : tr('Price not verified','Prezzo non verificato');
+const priceLabel = t => t.price === 'free' ? (t.partFree ? tr('Free in part','Gratuito in parte') : tr('Free','Gratuito')) : t.price === 'inc' ? itOf(t, 'cost') : t.price === 'paid' ? tr('Paid','A pagamento') : t.notStated ? tr('Price not stated by the maker','Prezzo non indicato dal produttore') : tr('Price not verified','Prezzo non verificato');
 function toolRows(list){
   const top = TOP[tfilter] || [], at = t => { const i = top.indexOf(t.name); return i < 0 ? top.length : i; }, all = tmore || list.length <= TFIRST + 2, nt = `<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span>`;
   const kinds = Object.fromEntries(TOOL_KINDS().map(([k, title, text]) => [k, `${title}: ${text.replace(/^./, c => c.toLowerCase())}`]));
