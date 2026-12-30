@@ -124,7 +124,7 @@ for (const change of data.changes || []){
 
 
 // Italian names of the sources: every key must still be the name of a source; an English name without one is a warning
-{ const names = new Set([...(data.tools || []), ...data.topics, ...(data.problems || []), ...((data.italyNow || {}).items || [])].flatMap(x => (x.sources || []).map(s => s[0])));
+{ const names = new Set([...(data.tools || []), ...data.topics, ...(data.problems || []), ...((data.italyNow || {}).items || [])].flatMap(x => (x.sources || []).map(s => s[0])).concat((data.changes || []).filter(c => c.source).map(c => c.source[0]), (data.problems || []).flatMap(p => p.help.filter(h => h.name).map(h => h.name)), (data.courses || []).flatMap(c => c.kind === 'certification' ? [c.provider, c.name] : [c.provider])));
   for (const [en, it] of Object.entries(data.sourceIt || {})){ if (!names.has(en)) errors.push(`sourceIt: no source is called "${en}"`); if (!it) errors.push(`sourceIt "${en}": empty`); }
   for (const n of names) if (!(data.sourceIt || {})[n] && !/^[“"]/.test(n) && /\b(the|and|of|for|with|what|new|release|released|releases|version|job advert)\b|\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec) 20/i.test(n)) warnings.push(`sourceIt: no Italian name for "${n}"`); }
 for (const course of data.courses || []){
