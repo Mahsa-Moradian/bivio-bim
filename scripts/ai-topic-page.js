@@ -117,7 +117,7 @@ function aiTopicPage({page, lang, l, shell, changed, esc}){
 
   const STATUS = {use: tr('In use','In uso'), pilot: tr('Pilot','Progetto pilota'), house: tr('In-house tool, 2023','Strumento interno, 2023')};
   const line = (b, text) => `<p><b>${b}</b> ${esc(text)}</p>`;
-  const row1 = (title, who, chip, inside) => `<details><summary><span>${esc(title)}</span><span class="w">${esc(who)}</span><span class="kind">${esc(chip)}</span></summary>${inside}</details>`;
+  const row1 = (title, who, chip, inside) => `<details><summary><span>${esc(title)}</span> <span class="w">${esc(who)}</span> <span class="kind">${esc(chip)}</span></summary>${inside}</details>`;
   const firmCard = f => row1(f.t[i], f.who[i], STATUS[f.status], line(tr('Problem:','Problema:'), f.pb[i]) + line(tr('What the AI does:','Che cosa fa l’AI:'), f.ai[i]) + line(tr('Result:','Risultato:'), f.ok[i]) + line(tr('Limit:','Limite:'), f.no[i])
     + `<ul class="src">${f.src.map(x => `<li><a href="${esc(x[2])}" rel="noopener">${esc(x[i])}</a></li>`).join('')}</ul>`);
   const caseCard = c => row1(c.t[i], c.who + (c.role ? ' · ' + c.role[i] : ''), KIND[c.kind], `<p>${esc(c.did[i])}</p>` + line(tr('Result:','Risultato:'), c.ok[i]) + line(tr('Limit:','Limite:'), c.no[i])
