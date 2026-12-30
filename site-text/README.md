@@ -90,6 +90,7 @@ All 26 courses
 Architecture
 Structure
 MEP
+Tap a beam
 Beam
 Category
 IfcBeam
@@ -101,7 +102,7 @@ Level
 Second Floor
 Material
 Metal - Steel - 345 MPa
-Tap a beam, see who builds its model →
+Open the 3D model →
 IFC model: Medical-Dental Clinic, buildingSMART, CC BY 4.0, modified
 Certificates
 Courses
