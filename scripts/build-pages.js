@@ -198,7 +198,7 @@ function shell({lang, page, title, desc, h1, lead, body, modified, planCard = tr
 <p class="lead">${lead}</p>
 ${body}
 ${planCard ? `<div class="card"><h2>${l.tr('Get a plan for your role','Ottieni un piano per il tuo ruolo')}</h2><p>${l.tr('Choose your role, level and goal. You get the skills to learn, with scores, a roadmap in three phases and courses. Free, no sign-up.','Scegli ruolo, livello e obiettivo. Avrai le competenze da imparare, con i punteggi, una roadmap in tre fasi e i corsi. Gratuito, senza registrazione.')}</p><p><a class="cta" href="${home}">${l.tr('See my plan','Vedi il mio piano')}</a></p></div>` : ''}
-<div class="card"><h2>${l.tr('Other guides','Altre guide')}</h2><div class="guides">${guides}</div></div>
+<div class="card"><h2>${l.tr('Other articles','Altri articoli')}</h2><div class="guides">${guides}</div></div>
 </main>
 <footer><div class="wrap">Bivio BIM · ${l.tr('by','di')} Mahsa Moradian · ${l.tr('last review','ultima revisione')} ${esc(l.date(data.lastReview))}${lastChange > data.lastReview ? ` · ${l.tr('last correction','ultima correzione')} ${esc(l.date(lastChange))}` : ''} · <a href="../#about">${l.tr('about','chi sono')}</a> · <a href="../#about/privacy">privacy</a><br>${l.tr('The verdicts are my judgement, using a published method; facts link to their sources, and anything that could not be checked says “not verified”.','I giudizi sono mie valutazioni, secondo un metodo pubblicato; i fatti rimandano alle fonti, e ciò che non è stato possibile verificare è indicato come “non verificato”.')} <a href="../#ref/method">${l.tr('How we score','Come valutiamo')}</a></div></footer>
 <script src="${up}motion.js?v=2026-12-30a"></script>
