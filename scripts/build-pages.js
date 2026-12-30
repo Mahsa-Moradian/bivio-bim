@@ -346,7 +346,7 @@ try {
   out['it/index.html'] = withDate(italianHome({html: indexHtml, appJs, base: BASE, texts: IT.home}), 'it');
 } catch(e) { problems.push('Italian home page: ' + e.message); }
 // the 3D model page: model/index.html is written by hand, it/model/index.html is made from it
-const MODEL_DATE = '2026-12-29'; // date of the last change to the page
+const MODEL_DATE = '2026-12-30'; // date of the last change to the page
 const modelAlt = {en: BASE + 'model/', it: BASE + 'it/model/'};
 {
   let h = fs.readFileSync(path.join(root, 'model/index.html'), 'utf8');
