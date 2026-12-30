@@ -155,7 +155,7 @@ ${row(tr('A long list of clashes','Un lungo elenco di clash'), tr('Put similar c
 <p class="small muted">Mahsa Moradian</p></div>
 
 <div class="card"><h2>${tr('How firms use it','Come la usano le aziende')}</h2>
-<p>${tr('Four cases from large firms and public bodies, beyond Revit and Dynamo. One is in use, one is a tool opened to the firm’s own staff, and two are pilots. None is a product demo. “In use” is what the company says.','Quattro casi di grandi aziende ed enti pubblici, oltre Revit e Dynamo. Uno è in uso, uno è uno strumento aperto al personale dell’impresa e due sono progetti pilota. Nessuno è una demo di prodotto. «In uso» è ciò che dichiara l’azienda.')}</p>
+<p>${tr('Four cases, from three large firms and one city, beyond Revit and Dynamo. One is in use, one is a tool opened to the firm’s own staff, and two are pilots. None is a product demo. “In use” is what the company says.','Quattro casi, di tre grandi aziende e una città, oltre Revit e Dynamo. Uno è in uso, uno è uno strumento aperto al personale dell’impresa e due sono progetti pilota. Nessuno è una demo di prodotto. «In uso» è ciò che dichiara l’azienda.')}</p>
 <div class="rows">${FIRMS.map(firmCard).join('')}</div>
 <p class="small muted">${tr(`Sources opened on ${l.date(FIRMS_CHECKED)}.`,`Fonti aperte il ${l.date(FIRMS_CHECKED)}.`)}</p></div>
 
