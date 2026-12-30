@@ -804,6 +804,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .psteps{--mark:#b9602b;position:relative}.psteps:before,.psteps:after{content:"";position:absolute;left:15px;top:var(--y0,0);height:calc(var(--y1,0px) - var(--y0,0px));width:2px;background:var(--line);transform-origin:top}.psteps:after{height:calc(var(--yn,0px) - var(--y0,0px));background:var(--accent)}
 .psteps .rw,.psteps>li>ul>li{padding-left:48px}.psteps>li>ul>li{position:relative}.psteps .sn{position:absolute;z-index:1;left:0;top:14px;background:var(--panel)}.psteps .seen .sn{background:var(--accent);color:var(--on)}.psteps .now .sn{box-shadow:0 0 0 3px var(--panel),0 0 0 5px var(--mark)}.psteps .starthere{color:#8f4517}
 .psteps>li>ul>li>details,.psteps>li>ul>li.now>details{border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:0}.psteps>li>ul>li>details[open],.psteps>li>ul>li.now>details[open]{border:1px solid var(--line);border-radius:12px;padding:0 15px}
+.wnext{margin:32px 0;padding:24px;background:var(--a2,#e9f0fa);border-radius:12px;max-width:640px;display:grid;grid-template-rows:auto;grid-auto-rows:1fr;gap:8px}.wnext[hidden]{display:none}.wnext h3{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:20px;line-height:28px}.wnext svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.wnext a{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:#fff;border-radius:12px;padding:16px;color:var(--ink);text-decoration:none}.wnext .sq{width:40px;height:40px;border-radius:8px;background:var(--ink);display:grid;place-items:center}.wnext .sq svg{stroke:#fff}.wnext b{display:block;font-size:18px;line-height:24px}.wnext a>span>span{display:block;font-size:16px;line-height:24px;color:var(--soft)}.wnext a>span>.go{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 16px;border:1px solid var(--accent);border-radius:8px;font-weight:600;color:var(--accent)}@media(hover:hover){.wnext a:hover .go{background:var(--a2)}}@media(max-width:640px){.wnext{padding:20px 16px 16px}}
 .pkey{display:flex;flex-wrap:wrap;gap:4px 16px;margin:16px 0;font-size:16px;color:var(--soft)}.pkey:empty{display:none}.pkey span{display:inline-flex;align-items:center;gap:8px}.pkey i{flex:none;width:14px;height:14px;border-radius:50%;border:2px solid #b9602b}.pkey .f{border-color:var(--accent);background:var(--accent)}
 @media screen{.psteps.wait:before,.psteps.wait:after{transform:scaleY(0)}}@media(prefers-reduced-motion:no-preference){.psteps.draw:before,.psteps.draw:after{animation:pathdraw 1.3s ease-out both}}@keyframes pathdraw{from{transform:scaleY(0)}}
 .road.psteps details[open]>summary .rd{display:none}.road.psteps .done details[open]>summary .rd{display:block}
@@ -1035,6 +1036,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
           <div id="knowBox" hidden></div>
           <ol class="road psteps" id="topList"></ol>
           <p class="pkey" id="pathKey"></p>
+          <section class="wnext" id="whereNext" hidden></section>
           <p class="small muted" id="tieNote"></p>
           <div id="planStd"><div id="stdBox"></div></div>
           <p class="muted small" id="sumText" aria-live="polite"></p>
@@ -1290,7 +1292,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="app.js?v=2026-12-30zzb"></script>
+<script src="app.js?v=2026-12-30zzc"></script>
 <script src="game.js?v=2026-12-30f"></script>
 </body>
 </html>

@@ -2020,7 +2020,8 @@ function readRoadLink(hash){
 }
 const sameRoad = (a, b) => !!a.moved === !!b.moved && ['role','level','goal','sys'].every(k => a[k] === b[k]) && a.ids.join() === b.ids.join() && DATA.topics.every(t => (a.steps[t.id] || 0) === (b.steps[t.id] || 0));
 // Puts the road's role, level, goal and system in the form of the start page
-function showProfile(p){ $('#role').value = p.role; $('#level').value = p.level; syncGoals(); $('#goal').value = p.goal; $('#sys').value = p.sys; $('#knowRevit').checked = !!p.moved; radarSel = null; save(); }
+function setForm(p){ $('#role').value = p.role; $('#level').value = p.level; syncGoals(); $('#goal').value = p.goal; $('#sys').value = p.sys; $('#knowRevit').checked = !!p.moved; radarSel = null; }
+function showProfile(p){ setForm(p); save(); }
 // saved items that come with a road are added to the list of this browser, nothing is removed
 function addSaved(x){ let n = 0; ['skills','courses'].forEach(k => new Set(x[k]).forEach(id => { if (!isSaved(k, id)) { SAVED[k].push(id); n++; } })); if (n) storeSaved(); }
 const addWatched = x => { if (x.watched.some(k => !WATCHED.has(k))) { x.watched.forEach(k => WATCHED.add(k)); storeWatched(); } };
@@ -2184,6 +2185,29 @@ function renderOptional(sc, ids, st){
       <p class="mk">${tr('Your plan is complete without it. It helps when you coordinate Revit models: a graph repeats the same check on every delivery.','Il tuo piano è completo anche senza. Aiuta quando coordini modelli Revit: un grafo ripete lo stesso controllo a ogni consegna.')}</p>
       ${c ? mainCourse(id, st) : ''}${watchedBox(id, t)}<p class="mk"><b>${tr('Then make:','Poi realizza:')}</b> ${esc(outputFor(t))}. ${st.level === 'junior' ? tr('No model of your own? A sample model is fine.','Non hai un modello tuo? Va bene anche un modello di esempio.') : tr('No models of your own? Sample models of three disciplines are fine.','Non hai modelli tuoi? Vanno bene anche modelli di esempio di tre discipline.')}</p>${jobLine(id)}${otherFold(id, st)}<details class="crank why"><summary>${tr('What it is, and how to test yourself','Cos’è, e come verificarti')}</summary><p>${tr('What it is:','Cos’è:')} ${esc(defOf(t))}. <a href="#skill/${esc(id)}">${tr('Full score','Punteggio completo')}</a></p><p>${testLine(t)}</p></details></details></li></ul>`;
 }
+// "Where next?" after the last step: the next level of the same role, and the next role at the same level (the level means years of experience).
+// The links open that plan without replacing the profile the visitor chose; "back" returns to the plan they came from
+const DISC_OF = {'mod-arc':'arc', 'mod-str':'str', 'mod-mep':'mep'};
+function nextPlans(st){
+  const up = LEVELS[LEVELS.indexOf(st.level) + 1], role = ROLES[st.role].next;
+  return [up && {kind: 'stay', role: st.role, level: up, sys: $('#sys').value}, role !== st.role && {kind: 'up', role, level: st.level, sys: DISC_OF[st.role] || 'all'}].filter(Boolean);
+}
+function renderNext(st, show){
+  const box = $('#whereNext'), list = show ? nextPlans(st) : [], LN = {mid: tr('mid','livello intermedio'), senior: 'senior'};
+  const sq = d => `<span class="sq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg></span>`;
+  const K = {stay: [sq('M12 3.5 21 8l-9 4.5L3 8zM3 12.2l9 4.5 9-4.5M3 16.4l9 4.5 9-4.5'), tr('Stay and go deeper','Resta e approfondisci')], up: [sq('M3 20h5v-5h5v-5h5V5h3'), tr('Move up','Passa al ruolo successivo')]};
+  box.hidden = !list.length;
+  box.innerHTML = !list.length ? '' : `<h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V14C12 9 5 10 5 4M12 14C12 9 19 10 19 4M2 7l3-3 3 3M16 7l3-3 3 3"/></svg>${tr('Where next?','E dopo?')}</h3>${list.map(x => `<a href="#plan/road?p=${x.role}.${x.level}${x.sys === 'all' ? '' : '.' + x.sys}" data-next="${x.kind}">${K[x.kind][0]}<span><b>${esc(RL(x.role))}${x.kind === 'stay' ? ', ' + LN[x.level] : ''}</b><span>${K[x.kind][1]}</span><span class="go">${tr('See this plan','Vedi il piano')}</span></span></a>`).join('')}`;
+}
+const formNow = () => ({role: $('#role').value, level: $('#level').value, goal: $('#goal').value, sys: $('#sys').value, moved: $('#knowRevit').checked});
+function showPlan(p){ setForm(p); planShown = ''; render(); const h = $('#v-plan h1'); window.scrollTo(0, 0); if (h) { h.tabIndex = -1; h.focus({preventScroll: true}); } }
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-next]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+  e.preventDefault(); const x = nextPlans(state()).find(y => y.kind === a.dataset.next); if (!x) return;
+  const to = {...x, goal: canStart(x.role, x.level) ? 'start' : 'grow', moved: false};
+  history.replaceState({plan: formNow()}, ''); history.pushState({plan: to}, '', '#plan/road'); showPlan(to);
+});
+addEventListener('popstate', e => { if (e.state && e.state.plan && location.hash.startsWith('#plan')) showPlan(e.state.plan); });
 function renderPlan(list, st){
   if (!$('#topList')) return;
   const sc = Object.fromEntries(list.map(t => [t.id, t])), here = roadHere(st), ids = here ? ROAD.ids.filter(id => sc[id]) : planIds(list, st), key = ids.join();
@@ -2209,6 +2233,7 @@ function renderPlan(list, st){
   $('#topList').innerHTML = phasesOf(ids).map((p, i) => `<li><h3 class="rw">${phaseL(i, len[i])}</h3><ul>${p.map(row).join('')}</ul></li>`).join('');
   $('#pathKey').innerHTML = ids.length ? `<span><i class="f"></i>${tr('course watched or step done','corso seguito o passo fatto')}</span><span><i></i>${tr('do this next','da fare adesso')}</span>` : '';
   pathLine();
+  renderNext(st, ids.length > 0);
   renderOptional(sc, ids, st);
   $('#tieNote').textContent = '';
   const nk = list.filter(t => t.known).length;

@@ -75,8 +75,8 @@ A.assistant=()=>{let s=rc(56,62,150,98);s+=pa('M56 84H206M56 109H206M56 134H206M
  for(const y of [73,97,147])for(const x of [66,116,166])s+=bar(x,y,28);return s+bub(150,16,112,44)+pa('M164 32h84M164 44h56','#fff',5)};
 // questions go to the model, answers come back
 A.mcp=()=>{let s=bub(50,46,74,52)+pa('M62 64h50M62 78h32','#fff',5);at(222,116,.62);s+=frame();return s+ar(132,60,164,60,O)+ar(164,84,132,84,B)};
-// a visual program: nodes with wires
-A.nodes=()=>pa('M112 46C136 46 132 74 156 74M112 126C136 126 132 94 156 94M212 84C226 84 220 84 232 84',B,3.4)+rc(50,24,62,44)+rc(50,104,62,44)+rc(156,56,58,56,O)+rc(232,62,38,44)+bar(60,38,40)+bar(60,53,28)+bar(60,118,40)+bar(60,133,28)+bar(166,76,38,W)+bar(166,92,26,W)+bar(240,84,22)+[[112,46],[112,126],[156,74],[156,94],[214,84],[232,84]].map(([x,y])=>ci(x,y,4.5,W)).join('');
+// a written request builds a visual program
+A.nodes=()=>bub(50,46,74,52)+pa('M62 64h50M62 78h32','#fff',5)+ar(132,72,154,72,O)+pa('M210 48C230 48 218 84 236 84M210 124C230 124 218 92 236 92',B,3.4)+rc(166,30,44,36)+rc(166,106,44,36)+rc(236,68,36,40,O)+bar(174,42,28)+bar(174,54,18)+bar(174,118,28)+bar(174,130,18)+bar(244,82,20,W)+bar(244,94,14,W)+[[210,48],[210,124],[236,84],[236,92]].map(([x,y])=>ci(x,y,4.5,W)).join('');
 // only the tags can be picked; the model stays in the background
 A.tags=()=>rc(52,16,215,144)+pa('M72 36H172V140H72ZM172 74H247V140H172M122 36V74M122 100V140',L,6)+rc(90,74,64,28,O)+tx(122,94,'101',18,W)+rc(186,92,50,28,O)+tx(211,112,'102',18,W)+pa('M156 98l0 26 7-6 5 11 6-3-5-10 9-1z',N,2,W);
 // one tag is placed by hand, the others follow
