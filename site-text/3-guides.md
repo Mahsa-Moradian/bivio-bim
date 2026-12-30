@@ -3,7 +3,7 @@
 Site: https://biviobim.com (English) and https://biviobim.com/it/ (Italian). Snapshot of 30 December 2026.
 The site builds the plans, courses, radar and tools with JavaScript, so a tool that reads only the HTML does not see them. This file has the same content as plain text, in English. It does not show the design, the colours or how the buttons work.
 
-How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total; about 8-14 months at 5 hours a week, and the visitor chooses 3, 5 or 8 hours). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser under “My saved plan”, one skill at a time. My plan has four tabs: Plan, All courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now), Reference (skills, guides, certificates, method, changes) and a 3D model page.
+How it works: the visitor chooses a role, a level (junior 0-2 years, mid 3-6, senior 7+) and a goal, and gets six steps in three phases (170-310 hours in total; about 8-14 months at 5 hours a week, and the visitor chooses 3, 5 or 8 hours). Each step has an exercise, a result to show, a self-test, a line for the CV, a practice interview question, one first course and other courses. The plan is saved in the browser under “My saved plan”, one skill at a time. My plan has four tabs: Plan, All courses, Radar, Save plan. Other sections: At work (problems, tools and plugins, Italy now), Guides (skills, articles, certificates, method, changes) and a 3D model page.
 
 ## 9. Guide pages
 
@@ -11,7 +11,7 @@ https://biviobim.com/what-is-bim/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
 ‹ Start here
 # New to BIM? What it is, why it matters and how to start
@@ -98,9 +98,9 @@ https://biviobim.com/iso-19650/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # ISO 19650 in Italy: status, next step and who should learn it
 ISO 19650 series (information management), judged for the Italian BIM market. For a BIM specialist the verdict is “Learn later”; for a BIM coordinator it is “Learn now”.
 ## What it is
@@ -181,9 +181,9 @@ https://biviobim.com/uni-11337/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # UNI 11337 and BIM role certification in Italy: what to know
 UNI 11337 series and role certification, judged for the Italian BIM market. For a BIM specialist the verdict is “Learn later”; for a BIM coordinator it is “Learn later”.
 ## What it is
@@ -242,9 +242,9 @@ https://biviobim.com/cde-acdat/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # CDE (ACDat) management in Italy: what to learn and for which roles
 CDE management (ACDat), judged for the Italian BIM market. For a BIM specialist the verdict is “Learn later”; for a BIM coordinator it is “Learn later”.
 ## What it is
@@ -342,9 +342,9 @@ https://biviobim.com/bim-mandatory-italy/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # BIM obligation in Italian public works (art. 43): what to know
 BIM obligation in Italian public works (D.Lgs. 36/2023, art. 43), judged for the Italian BIM market. For a BIM specialist the verdict is “Learn later”; for a BIM coordinator it is “Learn later”.
 ## What it is
@@ -408,9 +408,9 @@ https://biviobim.com/capitolato-informativo/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # Capitolato informativo, oGI and pGI: who writes what, and when
 Three documents carry the information rules of an Italian public project in BIM. The client asks, the bidder offers, the winner plans.
 ## The three documents, in order
@@ -477,9 +477,9 @@ https://biviobim.com/bim-coordinator-italy/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # BIM coordinator in Italy: what to learn next
 All 32 skills on the radar, judged for a mid-level BIM coordinator in the Italian market. Start with the 4 marked “Learn now”.
 PipeBeam
@@ -567,9 +567,9 @@ https://biviobim.com/bim-consultant-italy/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # Working in BIM without modelling all day: the BIM consultant
 Some people in BIM do not build the models. They help companies and public clients decide how to use BIM, write the rules and make them work.
 ## What a consultant hands over
@@ -649,9 +649,9 @@ https://biviobim.com/which-bim-certificate/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
-‹ All guides
+‹ All articles
 # Which BIM certificate is right for you?
 UNI, ISO 19650, buildingSMART, Autodesk: they prove different things. Answer three questions and see where to start in Italy.
 ## Find your starting point
@@ -732,7 +732,7 @@ https://biviobim.com/ai-revit-dynamo/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
 ‹ At work
 # AI in Revit and Dynamo: what really helps today?
@@ -886,7 +886,7 @@ https://biviobim.com/bim-jobs-italy/
 
 Skip to the content
 Bivio BIM
-Start hereStart My planPlan At workWork ReferenceReference AboutAbout
+Start hereStart My planPlan At workWork GuidesGuides AboutAbout
 EN IT
 ‹ At work: Italy now
 # What Italian BIM employers ask for

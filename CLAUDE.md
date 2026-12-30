@@ -8,7 +8,7 @@ This page is the short version. `README.md` is the long guide: read its section 
 
 | Content | Place |
 |---|---|
-| Home page and its five sections (Start, My plan, At work, Reference, About) | `index.html` (layout, design), `app.js` (logic, and texts as `tr('English', 'Italian')`) |
+| Home page and its five sections (Start, My plan, At work, Guides, About) | `index.html` (layout, design), `app.js` (logic, and texts as `tr('English', 'Italian')`) |
 | Skills, scores per role, courses, videos, tools, work problems, Italy now, changes | `radar.json` |
 | Plans and role texts | `app.js`: `ROLES`, `PATHS` (the six steps of each plan), `DISC_TEXT`, `ROLE_TEXT`, `MID_TEXT`, `SENIOR_TEXT`, `RESULT`, `KNOW` |
 | Guide pages: builder and shared layout | `scripts/build-pages.js` (`shell()`), with `scripts/pages-it.json` |
@@ -64,7 +64,7 @@ Follow these by default in every change, without being asked. If a new request c
 
 **Languages.** English and Italian always change together, in the same pull request.
 
-**Fit.** Decide where something belongs before building it: Start = choose a role, My plan = learn, At work = problems, tools and Italy now, Reference = skills, certificates, guides and method. Visitors must see at once which of their needs a page meets. Do not add bits that do not fit the site's format and purpose.
+**Fit.** Decide where something belongs before building it: Start = choose a role, My plan = learn, At work = problems, tools and Italy now, Guides = skills, articles, certificates and method (addresses stay `#ref/…`). Visitors must see at once which of their needs a page meets. Do not add bits that do not fit the site's format and purpose.
 
 **Way back.** Every page has the site menu and a link back to its place. New guide pages get this from `shell()`. On phones and tablets outside links open in the same tab, so the back button works (`SAME_TAB` in `app.js`): keep it that way.
 
