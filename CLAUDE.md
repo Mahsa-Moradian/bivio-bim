@@ -41,6 +41,8 @@ node scripts/quality/pictures.js . OUT_FOLDER       # pictures; for Italian add:
 - After a change to `app.js` or `game.js`, raise its `?v=` in `index.html`, then rebuild.
 - If the build stops on an Italian text or a law text, read and correct that text. Do not just update the hash or the date.
 
+Adding a tool: follow docs/tool-pictures.md
+
 ## Publishing
 
 - A merge to `main` publishes the site (`.github/workflows/check.yml`). Never merge without Mahsa's yes for that update; a yes covers that update only.

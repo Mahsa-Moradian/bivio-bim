@@ -903,13 +903,17 @@
    "maturity": "Emerging",
    "effort": "High",
    "evidence": "Medium",
-   "status": "Autodesk's official Revit MCP server is a technical preview and a separate add-on, not built into Revit. The Autodesk help page, as reported by revit.news in December 2026, lists Revit 2027.2 as the only supported version. It has Read, Write and Experimental servers (Write and Experimental can modify the model). DynamoMCP is a different tool: it is built into Dynamo from Revit 2027.3. Several community MCP servers run through pyRevit.",
+   "status": "Autodesk's official Revit MCP server is a separate add-on, not built into Revit. It is a Technical Preview for Revit 2027.2 and later. It has Read, Write and Experimental servers (Write and Experimental can modify the model). DynamoMCP is a different tool: it is built into Dynamo from Revit 2027.3. Several community MCP servers run through pyRevit.",
    "next": "Test read-only queries on a copy of a model; note what is reliable.",
    "nextIt": "Prova query in sola lettura su una copia di un modello; annota cosa è affidabile.",
    "sources": [
     [
      "Autodesk blog: Revit Public MCP Server",
      "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/"
+    ],
+    [
+     "Autodesk help: Revit Public MCP Server",
+     "https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_revit_mcp_server_html.html"
     ],
     [
      "revit.news: read, write, experimental",
@@ -940,8 +944,8 @@
     "python"
    ],
    "it": {
-    "src": "7d8b295655cb",
-    "status": "Il server MCP ufficiale di Autodesk per Revit è un’anteprima tecnica e un componente aggiuntivo separato, non integrato in Revit. La pagina di aiuto Autodesk, come riportato da revit.news a dicembre 2026, indica Revit 2027.2 come unica versione supportata. Comprende i server Read, Write ed Experimental (Write ed Experimental possono modificare il modello). DynamoMCP è uno strumento diverso: è integrato in Dynamo a partire da Revit 2027.3. Diversi server MCP della community funzionano tramite pyRevit."
+    "src": "30a67feba26c",
+    "status": "Il server MCP ufficiale di Autodesk per Revit è un componente aggiuntivo separato, non integrato in Revit. È un’anteprima tecnica (Technical Preview) per Revit 2027.2 e versioni successive. Comprende i server Read, Write ed Experimental (Write ed Experimental possono modificare il modello). DynamoMCP è uno strumento diverso: è integrato in Dynamo a partire da Revit 2027.3. Diversi server MCP della community funzionano tramite pyRevit."
    }
   },
   {
@@ -7035,8 +7039,8 @@
    "date": "2026-12-17",
    "status": "Released (v2.11.0)",
    "cost": "Free (Premium €100/user/year)",
-   "what": "Free tools for batch work: ParaManager (parameters with Excel), SheetGen (many sheets at once), ViewManager, OneFilter, ReOrdering (renumbering), FamilyReviser. Revit 2018–2027.",
-   "instead": "Creating and renumbering sheets one by one.",
+   "what": "Free tools for batch work: ParaManager (parameters with Excel), SheetGen (many sheets at once), ViewManager, OneFilter, ReOrdering (renumbers element parameters), FamilyReviser. Revit 2018–2027.",
+   "instead": "Creating sheets one by one.",
    "sources": [
     [
      "DiRoots: DiRootsOne",
@@ -7050,12 +7054,12 @@
    "checked": "2026-12-21",
    "dateNote": "v2.11.0",
    "it": {
-    "src": "36f943199fc6",
+    "src": "0d0a69e50cc2",
     "name": "DiRootsOne (versione gratuita)",
     "status": "Disponibile (v2.11.0)",
     "cost": "Gratuito (Premium €100/utente/anno)",
-    "what": "Strumenti gratuiti per operazioni in serie: ParaManager (parametri con Excel), SheetGen (molte tavole insieme), ViewManager, OneFilter, ReOrdering (rinumerazione), FamilyReviser. Revit 2018–2027.",
-    "instead": "Creare e rinumerare le tavole una alla volta.",
+    "what": "Strumenti gratuiti per operazioni in serie: ParaManager (parametri con Excel), SheetGen (molte tavole insieme), ViewManager, OneFilter, ReOrdering (rinumera i parametri degli elementi), FamilyReviser. Revit 2018–2027.",
+    "instead": "Creare le tavole una alla volta.",
     "dateNote": "v2.11.0",
     "basis": "Prodotto da DiRoots, che pubblica le versioni di Revit supportate e aggiornamenti regolari. Da giugno 2026 DiRoots fa parte del gruppo NTI, che vende anche software Autodesk."
    },
@@ -7864,7 +7868,7 @@
    "status": "Launched October 2026",
    "price": "unknown",
    "cost": "Price not announced",
-   "what": "A new method: you approve a written plan, then AI agents model architecture, structure and MEP and prepare the drawings. The model lives in Snaptrude in the browser and can be exchanged with Revit.",
+   "what": "A new method: an AI agent sets up the project, creates massing options and develops the one you choose into a full BIM model. The model lives in Snaptrude in the browser and can be exchanged with Revit.",
    "instead": "Modelling every early design option from zero.",
    "basis": "Followed by AEC Magazine, but the company has not published how accurate it is. Good to know about, too early to rely on.",
    "sources": [
@@ -7884,10 +7888,10 @@
    "checked": "2026-12-30",
    "dateNote": null,
    "it": {
-    "src": "5c9952c06b17",
+    "src": "cd71cb02c096",
     "status": "Lanciato a ottobre 2026",
     "cost": "Prezzo non annunciato",
-    "what": "Un metodo nuovo: approvi un piano scritto, poi degli agenti AI modellano architettura, strutture e impianti e preparano gli elaborati. Il modello sta in Snaptrude, nel browser, e si può scambiare con Revit.",
+    "what": "Un metodo nuovo: un agente AI imposta il progetto, crea alternative di volume e sviluppa quella che scegli in un modello BIM completo. Il modello sta in Snaptrude, nel browser, e si può scambiare con Revit.",
     "instead": "Modellare da zero ogni alternativa nelle prime fasi.",
     "basis": "Seguito da AEC Magazine, ma l’azienda non ha pubblicato quanto è preciso. Utile da conoscere, presto per farci affidamento."
    },
@@ -8016,7 +8020,7 @@
    "status": "Released 2026; some parts in preview",
    "price": "unknown",
    "cost": "_",
-   "what": "You edit the general arrangement drawing and the model side by side. A cloud service prepares fabrication drawings from your past drawings, and you check them. Rebar sets can be frozen.",
+   "what": "You edit the general arrangement drawing and the model side by side. A cloud service with AI suggests the best matching templates for fabrication drawings, and you review them. Rebar sets can be frozen.",
    "instead": "Preparing every fabrication drawing from an empty template.",
    "basis": "Made by Trimble. Features read in the maker’s release notes and in the trade press.",
    "sources": [
@@ -8032,10 +8036,10 @@
    "checked": "2026-12-30",
    "dateNote": null,
    "it": {
-    "src": "b245e67f1e33",
+    "src": "5f19ab4dc3c1",
     "status": "Disponibile dal 2026; alcune parti in anteprima",
     "cost": "_",
-    "what": "Modifichi il disegno d’insieme e il modello fianco a fianco. Un servizio cloud prepara i disegni di officina partendo dai tuoi disegni precedenti, e tu li controlli. I gruppi di armature si possono congelare.",
+    "what": "Modifichi il disegno d’insieme e il modello fianco a fianco. Un servizio cloud con AI propone i modelli di disegno più adatti per i disegni di officina, e tu li controlli. I gruppi di armature si possono congelare.",
     "instead": "Preparare ogni disegno di officina da un modello vuoto.",
     "basis": "Prodotto da Trimble. Funzioni lette nelle note di versione del produttore e nella stampa di settore."
    },
