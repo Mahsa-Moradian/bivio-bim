@@ -206,52 +206,147 @@ The basics: obligation, tenders and certified roles
 Skills Guides Certificates How we scoreScoring What changedChanges
 One page for each question, with its sources.
 ### Which certificate is useful for me?
-The plan comes first. Each role has its own path of learning, in study order: the core work of the role, then checking and exchanging it, then the work with others or the next role. Job adverts do not choose or order the steps.
-The tasks of BIM specialist, coordinator, manager and CDE manager follow UNI 11337-7, as summarised by BibLus. The order of the steps, and the paths of the modelers and of the BIM data manager, are my judgement. The roles are reference profiles: companies use the same title for different work, so compare the steps with your own tasks.
-Every skill also gets a verdict. Learn now: the first four steps of your plan. Learn later, Watch or Ignore: for the skills outside the plan, the verdict comes from five reasons:
-- Value for your role How much the skill matters for the role you are aiming at, from very minor to core. This is my judgement, set separately for each role; architecture, structure and MEP modelers have different values. Counts three times.
-- Job demand in Italy How much Italian job adverts ask for it, from low to strong, in a sample of 107 public BIM ads, counted on 29 December 2026. A skill that was not counted in the sample is “low” until it is measured. The exact rule is below. Counts once.
-- Legal weight Whether Italian public-works law requires it or names it, or official documents ask for it. It is separate from job demand: a skill can be mandatory in public tenders and rare in job adverts. Adds 2, 1 or 0 points.
-- How settled An established standard or widely used tool is safer to learn than something still emerging or experimental.
-- Time to working level A few weeks, about 1–3 months, or 3 months or more. Longer takes points away. Estimates assume about 4–6 hours of study a week, next to a full-time job. They are my estimates, not measured.
-Limits of the scores The weights are my design choice, not the result of a statistical study, and I have not tested them on real careers. Value for the role counts three times because I think the work of the role should matter more than job demand. The job adverts are a small sample. A difference of one or two points therefore means little: follow the order of your plan, and look at the strength of the evidence on each skill card. The verdict and the plan are recommendations of this site, not facts.
+The plan comes first. Each role has its own path of learning, in study order: the core work of the role, then checking and exchanging it, then the work with others or the next role.
+Job adverts do not choose or order the steps.
+The tasks of BIM specialist, coordinator, manager and CDE manager follow UNI 11337-7, as summarised by BibLus.
+The order of the steps, and the paths of the modelers and of the BIM data manager, are my judgement.
+The roles are reference profiles: companies use the same title for different work, so compare the steps with your own tasks.
+Every skill also gets a verdict.
+- Learn now: the first four steps of your plan.
+- Learn later, Watch or Ignore: for the skills outside the plan, the verdict comes from five reasons:
+- Value for your role
+How much the skill matters for the role you are aiming at, from very minor to core. This is my judgement, set separately for each role; architecture, structure and MEP modelers have different values.
+Counts three times.
+- Job demand in Italy
+How much Italian job adverts ask for it, from low to strong, in a sample of 107 public BIM ads, counted on 29 December 2026.
+A skill that was not counted in the sample is “low” until it is measured. The exact rule is below.
+Counts once.
+- Legal weight
+Whether Italian public-works law requires it or names it, or official documents ask for it.
+It is separate from job demand: a skill can be mandatory in public tenders and rare in job adverts.
+Adds 2, 1 or 0 points.
+- How settled
+An established standard or widely used tool is safer to learn than something still emerging or experimental.
+- Time to working level
+A few weeks, about 1–3 months, or 3 months or more. Longer takes points away.
+Estimates assume about 4–6 hours of study a week, next to a full-time job. They are my estimates, not measured.
+### Limits of the scores
+The weights are my design choice, not the result of a statistical study, and I have not tested them on real careers.
+Value for the role counts three times because I think the work of the role should matter more than job demand.
+The job adverts are a small sample. A difference of one or two points therefore means little: follow the order of your plan, and look at the strength of the evidence on each skill card.
+The verdict and the plan are recommendations of this site, not facts.
 Exact formula
 Score = 3 × Value for the role + Job demand + Legal weight + Settled − Time + Level
-Value for the role and job demand go from 1 to 5. Legal weight: named or required by public-works law +2, official documents or adopted standards +1, none 0. Settled: standard or established +3, emerging +2, experimental 0. Time: a few weeks 0, 1–3 months −1, 3 months or more −2. Level: junior +2 for modelling and coordination tools; mid level +1 for standards, regulation and openBIM and −2 for modelling tools; senior +2 for data management and analytics, +1 for automation and cloud platforms, −2 for standards and regulation (a senior usually knows them) and −5 for modelling tools. Clash detection is coordination work, so it keeps its value at mid and senior level; Revit gets −3 at mid level and is shown as Advanced Revit. For the data goal, the value for the role is two thirds BIM data manager and one third your current role.
-BIM management and senior level. The two BIM management skills are shown to specialists, coordinators, BIM managers, CDE managers and data managers (mid level +1, senior +2). Senior coordinators, BIM managers and CDE managers usually know ISO 19650, UNI 11337 and art. 43 already: these get “Check what changed” instead of a place in the roadmap, except for the UNI 11337 goal. BIM managers and BIM data managers do not see the goal “Move to the next role”, and BIM data managers do not see the BIM data goal either, because they would repeat the same plan.
-Job demand, from 1 to 5. Only the share of the sampled Italian job adverts counts. 5: at least half of the ads. 4: a quarter to half. 3: 10% to 25%, or at least two Italian job adverts for a skill of a single discipline. 2: fewer ads, or a skill that was not counted in the sample. 1: no ads or no evidence. The sample is small (107 ads, listed on the job adverts page), so one or two ads can change a rating. For some skills a few ads could not be checked, so their total is lower (101 to 106). Some skills belong to one discipline and are shown only to its modelers: three for MEP, two for architecture, two for structures.
+- Value for the role and job demand go from 1 to 5.
+- Legal weight: named or required by public-works law +2, official documents or adopted standards +1, none 0.
+- Settled: standard or established +3, emerging +2, experimental 0.
+- Time: a few weeks 0, 1–3 months −1, 3 months or more −2.
+- Level:
+- junior +2 for modelling and coordination tools;
+- mid level +1 for standards, regulation and openBIM and −2 for modelling tools;
+- senior +2 for data management and analytics, +1 for automation and cloud platforms, −2 for standards and regulation (a senior usually knows them) and −5 for modelling tools.
+Clash detection is coordination work, so it keeps its value at mid and senior level; Revit gets −3 at mid level and is shown as Advanced Revit.
+For the data goal, the value for the role is two thirds BIM data manager and one third your current role.
+#### BIM management and senior level
+The two BIM management skills are shown to specialists, coordinators, BIM managers, CDE managers and data managers (mid level +1, senior +2).
+Senior coordinators, BIM managers and CDE managers usually know ISO 19650, UNI 11337 and art. 43 already: these get “Check what changed” instead of a place in the roadmap, except for the UNI 11337 goal.
+BIM managers and BIM data managers do not see the goal “Move to the next role”, and BIM data managers do not see the BIM data goal either, because they would repeat the same plan.
+#### Job demand, from 1 to 5
+Only the share of the sampled Italian job adverts counts.
+- 5: at least half of the ads.
+- 4: a quarter to half.
+- 3: 10% to 25%, or at least two Italian job adverts for a skill of a single discipline.
+- 2: fewer ads, or a skill that was not counted in the sample.
+- 1: no ads or no evidence.
+The sample is small (107 ads, listed on the job adverts page), so one or two ads can change a rating.
+For some skills a few ads could not be checked, so their total is lower (101 to 106).
+Some skills belong to one discipline and are shown only to its modelers: three for MEP, two for architecture, two for structures.
 Outside the plan: 13 or more is Learn later, 7 to 12 is Watch, 6 or less is Ignore. No skill outside the plan is Learn now, whatever its score.
-Roadmap The next six steps of your path, two per phase. Juniors start from the core work of the role; at mid and senior level the basics are left out and the work goes deeper. With the goal “Move to the next role”, you finish the core of your own path first, then take the first steps of the next role. With the UNI 11337 goal, juniors who model learn to model first, because the exam asks for BIM work; UNI 11337 and ISO 19650 come right after. Skills you mark “I already know this” leave the plan and the next step takes their place: first the other steps of your role and level, then, for modelers, AutoCAD as a side skill, then the skills with the best scores.
-What to learn first Some skills build on others: for example, CDE management builds on ISO 19650, and Dynamo on Revit basics. If a plan puts a skill before the one it builds on, the basic one moves in front. If something you need is not in your plan, or comes later, the roadmap tells you. These links are my judgement, not measured data.
-When do you know a skill? There are three steps: 1. I understand it (I can explain it); 2. I can do it (I pass the practical test on the card without a video or help); 3. I can use it at work (I did it on another project and someone checked it). On this site a skill counts as known from step 2. The plans need about 170–310 hours in all, by my estimates: about 8–14 months at 5 hours a week, 5–9 months at 8. You choose your hours a week at the top of the plan, and each phase shows its length. It leads to step 2, not to expert level. The tests are my judgement, not an official exam.
-Disciplines Architecture, structures and MEP learn some of the same skills, but each discipline has its own exercises, results and tests. A BIM specialist can name a discipline: the plan then takes in the skills of that discipline too. Coordinators, managers, CDE managers and data managers have exercises about their own work. Standards and laws are the same for everybody. The exercises are my judgement. MEP modelers choose their main system: the exercise, the result and the test change, not the scores, because demand for each system was not measured. Juniors who already model in Revit in another discipline can say so in the MEP form: Revit then leaves the plan.
-Tools and plugins Listed when an official vendor page confirms them. A date or price that could not be confirmed says “not verified”.
+### Roadmap
+The next six steps of your path, two per phase.
+Juniors start from the core work of the role; at mid and senior level the basics are left out and the work goes deeper.
+With the goal “Move to the next role”, you finish the core of your own path first, then take the first steps of the next role.
+With the UNI 11337 goal, juniors who model learn to model first, because the exam asks for BIM work; UNI 11337 and ISO 19650 come right after.
+Skills you mark “I already know this” leave the plan and the next step takes their place:
+- first the other steps of your role and level,
+- then, for modelers, AutoCAD as a side skill,
+- then the skills with the best scores.
+### What to learn first
+Some skills build on others: for example, CDE management builds on ISO 19650, and Dynamo on Revit basics.
+If a plan puts a skill before the one it builds on, the basic one moves in front.
+If something you need is not in your plan, or comes later, the roadmap tells you. These links are my judgement, not measured data.
+### When do you know a skill?
+There are three steps:
+- I understand it (I can explain it);
+- I can do it (I pass the practical test on the card without a video or help);
+- I can use it at work (I did it on another project and someone checked it).
+On this site a skill counts as known from step 2.
+The plans need about 170–310 hours in all, by my estimates: about 8–14 months at 5 hours a week, 5–9 months at 8.
+You choose your hours a week at the top of the plan, and each phase shows its length. It leads to step 2, not to expert level.
+The tests are my judgement, not an official exam.
+### Disciplines
+Architecture, structures and MEP learn some of the same skills, but each discipline has its own exercises, results and tests.
+A BIM specialist can name a discipline: the plan then takes in the skills of that discipline too.
+Coordinators, managers, CDE managers and data managers have exercises about their own work.
+Standards and laws are the same for everybody. The exercises are my judgement.
+MEP modelers choose their main system: the exercise, the result and the test change, not the scores, because demand for each system was not measured.
+Juniors who already model in Revit in another discipline can say so in the MEP form: Revit then leaves the plan.
+### Tools and plugins
+Listed when an official vendor page confirms them. A date or price that could not be confirmed says “not verified”.
 Download all the data: radar.json.
 # About
 Mahsa Moradian, MSc Building and Architectural Engineering, Politecnico di Milano.
 My story How it is made and privacySite and privacy Editorial policy
 ### Why I built this
 Ciao! I'm building my career toward BIM data management in Italy.
-When I started in building design and construction, I felt a constant fear of missing out: new tools, plugins and standards every week, and no clear answer to "what should I learn next?". Later, at work, I kept asking myself how to stay up to date and do my job better.
-This site is the guide I wish I'd had. It is free, it shows its sources and it scores each skill, so you can see what is worth your time for your role and goal. I hope it saves you time too. If something is wrong or missing, please tell me.
+When I started in building design and construction, I felt a constant fear of missing out: new tools, plugins and standards every week, and no clear answer to "what should I learn next?".
+Later, at work, I kept asking myself how to stay up to date and do my job better.
+This site is the guide I wish I'd had. It is free, it shows its sources and it scores each skill, so you can see what is worth your time for your role and goal.
+I hope it saves you time too. If something is wrong or missing, please tell me.
 Share your feedback (2 minutes)
 ### How sources are chosen
-For each skill I look for the most authoritative source first: the law text or the standard (ISO, UNI, buildingSMART), then accreditation and certification bodies, then public clients' documents. Vendors' own pages are used only for facts about their products. Job adverts and job searches are used as small, dated samples of demand, never as market statistics. I use a news article only when a primary source confirms what it says. Every link in a skill card is labelled with its type.
+For each skill I look for the most authoritative source first:
+- the law text or the standard (ISO, UNI, buildingSMART),
+- then accreditation and certification bodies,
+- then public clients' documents.
+Vendors' own pages are used only for facts about their products. Job adverts and job searches are used as small, dated samples of demand, never as market statistics.
+I use a news article only when a primary source confirms what it says.
+Every link in a skill card is labelled with its type.
 ### How recommendations are reviewed
-The site is reviewed every two weeks. Each skill card shows the date of its source and the date it was last checked. Scores and role weights are my assessment of the evidence, following the method in How we score; they are not objective facts. Research is done with an AI assistant. I check facts against the linked source wherever I can; what could not be checked says "not verified". Mistakes are still possible, so please tell me if you find one.
+The site is reviewed every two weeks. Each skill card shows the date of its source and the date it was last checked.
+Scores and role weights are my assessment of the evidence, following the method in How we score; they are not objective facts.
+Research is done with an AI assistant. I check facts against the linked source wherever I can; what could not be checked says "not verified".
+Mistakes are still possible, so please tell me if you find one.
 ### Corrections
-If something is wrong or out of date, please tell me through the feedback form. I check the source and correct the page. If a score, a verdict or some advice really changes, I write it in What changed, with the date and the source.
+If something is wrong or out of date, please tell me through the feedback form. I check the source and correct the page.
+If a score, a verdict or some advice really changes, I write it in What changed, with the date and the source.
 ### Laws, standards and certification
-This site summarises and links; it does not replace the official texts, accredited certification bodies, training providers or professional advice. Before you act on a legal or certification topic, check the current official source: rules and requirements change.
+This site summarises and links; it does not replace the official texts, accredited certification bodies, training providers or professional advice.
+Before you act on a legal or certification topic, check the current official source: rules and requirements change.
 ### Who makes it
 I’m Mahsa Moradian, and I am building my career toward BIM data management in Italy. This is my own project, independent and free. No vendor sponsors it, and I earn nothing from the links to courses and tools.
 ### How it is made
-An AI assistant helps me with the research. Where I can, I check each fact against the source linked next to it. Where I cannot, the page says "not verified". Mistakes are still possible. The scores and role weights are my judgement. The method is in How we score. The site is reviewed every two weeks; the date of the last review is on the start page.
+An AI assistant helps me with the research. Where I can, I check each fact against the source linked next to it. Where I cannot, the page says "not verified".
+Mistakes are still possible. The scores and role weights are my judgement. The method is in How we score.
+The site is reviewed every two weeks; the date of the last review is on the start page.
 ### Privacy
-Visits are counted with GoatCounter, which states that it uses no cookies and does not track visitors with unique identifiers. It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill or copying a CV line, not your choices. It can also record the site you came from and your browser, screen size, language and country, but it does not store your IP address.
+Visits are counted with GoatCounter, which states that it uses no cookies and does not track visitors with unique identifiers.
+It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill or copying a CV line, not your choices.
+It can also record the site you came from and your browser, screen size, language and country, but it does not store your IP address.
 The font (Source Sans 3) is served from this site, so opening a page sends no request to Google or other font services.
-What you choose and save stays in your own browser, so the site remembers it next time. It is not sent anywhere. This means: your choices in the form (role, level, discipline or main system, goal, the Revit tick) and your hours a week; your saved plan and your ticks; the skills you mark as known, and the skills and courses you save. The browser also keeps whether you closed the newsletter offer, the date of your last visit and which news was already on the site then. A link or email you make from “Saved” contains only the names of the saved items. The link of your list contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
-Newsletter. If you subscribe, Mahsa Moradian (data controller, newsletter@biviobim.com) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)). You are added only after you click the link in a confirmation email. The address, and the date and proof of your consent, are held by Brevo, the service that sends the emails; they are not sold or used for anything else. Brevo counts opens and clicks as totals; I do not track what you, personally, open or click. You can withdraw your consent at any time with the link in every email; your address is then kept only so that you are not emailed again, until you ask me to delete it. You can ask to see, correct, delete or receive your data by writing to the address above, and you can complain to the Garante per la protezione dei dati personali.
+These stay only in your own browser, so the site remembers them next time:
+- your choices in the form (role, level, discipline or main system, goal, the Revit tick) and your hours a week;
+- your saved plan and your ticks;
+- the skills you mark as known, and the skills and courses you save;
+- whether you closed the newsletter offer, the date of your last visit and which news was already on the site then.
+They are not sent anywhere. A link or email you make from “Saved” contains only the names of the saved items.
+The link of your list contains your role, level, goal, hours a week, skills, ticks and saved items, not your name or email; opening it does not send them to the site, but anyone who has the link can see them.
+Newsletter. If you subscribe, Mahsa Moradian (data controller, newsletter@biviobim.com) uses your email address only to send you the newsletter, on the basis of your consent (GDPR art. 6(1)(a)).
+You are added only after you click the link in a confirmation email.
+The address, and the date and proof of your consent, are held by Brevo, the service that sends the emails; they are not sold or used for anything else.
+Brevo counts opens and clicks as totals; I do not track what you, personally, open or click.
+You can withdraw your consent at any time with the link in every email; your address is then kept only so that you are not emailed again, until you ask me to delete it.
+You can ask to see, correct, delete or receive your data by writing to the address above, and you can complain to the Garante per la protezione dei dati personali.
 Feedback goes through a Google Form. Google stores the answers, and only I read them. Your email is optional.
 Contact and feedback
 ## Get the Bivio BIM newsletter
