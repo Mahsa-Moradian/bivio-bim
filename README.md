@@ -2,7 +2,7 @@
 
 *Bivio* is Italian for a fork in the road: the site helps you choose what to learn next in BIM.
 
-A sourced radar, reviewed every two weeks, of BIM and AEC technology topics for the Italian market, by Mahsa Moradian.
+A sourced radar, reviewed every month, of BIM and AEC technology topics for the Italian market, by Mahsa Moradian.
 
 Live site: https://biviobim.com/
 
@@ -129,18 +129,18 @@ The full method, with every rule for goals and levels, is on the site under Refe
 2. In both, write `title` (70 characters at most), `text` (one sentence, 110 at most) and `link` (`ai-revit-dynamo/` for a page of the site, `it/ai-revit-dynamo/` in Italian, or an https address).
 3. Save: the strip on the first page shows it (`renderFocus` in `app.js`); no rebuild is needed. The check stops if a text or a language is missing, or a page does not exist. Without `inFocus` it disappears.
 
-## Update (every two weeks, on the 1st and 15th)
+## Update (once a month)
 
-1. Research the past 14 days by area: standards and regulation, openBIM, data and automation, cloud data and AI, Italian job market.
+1. Research the past month by area: standards and regulation, openBIM, data and automation, cloud data and AI, Italian job market.
 2. For each topic, change the row only if something changed that a BIM data manager should act on (new version, standard stage, law change, real adoption evidence, clear change in demand).
 3. Update `status`, `sources`, `sourceDate` and `reviewed` for that topic, and add an entry to `changes`.
 4. A fix to an older fact is a correction, logged with kind `Correction`.
-5. Set `lastReview` to the review date.
+5. Set `lastReview` to the review date, and write the news of the month in `updated`: `month` (YYYY-MM) and one to three `items` with `en`, `it`, `source` (an official page where there is one) and, for something that ends, `until`. The first page shows them as “Updated <month>” (`renderUpdated` in `app.js`).
 6. Every new or changed English text in `radar.json` (tools, Italy now, changes, skill `status`, course `notes`, video `note`, `jobSample`) needs its Italian text in the item's `it` object. `node scripts/validate-radar.js` stops if one is missing or out of date, and prints the new `it.src` value.
    Then run `node scripts/build-pages.js` to rebuild the guide pages, the Italian home page and `sitemap.xml`. Run it also after any change to `index.html` or `app.js`. If it stops because an English status or next step changed, update that topic's Italian text and `srcHash` in `scripts/pages-it.json`, then run it again.
 7. Upload `radar.json` and the rebuilt pages together.
 
-### Job-advert page (every second Monday)
+### Job-advert page (once a month)
 
 1. `python3 scripts/build-jobs.py REGISTER.xlsx --date YYYY-MM-DD` (needs `openpyxl`). It stops on a value it does not understand: correct the register, do not guess. The columns `English`, `Italian` and `Advert written in` give the sentence on languages; without them, or when fewer than 75% of the adverts were checked, the page leaves it out.
 2. `node scripts/build-pages.js`, then `npm run check`.

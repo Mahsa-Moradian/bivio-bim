@@ -197,7 +197,7 @@ The problems of your role come first, with what you can do now and which tools c
 Tools and plugins for repetitive work, those for your role first. I have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.
 What changed in the Italian BIM market in the last weeks: rules, tenders and events. Plus a few chosen articles on where BIM is going, also from abroad. Every item has a date and a source. What job adverts ask for is on its own page, linked here.
 What Italian BIM employers ask for
-Software, standards and experience counted in public job adverts, updated every two weeks. A small sample, not market statistics.
+Software, standards and experience counted in public job adverts, updated every month. A small sample, not market statistics.
 The basics: obligation, tenders and certified roles
 €2 millionBIM is mandatory in public works above this estimated cost since 1 Jan 2025, for new works and for work on existing buildings. For protected heritage buildings the EU threshold applies (€5,404,000 from 1 Jan 2026). D.Lgs. 36/2023 art. 43, as amended by D.Lgs. 209/2024. Source
 638 tendersBIM tender procedures in 2025, worth €1,496 million: 27% of engineering and architecture service tenders, up from 13.2% in 2024 (OICE 9th report). Source
@@ -313,7 +313,7 @@ Vendors' own pages are used only for facts about their products. Job adverts and
 I use a news article only when a primary source confirms what it says.
 Every link in a skill card is labelled with its type.
 ### How recommendations are reviewed
-The site is reviewed every two weeks. Each skill card shows the date of its source and the date it was last checked.
+The site is reviewed every month. Each skill card shows the date of its source and the date it was last checked.
 Scores and role weights are my assessment of the evidence, following the method in How we score; they are not objective facts.
 Research is done with an AI assistant. I check facts against the linked source wherever I can; what could not be checked says "not verified".
 Mistakes are still possible, so please tell me if you find one.
@@ -328,7 +328,7 @@ I’m Mahsa Moradian, and I am building my career toward BIM data management in 
 ### How it is made
 An AI assistant helps me with the research. Where I can, I check each fact against the source linked next to it. Where I cannot, the page says "not verified".
 Mistakes are still possible. The scores and role weights are my judgement. The method is in How we score.
-The site is reviewed every two weeks; the date of the last review is on the start page.
+The site is reviewed every month; the date of the last review is on the start page.
 ### Privacy
 Visits are counted with GoatCounter, which states that it uses no cookies and does not track visitors with unique identifiers.
 It records which page or tab is opened and a few actions, such as changing the language, saving a plan, finishing a skill, copying a CV line or opening a plan from the 3D model, not your choices.
@@ -380,10 +380,10 @@ How it works
 - Scores: every skill is scored with the same method. See the method
 - Sources: facts link to their sources. Anything that could not be checked says “not verified”.
 - Only Italy: laws, certifications and job demand are researched for Italy only.
-- Updates: the site is reviewed every two weeks. See the latest review
+- Updates: the site is reviewed every month. See the latest review
 - Saving: your choices, ticks and ☆ items are saved automatically, in this browser only. To continue in another browser or on another device, use the link in My saved plan.
 About Privacy Editorial policy Source on GitHub
-Made by Mahsa Moradian. I review the site every two weeks.
+Made by Mahsa Moradian. I review the site every month.
 Latest review 23 Dec 2026 · last correction 30 Dec 2026.
 The scores are my judgement, based on the sources. They are not facts.
 Image credits
