@@ -814,7 +814,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 /* a direct link to a plan or another tab: the page is shown when its data is there, so nothing jumps */
 #ldMsg{display:none}.ld #ldMsg{display:block;position:fixed;top:45%;left:0;right:0;text-align:center;color:var(--soft);font-size:16px;margin:0}.ld :is(main,#madeby,footer){visibility:hidden}
 /* first page, under the button: the way in for beginners */
-#newTo{grid-column:1/-1;margin:0 0 -8px;font-size:16px;line-height:24px;color:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}#newTo b{color:var(--ink);font-weight:600}#newTo .nw{display:flex;flex-wrap:wrap;gap:0 20px}#newTo a{display:inline-flex;align-items:center;min-height:44px}
+#newTo{grid-column:1/-1;margin:0 0 -8px;font-size:16px;line-height:24px;text-align:center}#newTo a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600}
 #planCert{margin:8px 0 16px}#planCost{margin:0 0 16px;color:var(--soft)}
 </style>
 <script>if(/^#(plan|mine|new|ref|skill)/.test(location.hash)){document.documentElement.classList.add('ld');setTimeout(function(){document.documentElement.classList.remove('ld')},8000)}</script>
@@ -878,7 +878,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
   <div class="hero"><div class="wrap">
     <div class="htext">
     <h1>Che cosa ti conviene imparare adesso nel tuo ruolo?</h1>
-    <p class="lead">Un piano gratuito per lavorare in Italia con modelli 3D ricchi di dati: <a href="cos-e-il-bim/">è il BIM</a>.</p>
+    <p class="lead">Un piano gratuito per lavorare in Italia con modelli 3D ricchi di dati: è il BIM.</p>
     </div>
     <form class="pick" id="pick" onsubmit="return false">
           <label id="roleW"><span id="l-role">Ruolo</span>
@@ -915,7 +915,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
           <label class="chk" id="knowRevitW" hidden><input type="checkbox" id="knowRevit"><span id="l-kr">I already model in Revit in another discipline</span></label>
           <p class="small" id="startErr" role="alert" hidden></p>
           <p class="go"><a class="btn" href="#plan">Vedi il mio piano</a></p>
-          <p id="newTo"><b>Parti da zero?</b> <span>Inizia da qui:</span> <span class="nw"><a href="#plan/road?p=mod-arc.junior" data-begin="mod-arc">Architettura</a><a href="#plan/road?p=mod-str.junior" data-begin="mod-str">Strutture</a><a href="#plan/road?p=mod-mep.junior" data-begin="mod-mep">Impianti (MEP)</a></span></p>
+          <p id="newTo"><a href="cos-e-il-bim/"><span>Nuovo nel BIM? Inizia qui <span aria-hidden="true">→</span></span></a></p>
           <noscript><p class="full small" style="margin:0">The plans need JavaScript. The guides linked in the footer work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.</p></noscript>
           <div class="small certreq" id="certNote" hidden></div>
           <p class="small muted" id="dmNote" hidden></p>
@@ -1201,7 +1201,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
-<script src="../app.js?v=2026-12-30zg"></script>
+<script src="../app.js?v=2026-12-30zh"></script>
 <script src="../game.js?v=2026-12-29a"></script>
 </body>
 </html>
