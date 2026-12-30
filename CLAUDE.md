@@ -46,6 +46,18 @@ node scripts/quality/pictures.js . OUT_FOLDER       # pictures; for Italian add:
 - A merge to `main` publishes the site (`.github/workflows/check.yml`). Never merge without Mahsa's yes for that update; a yes covers that update only.
 - Work on a branch and open a pull request. For a visible change, show Mahsa before and after pictures first: phone and computer, English and Italian. The site has a light theme only.
 
+## Design rules (Mahsa, 30 Dec 2026)
+
+Follow these by default in every change, without being asked. If a new request conflicts with one, tell Mahsa before doing it.
+
+- **Feel.** Modern, elegant, calm but alive; engineering, architecture and human. Not AI-looking, childish, office-like or boring.
+- **Colour.** White page; navy `#0b1f2a` (text, main buttons, and only one band: the 3D viewer); blue `#1a56a8`; pale blue `#e9f0fa`; line `#c9d6e6`; footer `#f4f6f9`; orange only as a small accent. No cream, teal, gradients, neon, glow or automatic dark mode.
+- **Alignment.** One grid with the same left and right edges (24 px margins on phone); 8 px spacing scale; equal space between sections (32 px on phone); grouped cards identical in size, padding, structure and buttons; icon rows in equal centred columns; Source Sans 3, three text sizes plus the headline; 12 px radius; few dividers and boxes.
+- **Priority on the first page.** 1) headline, form, "See my plan" (visible without scrolling); 2) 3D viewer; 3) certificates, courses, tools; 4) In focus; 5) newsletter and mini game (the game stays); 6) short human line, compact footer. One solid button per section; short page.
+- **Images and words.** Real, licensed models and photos with credit; no AI or stock filler, no company logos; plain first-person words, no slogans.
+- **Motion.** Subtle, once, purposeful; no loops or bounce; never delays a tap; off with "reduce motion".
+- **Always.** Remove no content or function unless asked; before and after pictures (phone and computer, English and Italian); publish only after Mahsa's explicit yes; 44 px touch targets, WCAG AA contrast; say what was not tested.
+
 ## Standing rules
 
 **Languages.** English and Italian always change together, in the same pull request.

@@ -1,5 +1,5 @@
 @font-face{font-family:"Source Sans 3";font-weight:200 900;font-display:swap;src:url(../fonts/source-sans-3-latin-variable.woff2) format("woff2")}
-:root{color-scheme:only light;--ink:#0B1F2A;--mut:#43566A;--deep:#1D3C63;--tint:#E2EAF6;--soft:#E2EAF6;--line:#C9D6E8;--link:#1D3C63;--warm:#A9531F;--warms:#FBEDE3}
+:root{color-scheme:only light;--ink:#0B1F2A;--mut:#43566A;--deep:#1A56A8;--tint:#E9F0FA;--soft:#E9F0FA;--line:#C9D6E6;--link:#1A56A8;--warm:#A9531F;--warms:#FBEDE3}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
 html,body{height:100%;margin:0}html{-webkit-text-size-adjust:100%}
 body{display:flex;flex-direction:column;background:#fff;color:var(--ink);font:17px/1.45 "Source Sans 3",system-ui,sans-serif;overflow:hidden}

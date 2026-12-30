@@ -185,7 +185,7 @@ function shell({lang, page, title, desc, h1, lead, body, modified, planCard = tr
 <link rel="icon" href="${up}icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="${up}apple-touch-icon.png">
 <link rel="preload" href="${up}fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="${up}fonts/fonts.css?v=2026-12-30b" rel="stylesheet">
+<link href="${up}fonts/fonts.css?v=2026-12-30c" rel="stylesheet">
 <style>${CSS}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 </head>
