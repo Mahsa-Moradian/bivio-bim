@@ -2107,14 +2107,30 @@ function otherFold(id, st){
   const li = c => `<li><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a><span class="small">${esc(c.provider)}</span><span class="small muted">${factsLine(c)}</span>${isGuide(c) ? '' : `<a class="small" href="#${courseHash(c)}" data-course="${cidx(c)}">${tr('About this course','Scheda del corso')}<span class="sr">: ${esc(c.name)}</span></a>`}</li>`;
   return `<details class="crank others"><summary>${sum.join(', ')}</summary>${cs.length + gs.length ? `<ul>${cs.concat(gs).map(li).join('')}</ul>` : ''}${videoBeside(id, b)}</details>`;
 }
+// The thin line that joins the steps: from the first number to the last (--y0, --y1), stronger up to the next step (--yn).
+// It draws once, the first time the plan is on the screen; with "reduce motion" it is simply there
+let pathSeen = false;
+function pathLine(){
+  const box = $('#topList'), sn = [...box.querySelectorAll('.sn')], now = box.querySelector('li.now .sn') || sn[sn.length - 1]; if (!sn.length || !box.offsetHeight) return;
+  const top = box.getBoundingClientRect().top, y = e => { const r = e.getBoundingClientRect(); return Math.round(r.top + r.height / 2 - top) + 'px'; };
+  box.style.setProperty('--y0', y(sn[0])); box.style.setProperty('--y1', y(sn[sn.length - 1])); box.style.setProperty('--yn', y(now));
+}
+function pathStart(){
+  const box = $('#topList'); if (!box || !('ResizeObserver' in window)) return;
+  new ResizeObserver(pathLine).observe(box);
+  if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion:no-preference)').matches) return;
+  box.classList.add('wait');
+  new IntersectionObserver((es, o) => { if (pathSeen || !es.some(e => e.isIntersecting)) return; pathSeen = true; o.disconnect(); box.classList.replace('wait', 'draw'); }, {rootMargin: '0px 0px -15% 0px'}).observe(box);
+}
+pathStart();
 function renderPlan(list, st){
   if (!$('#topList')) return;
   const sc = Object.fromEntries(list.map(t => [t.id, t])), here = roadHere(st), ids = here ? ROAD.ids.filter(id => sc[id]) : planIds(list, st), key = ids.join();
   // a step can be ticked here once the visitor has chosen a profile, unless another plan is saved. The first tick saves the plan
   const canTick = !isExample() && (!ROAD || here), isDone = id => here && stepOf(id) === 3, next = ids.find(id => !isDone(id)), nDone = ids.filter(isDone).length;
   const open = key === planShown ? openIn('#topList') : new Set(next ? [next] : []); planShown = key;
-  const row = id => { const t = sc[id], n = ids.indexOf(id) + 1, c = bestCourse(id, st), done = isDone(id);
-    return `<li class="${done ? 'done' : id === next ? 'now' : ''}"><details data-skill="${esc(id)}"${open.has(id) ? ' open' : ''}><summary><span class="sn" aria-hidden="true">${done ? '✓' : n}</span><span class="rn">${id === next ? `<span class="starthere">${nDone ? tr('Do this next','Fai questo adesso') : tr('Start here','Inizia da qui')}</span>` : ''}<span class="sr">${n}. </span>${esc(t.topic)}<span class="rd">${done ? tr('Done','Fatto') : c ? [courseLang(c), costKind(c) === 'unknown' ? tr('cost not verified','costo non verificato') : costL(c), lengthL(c)].filter(Boolean).map(esc).join(' · ') : esc(shortOf(t))}</span></span><span class="chev" aria-hidden="true"></span></summary>
+  const row = id => { const t = sc[id], n = ids.indexOf(id) + 1, c = bestCourse(id, st), done = isDone(id), seen = watchedFor(id).length > 0;
+    return `<li class="${done ? 'done' : id === next ? 'now' : ''}${seen ? ' seen' : ''}"><details data-skill="${esc(id)}"${open.has(id) ? ' open' : ''}><summary><span class="sn" aria-hidden="true">${done ? '✓' : n}</span><span class="rn">${id === next ? `<span class="starthere">${nDone ? tr('Do this next','Fai questo adesso') : tr('Start here','Inizia da qui')}</span>` : ''}<span class="sr">${n}. ${seen && !done ? tr('Course watched. ','Corso seguito. ') : ''}</span>${esc(t.topic)}<span class="rd">${done ? tr('Done','Fatto') : c ? [courseLang(c), costKind(c) === 'unknown' ? tr('cost not verified','costo non verificato') : costL(c), lengthL(c)].filter(Boolean).map(esc).join(' · ') : esc(shortOf(t))}</span></span><span class="chev" aria-hidden="true"></span></summary>
       ${mainCourse(id, st)}${watchedBox(id, t)}<p class="mk"><b>${tr('Then make:','Poi realizza:')}</b> ${esc(outputFor(t))}.</p>${jobLine(id)}${otherFold(id, st)}<details class="crank why"><summary>${tr('What it is, and why it is in your plan','Cos’è, e perché è nel tuo piano')}</summary><p><b>${esc(shortOf(t))}.</b> ${tr('What it is:','Cos’è:')} ${esc(defOf(t))}.</p><p>${esc(cap(reasonFor(t, st, list)))} <a href="#skill/${esc(id)}">${tr('Full score','Punteggio completo')}</a></p><p>${testLine(t)}</p></details>${canTick ? `<label class="tick"><input type="checkbox" data-tick="${esc(id)}"${done ? ' checked' : ''}><span>${tr(`Mark step ${n} as done`, `Segna il passo ${n} come fatto`)}<span class="sr">: ${esc(t.topic)}</span></span></label>` : ''}</details></li>`; };
   $('#planProg').hidden = !canTick || !ids.length;
   $('#planProg').innerHTML = `<p><b>${tr(`${nDone} of ${ids.length} steps done`, `${nDone} ${nDone === 1 ? 'passo fatto' : 'passi fatti'} su ${ids.length}`)}</b><span>${next ? tr(`next: step ${ids.indexOf(next) + 1}`, `prossimo: passo ${ids.indexOf(next) + 1}`) : tr('all done','tutto fatto')}</span></p><div class="pbar" aria-hidden="true">${ids.map(id => `<i${isDone(id) ? ' class="d"' : ''}></i>`).join('')}</div>`;
@@ -2125,6 +2141,8 @@ function renderPlan(list, st){
   renderPace(ids.length > 0);
   $('#sumText').textContent = (ids.length ? planLength(groups) : '') + (st.target === 'mgr' ? mgrAds() : '');
   $('#topList').innerHTML = phasesOf(ids).map((p, i) => `<li><h3 class="rw">${phaseL(i, len[i])}</h3><ul>${p.map(row).join('')}</ul></li>`).join('');
+  $('#pathKey').innerHTML = ids.length ? `<span><i class="f"></i>${tr('course watched or step done','corso seguito o passo fatto')}</span><span><i></i>${tr('do this next','da fare adesso')}</span>` : '';
+  pathLine();
   $('#tieNote').textContent = '';
   const nk = list.filter(t => t.known).length;
   if (nk) $('#tieNote').insertAdjacentHTML('beforeend', ` ${tr(`${nk} ${nk === 1 ? 'skill' : 'skills'} marked as known.`, nk === 1 ? '1 competenza segnata come già nota.' : `${nk} competenze segnate come già note.`)} <button type="button" class="linkbtn" data-known-reset>${tr('Reset','Azzera')}</button>`);
