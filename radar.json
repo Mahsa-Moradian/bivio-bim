@@ -1925,6 +1925,20 @@
  "changes": [
   {
    "date": "2026-12-30",
+   "topic": "AI guide: how firms use it",
+   "kind": "New",
+   "text": "The page on AI in Revit and Dynamo now shows four cases from three large firms and one city, each marked in use, in-house tool or pilot, with its sources and limits. The six cases of single people and small teams are now under Experiments.",
+   "effect": "Scores and plans unchanged",
+   "topics": [],
+   "it": {
+    "src": "dba8b3fc3e96",
+    "topic": "Guida all’AI: come la usano le aziende",
+    "text": "La pagina sull’AI in Revit e Dynamo mostra ora quattro casi di tre grandi aziende e una città, ciascuno indicato come in uso, strumento interno o progetto pilota, con fonti e limiti. I sei casi di singole persone e piccoli gruppi sono ora sotto Esperimenti.",
+    "effect": "Punteggi e piani invariati"
+   }
+  },
+  {
+   "date": "2026-12-30",
    "topic": "BIM coordinator: Dynamo as an optional skill",
    "kind": "Plans",
    "text": "The junior and mid-level plans for the goal “Get stronger in my current role” now show Dynamo under the six steps, as an optional skill with its own exercise. It is not a step: the six steps, their order and the study time stay the same. The senior plans do not change.",
