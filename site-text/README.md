@@ -173,25 +173,22 @@ Separate programs. They work next to your modelling software.
 - DIALux evo 14Saves you from recalculating the whole building after changing one room.Free
 A few examples from the site. I have not installed or tested them.
 See all the tools
-# My saved plan
-Plan All courses Radar Save plan
-Saved courses and skills · Certificates · Tools
 # My plan
-Plan All courses Radar Save plan
+Plan All courses Radar Saved
+About this plan
 For your role: certificates · tools and plugins
 Learn nowCheck what changedLearn laterWatchIgnoreLarger dot: in your roadmap
-The ring says when to learn a skill, the direction says what it is about. The numbers are the six steps of your plan. Tap a dot or a name to see why.
+The ring says when to learn a skill, the direction says what it is about. The numbers are the six skills of your plan. Tap a dot or a name to see why.
 The ring says when to learn a skill, the slice says what it is about. Tap a dot or a name to see why it got its verdict. Numbers 1 to 6 follow the order of your roadmap; the others only match a dot to its name.
 Cost and language are from the official page on the date checked. We show prices only for ISO 19650 and UNI 11337; for the other paid courses, see the course page.
 How courses are ranked and checked
-In your plan, each step shows one main course to start with: the one we chose for that skill or, when none is chosen, the first free course in the order below, or the first course when none is free. A course that needs another skill first, such as Python, is never the one to start with when there is another. The others are folded under the main course. Every course shows the same facts in the same order: level, language, cost, length, account. A fact that the official page does not state is left out. For the cost and the account, “Not verified” means that the official page did not confirm it.
+In your plan, each skill shows one main course to start with: the one we chose for that skill or, when none is chosen, the first free course in the order below, or the first course when none is free. A course that needs another skill first, such as Python, is never the one to start with when there is another. The others are folded under the main course. Every course shows the same facts in the same order: level, language, cost, length, account. A fact that the official page does not state is left out. For the cost and the account, “Not verified” means that the official page did not confirm it.
 The order: courses rated on an independent platform (Udemy, Coursera, LinkedIn Learning) come first, higher rating first; then all others: official bodies, universities and vendors’ own learning first, then the rest. Ratings that a provider publishes about its own courses are shown with the label “rating from the provider’s own site” and do not count for the order; in the lists of other courses, free courses are not moved up because they are free. For junior level, in the ISO 19650 and IFC lists, the free buildingSMART Entry Level course is marked “Suggested start for juniors”, never above Revit or Navisworks courses. Courses and guides by software companies carry the note “By a software company. The course may also show its own product.”; those by resellers “By a software reseller.” University masters go last, because they take longer than one roadmap phase. "Watch preview" appears only where the official page shows a free preview; it opens that page, and nothing is embedded here. Course descriptions are in English.
-### Saved courses and skills
-The courses and skills you want to find again, saved with ☆ Save. They stay in this browser and are not sent anywhere. The skills to tick are in my saved plan.
+Courses and skills you marked with ☆ Save. They stay in this browser.
 Optional. Short free videos to get a first idea of a skill. Start with the courses.
 How videos are chosen and checked
-Your roadmap and the courses are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the step from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; the videos were not watched in full, and they are not ranked by popularity.
-Videos are linked, not embedded, so no YouTube player or Google tracking loads on this site. A step without a video that is good enough says so and gives a YouTube search instead. Titles and channels are shown as YouTube lists them.
+Your roadmap and the courses are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the skill from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; the videos were not watched in full, and they are not ranked by popularity.
+Videos are linked, not embedded, so no YouTube player or Google tracking loads on this site. A skill without a video that is good enough says so and gives a YouTube search instead. Titles and channels are shown as YouTube lists them.
 # At work
 Problems at work Tools and plugins Italy now
 The problems of your role come first, with what you can do now and which tools can help. I have not installed or tested the tools: try them on a copy of your file first.
@@ -353,7 +350,7 @@ Contact and feedback
 ## Get the Bivio BIM newsletter
 Details and privacy
 What changed in BIM for Italy: rules, tools and what job adverts ask for. Free, in English or Italian.
-I write only when there is something new, never more than once every two weeks. You can unsubscribe in every email. Your address is used only for this newsletter. Privacy
+I write only when there is something new, never more than once a month. You can unsubscribe in every email. Your address is used only for this newsletter. Privacy
 Subscribe
 Mini game
 ## Promoted!
