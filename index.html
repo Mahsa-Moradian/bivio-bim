@@ -29,7 +29,7 @@
 :root{color-scheme:only light;
 --bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);
 --line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);
---now:light-dark(#1a56a8,#7fb2f5);--later:light-dark(#0b7a75,#5cc8c1);--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
+--now:light-dark(#1a56a8,#7fb2f5);--later:#2f4358;--check:light-dark(#6a4fa3,#b9a3f0);--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);
 --on:light-dark(#ffffff,#0b1f2a);--onIgnore:light-dark(#0b1f2a,#ffffff)}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip}
@@ -713,13 +713,13 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .hero{padding:16px 0 var(--gap)}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:16px}#v-start h1{font-size:30px;line-height:35px}#v-start .lead{margin-top:8px}
 .pick{gap:8px}.pick label:not(.chk)>span{top:5px}.pick select{height:54px;padding:21px 34px 3px 16px}.pick:is(.three,.sys2) :is(#levelW,#sysW) select{padding-right:26px;font-size:16px;background-position:right 10px center}.pick .go .btn{min-height:56px;font-size:var(--f2)}
 .b3 .bld{--sc:.74;--gap:.35;--tx:12%;margin:8px -16px 0}.b3 .lay{right:16px}.b3 .lb{left:16px}.bgo{margin-top:12px!important}.bgo .btn2{min-height:52px;padding:0 24px}.btip{margin-top:8px!important}.bcap{margin-top:8px!important}
-.row{margin-block:-8px}.row button{flex-direction:column;justify-content:flex-start;gap:4px;min-height:0;padding:8px 0;white-space:normal;text-align:center!important;text-wrap:balance;font-size:16px;line-height:24px}.li{width:40px;height:40px}
+.row{width:clamp(264px,150% - 194px,100%);margin-block:-8px}.row button{flex-direction:column;justify-content:flex-start;gap:4px;min-height:0;padding:8px 0;text-align:center!important;font-size:var(--fs);line-height:24px}.li{width:40px;height:40px}
 .ops{grid-template-columns:1fr;gap:2px;margin:8px -8px 0}.o{display:block}.o>button{width:100%;padding:12px 10px;gap:0 14px;grid-template-columns:32px 1fr auto}.o>button>.li{grid-row:1/span 2}.o>button>svg:last-of-type{grid-column:3;grid-row:1/span 2}.o>button>small{grid-column:2}.lk{columns:1;padding:4px 10px 12px 56px}#tp1 .lk{padding:4px 0 8px}
 .kt{width:100%}.kt button{flex:1 1 auto;padding:0 4px;text-align:center;font-size:14px;line-height:20px}.tls li{grid-template-columns:1fr auto;gap:0 14px}.tls em{grid-column:2;grid-row:1}.tls span{grid-column:1/-1}
 #pmCardP{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #useful{gap:6px}#useful h3{width:100%}#usefulBtns{gap:6px}#usefulBtns button,footer .fbk{padding:0 14px;min-width:48px;justify-content:center}.fguides{column-gap:16px}.flinks{gap:0 12px;font-size:14px}.fb{padding-block:0 20px}.trust{padding-top:6px}
 .top{top:-44px}.top .in{padding-block:0;row-gap:0}.top .brand,.top .lang{height:44px}}
-@media(max-width:389px){:root{--f2:20px;--h2:28px}#madeby .nlh .li{display:none}}@media(max-width:359px){:root{--f2:18px;--mx:20px}#madeby .btn2,.nlmore,.row button{font-size:14px}#madeby .btn2{width:88px}#madeby :is(.nlcard,.promocard){grid-template-columns:88px minmax(0,1fr) auto;column-gap:8px}}
+@media(max-width:389px){:root{--f2:20px;--h2:28px}#madeby .nlh .li{display:none}}@media(max-width:359px){:root{--f2:18px;--mx:20px}#madeby .btn2,.nlmore{font-size:14px}#madeby .btn2{width:88px}#madeby :is(.nlcard,.promocard){grid-template-columns:88px minmax(0,1fr) auto;column-gap:8px}}
 /* the page is white; only the footer is a cool light grey with a thin line on top */
 #foot{background:#f4f6f9}.fa{padding-top:var(--gap)}
 /* motion: short, and only as an answer to a tap or once on arrival; nothing with "reduce motion" */
