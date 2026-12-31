@@ -26,14 +26,9 @@ function isDate(value){
 if (!/^20\d{2}-\d{2}-\d{2}$/.test(data.lastReview)) errors.push('lastReview must be a YYYY-MM-DD date');
 if (data.country !== 'Italy') errors.push('country must be Italy');
 
-// "Updated <month>" on the first page: at most three short news items, both languages, each with an https source. The order of the page: "In focus", then this
-if (data.updated){ const u = data.updated;
-  if (!/^20\d{2}-(0[1-9]|1[0-2])$/.test(u.month || '')) errors.push('updated: month must be YYYY-MM');
-  if (!Array.isArray(u.items) || !u.items.length || u.items.length > 3) errors.push('updated: one to three items');
-  for (const [i, x] of (u.items || []).entries()){ const n = `updated, item ${i + 1}`;
-    for (const l of ['en','it']) if (!x[l] || x[l].length > 150) errors.push(`${n}: ${l} is needed, 150 characters at most`);
-    if (!Array.isArray(x.source) || !x.source[0] || !/^https:\/\//.test(x.source[1] || '')) errors.push(`${n}: source must be [label, https:// URL]`);
-    if (x.until && !/^20\d{2}-\d{2}-\d{2}$/.test(x.until)) errors.push(`${n}: until must be YYYY-MM-DD`); } }
+// The first page has one line, "News from Italy · updated <month>", from italyNow.checked: the old block `updated` must not come back unseen
+if (data.updated) errors.push('updated: no longer used, write the news in italyNow');
+if (!data.italyNow || !(data.italyNow.items || []).length) errors.push('italyNow: the first page links to it, it needs at least one item');
 
 // "In focus" on the first page: one short topic in both languages, with a link that exists. Without inFocus the strip is not shown
 if (data.inFocus) for (const l of ['en','it']){
