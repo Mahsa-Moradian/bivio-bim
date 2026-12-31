@@ -60,6 +60,8 @@ The buttons of the beginner and consultant pages link to `#plan/road?p=mod-arc.j
 
 ## What changed since the last visit
 
+The line under the tabs of the plan (`#toRadar`, `radarLine` in `app.js`: the dots of the visitor's plan, the next skill in orange, one sweep the first time) opens the radar with the whole drawing in sight (`radarTop`); from there “Back to: My plan” stays under the menu while scrolling. The radar has no tab, and no tab is marked there; `#plan/radar`, `#top` and `#skill/…` still open it. From a saved plan of another profile than the form, the radar opens with the profile of that plan, and going back gives the form its own profile again.
+
 A returning visitor sees on My plan (or on the saved plan, once the plan is saved), and in one line on the first page, the news added since the visit before: entries of `changes`, items of `italyNow`, tools and a new job-advert count. `aecVisit` in localStorage keeps the time of the last load and short codes of the news that was on the site then; nothing is sent. Loads within 8 hours are one visit. First come the skills of the road or plan, then other skills worth learning in the role, then news for the role.
 
 Every new entry in `changes` needs `topics`: the ids of the skills it affects, or an empty list. If it changes whole plans, add `roles` (`"all"` or a list such as `["coord","mgr"]`). An entry without skills is a note about the site itself: it appears only in the latest review, never in the visitor's news. The news is one folded line after the plan or the list; the link on the first page opens it.
@@ -138,7 +140,7 @@ The full method, with every rule for goals and levels, is on the site under Guid
 2. For each topic, change the row only if something changed that a BIM data manager should act on (new version, standard stage, law change, real adoption evidence, clear change in demand).
 3. Update `status`, `sources`, `sourceDate` and `reviewed` for that topic, and add an entry to `changes`.
 4. A fix to an older fact is a correction, logged with kind `Correction`.
-5. Set `lastReview` to the review date, and write the news of the month in `updated`: `month` (YYYY-MM) and one to three `items` with `en`, `it`, `source` (an official page where there is one) and, for something that ends, `until`. The first page shows them as “Updated <month>” (`renderUpdated` in `app.js`).
+5. Set `lastReview` to the review date, write the news of the month in `italyNow` (with an official source where there is one) and set `italyNow.checked`. The first page shows one line, “News from Italy · updated <month>”, with the month of `italyNow.checked` (`renderUpdated` in `app.js`).
 6. Every new or changed English text in `radar.json` (tools, Italy now, changes, skill `status`, course `notes`, video `note`, `jobSample`) needs its Italian text in the item's `it` object. `node scripts/validate-radar.js` stops if one is missing or out of date, and prints the new `it.src` value.
    Then run `node scripts/build-pages.js` to rebuild the guide pages, the Italian home page and `sitemap.xml`. Run it also after any change to `index.html` or `app.js`. If it stops because an English status or next step changed, update that topic's Italian text and `srcHash` in `scripts/pages-it.json`, then run it again.
 7. Upload `radar.json` and the rebuilt pages together.
