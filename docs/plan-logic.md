@@ -4,17 +4,23 @@ Mahsa's rules of 31 December 2026. This file is the only source for the plan rul
 
 **State:** the site still works the old way. `README.md` describes how the code works today. Nothing in the plans, code or data changes before Mahsa's yes for that change.
 
+## Purpose
+
+Help people see where they are and which real, job-useful skills they need to enter this role or grow in it. The person marks what they can already do; the site does not test or certify their level. Skills come first; courses are only one way to learn them. We do not sell courses. For each course we say why it was chosen.
+
+The order is the same everywhere: where you are, what you need, where to learn it.
+
 **Goal:** whoever opens a plan understands quickly what to learn for this role, in which order, and with which course.
 
 ## Step 1: first the role and its skills, then the courses
 
 - The person first chooses the role and the level and, where needed, the main system. If a system has no plan, say "not ready yet" and never show another system's plan.
-- Ask what the person already knows. Known skills leave the plan.
+- The person marks what they can already do. Those skills leave the plan.
 - Start from the real work of the role: what does this person deliver in a company?
 - Essential means the role is impossible without it. Show the essential skills in the order of the real work, own discipline first. The rest is "later". There is no fixed number of skills.
 - Habits of the work, such as checking your own model, are not separate skills. They live in the practice and the checks.
 - No prerequisite without a skill behind it.
-- Job adverts and skill scores are information only. They do not choose the plan or the courses.
+- Job adverts help to check that the skills are real, but they do not decide the plan. Skill scores are information only. Neither chooses the courses.
 
 ## Step 2: find the best teaching for each skill
 
