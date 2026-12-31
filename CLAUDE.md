@@ -68,7 +68,7 @@ Follow these by default in every change, without being asked. If a new request c
 
 **Way back.** Every page has the site menu and a link back to its place. New guide pages get this from `shell()`. On phones and tablets outside links open in the same tab, so the back button works (`SAME_TAB` in `app.js`): keep it that way.
 
-**Plans, course choice and prices.** The only source is Mahsa's skill `bivio-plan-rules`: read it first. It wins over anything here, in `README.md` or in the code. If you cannot open it, ask Mahsa.
+**Plans, course choice and prices.** The only source is `docs/plan-logic.md`: read it first. It wins over anything here, in `README.md` or in the code.
 
 **Courses.** Few and good. A course is listed for its quality, never because of a contact.
 
