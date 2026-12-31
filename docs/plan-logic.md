@@ -51,6 +51,15 @@ Answer for every main course:
 
 Mark which answers come from the official page (with link) and which are a judgement. Never promise a job level.
 
+## The plan page
+
+The page that shows the plan and the roadmap must be readable, easy to understand, and free of clutter and wordiness. All its content stays (Mahsa, 31 December 2026).
+
+- Shorten by folding, grouping and cutting repeated words, never by dropping content or a function.
+- Before a change, list what the page has today and check that each item has a place in the new one. Name anything a new rule replaces.
+- In sight: progress, the current skill with its main course and free route, the list of skills, what comes next. The rest is one tap away.
+- One solid button for the current skill. Say each thing once.
+
 ## Main course on the site
 
 Under each main course show only: "Why this course" (one line), "After it you can" (one line), "Next", then language, free or paid, hours, what it does not cover, last checked.
