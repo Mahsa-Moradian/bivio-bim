@@ -20,7 +20,7 @@ The order is the same everywhere: where you are, what you need, where to learn i
 - The person marks what they can already do. Those skills leave the plan.
 - Start from the real work of the role: what does this person deliver in a company?
 - Define each skill from a recognised source where one exists (for example UNI 11337-7 for BIM roles in Italy) and cite it. Where none covers a skill, say it is our judgement. Never attribute a skill to a standard that does not state it.
-- Research every question before accepting an opinion, Mahsa's included, unless Mahsa says it is decided.
+- Research every question before accepting an opinion, unless the author says it is decided.
 - Essential means the role is impossible without it. Show the essential skills in the order of the real work, own discipline first. The rest is "later".
 - There is no fixed number of skills. The number follows reality for each role, level, system and person, and what the person already knows: as few as honestly possible. Join tasks that are one piece of work, and hide nothing by joining.
 - Habits of the work, such as checking your own model, are not separate skills. They live in the practice and the checks.
