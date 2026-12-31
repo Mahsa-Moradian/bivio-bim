@@ -68,9 +68,7 @@ Follow these by default in every change, without being asked. If a new request c
 
 **Way back.** Every page has the site menu and a link back to its place. New guide pages get this from `shell()`. On phones and tablets outside links open in the same tab, so the back button works (`SAME_TAB` in `app.js`): keep it that way.
 
-**Plans.** Follow docs/plan-logic.md: it wins over any older rule about six skills, three phases, months or scores. The logical progression of the profession decides the steps; job adverts only contribute. Plans and exercises are specific to the role and discipline, not general.
-
-**Prices.** No exact prices for Udemy, LinkedIn Learning and similar courses: only free or paid, plus the link. Exact prices only for ISO 19650 and UNI 11337 courses and for certificates.
+**Plans, course choice and prices.** The only source is Mahsa's skill `bivio-plan-rules`: read it first. It wins over anything here, in `README.md` or in the code. If you cannot open it, ask Mahsa.
 
 **Courses.** Few and good. A course is listed for its quality, never because of a contact.
 
