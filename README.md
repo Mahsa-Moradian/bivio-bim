@@ -60,7 +60,7 @@ The buttons of the beginner and consultant pages link to `#plan/road?p=mod-arc.j
 
 ## What changed since the last visit
 
-The button under the title of the plan (`#toRadar`, `radarBtn` in `app.js`) opens the radar with the whole drawing in sight (`radarTop`); from there “Back to: My plan” stays under the menu while scrolling. The radar has no tab, and no tab is marked there; `#plan/radar`, `#top` and `#skill/…` still open it. From a saved plan of another profile than the form, the radar opens with the profile of that plan, and going back gives the form its own profile again.
+The line under the tabs of the plan (`#toRadar`, `radarLine` in `app.js`: the dots of the visitor's plan, the next skill in orange, one sweep the first time) opens the radar with the whole drawing in sight (`radarTop`); from there “Back to: My plan” stays under the menu while scrolling. The radar has no tab, and no tab is marked there; `#plan/radar`, `#top` and `#skill/…` still open it. From a saved plan of another profile than the form, the radar opens with the profile of that plan, and going back gives the form its own profile again.
 
 A returning visitor sees on My plan (or on the saved plan, once the plan is saved), and in one line on the first page, the news added since the visit before: entries of `changes`, items of `italyNow`, tools and a new job-advert count. `aecVisit` in localStorage keeps the time of the last load and short codes of the news that was on the site then; nothing is sent. Loads within 8 hours are one visit. First come the skills of the road or plan, then other skills worth learning in the role, then news for the role.
 

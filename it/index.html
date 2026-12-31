@@ -729,7 +729,9 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .focus .btn,.promocard .btn2{justify-self:start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:12px;background:#fff;color:var(--ink);font-size:var(--f0);font-weight:600}@media(hover:hover){.focus .btn:hover,.promocard .btn2:hover{background:var(--btn2)}}
 .focus{grid-template-columns:minmax(0,1fr);gap:8px}
 .upd{margin-top:var(--gap);padding-top:12px;border-top:1px solid var(--line)}.upd[hidden]{display:none}#v-start .upd a{display:flex;align-items:center;gap:6px;min-height:48px;text-decoration:none}.upd b{font-weight:650;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.upd span{color:var(--soft)}.upd i{margin-left:auto;font-style:normal}
-#toRadar{margin:12px 0 0}#toRadar[hidden]{display:none}#toRadar a{gap:10px}#toRadar svg{flex:none;color:var(--accent)}#toRadar .o{fill:#b9602b;stroke:none}@media(max-width:640px){#toRadar a{display:flex}}
+#toRadar{margin:0}#toRadar[hidden]{display:none}.psub:has(+#toRadar:not([hidden])){margin-bottom:0}#toRadar a{display:flex;align-items:center;gap:12px;min-height:56px;color:var(--accent);font-weight:500;font-size:17px;line-height:24px;text-decoration:none}@media(hover:hover){#toRadar a:hover .tx{text-decoration:underline;text-underline-offset:4px}}#toRadar svg{flex:none}
+/* one sweep, about 2 s, the first time the plan is seen; each dot lights up as the line passes it (radarLine in app.js) */
+#toRadar .sw{transform-origin:320px 320px}@media(prefers-reduced-motion:no-preference){#toRadar .go .sw{animation:rsweep 2s cubic-bezier(.37,0,.63,1) .2s backwards}#toRadar .go .d{animation:rlight .35s ease-out backwards;animation-delay:var(--at)}}@keyframes rsweep{from{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes rlight{from{opacity:.15}}
 /* newsletter and game are twins: a title line, then the button on the left and its detail on the right, on one centre line */
 .duo>*{padding:16px}#madeby :is(.nlcard,.promocard){display:grid;grid-template:var(--h2) auto/112px minmax(0,1fr) auto;gap:8px 16px;height:auto;align-items:center;align-content:start;justify-content:stretch}
 #madeby :is(.nlh,.promocard>div){grid-area:1/1/2/4;display:flex;align-items:baseline;gap:8px}#madeby .nlcard .nlh{align-items:center}
@@ -1001,12 +1003,12 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 <section class="view band" id="v-plan" hidden>
   <div class="wrap">
     <div class="vhead"><h1 tabindex="-1">Il mio piano</h1><p class="profile" id="profile1"></p></div>
-    <p id="toRadar" hidden><a class="btn2" href="#plan/radar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6.700-6.700"/><circle class="o" cx="7" cy="15.500" r="1.700"/></svg><span class="tx">Vedi il tuo piano nel radar</span></a></p>
     <nav class="sub psub" aria-label="Il mio piano">
       <a href="#plan/road" data-s="road">Piano</a>
       <a href="#plan/courses" data-s="courses">Tutti i corsi</a>
       <a href="#plan/saved" data-s="saved">Salvati</a>
     </nav>
+    <p id="toRadar" hidden><a href="#plan/radar"><svg width="40" height="40" aria-hidden="true"></svg><span><span class="tx">Scopri il tuo piano nel radar</span> <span aria-hidden="true">›</span></span></a></p>
     <h2 class="tabq" id="tabQ"></h2>
     <nav class="seg" id="seg" hidden></nav>
 
@@ -1228,7 +1230,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
 <script src="../motion.js?v=2026-12-30c"></script>
-<script src="../app.js?v=2026-12-31b"></script>
+<script src="../app.js?v=2026-12-31c"></script>
 <script src="../game.js?v=2026-12-30f"></script>
 </body>
 </html>
