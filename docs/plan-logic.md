@@ -84,6 +84,14 @@ Mahsa's own comments:
 - For a course that Mahsa has taken: what it taught well, what it missed, and who it is for. Only these courses carry the label "I took this course". If the comment disagrees with the choice, the choice changes.
 - Without a comment the place stays out of sight. Never write one for Mahsa.
 
+## A goal role far from the current role
+
+- Show the route as stages. For BIM manager: modeller, specialist, coordinator, manager.
+- Open only the current stage, with its skills and courses. Later stages show only the names of their skills.
+- Never repeat a skill the person has ticked. Add an early bridge skill toward the goal only if it is also useful in the current job.
+- Say when the goal is a change of job (for example BIM data manager), and that senior roles need work experience, not only courses.
+- Never promise a time or a job. Cite a source for each stage or say it is our judgement. Certification to UNI 11337-7 covers four roles: CDE manager, BIM manager, BIM coordinator and BIM specialist (Accredia database, checked 22 December 2026; we have not read the paid text of the standard). A modeller stage and a data manager are not among them: those two, and the order of the stages as a career, are our judgement.
+
 ## The plan page
 
 Readable, easy to understand, free of clutter, with all its content kept.
