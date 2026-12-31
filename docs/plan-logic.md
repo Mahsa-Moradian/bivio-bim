@@ -67,10 +67,10 @@ Under each main course show only: "Why this course" (one line), "After it you ca
 - Keep the card short: fold "Why this course", "After it you can", "Next" and what it does not cover, and fold the checks. Language, free or paid, hours and last checked stay in sight.
 - If the page does not say whether there are practice files, write it on the card.
 - If a page gives two different software versions, show no version until it is confirmed.
-- A paid course can be the main course. The free route stays clearly visible beside it.
+- A paid course can be the main course. The free route stays clearly visible beside it. If the free item lasts only minutes, call it "Free start", not "Free route".
 - Never show a bare score: show its scale and what it is made of, or hide it.
 
-"How I score" stays for skills. A short "How I choose courses" gives the criteria and says what is my judgement.
+"How I score" stays for skills. A short "How I choose courses" gives the criteria and says what is my judgement, "I always look for a free option" and "If none passes, I say so".
 
 ## Each step
 
@@ -80,7 +80,7 @@ Under each main course show only: "Why this course" (one line), "After it you ca
 ## The person
 
 - Ask first what they already know.
-- Offer "I know this" and "Too hard" (goes back to the prerequisite).
+- Offer "I know this" and "Too hard" (goes back to the prerequisite, or "Try only this first" with 3 small checks, or "Stay here").
 - Return them to where they stopped. No deadlines or streaks.
 
 ## Trust
@@ -100,7 +100,7 @@ Under each main course show only: "Why this course" (one line), "After it you ca
 - The main course for the shared model is accepted provisionally: its practice files are "not stated", and the card says so.
 - Paid course first, free route clearly visible.
 - The main Revit MEP course has no lesson of its own on worksharing and does not mention finding disconnected elements: both stay separate skills.
-- HVAC first, then plumbing and fire protection. Electrical only when a good course is found: until then show "not ready yet", never the HVAC plan.
+- HVAC first, then plumbing and fire protection. Electrical only when a good course is found. Until its own plan exists, plumbing, fire protection and electrical each show "not ready yet", never the HVAC plan.
 - Provisional until a specialist checks them: MEP openings are "later". For other roles: architecture families are essential at basic level (load and edit), complex parametric families later; model checking is "later" for the CDE manager.
 
 ## Italian
