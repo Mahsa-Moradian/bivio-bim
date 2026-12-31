@@ -1,118 +1,105 @@
 # Plan rules for biviobim.com
 
-Mahsa's rules of 31 December 2026. Where code, docs or old rules say six skills, three phases, fixed months or score-driven plans, these rules win.
+Mahsa's rules of 31 December 2026. This file is the only source for the plan rules. The skill `bivio-plan-rules`, `CLAUDE.md` and `README.md` only point here: never keep a second version. Where code, docs or older rules say six skills, three phases, fixed months or score-driven plans, this file wins.
 
-This file is the only source for the plan rules. The skill `bivio-plan-rules`, `CLAUDE.md` and `README.md` only point here: never keep a second version.
+**State:** the site still works the old way. `README.md` describes how the code works today. Nothing in the plans, code or data changes before Mahsa's yes for that change.
 
-**State:** the site still works the old way. Nothing in the plans, code or data has been changed yet. Each change needs Mahsa's yes first. `README.md` describes how the code works today; where it differs, this file wins.
+**Goal:** whoever opens a plan understands quickly what to learn for this role, in which order, and with which course.
 
-## Inputs, in this order
+## Step 1: first the role and its skills, then the courses
 
-1. Target role and what comes next.
-2. Level and discipline.
-3. What the person already knows.
-4. Difficulty and prerequisites.
-5. Courses that exist.
-
-## Skills
-
-- Essential means the role is impossible without it. The rest is "later".
-- There is no fixed number of skills.
-- Professional progression decides the order; own discipline first.
-- Job adverts and scores are information only. Scores explain how a skill is rated; they do not choose the plan or the courses. A better role for scores may be proposed separately, but this rule stays until Mahsa's yes.
-- Known skills leave the path. Only the current stage is open.
-- No good course: keep the skill, write "we have not found one yet" and offer the short items as a start.
+- The person first chooses the role and the level and, where needed, the main system. If a system has no plan, say "not ready yet" and never show another system's plan.
+- Ask what the person already knows. Known skills leave the plan.
+- Start from the real work of the role: what does this person deliver in a company?
+- Essential means the role is impossible without it. Show the essential skills in the order of the real work, own discipline first. The rest is "later". There is no fixed number of skills.
+- Habits of the work, such as checking your own model, are not separate skills. They live in the practice and the checks.
 - No prerequisite without a skill behind it.
+- Job adverts and skill scores are information only. They do not choose the plan or the courses.
 
-## Courses
+## Step 2: find the best teaching for each skill
 
-- Check the official page: teaches the skill, level, hours, language (IT/EN), free or paid, account or licence, updated (prefer the last 3 years).
-- Write "not stated". Never guess, and never invent courses, hours or standards.
-- A package counts once: list what it covers and what it misses.
-- A software course counts only for its discipline.
-- No weak filler. Keep a free option visible.
-- First list what the site already has; search only for the gaps. Sort each item into one of these:
-  - Main course: structured, teaches the whole task, has practice; usually about 3 h or more (a guide, not a hard limit).
-  - Watch more: short or narrow, even if good. Stays closed on the site.
-  - Reference: manuals and guides.
-  - Remove: weak or outdated, with the reason.
-- One main course per step.
-- No exact prices, except ISO 19650 / UNI 11337 certification. Mark resellers.
+Compare the real candidates for each skill on:
 
-## Why each main course (in reports)
+1. **Suitable:** it teaches the real task of this skill, at this level and for this discipline.
+2. **Quality:** a deep syllabus, exercises and project files, a real result, an experienced teacher. The number of hours, of stars or of skills covered is not a measure by itself.
+3. **Up to date:** the software version or the date is known. Prefer less than 3 years. An older course stays only if nothing newer is good, with the label "older than 3 years". If the page gives neither, write "version and date not stated". If a page gives two different versions, show none until it is confirmed.
+4. **Clear progression:** it is clear what comes before and after. No dead end.
 
-Answer for every main course:
+How to judge:
 
-- What question or problem does it answer?
-- Why was it chosen?
-- What comes before it and after it?
-- What can the person do afterwards?
-- What does it NOT cover?
+- Judge only what the course page or a preview shows. If nobody here has taken the course, say that it was judged from its syllabus.
+- Say "not enough evidence to call it better" when that is true.
+- Check on the official page: hours, language, free or paid, account or licence, version or date, practice files. Write "not stated" when it is missing. Never guess, and never invent courses, hours or standards.
+- First use what the site already has; search only for the gaps. Sort each item: main course, watch more (short or narrow, closed on the site), reference (manuals and guides), or remove, with the reason.
+- A course is listed for its quality, never because of a contact. Mark resellers.
 
-Mark which answers come from the official page (with link) and which are a judgement. Never promise a job level.
+Practice material:
+
+- Every plan needs practice material that is free and allowed to use: for example a drawing, its CAD file and an architectural model. Give the source and the licence. If there is none, say "not found yet".
+
+## Step 3: put the plan together
+
+- All essential skills are covered, by one course or by several.
+- Few repeats: name only the lessons that are needed and count only their hours. A course that covers several skills counts once: say what it covers and what it misses.
+- If two choices have the same quality, take the one with fewer sign-ups.
+- The main course can be paid. A free route stays clearly visible. If the free item lasts only minutes, call it "Free start".
+- If there is no good course, keep the skill and write "not found yet", with the short items as a start. Never fill a gap only to fill it.
+- Every skill keeps its videos and its YouTube search. Say that YouTube ranks the results and this site does not check them.
+
+## Step 4: language
+
+- English version: the plan, the skill pages and the radar cards show only courses in English.
+- Italian version: a good course in Italian first, also looked for on Italian training sites. If there is none, show the English course and the state of its Italian subtitles as the official page gives it: yes, automatic, no, not stated, or not verified.
+- In the Italian version the person can switch the plan to English courses. The skills and their order stay the same.
+- "All courses" shows both languages to everyone, each course with its language. So the courses of a plan may differ between English and Italian.
+- No gendered Italian for the visitor: "Puoi andare avanti quando sai", not "Sei pronto quando sai".
+
+## Step 5: honesty
+
+- Keep the facts of the course page apart from a judgement.
+- Show the real hours of the courses and say that practice is extra. Never invent a practice estimate or the hours of a module. If only the whole length is known, write "up to".
+- Never promise a job or a job level.
+- No exact prices, except for ISO 19650 and UNI 11337 certification.
+- Check links and courses once a month and show "Last checked".
+- Never show a bare score: show its scale and what it is made of, or hide it.
+- "This didn't work" says where the feedback is sent and what is stored.
+- Before a plan is published, a specialist of that discipline looks at it. Senior plans too.
+
+Mahsa's own comments:
+
+- For a course that Mahsa has taken: what it taught well, what it missed, and who it is for. Only these courses carry the label "I took this course". If the comment disagrees with the choice, the choice changes.
+- Without a comment the place stays out of sight. Never write one for Mahsa.
 
 ## The plan page
 
-The page that shows the plan and the roadmap must be readable, easy to understand, and free of clutter and wordiness. All its content stays (Mahsa, 31 December 2026).
+Readable, easy to understand, free of clutter, with all its content kept.
 
-- Shorten by folding, grouping and cutting repeated words, never by dropping content or a function.
-- Before a change, list what the page has today and check that each item has a place in the new one. Name anything a new rule replaces.
-- In sight: progress, the current skill with its main course and free route, the list of skills, what comes next. The rest is one tap away.
-- One solid button for the current skill. Say each thing once.
+- Most visitors look once, save the plan and go to the course. The main view is one short list: the skills in order, the course for each, free or paid, hours and a link. The total hours and one button to save or send the plan are at the top.
+- No "Continue from here" and no progress count in the main view. Finished skills are ticked in "Saved".
+- A tap on a skill opens the rest: why it matters, the course, a practice task, 2 or 3 checks ("You are ready when you can"), what is not covered, "Last checked", "I know this", "Too hard" and "This didn't work".
+- On a course card, in sight: language, free or paid, hours, version or date, practice files, "Last checked". Folded: "Why this course" (one line), "After it you can" (one line), "Next". Say each thing once.
+- "Too hard" goes back to the skill before, or offers "Try only this first" with 3 small checks, or "Stay here". No deadlines or streaks.
+- Skills build on one small practice model.
+- Shorten by folding, grouping and cutting repeated words, never by dropping content or a function. Before a change, list what the page has today and check that each item has a place. Name anything a new rule replaces.
+- The radar works as it does today; only its data follows the plan.
+- "How I score" stays for skills. "How I choose courses" gives the criteria above in short, says what is my judgement, "I always look for a free option" and "If none passes, I say so".
 
-## Main course on the site
+## Junior MEP modeller (first plan, provisional until an MEP modeller has checked it)
 
-Under each main course show only: "Why this course" (one line), "After it you can" (one line), "Next", then language, free or paid, hours, what it does not cover, last checked.
+- Six essential skills: read MEP drawings; start a project; model HVAC; data and schedules; sheets; shared model.
+- Checking the model (open connections, warnings, elements without a system) is in the practice of "Model HVAC" and, before sharing, of "Shared model". If the course page does not name this check, the card says so.
+- AutoCAD: a few simple tasks inside "Read MEP drawings", not a skill and not a full course: open the drawing, turn layers on and off, measure, tidy it, and link it in Revit in the next skill.
+- The course for the shared model is accepted provisionally: its page does not state practice files, and the card says so.
+- HVAC first, then plumbing and fire protection. Until their own plans exist, plumbing, fire protection and electrical show "not ready yet".
+- MEP openings are "later".
 
-- Keep the card short: fold "Why this course", "After it you can", "Next" and what it does not cover, and fold the checks. Language, free or paid, hours and last checked stay in sight.
-- If the page does not say whether there are practice files, write it on the card.
-- If a page gives two different software versions, show no version until it is confirmed.
-- A paid course can be the main course. The free route stays clearly visible beside it. If the free item lasts only minutes, call it "Free start", not "Free route".
-- Never show a bare score: show its scale and what it is made of, or hide it.
+For other roles, also provisional: architecture families are essential at basic level (load and edit), complex parametric families later; model checking is "later" for the CDE manager.
 
-"How I score" stays for skills. A short "How I choose courses" gives the criteria and says what is my judgement, "I always look for a free option" and "If none passes, I say so".
+## Reports and changes
 
-## Each step
-
-- Why it matters (one line), what to do now, a small thing to make, and "You are ready when..." (2 or 3 checks).
-- Steps build on one small practice model.
-
-## The person
-
-- Ask first what they already know.
-- Offer "I know this" and "Too hard" (goes back to the prerequisite, or "Try only this first" with 3 small checks, or "Stay here").
-- Return them to where they stopped. No deadlines or streaks.
-
-## Trust
-
-- Show "Last checked", what the plan does not promise, and "This didn't work" feedback. Say where the feedback is sent and what is stored.
-
-## Consistency
-
-- Title, main course, task, self-test, card note, why-now and time must match.
-- Time: show real course hours with "practice extra". Never invent a practice estimate.
-- The radar must match the plan.
-- Check home text, Radar, All courses, videos, certificates, tools, saved plans and old links, guides, method page and share image, in EN and IT.
-
-## Junior MEP modeller (decided 31 December 2026)
-
-- "Read MEP drawings" is essential, as skill 1.
-- The main course for the shared model is accepted provisionally: its practice files are "not stated", and the card says so.
-- Paid course first, free route clearly visible.
-- The main Revit MEP course has no lesson of its own on worksharing and does not mention finding disconnected elements: both stay separate skills.
-- HVAC first, then plumbing and fire protection. Electrical only when a good course is found. Until its own plan exists, plumbing, fire protection and electrical each show "not ready yet", never the HVAC plan.
-- Provisional until a specialist checks them: MEP openings are "later". For other roles: architecture families are essential at basic level (load and edit), complex parametric families later; model checking is "later" for the CDE manager.
-
-## Italian
-
-- No gendered forms for the visitor: "Puoi andare avanti quando sai", not "Sei pronto quando sai".
-
-## Process
-
-1. Change nothing at first. Report how plans and scores work today.
-2. Show before and after for the junior MEP modeller, junior architecture modeller, mid BIM coordinator, mid CDE manager and senior BIM manager. Columns: skill, essential/later, why, prerequisite, course, hours, evidence link.
-3. Before showing anything, check that the plan is logical from every side: purpose, order, prerequisites, time, and what each course leads to. Improve these rules where they can be more human, realistic or logical, and show each proposal beside the original rule; nothing changes until Mahsa's yes.
-4. State the risks, what could not be checked, and a rollout that starts with one role.
-5. Senior plans need a specialist's check.
-6. Publish only after Mahsa's yes and passing tests.
-7. Keep replies short.
+1. Change nothing at first. Report how it works today, then show before and after.
+2. For every main course answer: which question or problem does it answer, why was it chosen, what comes before and after, what can the person do afterwards, what does it not cover. Mark what comes from the official page (with link) and what is a judgement.
+3. Before showing a plan, check that it is logical from every side: purpose, order, prerequisites, time, and what each course leads to. Improve these rules where they can be more human, realistic or logical, and show each proposal beside the original rule; nothing changes until Mahsa's yes.
+4. Title, main course, task, checks, card note and time must match. Check the home text, radar, All courses, videos, certificates, tools, saved plans and old links, guides, method page and share image, in English and Italian.
+5. State the risks, what could not be checked, and a rollout that starts with one role.
+6. Publish only after Mahsa's yes and passing tests. Keep replies short.
