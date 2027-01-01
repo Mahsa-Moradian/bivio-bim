@@ -12,10 +12,10 @@ for (const {k, st, list, ids, needs, first} of plans){
   // the first course must suit the visitor, and the daily work of the role must be in the plan
   const {role, level, goal} = st, f = first.uni11337;
   if (f && f.examPrep && (goal !== 'cert' || level === 'junior')) errors.push(`${k}: exam preparation is not a first course for this visitor`);
-  if (level === 'junior' && goal === 'cert' && (role === 'spec' || role.startsWith('mod-')) && ids[0] !== 'revit') errors.push(`${k}: Revit must come before the exam`);
+  if (level === 'junior' && goal === 'cert' && (role === 'spec' || role.startsWith('mod-')) && ids[0] !== (role === 'mod-mep' ? 'mepread' : ids.includes('revitmep') ? 'revitmep' : 'revit')) errors.push(`${k}: Revit must come before the exam`);
   // modelers grow in their own discipline first, and drawing in AutoCAD is never a step of a plan
-  const own = {'mod-arc': ['arcdocs','arcfam'], 'mod-str': ['strdocs','tekla'], 'mod-mep': ['revitmep','mepparams']}[role];
-  if (own && level === 'junior' && (goal === 'grow' || goal === 'next') && ids.slice(0, 3).join() !== ['revit', ...own].join()) errors.push(`${k}: the skills of the discipline must come first`);
+  const own = {'mod-arc': ['revit','arcdocs','arcfam'], 'mod-str': ['revit','strdocs','tekla'], 'mod-mep': ['mepread','revitmep','mepdocs']}[role];
+  if (own && level === 'junior' && (goal === 'grow' || goal === 'next') && ids.slice(0, 3).join() !== own.join()) errors.push(`${k}: the skills of the discipline must come first`);
   if (ids.includes('autocad')) errors.push(`${k}: AutoCAD is a side skill, not a step of the plan`);
   for (const id of ids) if (!first[id]) errors.push(`${k}: ${id} has no course or guide to start with`);
   // the CDE manager, junior and mid: every skill has its own main course, and model checking is taught by a course on that skill
@@ -34,7 +34,7 @@ const idsOf = p => p.ph.flatMap(x => [x.m, x.s]).filter(Boolean).map(t => t.id).
 for (const role of ['mod-arc','mod-str','mod-mep','spec']){ const p = planFor(role, 'junior', 'start');
   if (p.st.goal !== 'start' || idsOf(p) !== idsOf(planFor(role, 'junior', 'grow'))) errors.push(`${role}/junior/start: not the same plan as "current role"`); }
 // "I already model in Revit in another discipline": the plan starts with the basics of the new discipline, with courses that are not for seniors, and stays complete
-const BASE = {str: ['revit','strdocs','tekla'], mep: ['revitmep','mepparams','mepopenings']};
+const BASE = {str: ['revit','strdocs','tekla'], mep: ['mepread','revitmep','mepparams']};
 for (const [role, sys, d] of [['mod-str','all','str'],['mod-mep','all','mep'],['spec','str','str'],['spec','mep','mep']]) for (const level of ['junior','mid','senior']) for (const goal of ['grow','next','cert','data']){
   const p = planFor(role, level, goal, sys, true), ids = idsOf(p).split(','), k = `${role}/${sys}/${level}/${goal} with the tick`;
   if (!p.st.moved || ids.slice(0, 3).join() !== BASE[d].join()) errors.push(`${k}: the plan must start with the basics of the new discipline`);

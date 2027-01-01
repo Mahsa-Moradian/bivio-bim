@@ -69,7 +69,7 @@
    "next": "Leggi l’art. 43 e l’Allegato I.9; scorri le linee guida del MIT."
   }
  },
- "topicNames": {
+ "topicNames": {"mepread": "Lettura dei disegni HVAC e MEP", "mepdocs": "Tavole e abachi MEP dal modello", "share": "Lavorare in un modello condiviso (worksharing)", 
   "revit": "Modellazione in Revit per la tua disciplina (famiglie, viste, tavole, worksharing)",
   "clash": "Clash detection e coordinamento dei modelli (Navisworks)",
   "iso19650": "Serie ISO 19650 (gestione informativa)",

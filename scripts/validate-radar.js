@@ -142,6 +142,7 @@ for (const course of data.courses || []){
   if (course.kind === 'certification' && !/^free$/i.test(course.cost || '') && !(/Before the exam: /.test(course.notes || '') && /Prima dell’esame: /.test((course.it || {}).notes || ''))) errors.push(`course ${n}: notes must say "Before the exam: ..." and "Prima dell’esame: ...", from the official page, or that it is not verified`);
   if (/exam alone|exam only|solo l[’']esame/i.test(JSON.stringify(course))) errors.push(`course ${n}: "exam alone" reads as if no course were needed; say who may take the exam, then the price`);
   if (course.softwareCo && course.kind === 'certification') errors.push(`course ${n}: the software-company note is only for courses and guides`);
+  if (course.mine && !['good', 'weak'].every(x => Array.isArray(course.mine[x]) && course.mine[x].length === 2 && course.mine[x].every(Boolean))) errors.push(`course ${n}: mine (“I took this course”) needs good and weak, each in English and Italian, in Mahsa's own words`);
   if (course.signup !== undefined && (!['none','account'].includes(course.signup) || course.kind === 'certification')) errors.push(`course ${n}: signup must be none or account (leave it out when it was not verified)`);
   if (course.notFirst !== undefined && course.notFirst !== true) errors.push(`course ${n}: notFirst can only be true`);
   if (course.examPrep !== undefined && (course.examPrep !== true || course.kind !== 'course')) errors.push(`course ${n}: examPrep can only be true, on a course`);
