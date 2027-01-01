@@ -2858,7 +2858,7 @@ function planHead(s){
 function viewName(k){
   const [v, s] = k.split('/');
   if (v === 'mine' || k === 'plan/road') return tr('My plan','Il mio piano');
-  if (v === 'plan' && s) return tr('My plan, ','Il mio piano, ') + (s === 'saved' ? tr('Saved','Salvati') : s === 'radar' ? 'Radar' : s === 'courses' ? tr('My courses','I miei') : (planSwitch()[PLAN_TAB[s] || s].find(x => x[0] === s) || ['', ''])[1]);
+  if (v === 'plan' && s) return tr('My plan, ','Il mio piano, ') + (s === 'saved' ? tr('Saved','Salvati') : s === 'radar' ? 'Radar' : s === 'courses' ? tr('My courses','I miei corsi') : (planSwitch()[PLAN_TAB[s] || s].find(x => x[0] === s) || ['', ''])[1]);
   const a = (s && document.querySelector(`#v-${v} .sub a[data-s="${s}"]`)) || document.querySelector(`.tabs a[data-v="${v}"]`);
   return ((a && (a.querySelector('.lg') || a)) || {textContent: ''}).textContent.trim();
 }
