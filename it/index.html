@@ -867,7 +867,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 /* a direct link to a plan or another tab: the page is shown when its data is there, so nothing jumps */
 #ldMsg{display:none}.ld #ldMsg{display:block;position:fixed;top:45%;left:0;right:0;text-align:center;color:var(--soft);font-size:16px;margin:0}.ld :is(main,#madeby,footer){visibility:hidden}
 /* first page, under the button: the way in for beginners */
-#newTo{grid-column:1/-1;margin:0 0 -8px;font-size:16px;line-height:24px;text-align:center}#newTo a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600}
+#lvlRow{grid-column:1/-1;margin:0;text-align:center}#lvlRow .linkbtn{min-height:44px;font-size:16px}#knowBox{scroll-margin-top:80px}#knowBox .lvlup{display:block}#knowBox .lvlup .linkbtn{min-height:44px}#newTo{grid-column:1/-1;margin:0 0 -8px;font-size:16px;line-height:24px;text-align:center}#newTo a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600}
 #planCert{margin:8px 0 16px}#planCost{margin:0 0 16px;color:var(--soft)}
 /* reading text: one body size, one small size for notes, one line height each; use class "prose" on a panel */
 .prose{--pg:12px;font-size:var(--f0);line-height:var(--h0);text-align:left}
@@ -982,6 +982,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
           <p class="small" id="startErr" role="alert" hidden></p>
           <p class="go"><a class="btn" href="#plan">Vedi il mio piano</a></p>
           <p id="newTo"><a href="cos-e-il-bim/"><span>Nuovo nel BIM? Inizia qui <span aria-hidden="true">→</span></span></a></p>
+          <p id="lvlRow"><button type="button" class="linkbtn" id="lvlCheck">Livello incerto? Verificalo in un minuto</button></p>
           <noscript><p class="full small" style="margin:0">The plans need JavaScript. The guides linked in the footer work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.</p></noscript>
           <div class="small certreq" id="certNote" hidden></div>
           <p class="small muted" id="dmNote" hidden></p>
