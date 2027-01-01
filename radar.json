@@ -1931,7 +1931,7 @@
    "date": "2027-01-01",
    "topic": "buildingSMART Foundation exam",
    "kind": "Correction",
-   "text": "The site suggested that the buildingSMART Foundation exam can be taken without a course. That was wrong: an approved course is required before the exam. The €200 plus VAT is the price of the exam when it is not bought with the course. Each certification exam in the course list now says what you need first, or that it is not verified.",
+   "text": "The site suggested that the buildingSMART Foundation exam can be taken without a course. That was wrong: an approved course is required before the exam. The €200 plus VAT is the price of the exam when it is not bought with the course. Each certification exam in the course list now says what you need first, or that it is not verified. The ACCA openBIM course also had old exam prices: the exam costs €125, and a second attempt another €125.",
    "effect": "Texts on certificates, no scores",
    "topics": [
     "iso19650",
@@ -1939,9 +1939,9 @@
     "uni11337"
    ],
    "it": {
-    "src": "b5cd80515b85",
+    "src": "8e81a7990afe",
     "topic": "Esame buildingSMART Foundation",
-    "text": "Il sito faceva pensare che l’esame buildingSMART Foundation si potesse fare senza un corso. Era sbagliato: prima dell’esame è obbligatorio un corso approvato. I 200 € più IVA sono il prezzo dell’esame quando non si acquista con il corso. Ogni esame di certificazione nell’elenco dei corsi ora dice che cosa serve prima, oppure che non è verificato.",
+    "text": "Il sito faceva pensare che l’esame buildingSMART Foundation si potesse fare senza un corso. Era sbagliato: prima dell’esame è obbligatorio un corso approvato. I 200 € più IVA sono il prezzo dell’esame quando non si acquista con il corso. Ogni esame di certificazione nell’elenco dei corsi ora dice che cosa serve prima, oppure che non è verificato. Anche il corso openBIM di ACCA aveva prezzi d’esame vecchi: l’esame costa 125 €, un secondo tentativo altri 125 €.",
     "effect": "Testi sulle certificazioni, nessun punteggio"
    }
   },
@@ -5233,19 +5233,19 @@
    "name": "Corso online per IFC openBIM expert",
    "provider": "ACCA software",
    "url": "https://www.acca.it/corso-ifc-open-bim-expert",
-   "cost": "€199 + VAT (exam not included); with the exam €324 (reduced from €399, checked 22 Dec 2026; VAT not stated on the page)",
+   "cost": "€199 + VAT (exam not included); with the exam €324 (reduced from €399, checked 1 Jan 2027; VAT not stated on the page)",
    "lang": "IT",
    "level": "Basics (no requirements)",
    "length": "12 h",
-   "notes": "12 h: 6 h of on-demand video in 3 modules plus 6 h of self-study, access for 12 months. Prepares for the buildingSMART individual qualification exam (\"Qualificazione Individuale\"; IBIMI lists this course under \"BIM Fondamenti\"). Exam alone: €150, paid to buildingSMART International; a second attempt costs €100 more. Covers openBIM, IFC, MVD, IDM, BCF and the BIM roles. The page gives 12 CFP for architects in one place and 20 CFP in another. Course page in Italian; a course language is not stated separately.",
-   "checked": "2026-12-26",
+   "notes": "12 h: 6 h of on-demand video in 3 modules plus 6 h of self-study, access for 12 months. Prepares for the buildingSMART individual qualification exam (\"Qualificazione Individuale\"; IBIMI lists this course under \"BIM Fondamenti\"). The exam is open only to people who have done accredited training. It costs €125, paid to buildingSMART International; a second attempt costs another €125, and two attempts is the limit. Covers openBIM, IFC, MVD, IDM, BCF and the BIM roles. The page gives 12 CFP for architects in one place and 20 CFP in another. Course page in Italian; a course language is not stated separately.",
+   "checked": "2027-01-01",
    "rating": null,
    "ratingCount": null,
    "softwareCo": "vendor",
    "kind": "course",
    "it": {
-    "src": "17abe8822d56",
-    "notes": "12 h: 6 h di video on demand in 3 moduli più 6 h di studio individuale, accesso per 12 mesi. Prepara all’esame di qualificazione individuale buildingSMART (“Qualificazione Individuale”; IBIMI elenca questo corso sotto “BIM Fondamenti”). Solo l’esame: 150 €, pagati a buildingSMART International; un secondo tentativo costa altri 100 €. Tratta openBIM, IFC, MVD, IDM, BCF e i ruoli BIM. La pagina indica 12 CFP per architetti in un punto e 20 CFP in un altro. Pagina del corso in italiano; la lingua del corso non è indicata a parte."
+    "src": "8246cc93c95c",
+    "notes": "12 h: 6 h di video on demand in 3 moduli più 6 h di studio individuale, accesso per 12 mesi. Prepara all’esame di qualificazione individuale buildingSMART (“Qualificazione Individuale”; IBIMI elenca questo corso sotto “BIM Fondamenti”). L’esame è aperto solo a chi ha già seguito la formazione accreditata. Costa 125 €, pagati a buildingSMART International; un secondo tentativo costa altri 125 € e i tentativi sono al massimo due. Tratta openBIM, IFC, MVD, IDM, BCF e i ruoli BIM. La pagina indica 12 CFP per architetti in un punto e 20 CFP in un altro. Pagina del corso in italiano; la lingua del corso non è indicata a parte."
    }
   },
   {
