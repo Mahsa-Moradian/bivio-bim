@@ -138,6 +138,8 @@ for (const course of data.courses || []){
   if (!priced && /[€£$]/.test((course.cost || '') + (course.notes || ''))) errors.push(`course ${n}: no exact price for this course; write Free, Paid or _ as cost`);
   if (course.for && !['junior','senior'].includes(course.for)) errors.push(`course ${n}: "for" must be junior or senior (mid level counts as senior)`);
   if (course.only !== undefined && (!Array.isArray(course.only) || !course.only.length || course.only.some(r => !['mod-arc','mod-str','mod-mep','spec','coord','mgr','cde','dm'].includes(r)))) errors.push(`course ${n}: only must list roles`);
+  // a price without the entry requirements once made the Foundation exam look open to everyone: every paid exam says what is needed first, or that it is not verified
+  if (course.kind === 'certification' && !/^free$/i.test(course.cost || '') && !(/Before the exam: /.test(course.notes || '') && /Prima dell’esame: /.test((course.it || {}).notes || ''))) errors.push(`course ${n}: notes must say "Before the exam: ..." and "Prima dell’esame: ...", from the official page, or that it is not verified`);
   if (course.softwareCo && course.kind === 'certification') errors.push(`course ${n}: the software-company note is only for courses and guides`);
   if (course.signup !== undefined && (!['none','account'].includes(course.signup) || course.kind === 'certification')) errors.push(`course ${n}: signup must be none or account (leave it out when it was not verified)`);
   if (course.notFirst !== undefined && course.notFirst !== true) errors.push(`course ${n}: notFirst can only be true`);

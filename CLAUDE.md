@@ -72,6 +72,7 @@ Follow these by default in every change, without being asked. If a new request c
 
 **Courses.** Few and good. A course is listed for its quality, never because of a contact.
 
-**Facts.** Never invent facts, dates, versions, prices or clauses. Each fact has a source; write "not verified" when it cannot be checked. Never write that a tool was tested or a video watched. Keep facts and the author's judgement apart.
+**Facts.** Never invent facts, dates, versions, prices or clauses. Each fact has a source; write "not verified" when it cannot be checked.
+Before publishing, open the official page again for every fact that is new or changed, and read the whole page, not only the price: who may apply, what is required first (course, experience, other exam), what the price includes, deadlines, validity. A search result, a memory or another AI's text is not a source. A claim that the official page does not support is not published: remove it or write "not verified". If a fact appears in several places, correct all of them (`radar.json`, page scripts, `app.js`, Italian, `site-text/`). Never write that a tool was tested or a video watched. Keep facts and the author's judgement apart.
 
 **First page.** Do not use the word BIM before it is explained. "See my plan" stays visible on a phone without scrolling. The game stays.

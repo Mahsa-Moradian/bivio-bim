@@ -686,7 +686,7 @@ ISO 19650
 Usually proof of a finished course | That you know how information is managed in a project | BRE and BSI pages are in English | Free to about £600 for a course; ask for the price of a certification |
 buildingSMART
 Foundation: certifies you as a person
-Entry Level: a badge | That you know the basics of openBIM, such as IFC. Foundation is a personal certificate; Entry Level is a free badge | Entry: Italian, English and others. Foundation: ask the course provider (source) | Entry: free. Foundation exam at IBIMI: from €125 + VAT with a recognised course, €200 + VAT alone; the course is extra |
+Entry Level: a badge | That you know the basics of openBIM, such as IFC. Foundation is a personal certificate; Entry Level is a free badge | Entry: Italian, English and others. Foundation: ask the course provider (source) | Entry: free. Foundation exam at IBIMI: from €125 + VAT if bought with the course, otherwise €200 + VAT. An approved course is required before the exam and costs extra |
 Autodesk (Revit)
 The software maker’s certificate, in your name | That you use the software well. Valid 3 years | English only (source) | $200 list price |
 Fees and languages read on 25 December 2026; they can change.
