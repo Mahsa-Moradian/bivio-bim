@@ -59,7 +59,7 @@ select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px soli
 #radar .num{font:700 12px "Source Sans 3",sans-serif;fill:var(--on);pointer-events:none}
 #radar .num.dark{fill:var(--onIgnore)}
 #radar .dot{cursor:pointer}
-#radar .dot:focus-visible circle{stroke:var(--ink);stroke-width:3}@media(hover:hover){#radar .dot:hover circle{stroke:var(--ink);stroke-width:3}}
+#radar .dot:focus-visible .core{stroke:var(--ink);stroke-width:3}@media(hover:hover){#radar .dot:hover .core{stroke:var(--ink);stroke-width:3}}
 #radar .dot:focus{outline:none}
 .rkey{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;font-size:14px}
 .rkey button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;min-height:32px;border-bottom:1px solid var(--line)}
@@ -135,7 +135,7 @@ details.topic summary::-webkit-details-marker{display:none}
 @media(prefers-reduced-motion:no-preference){.fill{transition:width var(--tap) var(--ease)}}
 
 /* tabs */
-.backto{max-width:calc(1200px + 10vw);margin:0 auto;padding:12px var(--mx) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}.backto.stay{position:sticky;top:calc(var(--hd,89px) - 12px);z-index:4;background:var(--bg)}.backto.stay~#v-plan .rcard{scroll-margin-top:140px}
+.backto{max-width:calc(1200px + 10vw);margin:0 auto;padding:12px var(--mx) 0}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}
 #refGuides ul{list-style:none;margin:0;padding:0}#refGuides li{padding:10px 0;border-bottom:1px solid var(--line);max-width:75ch}#refGuides a{display:flex;align-items:center;min-height:32px;font-weight:600}#refGuides p{margin:0;color:var(--soft)}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .in{display:flex;align-items:center;gap:20px;padding:10px var(--mx);max-width:calc(1200px + 10vw);margin:0 auto}
@@ -727,7 +727,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .focus .btn,.promocard .btn2{justify-self:start;min-height:44px;padding:0 16px;border:1px solid var(--accent);border-radius:12px;background:#fff;color:var(--ink);font-size:var(--f0);font-weight:600}@media(hover:hover){.focus .btn:hover,.promocard .btn2:hover{background:var(--btn2)}}
 .focus{grid-template-columns:minmax(0,1fr);gap:8px}
 .upd{margin-top:var(--gap);padding-top:12px;border-top:1px solid var(--line)}.upd[hidden]{display:none}#v-start .upd a{display:flex;align-items:center;gap:6px;min-height:48px;text-decoration:none}.upd b{font-weight:650;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.upd span{color:var(--soft)}.upd i{margin-left:auto;font-style:normal}
-#toRadar{margin:0}#toRadar[hidden]{display:none}.psub:has(+#toRadar:not([hidden])){margin-bottom:0}#toRadar a{display:flex;align-items:center;gap:12px;min-height:56px;color:var(--accent);font-weight:500;font-size:17px;line-height:24px;text-decoration:none}@media(hover:hover){#toRadar a:hover .tx{text-decoration:underline;text-underline-offset:4px}}#toRadar svg{flex:none}
+.sub.psub #toRadar{display:inline-flex;align-items:center;justify-content:center;gap:8px}.sub.psub #toRadar svg{flex:none;margin:-4px 0}
 /* one sweep, about 2 s, the first time the plan is seen; each dot lights up as the line passes it (radarLine in app.js) */
 #toRadar .sw{transform-origin:320px 320px}@media(prefers-reduced-motion:no-preference){#toRadar .go .sw{animation:rsweep 2s cubic-bezier(.37,0,.63,1) .2s backwards}#toRadar .go .d{animation:rlight .35s ease-out backwards;animation-delay:var(--at)}}@keyframes rsweep{from{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes rlight{from{opacity:.15}}
 /* newsletter and game are twins: a title line, then the button on the left and its detail on the right, on one centre line */
@@ -808,6 +808,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .road.psteps details .crank{border:0;border-top:1px solid var(--line);border-radius:0;padding:0;margin:0}.road.psteps .crank>summary{display:block;min-height:0;padding:12px 0;font-size:16px;font-weight:600;color:var(--accent)}.others ul{gap:0}.others li{display:grid!important;gap:2px;padding:10px 0;border-top:1px solid var(--line)}.others li>a{justify-self:start;min-height:24px}.others .csame{margin:8px 0 12px}
 /* one plan page, two states (30 Dec 2026): "Do this now", save, then the steps; the details are behind one line */
 .sline{border-top:1px solid var(--line)}.sline>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;font-weight:600;color:var(--accent);cursor:pointer;list-style:none}.sline>summary::-webkit-details-marker{display:none}.sline>summary .chev{flex:none;width:8px;height:8px;margin:0 4px 4px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.sline[open]>summary .chev{transform:rotate(-135deg)}#radarKey .sline{margin-top:24px}.ytline{display:flex;gap:8px;margin:12px 0;align-items:flex-start}.ytline a{display:inline-flex;align-items:center;min-height:44px}.ytline>.ic{margin-top:14px}.ytline .small{display:block}
+.road .prt,.hwin .prt{font-size:16px;line-height:24px;margin:20px 0 8px}.prd{display:grid;gap:4px;margin:0 0 16px}.prd dt{color:var(--soft);font-size:var(--fs,14px)}.prd dd{margin:0 0 8px}@media(min-width:641px){.prd{grid-template-columns:128px minmax(0,1fr);gap:12px 16px}.prd dt{line-height:24px}.prd dd,.psteps .prd .mk{margin:0}}#rcard .pill .ic{color:inherit;stroke:currentColor}.mores .ytline{border-top:1px solid var(--line);margin:0;padding:4px 0 8px}.psteps .rowin:has(>details.hw[open]) .rd{display:none}@media(min-width:1000px){#radar{max-height:max(440px,calc(100vh - 330px))}}#dotTip{display:flex;gap:8px;align-items:flex-start;margin:0 0 8px;font-weight:600}#dotTip .ic{flex:none;color:var(--accent);margin-top:3px}@media(prefers-reduced-motion:no-preference){#radar.hint .dot:not(.inr) .core{transform-box:fill-box;transform-origin:center;animation:dhint .7s ease-in-out .5s}}@keyframes dhint{50%{transform:scale(1.7)}}
 /* on a computer: the plan on the left, the picture and the course of the chosen skill beside it */
 @media(min-width:1000px){.planone{max-width:none}#whereNext{max-width:none}.planone>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);column-gap:56px;align-items:start}.planone>div>*{grid-column:1;min-width:0}.planone>div>#planTop{grid-column:2;grid-row:1/span 40;position:sticky;top:96px}#planTop .pcard{display:block}#planTop .pcard img{margin:0 auto 8px}#planOne .pnum button{max-width:none}}
 #v-plan h1:focus{outline:none}#roadNote .simport{margin:0 0 16px}
@@ -1020,10 +1021,10 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     <div class="vhead"><h1 tabindex="-1">My plan</h1><p class="profile" id="profile1"></p></div>
     <nav class="sub psub" aria-label="My plan">
       <a href="#plan/road" data-s="road">Plan</a>
+      <a href="#plan/radar" data-s="radar" id="toRadar"><svg width="28" height="28" aria-hidden="true"></svg><span>Radar</span></a>
       <a href="#plan/courses" data-s="courses">Courses</a>
       <a href="#plan/saved" data-s="saved">Saved</a>
     </nav>
-    <p id="toRadar" hidden><a href="#plan/radar"><svg width="40" height="40" aria-hidden="true"></svg><span><span class="tx">See your plan on the radar</span> <span aria-hidden="true">›</span></span></a></p>
     <h2 class="tabq" id="tabQ"></h2>
     <nav class="seg" id="seg" hidden></nav>
 
@@ -1067,14 +1068,15 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
       <div class="simport" id="otherSkill" hidden></div>
       <div class="grid2">
         <div>
+          <p id="dotTip"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>Tap any dot, the small ones too, to see what the skill is.</span></p>
           <svg id="radar" viewBox="-50 20 740 600" role="group" aria-label="Radar of skills by verdict"></svg>
           <div class="legend">
             <span style="--c:var(--now)"><svg class="ic" aria-hidden="true"><use href="#i-now"/></svg>Learn now</span><span class="lg-chk" style="--c:var(--check)" hidden><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Check what changed</span><span style="--c:var(--later)"><svg class="ic" aria-hidden="true"><use href="#i-later"/></svg>Learn later</span><span style="--c:var(--watch)"><svg class="ic" aria-hidden="true"><use href="#i-watch"/></svg>Watch</span><span style="--c:var(--ignore)"><svg class="ic" aria-hidden="true"><use href="#i-ignore"/></svg>Ignore</span><span class="lg-rm"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Number: in your plan</span>
           </div>
         </div>
         <div>
-          <p class="small muted onlyphone" id="radarPhone">The numbers 1 to 6 are your plan, in order: start with these. Nearer the centre means sooner; the direction says what the skill is about. The small dots are other skills of the field, not in your plan. Tap any dot to see why.</p>
-          <p class="small muted notphone" style="margin:0">The numbers 1 to 6 are your plan, in order: start with these. Nearer the centre means sooner; the direction says what the skill is about. The small dots are other skills of the field, not in your plan. Tap any dot to see why.</p>
+          <p class="small muted onlyphone" id="radarPhone">Numbers 1 to 6 are your plan, in order. The small dots are other BIM skills, not in your plan. Nearer the centre means sooner; the direction says what the skill is about.</p>
+          <p class="small muted notphone" style="margin:0">Numbers 1 to 6 are your plan, in order. The small dots are other BIM skills, not in your plan. Nearer the centre means sooner; the direction says what the skill is about.</p>
           <div class="rcard" id="rcard" aria-live="polite"></div>
         </div>
       </div>
@@ -1301,7 +1303,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
 <dialog id="courseDlg" aria-labelledby="courseT"></dialog>
 <script src="motion.js?v=2026-12-30c"></script>
-<script src="app.js?v=2027-01-01t"></script>
+<script src="app.js?v=2027-01-01u"></script>
 <script src="game.js?v=2026-12-30f"></script>
 </body>
 </html>
