@@ -1924,9 +1924,13 @@
     "src": "942fb0762ece",
     "status": "BibLus descrive i disegni strutturali: carpenterie con travi, pilastri, solai e setti, e tavole di armatura con diametro, numero, lunghezza e sagoma dei ferri; spiega che piante, sezioni e abachi possono uscire dal modello e che il progettista deve comunque controllarli (aggiornato il 2 dic 2026). Politecnica chiede al suo BIM Modeler strutturale di produrre modelli ed elaborati. Questa competenza non è stata contata nel campione di annunci del sito; il suo posto nel piano è una valutazione dell’autrice."
    }
-  }
+  },
+  {"id":"mepread","topic":"Reading HVAC and MEP drawings","cat":"Modelling & coordination","demand":3,"maturity":"Established","effort":"Low","evidence":"Medium","next":"Take one real HVAC plan. Follow the supply air from the unit to the last diffuser, then the return, and write down every change of size and level.","nextIt":"Prendi una pianta HVAC reale. Segui l’aria di mandata dalla macchina all’ultimo diffusore, poi la ripresa, e annota ogni cambio di dimensione e di quota.","sources":[["Udemy: Revit MEP Beginners to Advanced, requirements (“be able to read MEP drawings”)","https://www.udemy.com/course/revit-mep-beginners-to-advanced/"]],"sourceDate":"2026-11-01","reviewed":"2027-01-01","w":{"arc":1,"str":1,"mep":5,"spec":3,"coord":2,"mgr":1,"cde":1,"dm":1},"only":["mod-mep"],"limitedEvidence":true,"demandBasis":"disc","legal":"none","status":"The Revit MEP course of this plan asks for it: its page lists reading MEP drawings as a requirement (read on 1 Jan 2027). How often Italian adverts ask for it was not measured. It is first in the junior plan by the author’s judgement: a model made from a drawing that was misread is wrong, however clean it is.","it":{"src":"b8a3586304a6","status":"Il corso di Revit MEP di questo piano la richiede: la sua pagina indica tra i requisiti saper leggere i disegni MEP (letta il 1 gen 2027). Quanto spesso gli annunci italiani la chiedano non è stato misurato. È la prima nel piano junior per giudizio dell’autrice: un modello fatto da un disegno letto male è sbagliato, anche se è pulito."}},
+  {"id":"mepdocs","topic":"MEP sheets and schedules from the model","cat":"Modelling & coordination","demand":3,"maturity":"Established","effort":"Low","evidence":"Medium","next":"Put one plan of your model on a sheet at 1:50 with sizes and levels tagged, add a schedule of the air terminals, and export the plan to DWG.","nextIt":"Metti una pianta del tuo modello su una tavola in scala 1:50 con dimensioni e quote etichettate, aggiungi l’abaco dei terminali aria ed esporta la pianta in DWG.","sources":[["Autodesk: Prepare MEP information for documentation and coordination in Revit","https://www.autodesk.com/learn/ondemand/module/prepare-mep-information-for-documentation-and-coordination-in-revit","docs"]],"sourceDate":"2026-10-14","reviewed":"2027-01-01","w":{"arc":1,"str":1,"mep":5,"spec":3,"coord":1,"mgr":1,"cde":1,"dm":1},"only":["mod-mep"],"needs":["revitmep"],"limitedEvidence":true,"demandBasis":"disc","legal":"none","status":"Autodesk teaches it as a module of its own: views, tags, sheets and schedules for MEP (page copy of 14 Oct 2026). How often Italian adverts ask for it was not measured. Most people on a project see the sheets and lists, not the model.","it":{"src":"ec3d8149fe27","status":"Autodesk la insegna come modulo a sé: viste, etichette, tavole e abachi per gli impianti (copia della pagina del 14 ott 2026). Quanto spesso gli annunci italiani la chiedano non è stato misurato. In un progetto quasi tutti vedono le tavole e gli abachi, non il modello."}},
+  {"id":"share","topic":"Working in a shared model (worksharing)","cat":"Modelling & coordination","demand":3,"maturity":"Established","effort":"Low","evidence":"Medium","next":"Save a copy of your model as a central file, open a local copy, make two worksets, change one element and synchronise with a comment.","nextIt":"Salva una copia del tuo modello come file centrale, apri una copia locale, crea due workset, modifica un elemento e sincronizza con un commento.","sources":[["Autodesk: Enabling worksharing and sharing project files","https://www.autodesk.com/learn/ondemand/tutorial/enabling-worksharing-and-sharing-project-files","docs"]],"sourceDate":"date not stated by the sources","reviewed":"2027-01-01","w":{"arc":4,"str":4,"mep":4,"spec":4,"coord":3,"mgr":1,"cde":1,"dm":1},"only":["mod-arc","mod-str","mod-mep"],"limitedEvidence":true,"demandBasis":"disc","legal":"none","status":"Worksharing lets several people work in one Revit model through a central file and local copies. How often Italian adverts ask for it was not measured: the site counts Revit as a whole. It is in the junior plans by the author’s judgement, because on a real project other people work in the same file.","it":{"src":"618e2a46ed49","status":"Con il worksharing più persone lavorano in un solo modello Revit, con un file centrale e copie locali. Quanto spesso gli annunci italiani la chiedano non è stato misurato: il sito conta Revit nel suo insieme. È nei piani junior per giudizio dell’autrice, perché in un progetto vero altre persone lavorano nello stesso file."}}
  ],
  "changes": [
+  {"date":"2027-01-01","topic":"New skills in the junior plans","kind":"Added","text":"Junior modelers now learn to work in a shared Revit model. The junior MEP plan starts from reading HVAC drawings, then modelling in Revit, then sheets and schedules. New courses and videos for these skills are in All courses.","effect":"Junior plans of the three modelers change; a saved plan stays as it is","topics":["mepread","mepdocs","share"],"it":{"src":"c05c45fe3cf7","topic":"Nuove competenze nei piani junior","text":"Nei piani junior i modellatori imparano ora a lavorare in un modello Revit condiviso. Il piano junior MEP parte dalla lettura dei disegni HVAC, poi passa al modello in Revit, poi a tavole e abachi. I nuovi corsi e video per queste competenze sono in Tutti i corsi.","effect":"Cambiano i piani junior dei tre modellatori; un piano salvato resta com’è"}},
   {
    "date": "2026-12-30",
    "topic": "Clearer main courses",
@@ -4748,7 +4752,7 @@
   },
   {
    "topics": [
-    "revit"
+    "revit", "share"
    ],
    "name": "Revit Collaboration with ISO 19650: BIM Project Management",
    "provider": "Udemy (Ghasem Ariyani)",
@@ -4757,6 +4761,7 @@
    "lang": "EN",
    "checked": "2026-12-29",
    "kind": "course",
+   "parts": {"share": ["the first section, on worksharing (2 h 46 m)","la prima sezione, sul worksharing (2 h 46 min)"]},
    "signup": "account",
    "notes": "47 lessons, updated Sep 2026. Worksharing in Revit: the central model, worksets, a central template for four disciplines, Copy/Monitor and the interference check. The page does not mention shared families.",
    "rating": 4.0,
@@ -5255,7 +5260,7 @@
   },
   {
    "topics": [
-    "revitmep",
+    "revitmep", "mepdocs",
     "mepparams",
     "mepopenings"
    ],
@@ -5269,7 +5274,8 @@
    "rating": 4.7,
    "ratingCount": 2000,
    "kind": "course",
-   "parts": {
+   "startForEn": ["revitmep","mepdocs"],
+   "parts": {"revitmep": ["only the lessons on your own system (for HVAC: 5 h 44 m to 7 h 59 m of the 21 h 42 m)","solo le lezioni sul tuo impianto (per HVAC: da 5 h 44 min a 7 h 59 min sulle 21 h 42 min)"], "mepdocs": ["“Shop Drawings Extraction”, lessons 2 to 6 and 9, and “Schedules”, lessons 1 to 5","“Shop Drawings Extraction”, lezioni da 2 a 6 e 9, e “Schedules”, lezioni da 1 a 5"],
     "mepparams": [
      "the section “Schedules and Material Take-Off Reports”",
      "la sezione “Schedules and Material Take-Off Reports”"
@@ -5949,7 +5955,7 @@
   },
   {
    "topics": [
-    "revit"
+    "revit", "share"
    ],
    "name": "Enabling worksharing and sharing project files",
    "provider": "Autodesk Learning",
@@ -6686,9 +6692,20 @@
     "src": "313bbc44a4e1",
     "notes": "Circa 2 h, 10 unità, livello intermedio, aggiornato a ottobre 2026. Trovare valori nulli, errori e nomi incoerenti, controllare una colonna prima di usarla, correggere i tipi di dati, unire tabelle. È lo stesso lavoro di pulizia di un abaco di Revit, ma gli esempi non sono BIM. È la scelta breve, prima del corso più lungo su Coursera."
    }
-  }
+  },
+  {"topics":["mepread"],"name":"HVAC training, 5 videos","provider":"YouTube (The Engineering Mindset)","url":"https://www.youtube.com/watch?v=klggop60vlM","cost":"Free","lang":"EN","length":"1 h 52 m","level":"Beginner","notes":"Five videos, in this order: Fundamentals of HVAC, How Air Handling Units work, Constant Air Volume, Variable Air Volume, and How a Chiller, Cooling Tower and Air Handling Unit work together. American systems. Published 2016 to 2020: older than 3 years, but how the air and the water move has not changed. I read the titles and descriptions, I did not watch them for this page.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","signup":"none","startFor":["mepread"],"it":{"src":"008525c62cb1","notes":"Cinque video, in quest’ordine: Fundamentals of HVAC, How Air Handling Units work, Constant Air Volume, Variable Air Volume, How a Chiller, Cooling Tower and Air Handling Unit work together. Impianti americani. Pubblicati tra il 2016 e il 2020: hanno più di 3 anni, ma il modo in cui si muovono aria e acqua non è cambiato. Ho letto titoli e descrizioni, non li ho guardati per questa pagina."}},
+  {"topics":["mepread"],"name":"How to Read HVAC Blueprints & Plans","provider":"MEP Academy (John Oquendo)","url":"https://courses.mepacademy.com/products/courses/how-to-read-blueprints","cost":"Paid","lang":"EN","notes":"8 modules and 6 quizzes on American drawings, with control diagrams and specifications. The page does not state the hours, the date or the language.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","it":{"src":"0576762500f9","notes":"8 moduli e 6 quiz su disegni americani, con schemi di regolazione e specifiche. La pagina non indica le ore, la data né la lingua."}},
+  {"topics":["share"],"name":"Revit Worksharing Masterclass","provider":"YouTube (BIM & Tonic)","url":"https://www.youtube.com/watch?v=6rjKkbnIMaA","cost":"Free","lang":"EN","length":"26 min","notes":"One video, July 2026: central and local files, synchronising and worksets. It does not cover work through the cloud. I read its title and description, I did not watch it for this page.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","signup":"none","startFor":["share"],"it":{"src":"e2567b707669","notes":"Un video, luglio 2026: file centrale e locale, sincronizzazione e workset. Non tratta il lavoro nel cloud. Ho letto titolo e descrizione, non l’ho guardato per questa pagina."}},
+  {"topics":["revitmep"],"name":"BIM Revit Mechanical: project workflow from start to end","provider":"Udemy","url":"https://www.udemy.com/course/bim-revit-mechanical-project-workflow-from-start-to-end/","cost":"Paid","lang":"EN","length":"8 h 39 m","notes":"Mechanical systems in Revit on one project, updated December 2026.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","signup":"account","it":{"src":"fe173cbf4c09","notes":"Impianti meccanici in Revit su un progetto, aggiornato a dicembre 2026."}},
+  {"topics":["revitmep"],"name":"Revit MEP Mechanical HVAC Services","provider":"Udemy (BIMklue)","url":"https://www.udemy.com/course/bimklue-revit-mep-mechanical-hvac-services/","cost":"Paid","lang":"EN","length":"8 h 42 m","notes":"Ducts, pipes and equipment for HVAC in Revit, updated June 2026. The page does not offer a Revit practice file.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","signup":"account","it":{"src":"557d58cc5c3f","notes":"Canali, tubi e apparecchiature HVAC in Revit, aggiornato a giugno 2026. La pagina non offre un file Revit per esercitarsi."}},
+  {"topics":["revitmep"],"name":"Build mechanical systems in Revit","provider":"Autodesk Learning","url":"https://www.autodesk.com/learn/ondemand/module/build-mechanical-systems-in-revit","cost":"Free","lang":"EN","length":"40 min","level":"Associate","notes":"A short module on ducts, air terminals and pipes. It does not name insulation, and it takes Revit basics for granted. Autodesk’s learning page says its skill-builder courses are free.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","softwareCo":"vendor","signup":"account","notFirst":true,"it":{"src":"a4b598036b79","notes":"Un modulo breve su canali, terminali aria e tubi. Non nomina l’isolamento e dà per note le basi di Revit. La pagina di formazione di Autodesk dice che i suoi corsi skill builder sono gratuiti."}},
+  {"topics":["mepdocs"],"name":"Prepare MEP information for documentation and coordination in Revit","provider":"Autodesk Learning","url":"https://www.autodesk.com/learn/ondemand/module/prepare-mep-information-for-documentation-and-coordination-in-revit","cost":"Free","lang":"EN","length":"30 min","level":"Associate","notes":"Views, tags, one sheet and basic schedules for MEP, with practice files. It does not cover the DWG export.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","softwareCo":"vendor","signup":"account","it":{"src":"4035e784f61b","notes":"Viste, etichette, una tavola e abachi di base per gli impianti, con file di esercizio. Non tratta l’esportazione in DWG."}},
+  {"topics":["revitmep","mepdocs"],"name":"Masterclass BIM Specialist MEP","provider":"Eureka ATC","url":"https://www.eureka-atc.com/corsi/masterclass-in-bim-specialist-for-mep/","cost":"Paid","lang":"IT","length":"37 h","notes":"37 hours in Italian on Revit 2027 for MEP. The page does not state the hours of each module.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","startFor":["revitmep","mepdocs"],"parts":{"mepdocs":["the part on sheets and schedules in the MEP module","la parte su tavole e abachi nel modulo MEP"]},"it":{"src":"a994e517cb5d","notes":"37 ore in italiano su Revit 2027 per gli impianti. La pagina non indica le ore di ogni modulo."}},
+  {"topics":["revitmep"],"name":"Revit MEP BIM Specialist","provider":"4M Group","url":"https://4mgroup.it/revit-mep-corso-online-bim-specialist","cost":"Paid","lang":"IT","length":"32 h","notes":"32 hours live online in Italian, January and February 2027.","checked":"2027-01-01","rating":null,"ratingCount":null,"kind":"course","itOnly":true,"it":{"src":"c46d4f265b1a","notes":"32 ore online in diretta, in italiano, a gennaio e febbraio 2027."}}
  ],
  "nextCourses": {
+  "mepread": {"all":["https://courses.mepacademy.com/products/courses/how-to-read-blueprints"]},
+  "share": {"all":["https://www.udemy.com/course/revit-collaboration-with-iso-19650-bim-project-management/"]},
   "iso19650": {
    "all": [
     "https://www.udemy.com/course/bim-iso-19650-information-management-masterclass-from-zero/"
@@ -9628,9 +9645,13 @@
    "it": {
     "teaches": "Un webinar con capitoli: chi allestisce l’ACDat, gli stati di un file, la struttura delle cartelle, revisioni, trasmissioni e controllo delle interferenze in Autodesk Construction Cloud (oggi Forma). I primi capitoli presentano l’azienda, rivenditore Autodesk. I capitoli non citano membri e permessi, quindi segui anche la guida Autodesk."
    }
-  }
+  },
+  {"id":"yhU4Cs09IUI","title":"Learn How To Read Mechanical (HVAC) Drawings","channel":"Plan and Spec","official":false,"lang":"EN","topics":["mepread"],"checked":"2027-01-01","length":"29 min","published":"2024-02","teaches":"How to read an American set of mechanical drawings: symbols, ducts, units and schedules.","it":{"teaches":"Come si legge una serie di tavole meccaniche americane: simboli, canali, macchine e abachi."}}
  ],
  "ytSearch": {
+  "mepread": {"q":"how to read hvac drawings","lang":"EN"},
+  "mepdocs": {"q":"Revit MEP sheets schedules tags tutorial","lang":"EN"},
+  "share": {"q":"Revit worksharing central local file","lang":"EN"},
   "iso19650": {
    "q": "ISO 19650 explained",
    "lang": "EN"

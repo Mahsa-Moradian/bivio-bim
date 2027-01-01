@@ -14,6 +14,7 @@ This page is the short version. `README.md` is the long guide: read its section 
 | Guide pages: builder and shared layout | `scripts/build-pages.js` (`shell()`), with `scripts/pages-it.json` |
 | Guide pages with their own text | `scripts/beginner-page.js`, `consulting-page.js`, `certificate-page.js`, `infodocs-page.js`, `ai-topic-page.js`; answer cards in `question-cards.js` |
 | Job-advert counts | `jobs.json`, made by `scripts/build-jobs.py` |
+| Pictures of the skills | `skill-pictures/`, made by `scripts/skill-pictures.py` |
 | Colours and fonts | `fonts/fonts.css` |
 | Game on the first page | `game.js` |
 | 3D model page (`/model/`, `/it/model/`) | `model/` |

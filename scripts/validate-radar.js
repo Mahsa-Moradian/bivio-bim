@@ -139,6 +139,7 @@ for (const course of data.courses || []){
   if (course.for && !['junior','senior'].includes(course.for)) errors.push(`course ${n}: "for" must be junior or senior (mid level counts as senior)`);
   if (course.only !== undefined && (!Array.isArray(course.only) || !course.only.length || course.only.some(r => !['mod-arc','mod-str','mod-mep','spec','coord','mgr','cde','dm'].includes(r)))) errors.push(`course ${n}: only must list roles`);
   if (course.softwareCo && course.kind === 'certification') errors.push(`course ${n}: the software-company note is only for courses and guides`);
+  if (course.mine && !['good', 'weak'].every(x => Array.isArray(course.mine[x]) && course.mine[x].length === 2 && course.mine[x].every(Boolean))) errors.push(`course ${n}: mine (“I took this course”) needs good and weak, each in English and Italian, in Mahsa's own words`);
   if (course.signup !== undefined && (!['none','account'].includes(course.signup) || course.kind === 'certification')) errors.push(`course ${n}: signup must be none or account (leave it out when it was not verified)`);
   if (course.notFirst !== undefined && course.notFirst !== true) errors.push(`course ${n}: notFirst can only be true`);
   if (course.examPrep !== undefined && (course.examPrep !== true || course.kind !== 'course')) errors.push(`course ${n}: examPrep can only be true, on a course`);
