@@ -12,7 +12,7 @@ for (const {k, st, list, ids, needs, first} of plans){
   // the first course must suit the visitor, and the daily work of the role must be in the plan
   const {role, level, goal} = st, f = first.uni11337;
   if (f && f.examPrep && (goal !== 'cert' || level === 'junior')) errors.push(`${k}: exam preparation is not a first course for this visitor`);
-  if (level === 'junior' && goal === 'cert' && (role === 'spec' || role.startsWith('mod-')) && ids[0] !== (role === 'mod-mep' ? 'mepread' : 'revit')) errors.push(`${k}: Revit must come before the exam`);
+  if (level === 'junior' && goal === 'cert' && (role === 'spec' || role.startsWith('mod-')) && ids[0] !== (role === 'mod-mep' ? 'mepread' : ids.includes('revitmep') ? 'revitmep' : 'revit')) errors.push(`${k}: Revit must come before the exam`);
   // modelers grow in their own discipline first, and drawing in AutoCAD is never a step of a plan
   const own = {'mod-arc': ['revit','arcdocs','arcfam'], 'mod-str': ['revit','strdocs','tekla'], 'mod-mep': ['mepread','revitmep','mepdocs']}[role];
   if (own && level === 'junior' && (goal === 'grow' || goal === 'next') && ids.slice(0, 3).join() !== own.join()) errors.push(`${k}: the skills of the discipline must come first`);

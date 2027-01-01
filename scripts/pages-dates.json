@@ -78,5 +78,13 @@
  "it/ai-revit-dynamo": {
   "hash": "ae2425b3831d25fe",
   "date": "2026-12-30"
+ },
+ "openbim": {
+  "hash": "c2ac573b24e7a82c",
+  "date": "2027-01-01"
+ },
+ "it/openbim": {
+  "hash": "8428afc3c87d772e",
+  "date": "2027-01-01"
  }
 }
