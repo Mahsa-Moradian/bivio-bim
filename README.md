@@ -118,7 +118,7 @@ The full method, with every rule for goals and levels, is on the site under Guid
 | `app.js` | Scoring, roadmap and rendering logic |
 | `motion.js` | Motion of all pages: tabs, views and ticks fade in, parts open and close by their height. Its times (`--tap` 180 ms, `--open` 240 ms) and the ease are in `fonts/fonts.css`; none with “reduce motion” |
 | `radar.json` | The data: topics, facts, sources, role weights and change history |
-| `game.js` | The optional game “Promoted!”: four levels (`LEVELS`), each a little harder, and the cup (`cupArt`, `celebrate`) |
+| `game.js` | The optional game “Promoted!”: four levels (`LEVELS`), each a little harder, five lives (`LIVES`), and the cup (`cupArt`, `celebrate`) |
 | `scripts/build-pages.js` | Builds the static guide pages (English and Italian) and `sitemap.xml` from `radar.json` |
 | `scripts/consulting-page.js` | Text and layout of the page about the BIM consultant (`bim-consultant-italy/`, `it/consulente-bim/`), English and Italian. If the law part of the `infoplans` or `bimorg` status in `radar.json` changes, the build stops until its texts are read again (`LAW_CHECKED`) |
 | `scripts/infodocs-page.js` | Text of “Capitolato informativo, oGI and pGI” (`capitolato-informativo/`, `it/capitolato-informativo/`), English and Italian. If the law part of the `infoplans` status in `radar.json` changes, the build stops until its texts are read again (`LAW_CHECKED`) |

@@ -2,7 +2,7 @@
 // 4 levels: Modeler > Specialist > Coordinator > Data Manager. Eat 3 things = promotion (4 in the last two levels), 14 things = the cup.
 // Between two levels the snake stands still: first the message, then a short countdown.
 // Each level is a little harder: 1 has no blocks; 2 has 3 blocks; 3 has 5 and one that slides to and fro on its marked track; 4 has 6, its slider is faster, and each thing makes the snake 2 squares longer.
-// Walls let you through; only your own tail or a block ends a try. "Try again" starts the same level at once, without a countdown,
+// Walls let you through; only your own tail or a block ends a try. "Try again" starts the same level at once, without a countdown, as long as one of the 5 lives is left,
 // with the same speed and length. Nothing is stored or sent.
 (() => {
   const dlg = document.getElementById('pmDlg');
@@ -26,6 +26,7 @@
   let PH = isPhone();
 
   let snake = null, dir = {x:1, y:0}, nextDir = dir, queue = [], food = null, blocks = [], slider = null, steps = 0, grow = 0;
+  const LIVES = 5; let lives = LIVES; // a hit on the tail or a block costs one; without lives the game starts again at the first level
   let level = 0, eaten = 0, levelLen = [START, START, START, START];
   let running = false, paused = false, ended = false, won = false, counting = 0, raf = null, last = 0, acc = 0, tick = 300;
   let parts = [], happyT = -1e9, deadT = 0, cdTimer = null, msgTimer = null, endCause = '';
@@ -212,6 +213,7 @@
 
   function begin(lv, retry){
     setDevice();
+    if (!retry) lives = LIVES;
     if (lv === 0) levelLen = [START, START, START, START];
     level = lv; eaten = 0; ended = false; won = false; paused = false; parts = []; endCause = '';
     dlg.classList.remove('dead'); $g('#pmTrophy').hidden = true; clearConfetti(); message('');
@@ -264,7 +266,7 @@
     hud(); tick = 1000/speed();
   }
   function crash(cause){
-    running = false; ended = true; won = false; endCause = cause; deadT = performance.now(); queue = [];
+    running = false; ended = true; won = false; endCause = cause; lives--; deadT = performance.now(); queue = [];
     if (!reduce){ dlg.classList.remove('dead'); void dlg.offsetWidth; dlg.classList.add('dead'); }
     message(''); show('end'); endTexts(); hud();
     say($g('#pmEndTitle').textContent + ' ' + $g('#pmEndText').textContent);
@@ -280,10 +282,10 @@
   }
   function endTexts(){
     if (!ended) return;
-    $g('#pmEndTitle').textContent = won ? T("You made it! You're the boss of data!", "Ce l'hai fatta! I dati sono tuoi!") : T('Oops! Coffee break?', 'Ops! Pausa caffè?');
-    $g('#pmEndText').textContent = won ? '' : endCause === 'tail' ? T('You ate yourself. Monday?', 'Ti sei morso. È lunedì?') : T('You hit a striped block. Same level, new try.', 'Hai preso un blocco a strisce. Stesso livello, nuovo tentativo.');
+    $g('#pmEndTitle').textContent = won ? T("You made it! You're the boss of data!", "Ce l'hai fatta! I dati sono tuoi!") : lives ? T('Oops! Coffee break?', 'Ops! Pausa caffè?') : T('Game over', 'Partita finita');
+    $g('#pmEndText').textContent = won ? '' : (endCause === 'tail' ? T('You ate yourself.', 'Ti sei morso.') : T('You hit a striped block.', 'Hai preso un blocco a strisce.')) + ' ' + (!lives ? T('No lives left: back to the first level.', 'Vite finite: si riparte dal primo livello.') : lives === 1 ? T('1 life left. Same level, new try.', '1 vita rimasta. Stesso livello, nuovo tentativo.') : T(`${lives} lives left. Same level, new try.`, `${lives} vite rimaste. Stesso livello, nuovo tentativo.`));
     $g('#pmEndText').hidden = won;
-    $g('#pmAgain').textContent = won ? T('Play again', 'Gioca ancora') : T('Try again', 'Riprova');
+    $g('#pmAgain').textContent = won ? T('Play again', 'Gioca ancora') : lives ? T('Try again', 'Riprova') : T('Start again', 'Ricomincia');
     $g('#pmRoad').hidden = !won;
   }
   function show(which){
@@ -293,7 +295,7 @@
     $g('#pmPause').hidden = which !== 'play';
   }
   function hud(){
-    const lv = $g('#pmLevel'); lv.textContent = ''; const im = new Image(); im.alt = ''; im.src = spriteURL(won ? '👑' : LEVELS[level].hat, 16); lv.append(im, ' ' + lvName(level));
+    const lv = $g('#pmLevel'); lv.textContent = ''; const im = new Image(); im.alt = ''; im.src = spriteURL(won ? '👑' : LEVELS[level].hat, 16); const hp = document.createElement('span'); hp.className = 'pmlives'; hp.setAttribute('role', 'img'); hp.setAttribute('aria-label', T(`${lives} of ${LIVES} lives`, `${lives} vite su ${LIVES}`)); hp.textContent = '♥'.repeat(lives) + '♡'.repeat(LIVES - lives); lv.append(im, ' ' + lvName(level), hp);
     const n = done(), dots = $g('#pmDots'); dots.textContent = '';
     for (let i = 0; i < TOTAL - 1; i++){ const d = document.createElement('i'); if (i < n) d.className = 'on'; dots.appendChild(d); }
     const cup = new Image(); cup.alt = ''; cup.src = spriteURL('🏆', 16); if (won) cup.className = 'on'; dots.appendChild(cup);
@@ -380,7 +382,7 @@
   ['pointerup','pointercancel','pointerleave'].forEach(t => pad.addEventListener(t, () => pad.querySelectorAll('.down').forEach(b => b.classList.remove('down'))));
   pad.addEventListener('click', e => { const b = e.target.closest('button[data-d]'); if (b && e.detail === 0) turn(DIRS[b.dataset.d]); });
   $g('#pmPause').addEventListener('click', togglePause);
-  const again = () => begin(won ? 0 : level, !won);
+  const again = () => won || !lives ? begin(0) : begin(level, true);
   $g('#pmStart').addEventListener('click', () => begin(0));
   $g('#pmAgain').addEventListener('click', again);
   $g('#pmRoad').addEventListener('click', () => { dlg.close(); location.hash = 'plan/roadmap'; });
