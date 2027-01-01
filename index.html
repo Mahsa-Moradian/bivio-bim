@@ -556,11 +556,15 @@ main .band{padding-top:16px}
 #topList .fc{margin:10px 0 8px}#topList .cbtn{display:inline-flex;margin:4px 0 8px;min-height:44px;font-size:15px;color:var(--on);text-decoration:none}#sumText{margin-top:0}@media(max-width:640px){.seg{margin-bottom:12px}#sumText{margin-bottom:12px}}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;margin:0 0 18px;background:var(--panel)}.seg[hidden]{display:none}
 .seg a{padding:8px 18px;border-radius:8px;font-weight:600;font-size:14px;color:var(--soft);text-decoration:none}.seg a[aria-current]{background:var(--a2);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.seg button{min-width:52px;min-height:44px;border:0;border-radius:8px;background:none;font:600 16px/1 "Source Sans 3",sans-serif;color:var(--soft);cursor:pointer}.seg button[aria-pressed=true]{background:var(--a2);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.pace{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 10px;font-weight:600}.pace[hidden]{display:none}.pace .seg{margin:0}@media(max-width:640px){.pace{gap:8px 10px;flex-wrap:nowrap;justify-content:space-between}.pace .seg{width:auto;flex:none}.pace .seg button{min-width:44px}}.ptime{font-weight:500;color:var(--soft)}
+/* My plan: the tab already names the page, so its heading is only for screen readers; Courses has one row of equal choices and one line of text */
+@media screen{#tabQ{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}#seg{margin:8px 0 16px}#seg a{white-space:nowrap;min-height:44px;padding-top:11px;padding-bottom:11px;box-sizing:border-box}#seg a[aria-current]{box-shadow:none}#cplanHead{margin:0 0 24px;max-width:72ch}@media(min-width:641px){#seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:128px}#seg[hidden]{display:none}#seg a{padding-left:8px;padding-right:8px;text-align:center;font-size:16px}}
 .seg button:focus-visible,.seg a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .planone{max-width:760px}#planEnd{margin:18px 0}#planEnd .btn{border:0;cursor:pointer;font:inherit;font-weight:600}#planSave{max-width:760px;margin-bottom:26px}.cnone{grid-column:1/-1;margin-top:18px}
-#filterNote{margin:-4px 0 14px}.fsel{display:none}
+#filterNote{margin:-4px 0 14px}.fsel{display:none}.fsel label{position:absolute;left:16px;top:0;line-height:48px;font-size:16px;color:var(--soft);pointer-events:none}.fsel select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;padding:0 40px 0 68px;border:1px solid var(--field);border-radius:12px;font-weight:600;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center}.fsel select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}:lang(it) .fsel select{padding-left:78px}
+/* computers: At work has the same dropdowns, side by side, in place of two rows of buttons */
+@media(min-width:641px){:is([data-sub=problems],[data-sub=tools])>.filters{display:none}:is([data-sub=problems],[data-sub=tools])>.fsel{display:inline-block;position:relative;vertical-align:top;width:336px;max-width:100%;margin:8px 16px 24px 0}}
 /* phones, one rule for every filter: up to 4 short options are one row of equal segments (.seg), more or longer options one full-width dropdown (.fsel) in place of the buttons */
-@media(max-width:640px){.filters{display:none}:is([data-sub=problems],[data-sub=tools],[data-sub=videos]) .fsel{margin:16px 0}:is([data-sub=problems],[data-sub=tools]) .fsel+.fsel,.pf+.fsel{margin-top:-4px}#v-ref [data-sub=topics]:not([hidden]){display:flex;flex-direction:column}#list{order:1}#filterNote{order:-1;margin:0 0 8px}.fsel{display:block;position:relative;margin:0 0 8px}.fsel label{position:absolute;left:16px;top:0;line-height:48px;font-size:16px;color:var(--soft);pointer-events:none}.fsel select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;padding:0 40px 0 68px;border:1px solid var(--field);border-radius:12px;font-weight:600;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center}.fsel select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}:lang(it) .fsel select{padding-left:78px}}
+@media(max-width:640px){.filters{display:none}:is([data-sub=problems],[data-sub=tools],[data-sub=videos]) .fsel{margin:16px 0}:is([data-sub=problems],[data-sub=tools]) .fsel+.fsel,.pf+.fsel{margin-top:-4px}#v-ref [data-sub=topics]:not([hidden]){display:flex;flex-direction:column}#list{order:1}#filterNote{order:-1;margin:0 0 8px}.fsel{display:block;position:relative;margin:0 0 8px}}
 @media(max-width:640px){#v-plan .vhead .profile{flex-basis:100%}.seg{display:flex}.seg a{flex:auto;text-align:center;padding:9px 8px}}@media(max-width:359px){.seg a{font-size:13px;padding:9px 4px}}
 .howstar{color:var(--accent);white-space:nowrap}.howstar .ic{margin-right:4px}
 [data-sub=saved] .rbox{max-width:560px}
@@ -629,7 +633,7 @@ main .band{padding-top:16px}
 .btn2.go{background:var(--ink);color:#fff}
 svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}[open]:not(.shut)>summary svg.dn{transform:rotate(180deg)}
 /* the form and the building. On a wide screen the headline has two lines, and the text and the form start and end on the same lines */
-@media(min-width:1001px){.htext{display:flex;flex-direction:column;justify-content:space-between;min-height:232px}.pick select,.dd{height:52px!important;padding-top:22px!important;padding-bottom:2px!important}.pick label:not(.chk)>span{top:4px!important}.dd>svg{margin-top:-20px!important}.pick .go .btn{min-height:52px!important}}
+@media(min-width:1001px){.htext{display:flex;flex-direction:column;justify-content:space-between;min-height:232px}.pick select,.pick .dd{height:52px!important;padding-top:22px!important;padding-bottom:2px!important}.pick label:not(.chk)>span{top:4px!important}.pick .dd>svg{margin-top:-20px!important}.pick .go .btn{min-height:52px!important}}
 .hero{display:block;padding:var(--gap) 0}.hero>.wrap{display:grid;grid-template-columns:minmax(0,660px) minmax(0,480px);justify-content:space-between;gap:48px;align-items:start}
 #v-start h1{font-size:48px;line-height:56px;margin-top:-10px;text-wrap:balance}#v-start .lead{font-size:var(--f1);line-height:var(--h1);color:var(--soft);margin:24px 0 0;max-width:480px;text-wrap:pretty}#v-start .lead a{white-space:nowrap}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0;padding:0;border:0;background:none}.pick>*{grid-column:1/-1}.pick.three :is(#levelW,#sysW),.pick.sys2 :is(#levelW,#sysW){grid-column:auto}.pick p{margin:0}
@@ -769,7 +773,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 /* a field that was just chosen: a thin line draws in. An icon that was tapped: its lines draw once. A watched course: the tick draws, then the next course slides in. Nothing waits for these */
 @keyframes line1{0%{opacity:1;transform:scaleX(0)}14%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:none}}
 /* Certificates, Courses, Software: a small arrow says that they open here; it turns when one is open. Once, when the row comes into view, the icons draw themselves and the arrows dip (topicsHint in app.js) */
-.row button::after{content:'';flex:none;width:8px;height:8px;margin:-4px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform var(--open) var(--ease)}.row button[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}@media(hover:hover){.row button:hover .li{transform:translateY(-3px)}}.row .li{transition:transform var(--tap) var(--ease)}@media(max-width:640px){.row button::after{margin:0 0 4px}}@media(prefers-reduced-motion:no-preference){.row button:has(.li.draw):not([aria-expanded=true])::after{animation:rowdip .4s ease-in-out}}@media(prefers-reduced-motion:reduce){.row .li,.row button::after{transition:none}.row button:hover .li{transform:none}}@keyframes rowdip{50%{transform:translateY(5px) rotate(45deg)}}
+.row button::after{content:'';flex:none;width:8px;height:8px;margin:-4px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform var(--open) var(--ease)}.row button[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}@media(max-width:640px){.row button::after{margin:0 0 4px}}@media(prefers-reduced-motion:reduce){.row button::after{transition:none}}@media(prefers-reduced-motion:no-preference){#topics.nod .row button:not([aria-expanded=true])::after{animation:rownod .5s .4s ease-in-out 1}}@keyframes rownod{50%{transform:translateY(3px) rotate(45deg)}}
 .li.draw path{stroke-dasharray:1;animation:draw1 var(--open) var(--ease)}@keyframes draw1{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .just .ic{stroke-dasharray:40;animation:tick1 var(--tap) var(--ease)}@keyframes tick1{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
 .slid{animation:slide1 var(--tap) var(--ease) backwards}@keyframes slide1{from{opacity:0;transform:translateX(18px)}}}
@@ -1086,8 +1090,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     </div>
 
     <div class="panel" data-sub="courses" hidden>
-      <p class="small muted" id="cplanNote" aria-live="polite" style="margin:-4px 0 10px"></p>
-      <p class="small muted" id="signHelp" style="margin:0 0 12px"></p>
+      <p class="muted" id="cplanHead"><span id="cplanNote" aria-live="polite"></span> <span id="signHelp"></span></p>
       <div class="clist" id="courseList"></div>
       <div class="certbox" id="guideList"></div>
       <div class="cinfo">
@@ -1127,13 +1130,13 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     </nav>
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="problems">
-      <p class="muted intro">The problems of your role come first, with what you can do now and which tools can help. I have not installed or tested the tools: try them on a copy of your file first.</p>
+      <p class="muted intro">Problems of your role first, with what to do now and which tools can help. I have not tested the tools: try them on a copy of your file.</p>
       <div class="filters" id="hfilters" role="group" aria-label="Role or discipline"></div>
       <div class="fsel"><label for="hSel">Show:</label><select id="hSel"></select></div>
       <div id="probList"></div>
     </div>
     <div class="panel" data-sub="tools" hidden>
-      <p class="muted intro">Tools and plugins for repetitive work, those for your role first. I have not installed or tested them: try them on a copy of your file, and on a company computer ask IT first.</p>
+      <p class="muted intro">Tools for repetitive work, those for your role first. I have not tested them: try them on a copy of your file, and ask IT first on a company computer.</p>
       <div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div>
       <div class="fsel"><label for="tSel">Show:</label><select id="tSel"></select></div>
       <div class="filters pf" id="pfilters" role="group" aria-label="Price"></div>
@@ -1305,7 +1308,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
 <dialog id="courseDlg" aria-labelledby="courseT"></dialog>
 <script src="motion.js?v=2026-12-30c"></script>
-<script src="app.js?v=2027-01-01v"></script>
+<script src="app.js?v=2027-01-01w"></script>
 <script src="game.js?v=2027-01-01a"></script>
 </body>
 </html>
