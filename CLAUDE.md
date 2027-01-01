@@ -12,7 +12,7 @@ This page is the short version. `README.md` is the long guide: read its section 
 | Skills, scores per role, courses, videos, tools, work problems, Italy now, changes | `radar.json` |
 | Plans and role texts | `app.js`: `ROLES`, `PATHS` (the six steps of each plan), `DISC_TEXT`, `ROLE_TEXT`, `MID_TEXT`, `SENIOR_TEXT`, `RESULT`, `KNOW` |
 | Guide pages: builder and shared layout | `scripts/build-pages.js` (`shell()`), with `scripts/pages-it.json` |
-| Guide pages with their own text | `scripts/beginner-page.js`, `consulting-page.js`, `certificate-page.js`, `infodocs-page.js`, `ai-topic-page.js`; answer cards in `question-cards.js` |
+| Guide pages with their own text | `scripts/beginner-page.js`, `consulting-page.js`, `certificate-page.js`, `infodocs-page.js`, `ai-topic-page.js`, `openbim-page.js`; answer cards in `question-cards.js` |
 | Job-advert counts | `jobs.json`, made by `scripts/build-jobs.py` |
 | Colours and fonts | `fonts/fonts.css` |
 | Game on the first page | `game.js` |
