@@ -3,14 +3,14 @@
  "country": "Italy",
  "inFocus": {
   "en": {
-   "title": "AI in Revit and Dynamo: what really helps today?",
-   "text": "What works, what does not, what I tried and what others did.",
-   "link": "ai-revit-dynamo/"
+   "title": "openBIM: what it is, where it works, how to learn it",
+   "text": "One example, real cases with their limits, courses and the certificate.",
+   "link": "openbim/"
   },
   "it": {
-   "title": "AI in Revit e Dynamo: che cosa aiuta davvero oggi?",
-   "text": "Che cosa funziona e che cosa no, con le mie prove e quelle di altri.",
-   "link": "it/ai-revit-dynamo/"
+   "title": "openBIM: che cos’è, dove funziona, come impararlo",
+   "text": "Un esempio, casi reali con i loro limiti, corsi e il certificato.",
+   "link": "it/openbim/"
   }
  },
  "topics": [
