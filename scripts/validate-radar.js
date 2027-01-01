@@ -226,6 +226,7 @@ if (data.italyNow){
   for (const it of data.italyNow.items || []){
     const n = it.title || '(untitled item)';
     if (!['rule','article','job','event'].includes(it.kind)) errors.push(`italyNow ${n}: kind must be rule, article, job or event`);
+    if (it.area && (it.area !== 'standard' || it.kind !== 'rule')) errors.push(`italyNow ${n}: area is only "standard", on a rule (a UNI or ISO text); every other rule stands under law`);
     for (const f of ['date','status','title','text','why']) if (!it[f]) errors.push(`italyNow ${n}: missing ${f}`);
     if (it.date && !/^20\d{2}-\d{2}(-\d{2})?$/.test(it.date)) errors.push(`italyNow ${n}: invalid date`);
     if (it.end && !isDate(it.end)) errors.push(`italyNow ${n}: invalid end date`);

@@ -9791,7 +9791,7 @@
   "checked": "2026-12-25",
   "items": [
    {
-    "kind": "rule",
+    "kind": "rule", "area": "standard",
     "date": "2026-12-17",
     "status": "Draft, open for comments",
     "title": "UNI 11337-14: a draft on BIM in public contracts",
@@ -9821,7 +9821,7 @@
     }
    },
    {
-    "kind": "rule",
+    "kind": "rule", "area": "standard",
     "date": "2026-11-28",
     "status": "Draft, not in force",
     "title": "UNI 11337-7 revision: six BIM roles instead of four",
@@ -9899,7 +9899,7 @@
     }
    },
    {
-    "kind": "rule",
+    "kind": "rule", "area": "standard",
     "date": "2026-08-18",
     "status": "Draft, second vote expected",
     "title": "ISO 19650 is being revised: an Italian article on what may change",
