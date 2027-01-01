@@ -602,7 +602,7 @@ main .band{padding-top:16px}
 .route .ds,.road .rd{display:block;font-size:14px;font-weight:400;color:var(--soft)}
 .road details[open] .rd{display:none}
 .route .ds{flex:1 0 100%;line-height:1.35}
-.cphase{grid-column:1/-1;margin:14px 0 -4px;font:600 16px/1.4 "Source Sans 3",sans-serif;color:var(--accent)}
+.cphase{grid-column:1/-1;margin:16px 0 -4px;font:600 16px/24px "Source Sans 3",sans-serif;color:var(--ink)}
 :is(#courseList,#videoList).byskill{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
 .cgroup{display:flex;flex-direction:column;gap:10px;scroll-margin-top:84px}.cgroup.open{grid-column:1/-1}
 .cgroup h3{margin:0}.cgroup h3+p{margin:-6px 0 0}.cgroup .clist{margin:0;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
@@ -846,10 +846,12 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 @media(prefers-reduced-motion:no-preference){.pcard img{animation:pcin .25s ease-out}}@keyframes pcin{from{opacity:0;transform:translateY(4px)}}
 .rsum{display:flex;flex-wrap:wrap;gap:4px 16px}.rsum span{display:inline-flex;align-items:center;gap:6px}.rsum .ic,.rch .ic{width:16px;height:16px;color:var(--accent)}
 #planOne #planEnd .btn.line{border:1px solid var(--accent)}.mcourse .facts div:is([data-f=level],[data-f=user]) .ic{display:none}#topList .hwin .linkbtn{min-height:44px;font-size:16px}#paceBox{margin:0 0 16px}#paceBox .pacein{padding:0;font-weight:400}#paceBox .seg{margin:0;display:inline-flex}
-/* My plan: the numbers over the picture are the only row of skills, as circles. Computers: one open block on the left with even spaces and no line before the list */
+/* My plan: dots over the picture, numbers only in the list. Computers: one open block on the left with even spaces and no line before the list */
 #paceBox .seg button[aria-pressed=true]{box-shadow:none}
 @media(min-width:1000px){#roadBar{margin:0 0 20px}#roadBar>p:first-child{font-size:24px;line-height:32px;margin:0 0 8px}#paceBox{margin:0 0 12px}#knowBox{margin:0 0 20px}#topList.saved>li:first-child .rw{border-top:0;padding-top:0;margin-top:0}}
-#planTop .pnum{justify-content:space-between;gap:4px;margin:0 0 16px}#planTop .pnum button{flex:0 1 44px;height:44px;border:0;border-radius:50%;background:none;font-size:18px}#planTop .pnum button:hover{background:#f4f6f9}#planTop .pnum button[aria-pressed=true]{background:var(--accent);color:#fff;border-radius:50%}
+#planTop .pnum{justify-content:center;gap:0;margin:0 0 8px}#planTop .pnum button{flex:0 1 44px;height:44px;border:0;border-radius:12px;background:none;font-size:16px;display:grid;place-items:center}#planTop .pnum i{width:10px;height:10px;border-radius:5px;background:#9fb2c8;transition:width var(--tap) var(--ease)}#planTop .pnum button[aria-pressed=true] i{width:28px;background:var(--accent)}@media(hover:hover){#planTop .pnum button:not([aria-pressed=true]):hover i{background:var(--accent)}}@media(prefers-reduced-motion:reduce){#planTop .pnum i{transition:none}}
+/* My courses: the course is the heading, the skill only a small line */
+#courseList .cgroup h3{font:400 16px/24px "Source Sans 3",sans-serif;color:var(--soft)}#courseList .cgroup .for{color:var(--soft)}#courseList.byskill{gap:24px}#courseList .cgroup{gap:8px}#courseList .cgroup.line{grid-column:1/-1;gap:0;padding:8px 0;border-top:1px solid var(--line)}#courseList .cgroup.line h3{color:var(--ink)}#courseList .cgroup h3+p{margin:0}#courseList .cgroup.line .csame{border:0;border-radius:0;padding:0}#courseList .cgroup.line .ytline{margin:0;padding:0;border:0}#courseList.byskill .cphase{margin:8px 0 -16px}#courseList .cgroup.line+.line{margin-top:-16px}#courseList .csame.vbeside{border:0;border-radius:0;padding:0 16px}#courseList .cgroup .clist{gap:12px}
 .psteps .rc{display:flex;gap:8px;color:var(--ink);line-height:1.4}.psteps .rc .ic{flex:none;width:18px;height:18px;margin-top:3px;color:var(--accent)}.psteps .rch{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;color:var(--soft)}.psteps .rch>span{display:inline-flex;align-items:center;gap:5px}
 .psteps .rowin .rd,.psteps span.rn{cursor:pointer}.psteps .hw>summary .c,.psteps .hw[open]>summary .o{display:none}.psteps .hw[open]>summary .c{display:inline}.psteps li.sel .sn{background:var(--accent);color:var(--on)}.psteps li.now .sn{box-shadow:none}.road.psteps .rowin details.hw>summary{justify-content:flex-start}
 .mcourse .fc .yt,.fway .yt,.cbtn .yt{vertical-align:-3px;margin-right:8px}.cbtn .yt{vertical-align:middle}.fway .yt{width:22px;height:16px}.facts dd .ic{width:16px;height:16px;margin-right:5px;vertical-align:-3px;color:var(--accent)}.mcourse .facts{display:flex;flex-wrap:wrap;gap:4px 16px}.mcourse .facts div{display:flex;align-items:center;gap:5px}.mcourse .facts dt{font-size:16px}.mcourse .facts div:is([data-f=globe],[data-f=fit],[data-f=cost],[data-f=later]) dt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -880,7 +882,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 /* a direct link to a plan or another tab: the page is shown when its data is there, so nothing jumps */
 #ldMsg{display:none}.ld #ldMsg{display:block;position:fixed;top:45%;left:0;right:0;text-align:center;color:var(--soft);font-size:16px;margin:0}.ld :is(main,#madeby,footer){visibility:hidden}
 /* first page, under the button: the way in for beginners */
-#lvlRow{grid-column:1/-1;margin:0;text-align:center}#lvlRow .linkbtn{min-height:44px;font-size:16px}#knowBox{scroll-margin-top:80px}#knowBox .lvlup{display:block}#knowBox .lvlup .linkbtn{min-height:44px}#newTo{grid-column:1/-1;margin:0 0 -8px;font-size:16px;line-height:24px;text-align:center}#newTo a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600}
+#lvlRow{grid-column:1/-1;margin:0;text-align:center}#lvlRow .linkbtn{min-height:44px;font-size:16px}#knowBox{scroll-margin-top:80px}#knowBox .lvlup{display:block}#knowBox .lvlup .linkbtn{min-height:44px}#newTo{grid-column:1/-1;margin:0;font-size:16px;line-height:24px;text-align:center}#newTo a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1.5px solid var(--accent);border-radius:12px;color:var(--accent);font-weight:600;text-decoration:none}@media(min-width:641px){#newTo a{display:inline-flex}}@media(hover:hover){#newTo a:hover{background:var(--a2)}}
 #planCert{margin:8px 0 16px}#planCost{margin:0 0 16px;color:var(--soft)}
 /* reading text: one body size, one small size for notes, one line height each; use class "prose" on a panel */
 .prose{--pg:12px;font-size:var(--f0);line-height:var(--h0);text-align:left}
@@ -957,7 +959,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
   <div class="hero"><div class="wrap">
     <div class="htext">
     <h1>Che cosa ti conviene imparare adesso nel tuo ruolo?</h1>
-    <p class="lead">Un piano gratuito per lavorare in Italia con modelli 3D di edifici ricchi di dati (BIM). Alcuni corsi sono a pagamento.</p>
+    <p class="lead">Per architettura, ingegneria e costruzioni: un piano gratuito per lavorare in Italia con edifici 3D ricchi di dati (BIM). Alcuni corsi si pagano.</p>
     </div>
     <form class="pick three" id="pick" onsubmit="return false">
           <label id="roleW"><span id="l-role">Ruolo</span>
@@ -995,8 +997,8 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
           <p class="small" id="startErr" role="alert" hidden></p>
           <p class="go"><a class="btn" href="#plan">Vedi il mio piano</a></p>
           <p class="small" id="savedLine" hidden></p>
-          <p id="newTo"><a href="cos-e-il-bim/"><span>Nuovo nel BIM? Inizia qui <span aria-hidden="true">→</span></span></a></p>
           <p id="lvlRow"><button type="button" class="linkbtn" id="lvlCheck">Livello incerto? Verificalo in un minuto</button></p>
+          <p id="newTo"><a href="cos-e-il-bim/"><span>Nuovo nel BIM? Inizia qui <span aria-hidden="true">→</span></span></a></p>
           <noscript><p class="full small" style="margin:0">The plans need JavaScript. The guides linked in the footer work without it. · I piani hanno bisogno di JavaScript. Le guide in fondo alla pagina funzionano anche senza.</p></noscript>
           <div class="small certreq" id="certNote" hidden></div>
           <p class="small muted" id="dmNote" hidden></p>
@@ -1259,7 +1261,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
 <dialog id="knowDlg" aria-labelledby="knowT"></dialog>
 <dialog id="courseDlg" aria-labelledby="courseT"></dialog>
 <script src="../motion.js?v=2026-12-30c"></script>
-<script src="../app.js?v=2027-01-01x"></script>
+<script src="../app.js?v=2027-01-01z"></script>
 <script src="../game.js?v=2027-01-01b"></script>
 </body>
 </html>
