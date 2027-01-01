@@ -1928,6 +1928,24 @@
  ],
  "changes": [
   {
+   "date": "2027-01-01",
+   "topic": "buildingSMART Foundation exam",
+   "kind": "Correction",
+   "text": "The site suggested that the buildingSMART Foundation exam can be taken without a course. That was wrong: an approved course is required before the exam. The €200 plus VAT is the price of the exam when it is not bought with the course. Each certification exam in the course list now says what you need first, or that it is not verified.",
+   "effect": "Texts on certificates, no scores",
+   "topics": [
+    "iso19650",
+    "ifc43",
+    "uni11337"
+   ],
+   "it": {
+    "src": "b5cd80515b85",
+    "topic": "Esame buildingSMART Foundation",
+    "text": "Il sito faceva pensare che l’esame buildingSMART Foundation si potesse fare senza un corso. Era sbagliato: prima dell’esame è obbligatorio un corso approvato. I 200 € più IVA sono il prezzo dell’esame quando non si acquista con il corso. Ogni esame di certificazione nell’elenco dei corsi ora dice che cosa serve prima, oppure che non è verificato.",
+    "effect": "Testi sulle certificazioni, nessun punteggio"
+   }
+  },
+  {
    "date": "2026-12-30",
    "topic": "Clearer main courses",
    "kind": "Correction",
@@ -2559,15 +2577,15 @@
    "date": "2026-12-26",
    "topic": "CDE manager, exam fee and CV lines",
    "kind": "Correction",
-   "text": "The quality step of the CDE manager now starts with a course on files, versions and reviews, not on checking models. The buildingSMART Foundation exam in Italy costs from €125 plus VAT with a recognised course and €200 plus VAT alone: the certificate page gave €125 without VAT. CV lines about real projects no longer say “practice project”.",
+   "text": "The quality step of the CDE manager now starts with a course on files, versions and reviews, not on checking models. The buildingSMART Foundation exam in Italy costs from €125 plus VAT if bought with the required course, otherwise €200 plus VAT: the certificate page gave €125 without VAT. CV lines about real projects no longer say “practice project”.",
    "effect": "Course, fee and texts, no scores",
    "topics": [
     "qaqc"
    ],
    "it": {
-    "src": "2f689cb4188d",
+    "src": "042b6cf2d0f0",
     "topic": "CDE manager, costo di un esame e righe per il CV",
-    "text": "Il passo sulla qualità del CDE manager ora inizia con un corso su file, versioni e revisioni, non sul controllo dei modelli. L’esame buildingSMART Foundation in Italia costa da 125 € più IVA con un corso riconosciuto e 200 € più IVA da solo: la pagina sulle certificazioni indicava 125 € senza IVA. Le righe per il CV su progetti reali non dicono più “progetto di esercitazione”.",
+    "text": "Il passo sulla qualità del CDE manager ora inizia con un corso su file, versioni e revisioni, non sul controllo dei modelli. L’esame buildingSMART Foundation in Italia costa da 125 € più IVA se acquistato con il corso obbligatorio, altrimenti 200 € più IVA: la pagina sulle certificazioni indicava 125 € senza IVA. Le righe per il CV su progetti reali non dicono più “progetto di esercitazione”.",
     "effect": "Corso, costo e testi, nessun punteggio"
    }
   },
@@ -3851,17 +3869,17 @@
    "name": "buildingSMART Professional Certification – Foundation",
    "provider": "buildingSMART International",
    "url": "https://education.buildingsmart.org/foundation/",
-   "cost": "From €125 + VAT with a recognised course, €200 + VAT for the exam alone (IBIMI, Italy)",
+   "cost": "Exam from €125 + VAT if bought with the course, otherwise €200 + VAT; the course is extra (IBIMI, Italy)",
    "lang": "EN",
-   "notes": "5 modules: BIM basics, ISO 19650, openBIM and IFC. Training and exam through registered training providers. The step after Entry level. Exam fees read on the page of IBIMI, the Italian chapter; other countries differ.",
-   "checked": "2026-12-26",
+   "notes": "Before the exam: an approved course from a registered training provider is required. 5 modules: BIM basics, ISO 19650, openBIM and IFC. The step after Entry level. Exam fees read on the page of IBIMI, the Italian chapter; other countries differ.",
+   "checked": "2027-01-01",
    "rating": null,
    "ratingCount": null,
    "kind": "certification",
    "it": {
-    "cost": "Da 125 € + IVA con un corso riconosciuto, 200 € + IVA per il solo esame (IBIMI, Italia)",
-    "src": "ed1484618901",
-    "notes": "5 moduli: basi del BIM, ISO 19650, openBIM e IFC. Formazione ed esame presso enti di formazione registrati. È il passo dopo l’Entry Level. Costi dell’esame letti sulla pagina di IBIMI, il capitolo italiano; in altri Paesi sono diversi."
+    "cost": "Esame da 125 € + IVA se acquistato con il corso, altrimenti 200 € + IVA; il corso è a parte (IBIMI, Italia)",
+    "src": "43f019d39664",
+    "notes": "Prima dell’esame: è obbligatorio un corso approvato, presso un ente di formazione registrato. 5 moduli: basi del BIM, ISO 19650, openBIM e IFC. È il passo dopo l’Entry Level. Costi dell’esame letti sulla pagina di IBIMI, il capitolo italiano; in altri Paesi sono diversi."
    }
   },
   {
@@ -3874,14 +3892,14 @@
    "url": "https://education.buildingsmart.org/openbim-practitioner/",
    "cost": "Exam fee (amount not published on the official page)",
    "lang": "EN",
-   "notes": "For experienced people: requires Foundation, a 24 h approved course and 2 years of openBIM experience. 2 h exam.",
+   "notes": "For experienced people. Before the exam: Foundation, a 24 h approved course and 2 years of openBIM experience. 2 h exam.",
    "checked": "2026-12-22",
    "rating": null,
    "ratingCount": null,
    "kind": "certification",
    "it": {
-    "src": "990b1252999b",
-    "notes": "Per persone esperte: richiede la Foundation, un corso approvato di 24 h e 2 anni di esperienza openBIM. Esame di 2 h."
+    "src": "fade7bcc9994",
+    "notes": "Per persone esperte. Prima dell’esame: la Foundation, un corso approvato di 24 h e 2 anni di esperienza openBIM. Esame di 2 h."
    }
   },
   {
@@ -4409,10 +4427,10 @@
    "rating": null,
    "ratingCount": null,
    "kind": "certification",
-   "notes": "Two written tests and an individual interview, remote or in Limena (PD). Certification valid 5 years.",
+   "notes": "Before the exam: requirements not verified for this body, ask before you pay. Two written tests and an individual interview, remote or in Limena (PD). Certification valid 5 years.",
    "it": {
-    "src": "c2b098f36d2b",
-    "notes": "Due prove scritte e un colloquio individuale, da remoto o a Limena (PD). La certificazione vale 5 anni."
+    "src": "f4447eb1ecbe",
+    "notes": "Prima dell’esame: requisiti non verificati per questo ente, chiedili prima di pagare. Due prove scritte e un colloquio individuale, da remoto o a Limena (PD). La certificazione vale 5 anni."
    }
   },
   {
@@ -4426,14 +4444,14 @@
    "lang": "IT",
    "level": "Professional (access requirements for each role)",
    "length": "not stated",
-   "notes": "Accredited by Accredia under ISO/IEC 17024 (accreditation no. 00064) for CDE Manager, BIM Manager, BIM Coordinator and BIM Specialist to UNI 11337-7:2018 and UNI/PdR 78:2020 (Accredia database, checked 22 Dec 2026). Exam: written test, practical test and oral test. BIM Specialist: choose architecture, structure, MEP or infrastructure. Valid 5 years, with a yearly check of maintenance documents and an oral exam at renewal.",
+   "notes": "Accredited by Accredia under ISO/IEC 17024 (accreditation no. 00064) for CDE Manager, BIM Manager, BIM Coordinator and BIM Specialist to UNI 11337-7:2018 and UNI/PdR 78:2020 (Accredia database, checked 22 Dec 2026). Before the exam: BIM Specialist 6 months of technical work and 3 months of BIM work; Coordinator and CDE Manager 3 years and 1 year; Manager 5 years and 1 year (ICMQ rules, April 2026). Exam: written test, practical test and oral test. BIM Specialist: choose architecture, structure, MEP or infrastructure. Valid 5 years, with a yearly check of maintenance documents and an oral exam at renewal.",
    "checked": "2026-12-22",
    "rating": null,
    "ratingCount": null,
    "kind": "certification",
    "it": {
-    "src": "cef436e88115",
-    "notes": "Accreditato da Accredia secondo la ISO/IEC 17024 (accreditamento n. 00064) per CDE Manager, BIM Manager, BIM Coordinator e BIM Specialist secondo UNI 11337-7:2018 e UNI/PdR 78:2020 (banca dati Accredia, controllata il 22 dic 2026). Esame: prova scritta, prova pratica e prova orale. BIM Specialist: si sceglie architettura, strutture, impianti (MEP) o infrastrutture. Vale 5 anni, con una verifica annuale dei documenti di mantenimento e un esame orale al rinnovo."
+    "src": "add25ab386a0",
+    "notes": "Accreditato da Accredia secondo la ISO/IEC 17024 (accreditamento n. 00064) per CDE Manager, BIM Manager, BIM Coordinator e BIM Specialist secondo UNI 11337-7:2018 e UNI/PdR 78:2020 (banca dati Accredia, controllata il 22 dic 2026). Prima dell’esame: BIM Specialist 6 mesi di lavoro tecnico e 3 mesi di lavoro BIM; Coordinator e CDE Manager 3 anni e 1 anno; Manager 5 anni e 1 anno (regole ICMQ, aprile 2026). Esame: prova scritta, prova pratica e prova orale. BIM Specialist: si sceglie architettura, strutture, impianti (MEP) o infrastrutture. Vale 5 anni, con una verifica annuale dei documenti di mantenimento e un esame orale al rinnovo."
    }
   },
   {
