@@ -46,6 +46,13 @@ def hvacread():
     p=sheet((0,0,0),4.8,3.5);p.frame(.14,.14,4.52,3.22,.04,"f_grey");p.frame(.45,.45,3.9,2.6,.07,"f_grey");p.path([(1.9,.45),(1.9,1.1)],.06,"f_grey");p.path([(3.1,3.05),(3.1,2.4)],.06,"f_grey");route(p,.75,1.72)
     for x,y,t in((.95,1.72,"1"),(2.3,.35,"2"),(3.95,2.3,"3")):tag(p.P(x,y),t,.3,"f_navy")
 @s
+def mepread():                                              # the drawing of any other system: one thin line with its branches, and the legend
+    p=sheet((0,0,0),4.8,3.5);p.frame(.14,.14,4.52,3.22,.04,"f_grey");p.frame(.45,.45,2.8,2.6,.07,"f_grey");p.path([(1.5,.45),(1.5,1.0)],.06,"f_grey");p.path([(2.3,3.05),(2.3,2.45)],.06,"f_grey")
+    p.path([(.45,1.72),(3.0,1.72)],.1,"f_orange")
+    for x,y in((.95,2.6),(1.75,.9),(2.65,2.6)):p.path([(x,1.72),(x,y)],.08,"f_orange");p.disc(x,y,.17,"f_orange");p.disc(x,y,.09,"f_white")
+    for i in range(4):p.disc(3.62,2.75-i*.5,.1,"f_orange" if i<2 else "f_navy");p.rect(3.85,2.69-i*.5,.62 if i%2 else .5,.12,"f_lg")
+    for x,y,t in((.8,1.72,"1"),(1.75,1.3,"2"),(3.62,2.75,"3")):tag(p.P(x,y),t,.28,"f_navy")
+@s
 def mepdocs():
     o=at(-2.1);x=o.x-1.3;duct(x,x+2.5,o.y,.9,.8,.6,"blue")
     for a in(.7,1.8):bx((x+a-.2,o.y-1.1,.75),(.4,.75,.3),"blue",.01)
