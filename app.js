@@ -2362,7 +2362,7 @@ function renderPlan(list, st, saved){
   $('#sumTitle').innerHTML = isExample() ? `<b>${tr('This is only an example.','Questo è solo un esempio.')}</b> <a href="#start">${tr('Choose your role','Scegli il tuo ruolo')}</a>` : '';
   const total = monthsL(len.reduce((a, b) => a + b, 0)), uses = id => USES[id] || '';
   $('#roadBar').hidden = !ids.length;
-  $('#roadBar').innerHTML = `<p><b>${tr(`${ids.length} skills · ${total}`, `${ids.length} competenze · ${total}`)}</b><span class="sr">, ${esc(tr(`${nDone} done`, `${nDone} fatte`))}</span></p><div class="pbar" aria-hidden="true">${ids.map(id => `<i${isDone(id) ? ' class="d"' : ''}></i>`).join('')}</div><p class="rsum" id="roadSum"></p>`;
+  $('#roadBar').innerHTML = `<p><b>${tr(`${ids.length} skills · ${total}`, `${ids.length} competenze · ${total}`)}</b><span class="sr">, ${esc(tr(`${nDone} done`, `${nDone} fatte`))}</span></p><p class="rsum" id="roadSum"></p>`;
   // "Do this now": the first skill without a tick, its picture, its course and one button
   pickCtx = next ? {sc, st, ids, next, isDone, saved} : null;
   $('#roadNext').innerHTML = !ids.length ? `<p>${tr('No more skills for this role. Reset the skills you marked as known to see the full plan.','Non ci sono altre competenze per questo ruolo. Azzera le competenze segnate come note per vedere il piano completo.')}</p>`

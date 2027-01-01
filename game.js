@@ -422,7 +422,7 @@
           if (!r.isIntersecting) { ready = true; run++; at = 0; walk(); return; }
           if (!ready || r.intersectionRatio < .9) return;
           ready = false; const me = ++run; let t0 = 0;
-          const go = t => { if (me !== run) return; t0 = t0 || t; const k = Math.max(0, Math.min(1, (t - t0 - 300)/3000)); at = k < .12 ? k*k/.2112 : k > .88 ? 1 - (1 - k)*(1 - k)/.2112 : (k - .06)/.88; walk(); if (k < 1) requestAnimationFrame(go); };
+          const go = t => { if (me !== run) return; t0 = t0 || t; const k = Math.max(0, Math.min(1, (t - t0 - 300)/(innerWidth > 1000 ? 4200 : 3000))); at = k < .12 ? k*k/.2112 : k > .88 ? 1 - (1 - k)*(1 - k)/.2112 : (k - .06)/.88; walk(); if (k < 1) requestAnimationFrame(go); };
           requestAnimationFrame(go); }, {threshold: [0, .9]}).observe(c.parentNode);
       }
       addEventListener('resize', walk);
