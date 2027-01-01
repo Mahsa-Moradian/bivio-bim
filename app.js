@@ -2717,8 +2717,10 @@ if ('ResizeObserver' in window) new ResizeObserver(() => { if ($('#heroPic.still
 // "Read my story" on the first page goes to the text in About
 document.addEventListener('click', e => { if (!e.target.closest('#byLine a')) return; setTimeout(() => { const h = $('#v-about .story h3'); h.scrollIntoView({block: 'start'}); h.focus({preventScroll: true}); }, 60); });
 // a small answer to a tap, drawn by the style sheet: the icon that was tapped
-document.querySelectorAll('#topics .li path').forEach(p => p.setAttribute('pathLength', 1));
-document.addEventListener('click', e => { const b = e.target.closest('#topics button'), i = b && b.querySelector('.li'); if (!i) return; i.classList.remove('draw'); void i.getBoundingClientRect(); i.classList.add('draw'); i.addEventListener('animationend', () => i.classList.remove('draw'), {once: true}); });
+const drawIcon = i => { i.querySelectorAll('path').forEach(p => p.setAttribute('pathLength', 1)); i.classList.remove('draw'); void i.getBoundingClientRect(); i.classList.add('draw'); i.addEventListener('animationend', () => i.classList.remove('draw'), {once: true}); };
+document.addEventListener('click', e => { const b = e.target.closest('#topics button'), i = b && b.querySelector('.li'); if (i) drawIcon(i); });
+// topicsHint: once, when the three come into view, one after the other, so that visitors see they can be opened
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver((es, o) => { if (!es.some(e => e.isIntersecting)) return; o.disconnect(); document.querySelectorAll('#topics .row .li').forEach((i, k) => setTimeout(() => drawIcon(i), 300 + 220*k)); }, {threshold: .8}).observe($('#topics'));
 // Certificates, Courses, Software and tools on the first page: one of the three is open at a time
 document.addEventListener('click', e => {
   const b = e.target.closest('#topics [data-t],#topics [data-o],#topics [data-kd]'); if (!b) return;
