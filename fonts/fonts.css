@@ -1,8 +1,8 @@
 /* The font is served from this site (no request to Google).
    Source Sans 3, SIL Open Font License 1.1 (OFL-SourceSans3.txt), latin file of @fontsource, not changed ("Source" is a reserved name: never edit this file). */
 @font-face{font-family:'Source Sans 3';font-style:normal;font-display:swap;font-weight:200 900;src:url(source-sans-3-latin-variable.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-/* Site colours for all pages (home and guides), light theme only: white page, navy text and buttons, one line colour; --a2, the light blue, is for small things you can tap and for thin bars. "html:root" is stronger than the older ":root" colours inside the pages. */
-html:root{color-scheme:only light;--bg:#ffffff;--panel:#ffffff;--ink:#0b1f2a;--soft:#43566a;--line:#c9d6e6;--a2:#e9f0fa;--accent:#1a56a8;--now:#1a56a8;--later:#2f4358;--onIgnore:#0b1f2a;--on:#ffffff}
+/* Site colours for all pages (home and guides), light theme only. One balance everywhere (Mahsa, 2 Jan 2027: not a blue site, not a dark one): white page, neutral greys for fills (--a2) and lines, navy for text, headings, buttons and icons (--accent). Blue (--link) has three jobs only: a text link, what is chosen or done (tick, dot, tab value), and data (chart bars). --now and --later are data colours of the radar. "html:root" is stronger than the older ":root" colours inside the pages. */
+html:root{color-scheme:only light;--bg:#ffffff;--panel:#ffffff;--ink:#0b1f2a;--soft:#4b5760;--line:#d4d9dd;--a2:#f1f3f4;--accent:#0b1f2a;--link:#1a56a8;--now:#1a56a8;--later:#2f4358;--onIgnore:#0b1f2a;--on:#ffffff}
 html .cchip.paid{border-color:#8fb0dc}
 /* One motion for the whole site: --tap for a tap, a choice, a tick, a tab or a view; --open for what opens and closes; one ease. motion.js reads the same values. Zero with "reduce motion". The game, the 3D panel and /model/ keep their own times. */
 html:root{--tap:180ms;--open:240ms;--ease:cubic-bezier(.25,.1,.25,1)}
@@ -15,3 +15,5 @@ summary::before,summary::after,summary .chev,summary svg.dn,.ptool .pf2 button::
 :where(.brand,.lang a,.btn,.btn2,button:not(.dd,#pmDlg *)):active{opacity:.75}
 /* what opens and closes: no flash on a tap, an ink ring for the keyboard */
 html body summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+/* blue: text links, and what is chosen or done */
+html a{color:var(--link)}html .linkbtn{color:var(--link)}html input:is([type=checkbox],[type=radio]){accent-color:var(--link)}

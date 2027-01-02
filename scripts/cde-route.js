@@ -17,7 +17,7 @@ const CSS = `<style>
 .fp .k{position:relative}.fp .k p{margin:0;font-size:16px;line-height:20px;font-weight:600}.fp .k p span{display:block;text-wrap:balance}.fp .bd{position:absolute;width:40px;height:40px;border-radius:50%;background:var(--accent)}.fp .bd svg{display:block;width:40px;height:40px}
 .fp .ar{position:absolute;color:var(--ink)}.fp .ar::before,.fp .ar::after{content:"";position:absolute;background:currentColor}
 .fp .back{font-size:16px;line-height:20px;font-weight:600}.fp .back svg{display:block;fill:var(--line);stroke:none}.fp .back span{text-wrap:balance}
-.fp .arc{display:flex;align-items:center;gap:16px;background:#f4f6f9;border-radius:12px;padding:16px 24px;margin:24px 0 8px;color:var(--soft);font-size:16px;line-height:22px}.fp .arc svg{flex:none;width:40px;height:40px}.fp .arc svg *{stroke:var(--soft)}.fp .arc b{color:var(--ink);font-size:19px;margin-right:12px}
+.fp .arc{display:flex;align-items:center;gap:16px;background:#f5f6f6;border-radius:12px;padding:16px 24px;margin:24px 0 8px;color:var(--soft);font-size:16px;line-height:22px}.fp .arc svg{flex:none;width:40px;height:40px}.fp .arc svg *{stroke:var(--soft)}.fp .arc b{color:var(--ink);font-size:19px;margin-right:12px}
 .fp .more>summary{min-height:48px;display:flex;align-items:center;color:var(--accent)}.fp .more>summary::before{flex:none;margin-bottom:0}.fp .more h4{margin:24px 0 8px;font-size:19px;line-height:24px}.fp .more p{margin:8px 0}.fp summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
 @media(min-width:861px){
 .fp .flow{grid-template-columns:minmax(0,1fr) 114px minmax(0,1fr) 114px minmax(0,1fr)}
