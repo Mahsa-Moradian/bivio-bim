@@ -100,8 +100,8 @@ const VIDEOS = [
 
 const CSS = `
 .rows{display:grid;gap:8px;margin-top:16px}.rows details{border:1px solid var(--line);border-radius:12px;padding:0 16px}.rows summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:8px;min-height:44px;padding:8px 0}.rows summary::before{margin:0 4px 0 0}.rows summary .w{grid-column:2;font-size:15px;font-weight:400;color:var(--soft)}.rows summary .kind{grid-column:3;grid-row:1/3;font-weight:400}.rows details p{margin:0 0 8px;font-size:15px}.rows .src{margin:0 0 8px;padding:0;list-style:none}.rows .src a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
-.shot{margin:12px 0 0}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.shot figcaption{margin-top:6px}.vids{font-size:17px;margin:18px 0 4px}
-.kind{display:inline-block;font-size:13px;padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
+.shot{margin:12px 0 0}.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.shot figcaption{margin-top:6px}.vids{font-size:var(--s17);margin:18px 0 4px}
+.kind{display:inline-block;font-size:var(--s13);padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
 ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
 .go{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:700px){.rows summary{grid-template-columns:auto minmax(0,1fr)}.rows summary .kind{grid-column:2;grid-row:auto;justify-self:start;margin-top:4px}

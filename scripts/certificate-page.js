@@ -20,9 +20,9 @@ const S = {
   riz: ['Chiara Rizzarda, 18 November 2026: opinion on the draft of the new UNI 11337-7', 'https://www.shelidon.it/new-uni-11337-7/', 'Chiara Rizzarda, 18 novembre 2026: opinione sulla bozza della nuova UNI 11337-7']
 };
 const CSS = `
-.kind{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:600;color:var(--soft)}.kind.person{border-color:var(--accent);color:var(--accent)}.kind+br{display:none}
+.kind{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border:1px solid var(--line);border-radius:10px;font-size:var(--s13);font-weight:600;color:var(--soft)}.kind.person{border-color:var(--accent);color:var(--accent)}.kind+br{display:none}
 .q{border:0;padding:0;margin:14px 0 0}.q legend{font-weight:600;padding:0;margin-bottom:6px}.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin:6px 0;cursor:pointer}.q input{margin:5px 0 0;accent-color:var(--accent);flex:none}.q label:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
-#ans{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}#ans h3{font-size:20px;margin:0 0 6px}#ans p+h3{margin-top:18px}#ans p{margin:6px 0}
+#ans{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}#ans h3{font-size:var(--s20);margin:0 0 6px}#ans p+h3{margin-top:18px}#ans p{margin:6px 0}
 @media(max-width:700px){table.t thead{display:none}table.t,table.t tbody,table.t tr,table.t td{display:block}table.t tr{border-top:1px solid var(--line);padding:10px 0}table.t td{border:0;padding:3px 0}table.t td[data-h]::before{content:attr(data-h) ": ";font-weight:600}}`;
 
 function certificatePage({page, lang, l, jobs, fees, problems, shell, changed, esc}){

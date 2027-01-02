@@ -24,24 +24,24 @@
 <link rel="icon" href="../../icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preload" href="../../fonts/source-sans-3-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link href="../../fonts/fonts.css?v=2027-01-02a" rel="stylesheet">
+<link href="../../fonts/fonts.css?v=2027-01-02b" rel="stylesheet">
 <style>:root{color-scheme:only light;--bg:light-dark(#ffffff,#0b1f2a);--panel:light-dark(#ffffff,#17303f);--ink:light-dark(#0b1f2a,#ffffff);--soft:light-dark(#4a5663,#b4c3cf);--line:light-dark(#c9d6e6,#35536a);--accent:light-dark(#1a56a8,#7fb2f5);--a2:light-dark(#e9f0fa,#17303f);--now:light-dark(#1a56a8,#7fb2f5);--later:#2f4358;--watch:light-dark(#5f727a,#8aa3ad);--ignore:light-dark(#b8c6cc,#3d5966);--on:light-dark(#ffffff,#0b1f2a)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:var(--s17)/1.6 "Source Sans 3",system-ui,sans-serif}
 a{color:var(--accent)}h1,h2,h3{font-family:"Source Sans 3",sans-serif;font-weight:700;line-height:1.25}
 .top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg)}[id]{scroll-margin-top:70px}.wrap{max-width:900px;margin:0 auto;padding:12px 16px}.top .in{max-width:1200px;box-sizing:content-box;min-height:64px;margin:0 auto;padding:0 max(5vw,16px)}
 .top .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .brand{font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:10px}
-.brand img{width:28px;height:28px;border-radius:6px}.lang{display:flex;gap:4px;margin-left:auto}.lang a{display:flex;align-items:center;justify-content:center;min-width:36px;min-height:40px;padding:0 6px;font-size:17px;font-weight:500;color:var(--ink);text-decoration:none}.lang a[aria-current]{font-weight:600;box-shadow:inset 0 -3px 0 var(--ink)}.lang a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.brand img{width:28px;height:28px;border-radius:6px}.lang{display:flex;gap:4px;margin-left:auto}.lang a{display:flex;align-items:center;justify-content:center;min-width:36px;min-height:40px;padding:0 6px;font-size:var(--s17);font-weight:500;color:var(--ink);text-decoration:none}.lang a[aria-current]{font-weight:600;box-shadow:inset 0 -3px 0 var(--ink)}.lang a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .tabs{display:flex;gap:4px}.tabs a{display:flex;align-items:center;min-height:40px;padding:0 14px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}.tabs a[aria-current]{box-shadow:inset 0 -3px 0 var(--ink);font-weight:600}.tabs a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.tabs .sm{display:none}
 .backto{margin:6px 0 -14px}.backto a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}@media(hover:hover){.backto a:hover{text-decoration:underline}}
-@media(max-width:860px){.top{top:-46px}.brand{font-size:19px}.top .in{gap:0 12px;min-height:0;padding:6px max(5vw,16px);box-sizing:border-box}.wrap{padding-inline:max(5vw,16px)}.lang a{font-size:16px;min-height:34px}.tabs a{font-size:14px;min-height:38px;padding:0 11px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:860px){.top{top:-46px}.brand{font-size:var(--s19)}.top .in{gap:0 12px;min-height:0;padding:6px max(5vw,16px);box-sizing:border-box}.wrap{padding-inline:max(5vw,16px)}.lang a{font-size:16px;min-height:34px}.tabs a{font-size:14px;min-height:38px;padding:0 11px}.tabs{order:3;width:100%;justify-content:space-between}.tabs .lg{display:none}.tabs .sm{display:inline}}
 @media(max-width:380px){.tabs a{padding:0 7px;font-size:13px}}
-h1{font-size:42px;line-height:50px;font-weight:700;margin:32px 0 12px}@media(max-width:640px){h1{font-size:30px;line-height:36px}}.lead{font-size:19px;line-height:28px;max-width:36em;color:var(--soft);margin:0 0 20px}
+h1{font-size:42px;line-height:50px;font-weight:700;margin:32px 0 12px}@media(max-width:640px){h1{font-size:var(--s30);line-height:36px}}.lead{font-size:var(--s19);line-height:28px;max-width:36em;color:var(--soft);margin:0 0 20px}
 .card{background:var(--panel);border-radius:12px;border:1px solid var(--line);padding:24px 28px;margin:24px 0}@media(max-width:640px){.card{padding:18px 18px;margin:16px 0}}
-.card h2{font-size:24px;line-height:28px;margin:0 0 8px}.card p{margin:6px 0}
+.card h2{font-size:var(--s24);line-height:28px;margin:0 0 8px}.card p{margin:6px 0}
 .muted{color:var(--soft)}.small{font-size:15px}
 table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}
-.v{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;color:var(--on)}
+.v{display:inline-block;padding:2px 10px;border-radius:999px;font-size:var(--s13);font-weight:600;color:var(--on)}
 .v.now{background:var(--now)}.v.later{background:var(--later)}.v.watch{background:var(--watch)}.v.ignore{background:var(--ignore);color:var(--ink)}
 ul.facts,ul.courses,ul.src,ul.skills{padding-left:20px;margin:6px 0}ul.courses li,ul.src li,ul.skills li{margin:6px 0}
 ul.bars{list-style:none;margin:8px 0;padding:0;display:grid;gap:12px}ul.bars .r{display:flex;justify-content:space-between;gap:12px;font-size:15px}ul.bars .r b{white-space:nowrap}
@@ -49,9 +49,9 @@ ul.bars{list-style:none;margin:8px 0;padding:0;display:grid;gap:12px}ul.bars .r{
 summary{cursor:pointer;font-weight:600}summary{list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 2px 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}[open]:not(.shut)>summary::before{transform:rotate(45deg)}
 ul.courses .m{display:block;font-size:14px;color:var(--soft)}
 .cta{display:inline-block;background:var(--ink);color:var(--on);text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin:6px 0}
-.guides{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:17px}
+.guides{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:var(--s17)}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px}footer .wrap{font-size:16px;color:var(--soft)}footer a{color:var(--ink)}.skip{position:absolute;left:12px;top:-80px;z-index:100;padding:12px 18px;border-radius:0 0 12px 12px;background:var(--accent);color:var(--on);font-weight:600}.skip:focus{top:0}main:focus{outline:none}</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lavorare nel BIM senza modellare tutto il giorno: il consulente BIM","description":"Che cosa fa un consulente BIM in Italia, quali documenti scrive, come accompagna le piccole aziende, quale esperienza serve e come arrivarci.","inLanguage":"it","dateModified":"2026-12-30","url":"https://biviobim.com/it/consulente-bim/","author":{"@type":"Person","name":"Mahsa Moradian"},"publisher":{"@type":"Person","name":"Mahsa Moradian"},"isPartOf":{"@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lavorare nel BIM senza modellare tutto il giorno: il consulente BIM","description":"Che cosa fa un consulente BIM in Italia, quali documenti scrive, come accompagna le piccole aziende, quale esperienza serve e come arrivarci.","inLanguage":"it","dateModified":"2027-01-01","url":"https://biviobim.com/it/consulente-bim/","author":{"@type":"Person","name":"Mahsa Moradian"},"publisher":{"@type":"Person","name":"Mahsa Moradian"},"isPartOf":{"@type":"WebSite","name":"Bivio BIM","url":"https://biviobim.com/"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px}foot
 <style>
 ol.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:14px;counter-reset:s}ol.steps>li{counter-increment:s;padding-left:44px;position:relative}
 ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font-weight:600}
-.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:18px;margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0}.who .cta{font-size:15px;margin:0}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:var(--s18);margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0}.who .cta{font-size:15px;margin:0}
 @media(max-width:700px){.who{grid-template-columns:minmax(0,1fr)}table.t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table.t tr{display:block;border-top:1px solid var(--line);padding:10px 0}table.t td{display:block;border:0;padding:2px 0}table.t td:first-child{font-weight:600}table.t td+td::before{content:attr(data-h) ": ";font-weight:600}table.t td:first-child::before{content:attr(data-h) " ";font-weight:400;color:var(--soft)}}</style>
 <div class="card"><h2>Che cosa consegna un consulente</h2>
 <table class="t"><thead><tr><th>Il cliente deve…</th><th>Il consulente scrive o prepara</th></tr></thead><tbody>

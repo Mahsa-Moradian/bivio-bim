@@ -18,7 +18,7 @@ const S = {
   oice: ['OICE: 9th report on BIM tenders, figures for 2025', 'https://www.oice.it/file/621f9615e0a1856c7783300bd561ad46/10537632/', 'OICE: 9° rapporto sulle gare BIM, dati del 2025'],
   ogi: ['Ministry of Defence: oGI template for the same tender (Word)', 'https://www.difesa.it/assets/allegati/67570/04_6_template_ogibim.docx', 'Ministero della Difesa: modello di oGI per la stessa gara (Word)']
 };
-const CSS = `<style>table.t{margin:10px 0}@media(max-width:700px){table.t thead{display:none}table.t,table.t tbody,table.t tr,table.t td{display:block}table.t tr{border-top:1px solid var(--line);padding:10px 0}table.t td{border:0;padding:3px 0}table.t td[data-h]::before{content:attr(data-h) ": ";font-weight:600}}.card h3{font-size:17px;margin:16px 0 4px}</style>`;
+const CSS = `<style>table.t{margin:10px 0}@media(max-width:700px){table.t thead{display:none}table.t,table.t tbody,table.t tr,table.t td{display:block}table.t tr{border-top:1px solid var(--line);padding:10px 0}table.t td{border:0;padding:3px 0}table.t td[data-h]::before{content:attr(data-h) ": ";font-weight:600}}.card h3{font-size:var(--s17);margin:16px 0 4px}</style>`;
 
 function infodocsPage({page, lang, l, jobs, topics, problems, shell, changed, esc}){
   const hash = crypto.createHash('sha256').update(topics.infoplans.status.split(' In the site')[0]).digest('hex').slice(0, 12);

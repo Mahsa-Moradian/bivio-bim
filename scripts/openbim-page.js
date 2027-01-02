@@ -63,10 +63,10 @@ const VIDEOS = [
 ];
 
 const CSS = `
-.flow+p,.rows+p{margin-top:16px}.flow{list-style:none;margin:16px 0 8px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.flow li{border:1px solid var(--line);border-radius:12px;padding:16px;font-size:16px}.flow b{display:block;font-size:17px;margin-bottom:8px}.flow .k{display:block;color:var(--accent);font-weight:600;font-size:16px;margin-bottom:8px}
+.flow+p,.rows+p{margin-top:16px}.flow{list-style:none;margin:16px 0 8px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.flow li{border:1px solid var(--line);border-radius:12px;padding:16px;font-size:16px}.flow b{display:block;font-size:var(--s17);margin-bottom:8px}.flow .k{display:block;color:var(--accent);font-weight:600;font-size:16px;margin-bottom:8px}
 .rows{display:grid;gap:8px;margin-top:16px}.rows details{border:1px solid var(--line);border-radius:12px;padding:0 16px}.rows summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:8px;min-height:44px;padding:8px 0}.rows summary::before{margin:0 4px 0 0}.rows summary .w{grid-column:2;font-size:15px;font-weight:400;color:var(--soft)}.rows summary .kind{grid-column:3;grid-row:1/3;font-weight:400}.rows details p{margin:0 0 8px;font-size:15px}.rows .go{display:inline-flex;align-items:center;min-height:44px}
-.kind{display:inline-block;font-size:13px;padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
-.vids{font-size:17px;margin:18px 0 4px}ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
+.kind{display:inline-block;font-size:var(--s13);padding:1px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
+.vids{font-size:var(--s17);margin:18px 0 4px}ol.steps{padding-left:22px;margin:8px 0}ol.steps li{margin:8px 0}
 @media(max-width:700px){.flow{grid-template-columns:1fr;gap:8px}.rows summary{grid-template-columns:auto minmax(0,1fr)}.rows summary .kind{grid-column:2;grid-row:auto;justify-self:start;margin-top:4px}
 .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.stack tr{display:block;border-top:1px solid var(--line);padding:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:600}}`;
 

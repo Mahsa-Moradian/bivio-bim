@@ -24,7 +24,7 @@ const S = {
 const CSS = `
 ol.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:14px;counter-reset:s}ol.steps>li{counter-increment:s;padding-left:44px;position:relative}
 ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font-weight:600}
-.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:18px;margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0}.who .cta{font-size:15px;margin:0}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.who>div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column}.who h3{font-size:var(--s18);margin:0 0 6px}.who p{margin:0 0 10px;font-size:15px}.who .go{margin:auto 0 0}.who .cta{font-size:15px;margin:0}
 @media(max-width:700px){.who{grid-template-columns:minmax(0,1fr)}table.t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table.t tr{display:block;border-top:1px solid var(--line);padding:10px 0}table.t td{display:block;border:0;padding:2px 0}table.t td:first-child{font-weight:600}table.t td+td::before{content:attr(data-h) ": ";font-weight:600}table.t td:first-child::before{content:attr(data-h) " ";font-weight:400;color:var(--soft)}}`;
 
 function consultingPage({page, lang, l, jobs, topics, problems, shell, changed, esc}){
