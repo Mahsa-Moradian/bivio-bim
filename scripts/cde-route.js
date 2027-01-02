@@ -10,15 +10,15 @@ const SRC = {
   dis: 'https://www.iso.org/standard/89703.html'
 };
 const CSS = `<style>
-.fp{margin:16px 0 32px}.fp>h3{font-size:19px;line-height:26px;margin:0 0 20px}
+.fp{margin:16px 0 32px}.fp>h3{font-size:var(--s19);line-height:26px;margin:0 0 20px}
 .fp .flow{list-style:none;margin:0;padding:0;display:grid;position:relative}
-.fp .c{background:var(--a2);border-radius:12px}.fp .c svg{display:block;width:88px;height:88px}.fp .c h4{font-size:24px;line-height:28px;margin:0}.fp .c p{margin:0;font-size:16px;line-height:22px;text-wrap:balance}
+.fp .c{background:var(--a2);border-radius:12px}.fp .c svg{display:block;width:88px;height:88px}.fp .c h4{font-size:var(--s24);line-height:28px;margin:0}.fp .c p{margin:0;font-size:16px;line-height:22px;text-wrap:balance}
 .fp svg .p{fill:#fff;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.fp svg .l{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.fp svg .b{fill:var(--accent)}.fp svg .w{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.fp svg .g{fill:none;stroke:#8fb0dc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .fp .k{position:relative}.fp .k p{margin:0;font-size:16px;line-height:20px;font-weight:600}.fp .k p span{display:block;text-wrap:balance}.fp .bd{position:absolute;width:40px;height:40px;border-radius:50%;background:var(--accent)}.fp .bd svg{display:block;width:40px;height:40px}
 .fp .ar{position:absolute;color:var(--ink)}.fp .ar::before,.fp .ar::after{content:"";position:absolute;background:currentColor}
 .fp .back{font-size:16px;line-height:20px;font-weight:600}.fp .back svg{display:block;fill:var(--line);stroke:none}.fp .back span{text-wrap:balance}
-.fp .arc{display:flex;align-items:center;gap:16px;background:#f5f6f6;border-radius:12px;padding:16px 24px;margin:24px 0 8px;color:var(--soft);font-size:16px;line-height:22px}.fp .arc svg{flex:none;width:40px;height:40px}.fp .arc svg *{stroke:var(--soft)}.fp .arc b{color:var(--ink);font-size:19px;margin-right:12px}
-.fp .more>summary{min-height:48px;display:flex;align-items:center;color:var(--accent)}.fp .more>summary::before{flex:none;margin-bottom:0}.fp .more h4{margin:24px 0 8px;font-size:19px;line-height:24px}.fp .more p{margin:8px 0}.fp summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.fp .arc{display:flex;align-items:center;gap:16px;background:#f5f6f6;border-radius:12px;padding:16px 24px;margin:24px 0 8px;color:var(--soft);font-size:16px;line-height:22px}.fp .arc svg{flex:none;width:40px;height:40px}.fp .arc svg *{stroke:var(--soft)}.fp .arc b{color:var(--ink);font-size:var(--s19);margin-right:12px}
+.fp .more>summary{min-height:48px;display:flex;align-items:center;color:var(--accent)}.fp .more>summary::before{flex:none;margin-bottom:0}.fp .more h4{margin:24px 0 8px;font-size:var(--s19);line-height:24px}.fp .more p{margin:8px 0}.fp summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
 @media(min-width:861px){
 .fp .flow{grid-template-columns:minmax(0,1fr) 114px minmax(0,1fr) 114px minmax(0,1fr)}
 .fp .c{padding:28px 6px 24px;text-align:center}.fp .c svg{margin:0 auto 16px}.fp .c h4{margin-bottom:8px}
@@ -27,7 +27,7 @@ const CSS = `<style>
 .fp .back{grid-column:1/-1;position:relative;height:88px}.fp .back .h{width:100%;height:88px}.fp .back .s{display:none}.fp .back span{position:absolute;left:14.500%;width:52%;top:48px;height:36px;display:grid;place-items:center}}
 @media(max-width:860px){
 .fp .flow{grid-template-columns:minmax(0,1fr) 18px;column-gap:22px}
-.fp .c,.fp .k{grid-column:1}.fp .c{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:12px;align-content:center;min-height:120px;padding:16px 12px}.fp .c svg{width:60px;height:60px;grid-row:1/3;align-self:center}.fp .c h4{font-size:22px;line-height:26px;align-self:end;margin-bottom:4px}
+.fp .c,.fp .k{grid-column:1}.fp .c{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:12px;align-content:center;min-height:120px;padding:16px 12px}.fp .c svg{width:60px;height:60px;grid-row:1/3;align-self:center}.fp .c h4{font-size:var(--s22);line-height:26px;align-self:end;margin-bottom:4px}
 .fp .k{min-height:112px;display:flex;align-items:center;padding-left:84px;box-sizing:border-box}.fp .k1 p{margin-top:-20px}.fp .k2{align-items:flex-start;min-height:164px;padding-top:28px;padding-bottom:88px}
 .fp .ar{left:29px;top:8px;bottom:8px;width:26px}.fp .ar::before{left:9px;top:0;bottom:18px;width:8px}.fp .ar::after{left:0;bottom:0;width:26px;height:20px;clip-path:polygon(0 0,100% 0,50% 100%)}.fp .bd{left:22px;top:26px}
 .fp .back{display:contents}.fp .back .h,.fp .tail{display:none}
