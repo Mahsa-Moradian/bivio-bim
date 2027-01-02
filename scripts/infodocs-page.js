@@ -15,6 +15,7 @@ const S = {
   tr6: ['UNI/TR 11337-6:2017, public preview', 'https://store.uni.com/api/ext/uni-api/version/preview/UNI1602357_EIT', 'UNI/TR 11337-6:2017, anteprima pubblica'],
   ukb: ['UK BIM Framework: guidance on ISO 19650-2', 'https://ukbimframework.org/wp-content/uploads/2020/02/ISO_19650_Guidance_Part_2_Processes_for_Project_Delivery_ThirdEdition.pdf', 'UK BIM Framework: guida alla ISO 19650-2'],
   ci: ['Ministry of Defence: capitolato informativo, Augusta naval base, June 2024', 'https://www.difesa.it/assets/allegati/67570/04_4_capitolato_informativo.pdf', 'Ministero della Difesa: capitolato informativo, base navale di Augusta, giugno 2024'],
+  oice: ['OICE: 9th report on BIM tenders, figures for 2025', 'https://www.oice.it/file/621f9615e0a1856c7783300bd561ad46/10537632/', 'OICE: 9° rapporto sulle gare BIM, dati del 2025'],
   ogi: ['Ministry of Defence: oGI template for the same tender (Word)', 'https://www.difesa.it/assets/allegati/67570/04_6_template_ogibim.docx', 'Ministero della Difesa: modello di oGI per la stessa gara (Word)']
 };
 const CSS = `<style>table.t{margin:10px 0}@media(max-width:700px){table.t thead{display:none}table.t,table.t tbody,table.t tr,table.t td{display:block}table.t tr{border-top:1px solid var(--line);padding:10px 0}table.t td{border:0;padding:3px 0}table.t td[data-h]::before{content:attr(data-h) ": ";font-weight:600}}.card h3{font-size:var(--s17);margin:16px 0 4px}</style>`;
@@ -38,7 +39,8 @@ ${table([tr('Document','Documento'), tr('Who writes it','Chi lo scrive'), tr('Wh
   [tr('2. Offerta di gestione informativa (oGI)<br>information management offer','2. Offerta di gestione informativa (oGI)'), tr('Each bidder','Ogni concorrente'), tr('With the offer','Insieme all’offerta'), tr('How would we meet those requests?','Come risponderemmo a queste richieste?'), 'Pre-appointment BEP'],
   [tr('3. Piano di gestione informativa (pGI)<br>information management plan','3. Piano di gestione informativa (pGI)'), tr('The winner','L’aggiudicatario'), tr('After signing the contract, before the work under it starts','Dopo la firma del contratto e prima della sua esecuzione'), tr('Who does what, with which tools, and by when?','Chi fa che cosa, con quali strumenti ed entro quando?'), 'BEP (BIM execution plan)']
 ])}
-<p class="small muted">${tr(`Who and when: ${src('law','Annex I.9, art. 1, c. 8–10')}. ISO names: ${src('uni','UNI’s guide to the series')}. They are the closest match, not identical documents.`,`Chi e quando: ${src('law','Allegato I.9, art. 1, c. 8–10')}. Nomi ISO: ${src('uni','guida di UNI alla serie')}. Sono i documenti più vicini, non identici.`)}</p></div>
+<p class="small muted">${tr(`Who and when: ${src('law','Annex I.9, art. 1, c. 8–10')}. ISO names: ${src('uni','UNI’s guide to the series')}. They are the closest match, not identical documents.`,`Chi e quando: ${src('law','Allegato I.9, art. 1, c. 8–10')}. Nomi ISO: ${src('uni','guida di UNI alla serie')}. Sono i documenti più vicini, non identici.`)}</p>
+<p>${tr(`<b>You will not always find one.</b> Of the 638 BIM tenders for engineering and architecture services in 2025, 34.3% included a capitolato informativo, up from 25.2% in 2024 (${src('oice','OICE')}).`,`<b>Non lo troverai sempre.</b> Delle 638 gare BIM per servizi di ingegneria e architettura del 2025, il 34,3% aveva un capitolato informativo, contro il 25,2% del 2024 (${src('oice','OICE')}).`)}</p></div>
 
 <div class="card"><h2>${tr('What goes inside','Che cosa contengono')}</h2>
 <h3>Capitolato informativo</h3>
