@@ -2881,7 +2881,7 @@ const GUIDE_ABOUT = {
   'cde-acdat': ['The shared place for project files, and for which roles it matters.', 'Il luogo condiviso per i file di progetto, e per quali ruoli conta.'],
   'bim-mandatory-italy': ['When the law asks for BIM in public works, and when it does not.', 'Quando la legge chiede il BIM nei lavori pubblici, e quando no.'],
   'capitolato-informativo': ['Three documents of a public project in BIM: who writes them, when, and a real example.', 'Tre documenti di un lavoro pubblico in BIM: chi li scrive, quando, e un esempio reale.'],
-  'bim-italy-foreigners': ['Words that mislead, Italian names for EIR and BEP, and questions to ask.', 'Parole che ingannano, nomi italiani di EIR e BEP, e domande da fare.'],
+  'bim-italy-foreigners': ['The Italian words you need at work, each with a short example.', 'Le parole italiane che servono al lavoro, ognuna con un breve esempio.'],
   'bim-coordinator-italy': ['Which skills a coordinator learns first, and which can wait.', 'Quali competenze un coordinator impara prima, e quali possono aspettare.'],
   'bim-consultant-italy': ['Working in BIM without modelling all day.', 'Lavorare nel BIM senza modellare tutto il giorno.'],
   'which-bim-certificate': ['Three questions, then the certificates side by side with their costs.', 'Tre domande, poi le certificazioni a confronto con i costi.'],
