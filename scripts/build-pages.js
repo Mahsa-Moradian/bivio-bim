@@ -14,6 +14,7 @@ const {certificatePage} = require('./certificate-page.js');
 const {infodocsPage} = require('./infodocs-page.js');
 const {aiTopicPage} = require('./ai-topic-page.js');
 const {openbimPage} = require('./openbim-page.js');
+const {foreignersPage} = require('./foreigners-page.js');
 const {taskPicture} = require('./task-pictures.js');
 const {questionCard} = require('./question-cards');
 
@@ -60,6 +61,7 @@ const PAGES = [
   {key:'art43', type:'topic', id:'art43', en:'bim-mandatory-italy', it:'it/obbligo-bim', short:{en:'BIM obligation in Italy', it:'Obbligo BIM'},
    h1:{en:'BIM obligation in Italian public works (art. 43): what to know', it:'Obbligo BIM negli appalti pubblici (art. 43): cosa sapere'}},
   {key:'infodocs', type:'infodocs', id:'infoplans', en:'capitolato-informativo', it:'it/capitolato-informativo', short:{en:'Capitolato informativo, oGI, pGI', it:'Capitolato informativo, oGI, pGI'}},
+  {key:'foreigners', type:'foreigners', en:'bim-italy-foreigners', it:'it/bim-italia-estero', short:{en:'BIM in Italy for foreigners', it:'BIM in Italia per chi viene dall’estero'}},
   {key:'coord', type:'role', role:'coord', en:'bim-coordinator-italy', it:'it/bim-coordinator', short:{en:'BIM coordinator in Italy', it:'BIM coordinator in Italia'}},
   {key:'consulting', type:'consulting', en:'bim-consultant-italy', it:'it/consulente-bim', short:{en:'BIM consultant in Italy', it:'Consulente BIM'}},
   {key:'cert', type:'cert', en:'which-bim-certificate', it:'it/quale-certificazione-bim', short:{en:'Which BIM certificate?', it:'Quale certificazione BIM?'}},
@@ -285,7 +287,7 @@ function jobsPage(page, lang){
   const list = a => `<ul class="bars">${a.map(x => row(x[lang], x.n, n)).join('')}</ul>`;
   const Y = J.years, stated = n - Y.none;
   const G = J.languages && J.languages.of >= 0.75 * n ? J.languages : null;   // no advert says that Italian is not needed: never write "English only"
-  const langs = G ? `<p>${l.tr(`${G.english} of ${G.of} adverts name English.${G.englishNoItalian ? ` ${G.englishNoItalian} of them ${G.englishNoItalian === 1 ? 'is' : 'are'} written in English, require${G.englishNoItalian === 1 ? 's' : ''} English and do${G.englishNoItalian === 1 ? 'es' : ''} not mention Italian. Before you apply to ${G.englishNoItalian === 1 ? 'it' : 'one of these'}, ask the employer if you also need Italian.` : ''}`,`${G.english} annunci su ${G.of} citano l’inglese.${G.englishNoItalian ? ` ${G.englishNoItalian} di questi ${G.englishNoItalian === 1 ? 'è scritto' : 'sono scritti'} in inglese, ${G.englishNoItalian === 1 ? 'richiede' : 'richiedono'} l’inglese e non ${G.englishNoItalian === 1 ? 'cita' : 'citano'} l’italiano. Prima di candidarti${G.englishNoItalian === 1 ? '' : ' a uno di questi'}, chiedi all’azienda se serve anche l’italiano.` : ''}`)}</p>` : '';
+  const langs = G ? `<p>${l.tr(`${G.english} of ${G.of} adverts name English.${G.englishNoItalian ? ` ${G.englishNoItalian} of them ${G.englishNoItalian === 1 ? 'is' : 'are'} written in English, require${G.englishNoItalian === 1 ? 's' : ''} English and do${G.englishNoItalian === 1 ? 'es' : ''} not mention Italian. Before you apply to ${G.englishNoItalian === 1 ? 'it' : 'one of these'}, ask the employer if you also need Italian.` : ''} <a href="../bim-italy-foreigners/">Words and rules for foreigners</a>`,`${G.english} annunci su ${G.of} citano l’inglese.${G.englishNoItalian ? ` ${G.englishNoItalian} di questi ${G.englishNoItalian === 1 ? 'è scritto' : 'sono scritti'} in inglese, ${G.englishNoItalian === 1 ? 'richiede' : 'richiedono'} l’inglese e non ${G.englishNoItalian === 1 ? 'cita' : 'citano'} l’italiano. Prima di candidarti${G.englishNoItalian === 1 ? '' : ' a uno di questi'}, chiedi all’azienda se serve anche l’italiano.` : ''} <a href="../bim-italia-estero/">Parole e regole per chi viene dall’estero</a>`)}</p>` : '';
   // “between 24 and 29 December 2026”: the month and the year are written once when they are the same
   const from = J.firstRead.slice(0, 7) === J.lastRead.slice(0, 7) ? String(+J.firstRead.slice(8)) : l.date(J.firstRead);
   const span = J.firstRead === J.lastRead ? l.tr(`on ${l.date(J.lastRead)}`, `il ${l.date(J.lastRead)}`) : l.tr(`between ${from} and ${l.date(J.lastRead)}`, `tra il ${from} e il ${l.date(J.lastRead)}`);
@@ -333,6 +335,9 @@ const aiPage = (page, lang) => aiTopicPage({page, lang, l: L(lang), shell, chang
 // openBIM, explained with one example
 const openPage = (page, lang) => openbimPage({page, lang, l: L(lang), jobs: JOBS, courses: data.courses, videos: data.videos, problems, shell, changed, esc});
 
+// words, rules and traps for people who come from another country
+const abroadPage = (page, lang) => foreignersPage({page, lang, l: L(lang), jobs: JOBS, problems, shell, changed, esc});
+
 // ---- consistency with app.js (Italian topic names) ----
 const appJs = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
 const m = /const TOPIC_IT = (\{[^\n]*?\});/.exec(appJs);
@@ -341,7 +346,7 @@ else if (JSON.stringify(JSON.parse(m[1])) !== JSON.stringify(IT.topicNames)) pro
 
 // ---- build ----
 const out = {};
-for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage, openbim: openPage, infodocs: docsPage})[p.type](p, lang);
+for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage, openbim: openPage, foreigners: abroadPage, infodocs: docsPage})[p.type](p, lang);
 // the review date is also in the HTML itself, for readers without JavaScript (search engines, AI tools); same text as reviewDates() in app.js
 const MON = {en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], it: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']};
 const shortDate = (d, lang) => { const [y, m, day] = d.split('-'); return `${+day} ${MON[lang][m - 1]} ${y}`; };
