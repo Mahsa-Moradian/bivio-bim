@@ -1434,13 +1434,15 @@ function evidenceBlock(t){
 }
 
 function renderList(list){
-  list = [...list].sort((a, b) => a.topic.localeCompare(b.topic, LANG));
-  $('#filterNote').textContent = tr(`${list.length} BIM skills for your role and around it, by topic. Tap one to read what it is and its sources.`,`${list.length} competenze BIM per il tuo ruolo e intorno, per tema. Toccane una per leggere che cos’è e le fonti.`);
+  // the skills of the plan first in each topic, in plan order, then the others by name
+  const no = t => radarPlan[t.id] || 99, mine = list.filter(t => radarPlan[t.id]).length;
+  list = [...list].sort((a, b) => no(a) - no(b) || a.topic.localeCompare(b.topic, LANG));
+  $('#filterNote').innerHTML = tr(`Look up a BIM skill here: what it is, and its sources. <b>You don’t need all ${list.length}.</b> The ${mine} of your plan are marked and come first. <a href="#plan/road">Open my plan</a>`,`Qui puoi cercare una competenza BIM: che cos’è e le sue fonti. <b>Non ti servono tutte e ${list.length}.</b> Le ${mine} del tuo piano sono segnate e vengono per prime. <a href="#plan/road">Apri il mio piano</a>`);
   const box = $('#list'), was = [...box.querySelectorAll('.skg')], isOpen = (g, i) => was.length ? was[i].open : !i;
   const VNOTE = {'Learn now': tr('One of the first steps of your plan.','È tra i primi passi del tuo piano.'), 'Learn later': tr('Useful for your role, but not yet.','Utile per il tuo ruolo, ma non ancora.'), Watch: tr('Don’t study it yet. Just know it exists.','Non studiarla ancora: basta sapere che esiste.'), Ignore: tr('Not needed for your role now.','Per il tuo ruolo ora non serve.'), Check: tr('Check the evidence before you decide.','Controlla le fonti prima di decidere.'), Known: tr('You marked it as known.','L’hai segnata come già nota.')};
   const row = t => `
     <details class="topic" id="t-${esc(t.id)}">
-      <summary><span class="tname">${esc(t.topic)}</span></summary>
+      <summary><span class="tname">${esc(t.topic)}</span>${radarPlan[t.id] ? `<span class="inplan">${tr('In your plan','Nel tuo piano')}</span>` : ''}</summary>
       <div class="tbody">
         <p class="tv"><span class="pill${t.v === 'Ignore' ? ' dark' : ''}" style="--c:${colorOf(t.v)}">${ic(VICON[t.v])}${esc(VL(t.v))}</span> <span class="small muted">${tr('for','per')} ${esc(RL(state().target))} · ${ic(CICON[t.cat] || 'info')} ${esc(CATL(t.cat))}</span>${VNOTE[t.v] ? `<br><span class="small">${VNOTE[t.v]}</span>` : ''}</p>
         <div><b>${tr('What it is:','Cos’è:')}</b> ${esc(defOf(t))}.</div>
@@ -1765,7 +1767,7 @@ function renderCourses(){
   phasesOf(order).forEach((p, i) => p.forEach(id => { plan[id] = {phase: i + 1, t: sc[id], n: order.indexOf(id) + 1}; }));
   const free = ctype === 'free', nAll = all.filter(ofType).length, byPlan = cfilter === 'plan', short = PHONE.matches && !cshow;
   const any = ctype === 'all', kindEn = any ? '' : free ? 'free ' : 'paid ', kindIt = any ? '' : free ? ' gratuiti' : ' a pagamento';
-  $('#cplanNote').textContent = byPlan ? tr(`For your plan (${RL(state().target)}): the main course for each skill, and one alternative.`,`Per il tuo piano (${RL(state().target)}): il corso principale per ogni competenza e un’alternativa.`) : tr(`All ${nAll} ${kindEn}courses, for every role; the skills of your plan come first.`,`Tutti i ${nAll} corsi${kindIt}, per ogni ruolo; prima le competenze del tuo piano.`);
+  $('#cplanNote').textContent = byPlan ? tr(`For your plan (${RL(state().target)}): for each skill the main course, then every other course and video I found.`,`Per il tuo piano (${RL(state().target)}): per ogni competenza il corso principale, poi tutti gli altri corsi e video che ho trovato.`) : tr(`All ${nAll} ${kindEn}courses, for every role; the skills of your plan come first.`,`Tutti i ${nAll} corsi${kindIt}, per ogni ruolo; prima le competenze del tuo piano.`);
   $('#signHelp').textContent = tr('If a course needs an account, sign in once and stay in the same browser.','Se un corso chiede un account, accedi una volta sola e resta nello stesso browser.');
   const platform = c => c.provider.replace(/\s*\(.*$/,'');
   const rate = c => c.rating == null && c.providerRating != null ? `${c.providerRating.toFixed(2)} (${c.providerRatingCount.toLocaleString(LANG === 'it' ? 'it-IT' : 'en-US')} ${tr('ratings','valutazioni')}) · ${tr('rating from the provider’s own site; not used for the order','valutazione dal sito del fornitore stesso; non usata per l’ordine')}` : c.rating == null ? tr('No rating on the page','Nessuna valutazione sulla pagina') : `${c.rating.toFixed(1)} (${c.ratingCount.toLocaleString(LANG === 'it' ? 'it-IT' : 'en-US')} ${tr('ratings','valutazioni')}) · ${esc(platform(c))}`;
@@ -1804,26 +1806,30 @@ function renderCourses(){
   const cardAt = new Map(); // course -> the step with its card
   if (byPlan) order.forEach((id, i) => { const c = !bestCourse(id, st) && watchedFor(id).length ? null : itemsFor(id)[0]; if (c && !cardAt.has(c)) cardAt.set(c, i + 1); });
   const partFor = (c, id) => c.parts && c.parts[id] ? ` ${tr('For this skill, do','Per questa competenza segui')} ${esc(tr(...c.parts[id]))}.` : '';
-  // beside the main course one other way, a free one first; every other course stands under All
-  const way = (b, x, url, len, more) => `<p class="csame vbeside">${ic('play')}<span><b>${b}</b> <a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(x.name || x.title)}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a> (${[esc(x.channel || srcName(x.provider)), esc(len || ''), LANG === 'it' && x.lang === 'EN' ? 'in inglese' : LANG !== 'it' && x.lang === 'IT' ? 'in Italian' : ''].filter(Boolean).join(', ')}).${more || ''}</span></p>`;
-  const altLine = (id, c) => {
-    const paid = costKind(c) === 'paid', freeL = paid ? tr('Free alternative:','Alternativa gratuita:') : tr('Alternative:','Alternativa:');
-    if (paid && id === 'strdocs' && extra(id, st)) return `<p class="csame vbeside">${ic('play')}<span>${extra(id, st).trim()}</span></p>`;
-    if (paid) for (const [key, en, it, only] of FREE_WAY[id] || []) { if (only && only !== LANG.toUpperCase()) continue;
-      const f = (DATA.courses || []).find(x => x.url.includes(key) && !ended(x)), v = !f && (DATA.videos || []).find(x => x.id === key); if (!f && !v || f === c || f && isWatched(f)) continue;
-      return way(freeL, f || v, f ? f.url : 'https://www.youtube.com/watch?v=' + v.id, f ? lengthL(f) : v.length, ` ${esc(cap(tr(en, it)))}.`); }
-    const v = freeVideo(id, c); if (v) return way(freeL, v, 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.id), v.length);
-    if (paid) return `<p class="csame vbeside none">${tr('I found no good free alternative yet.','Non ho ancora trovato una buona alternativa gratuita.')}</p>`;
-    const os = otherCourses(id, st).filter(x => !cardAt.has(x)), o = os.find(x => costKind(x) === 'free') || os[0]; return o ? way(tr('Alternative:','Alternativa:'), o, o.url, lengthL(o), costKind(o) === 'paid' ? tr(' Paid.',' A pagamento.') : '') : '';
+  // under the main course every other one for the skill, in short lines: courses, guides and YouTube videos, free and paid. A checked free way comes first, with what it covers
+  const moreList = (id, best) => {
+    const out = [], seen = new Set([best && best.url]), yt = v => 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.id);
+    const add = (x, video, note) => { const url = video ? yt(x) : x.url; if (seen.has(url)) return; seen.add(url);
+      const meta = [video ? 'YouTube' : srcName(x.provider), video ? x.channel : isGuide(x) ? tr('guide','guida') : '', video ? tr('Free','Gratuito') : costL(x) === tr('Not verified','Non verificato') ? tr('cost not verified','costo non verificato') : costL(x), courseLang(x), video ? [webinarL(x), x.length].filter(Boolean).join(', ') : lengthL(x)].filter(Boolean);
+      out.push({free: video || costKind(x) === 'free', html: `<li>${ic(video || isYT(x) ? 'play' : isGuide(x) ? 'info' : 'course')}<span><a href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(x.name || x.title)}<span class="sr">${tr(' (opens in a new tab)',' (si apre in una nuova scheda)')}</span></a><span class="m">${meta.map(y => /^[\d~]/.test(y) ? `<span class="nw">${esc(y)}</span>` : esc(y)).join(' · ')}</span>${note ? `<span class="m">${esc(note)}.</span>` : ''}</span></li>`}); };
+    for (const [key, en, it, only] of FREE_WAY[id] || []) { if (only && only !== LANG.toUpperCase()) continue;
+      const f = (DATA.courses || []).find(x => x.url.includes(key) && !ended(x)), v = !f && (DATA.videos || []).find(x => x.id === key); if (f ? !isWatched(f) : v) add(f || v, !f, cap(tr(en, it))); }
+    // courses about this skill first; those mainly about another one come last, and a general data course says so
+    const side = c => c.topics[0] !== id, its = itemsFor(id);
+    its.filter(c => !side(c)).concat(guidesFor(id).filter(c => !isWatched(c)), its.filter(side)).forEach(c => add(c, false, id === 'qaqc' && c.topics[0] === 'powerbi' ? tr('General data cleaning, not BIM models','Pulizia dei dati in generale, non modelli BIM') : id === 'mepparams' && /^(Parameters|Families) for (arch|elec)/.test(c.name) ? (/elec/.test(c.name) ? tr('The examples are electrical','Gli esempi sono di impianti elettrici') : tr('The examples are architectural','Gli esempi sono di architettura')) : ''));
+    (DATA.videos || []).filter(v => v.topics.includes(id) && discVideo(v)).forEach(v => add(v, true));
+    const gap = best && extra(id, st) && id === 'strdocs' ? `<p class="csame vbeside">${ic('play')}<span>${extra(id, st).trim()}</span></p>` : '';
+    return gap + (out.length ? `<h4 class="cmoreh">${tr('Other courses and videos for this skill','Altri corsi e video per questa competenza')} (${out.length})</h4><ul class="cmore">${out.map(x => x.html).join('')}</ul>` : '')
+      + (best && costKind(best) === 'paid' && !out.some(x => x.free) ? `<p class="csame vbeside none">${tr('I found no good free alternative yet.','Non ho ancora trovato una buona alternativa gratuita.')}</p>` : '');
   };
   const group = (id, n) => {
     const t = plan[id].t, first = bestCourse(id, st), items = itemsFor(id), none = !first && watchedFor(id).length > 0, best = none ? null : items[0], same = !none && best && cardAt.get(best) !== n && cardAt.get(best);
-    if (readSys(id, st)) return `<section class="cgroup line" data-skill="${esc(id)}" aria-labelledby="cg-${esc(id)}"><h3 id="cg-${esc(id)}">${esc(t.topic)}</h3><p class="csame">${tr('No good course found yet. The exercise is in <a href="#plan/road">your plan</a>.','Nessun buon corso trovato per ora. L’esercizio è nel <a href="#plan/road">tuo piano</a>.')}</p>${ytLine(id)}</section>`;
-    if (!best && !none) return `<section class="cgroup line" data-skill="${esc(id)}" aria-labelledby="cg-${esc(id)}"><h3 id="cg-${esc(id)}">${esc(t.topic)}</h3><p class="csame">${free ? tr('No free course found yet.','Nessun corso gratuito trovato per ora.') : any ? tr('No checked course yet.','Nessun corso verificato per ora.') : tr('No paid course listed.','Nessun corso a pagamento in elenco.')} ${first ? `${tr('Use','Usa')} ${startLink(first)} (${startMeta(first)}).` : `<a href="#skill/${esc(id)}">${tr('See the sources','Vedi le fonti')}</a>.`}</p>${watchedBox(id, t)}</section>`;
+    if (readSys(id, st)) return `<section class="cgroup line" data-skill="${esc(id)}" aria-labelledby="cg-${esc(id)}"><h3 id="cg-${esc(id)}">${esc(t.topic)}</h3><p class="csame">${tr('No good course found yet. The exercise is in <a href="#plan/road">your plan</a>.','Nessun buon corso trovato per ora. L’esercizio è nel <a href="#plan/road">tuo piano</a>.')}</p>${moreList(id, null)}${ytLine(id)}</section>`;
+    if (!best && !none) return `<section class="cgroup line" data-skill="${esc(id)}" aria-labelledby="cg-${esc(id)}"><h3 id="cg-${esc(id)}">${esc(t.topic)}</h3><p class="csame">${free ? tr('No free course found yet.','Nessun corso gratuito trovato per ora.') : any ? tr('No checked course yet.','Nessun corso verificato per ora.') : tr('No paid course listed.','Nessun corso a pagamento in elenco.')} ${first ? `${tr('Use','Usa')} ${startLink(first)} (${startMeta(first)}).` : `<a href="#skill/${esc(id)}">${tr('See the sources','Vedi le fonti')}</a>.`}</p>${moreList(id, null)}${watchedBox(id, t)}</section>`;
     const top = none ? `<p class="csame">${noMore(id)} ${tr('Make','Realizza')} ${esc(outputFor(t))}.</p>` : same ? `<p class="csame">${tr('Use this course from the list above:', 'Usa questo corso dell’elenco qui sopra:')} ${startLink(best)}.${partFor(best, id)}${best === first ? extra(id, st) : ''}</p>`
       : isGuide(best) ? `<p class="csame">${best === first && watchedFor(id).length ? `<span class="inplan">${ic('fit')}${tr('Next guide','Prossima guida')}</span><br>` : ''}${startLink(best)} (${startMeta(best)}).${guideLimit(best)}<br>${watchBtn(best)}</p>`
       : card(best, true);
-    return `<section class="cgroup${none || same ? ' line' : ''}" data-skill="${esc(id)}" aria-labelledby="cg-${esc(id)}"><h3 id="cg-${esc(id)}">${none || same ? '' : `<span class="for">${tr('For:','Per:')}</span> `}${esc(t.topic)}</h3><div class="clist">${top}${none ? '' : altLine(id, best)}</div>${watchedBox(id, t)}</section>`; };
+    return `<section class="cgroup${none || same ? ' line' : ''}" data-skill="${esc(id)}" aria-labelledby="cg-${esc(id)}"><h3 id="cg-${esc(id)}">${none || same ? '' : `<span class="for">${tr('For:','Per:')}</span> `}${esc(t.topic)}</h3><div class="clist">${top}${moreList(id, best)}</div>${watchedBox(id, t)}</section>`; };
   $('#courseList').classList.toggle('byskill', byPlan);
   // only courses: cards in the order of the plan, then, in short lines, the skills that have no card of their own
   const groups = byPlan ? order.map((id, i) => group(id, i + 1)) : [], isLine = g => /^<section class="cgroup[^"]* line"/.test(g), lines = groups.filter(isLine);
