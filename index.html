@@ -557,12 +557,15 @@ main .band{padding-top:16px}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;margin:0 0 18px;background:var(--panel)}.seg[hidden]{display:none}
 .seg a{padding:8px 18px;border-radius:8px;font-weight:600;font-size:14px;color:var(--soft);text-decoration:none}.seg a[aria-current]{background:var(--a2);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.seg button{min-width:52px;min-height:44px;border:0;border-radius:8px;background:none;font:600 16px/1 "Source Sans 3",sans-serif;color:var(--soft);cursor:pointer}.seg button[aria-pressed=true]{background:var(--a2);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.pace{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 10px;font-weight:600}.pace[hidden]{display:none}.pace .seg{margin:0}@media(max-width:640px){.pace{gap:8px 10px;flex-wrap:nowrap;justify-content:space-between}.pace .seg{width:auto;flex:none}.pace .seg button{min-width:44px}}.ptime{font-weight:500;color:var(--soft)}
 /* My plan: the tab already names the page, so its heading is only for screen readers; Courses has one row of equal choices and one line of text */
-@media screen{#tabQ{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}#seg{margin:8px 0 16px}#seg a{white-space:nowrap;min-height:44px;padding-top:11px;padding-bottom:11px;box-sizing:border-box}#seg a[aria-current]{box-shadow:none}#cplanHead{margin:0 0 24px;max-width:72ch}@media(min-width:641px){#seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:128px}#seg[hidden]{display:none}#seg a{padding-left:8px;padding-right:8px;text-align:center;font-size:16px}}
+@media screen{#tabQ{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}#seg{margin:8px 0 16px}#seg a{white-space:nowrap;min-height:44px;padding-top:11px;padding-bottom:11px;box-sizing:border-box}#seg a[aria-current]{box-shadow:none}@media(min-width:641px){#seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:128px}#seg[hidden]{display:none}#seg a{padding-left:8px;padding-right:8px;text-align:center;font-size:16px}}
 .seg button:focus-visible,.seg a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .planone{max-width:760px}#planEnd{margin:18px 0}#planEnd .btn{border:0;cursor:pointer;font:inherit;font-weight:600}#planSave{max-width:760px;margin-bottom:26px}.cnone{grid-column:1/-1;margin-top:18px}
-#v-ref #list details.topic>summary:has(.inplan){grid-template-columns:minmax(0,1fr) auto auto!important}#list .topic>summary .inplan{white-space:nowrap}#filterNote{margin:-4px 0 14px}.fsel{display:none}.fsel label{position:absolute;left:16px;top:0;line-height:48px;font-size:16px;color:var(--soft);pointer-events:none}.fsel select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;padding:0 40px 0 68px;border:1px solid var(--field);border-radius:12px;font-weight:600;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center}.fsel select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}:lang(it) .fsel select{padding-left:78px}
+#v-ref #list details.topic>summary:has(.inplan){grid-template-columns:minmax(0,1fr) auto auto!important}#list .topic>summary .inplan{white-space:nowrap}.fsel{display:none}.fsel label{position:absolute;left:16px;top:0;line-height:48px;font-size:16px;color:var(--soft);pointer-events:none}.fsel select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;padding:0 40px 0 68px;border:1px solid var(--field);border-radius:12px;font-weight:600;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230b1f2a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center}.fsel select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}:lang(it) .fsel select{padding-left:78px}
+/* one short line above each page; the rest opens under it */
+details.intro>summary{display:block;cursor:pointer;list-style:none;padding:10px 0;margin:-10px 0}details.intro>summary::-webkit-details-marker{display:none}details.intro>summary b{color:var(--link);font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}details.intro>p{margin:8px 0 0}details.intro[open]>summary b{text-decoration:none}#v-plan #dotTip,#v-plan #cplanHead{margin:0 0 16px}#v-ref #filterNote{margin:0 0 16px}
+#cSelW:not([hidden]){display:block;position:relative;margin:8px 0 16px}@media(min-width:641px){#cSelW{max-width:336px}}#courseList.bytopic{display:block;margin:0}.ctopic .clist{margin:8px 0 24px}.cmored{margin:8px 0 0}.cmored .cmore{margin-top:12px}#cSelW[hidden]{display:none}
 /* computers: At work has the same dropdowns, side by side, in place of two rows of buttons */
-@media(min-width:641px){:is([data-sub=problems],[data-sub=tools])>.filters{display:none}:is([data-sub=problems],[data-sub=tools])>.fsel{display:inline-block;position:relative;vertical-align:top;width:336px;max-width:100%;margin:8px 16px 24px 0}}
+@media(min-width:641px){:is([data-sub=problems],[data-sub=tools],[data-sub=videos])>.filters{display:none}:is([data-sub=problems],[data-sub=tools],[data-sub=videos])>.fsel{display:inline-block;position:relative;vertical-align:top;width:336px;max-width:100%;margin:8px 16px 24px 0}}
 /* phones, one rule for every filter: up to 4 short options are one row of equal segments (.seg), more or longer options one full-width dropdown (.fsel) in place of the buttons */
 @media(max-width:640px){.filters{display:none}:is([data-sub=problems],[data-sub=tools],[data-sub=videos]) .fsel{margin:16px 0}:is([data-sub=problems],[data-sub=tools]) .fsel+.fsel,.pf+.fsel{margin-top:-4px}#v-ref [data-sub=topics]:not([hidden]){display:flex;flex-direction:column}#list{order:1}#filterNote{order:-1;margin:0 0 8px}.fsel{display:block;position:relative;margin:0 0 8px}}
 @media(max-width:640px){#v-plan .vhead .profile{flex-basis:100%}.seg{display:flex}.seg a{flex:auto;text-align:center;padding:9px 8px}}@media(max-width:359px){.seg a{font-size:13px;padding:9px 4px}}
@@ -820,7 +823,7 @@ svg.dn{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-wid
 .road.psteps details .crank{border:0;border-top:1px solid var(--line);border-radius:0;padding:0;margin:0}.road.psteps .crank>summary{display:block;min-height:0;padding:12px 0;font-size:16px;font-weight:600;color:var(--accent)}.others ul{gap:0}.others li{display:grid!important;gap:2px;padding:10px 0;border-top:1px solid var(--line)}.others li>a{justify-self:start;min-height:24px}.others .csame{margin:8px 0 12px}
 /* one plan page, two states (30 Dec 2026): "Do this now", save, then the steps; the details are behind one line */
 .sline{border-top:1px solid var(--line)}.sline>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:8px 0;box-sizing:border-box;font-weight:600;color:var(--accent);cursor:pointer;list-style:none}.sline>summary::-webkit-details-marker{display:none}.sline>summary .chev{flex:none;width:8px;height:8px;margin:0 4px 4px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}.sline[open]>summary .chev{transform:rotate(-135deg)}#radarKey .sline{margin-top:24px}.ytline{display:flex;gap:8px;margin:12px 0;align-items:flex-start}.ytline a{display:inline-flex;align-items:center;min-height:44px}.ytline>.ic{margin-top:14px}.ytline .small{display:block}
-.road .prt,.hwin .prt{font-size:16px;line-height:24px;margin:20px 0 8px}.prd{display:grid;gap:4px;margin:0 0 16px}.prd dt{color:var(--soft);font-size:var(--fs,14px)}.prd dd{margin:0 0 8px}@media(min-width:641px){.prd{grid-template-columns:128px minmax(0,1fr);gap:12px 16px}.prd dt{line-height:24px}.prd dd,.psteps .prd .mk{margin:0}}#rcard .pill .ic{color:inherit;stroke:currentColor}.mores .ytline{border-top:1px solid var(--line);margin:0;padding:4px 0 8px}.psteps .rowin:has(>details.hw[open]) .rd{display:none}@media(min-width:1000px){#radar{max-height:max(440px,calc(100vh - 330px))}}.pgh{font-size:var(--s17);line-height:24px;margin:24px 0 12px}.prob .pbody h4{margin:16px 0 4px;font-size:16px}.prob .pbody h4:first-child{margin-top:0}.prob.kd>summary{grid-template-columns:44px minmax(0,1fr) auto}.prob.kd>summary>*{grid-column:2}.prob.kd>summary>.ki{grid-column:1;grid-row:1/span 2;align-self:start;display:flex;flex-direction:column;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--a2);color:var(--accent);font-size:var(--s13);line-height:16px}.ki b{font-size:var(--s17);line-height:18px}.ki .ic{width:22px;height:22px;margin:0}.prob.prob.prob.kd>summary::before{grid-column:3}#list .skg>summary{font-size:var(--s17);color:var(--ink)}#list .skg details.topic{padding:0}#list .skg details.topic>summary{grid-template-columns:minmax(0,1fr);min-height:44px;padding:10px 4px 10px 0;box-sizing:border-box;font-weight:400}#list .skg details.topic>summary{grid-template-columns:minmax(0,1fr) auto}#list .skg details.topic>summary::after{content:"";width:7px;height:7px;margin:0 4px 0 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}#list .skg details.topic[open]>summary::after{transform:rotate(45deg)}#list .skg .tname{font-weight:400}#list .topic[open] .tname{font-weight:600}.tv{margin:0 0 8px}#dotTip{display:flex;gap:8px;align-items:flex-start;margin:0 0 8px}#dotTip .ic{flex:none;color:var(--accent);margin-top:3px}@media(prefers-reduced-motion:no-preference){#radar.hint .dot:not(.inr) .core{transform-box:fill-box;transform-origin:center;animation:dhint .7s ease-in-out .5s}}@keyframes dhint{50%{transform:scale(1.7)}}
+.road .prt,.hwin .prt{font-size:16px;line-height:24px;margin:20px 0 8px}.prd{display:grid;gap:4px;margin:0 0 16px}.prd dt{color:var(--soft);font-size:var(--fs,14px)}.prd dd{margin:0 0 8px}@media(min-width:641px){.prd{grid-template-columns:128px minmax(0,1fr);gap:12px 16px}.prd dt{line-height:24px}.prd dd,.psteps .prd .mk{margin:0}}#rcard .pill .ic{color:inherit;stroke:currentColor}.mores .ytline{border-top:1px solid var(--line);margin:0;padding:4px 0 8px}.psteps .rowin:has(>details.hw[open]) .rd{display:none}@media(min-width:1000px){#radar{max-height:max(440px,calc(100vh - 330px))}}.pgh{font-size:var(--s17);line-height:24px;margin:24px 0 12px}.prob .pbody h4{margin:16px 0 4px;font-size:16px}.prob .pbody h4:first-child{margin-top:0}.prob.kd>summary{grid-template-columns:44px minmax(0,1fr) auto}.prob.kd>summary>*{grid-column:2}.prob.kd>summary>.ki{grid-column:1;grid-row:1/span 2;align-self:start;display:flex;flex-direction:column;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--a2);color:var(--accent);font-size:var(--s13);line-height:16px}.ki b{font-size:var(--s17);line-height:18px}.ki .ic{width:22px;height:22px;margin:0}.prob.prob.prob.kd>summary::before{grid-column:3}#list .skg>summary{font-size:var(--s17);color:var(--ink)}#list .skg details.topic{padding:0}#list .skg details.topic>summary{grid-template-columns:minmax(0,1fr);min-height:44px;padding:10px 4px 10px 0;box-sizing:border-box;font-weight:400}#list .skg details.topic>summary{grid-template-columns:minmax(0,1fr) auto}#list .skg details.topic>summary::after{content:"";width:7px;height:7px;margin:0 4px 0 0;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(-45deg)}#list .skg details.topic[open]>summary::after{transform:rotate(45deg)}#list .skg .tname{font-weight:400}#list .topic[open] .tname{font-weight:600}.tv{margin:0 0 8px}@media(prefers-reduced-motion:no-preference){#radar.hint .dot:not(.inr) .core{transform-box:fill-box;transform-origin:center;animation:dhint .7s ease-in-out .5s}}@keyframes dhint{50%{transform:scale(1.7)}}
 /* on a computer: the plan on the left, the picture and the course of the chosen skill beside it */
 @media(min-width:1000px){.planone{max-width:none}#whereNext{max-width:none}.planone>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);column-gap:56px;align-items:start}.planone>div>*{grid-column:1;min-width:0}.planone>div>#planTop{grid-column:2;grid-row:1/span 40;position:sticky;top:96px}#planTop .pcard{display:block}#planTop .pcard img{margin:0 auto 8px}#planOne .pnum button{max-width:none}}
 #v-plan h1:focus{outline:none}#roadNote .simport{margin:0 0 16px}
@@ -1057,7 +1060,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
       <a href="#plan/saved" data-s="saved">Saved</a>
     </nav>
     <h2 class="tabq" id="tabQ"></h2>
-    <nav class="seg" id="seg" hidden></nav>
+    <div class="fsel" id="cSelW" hidden><label for="cSel">Show:</label><select id="cSel"></select></div>
 
     <div class="panel" data-sub="road">
       <div id="roadNote"></div>
@@ -1101,15 +1104,13 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
       <div class="simport" id="otherSkill" hidden></div>
       <div class="grid2">
         <div>
-          <p id="dotTip"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span><b>Tap any dot, the small ones too.</b> You see what the skill is, how useful it is for your role, how long it takes and where to learn it.</span></p>
+          <details class="muted intro" id="dotTip"><summary><span>Tap any dot to see the skill.</span> <b>More</b></summary><p>Numbers 1 to 6 are your plan, in order. The small dots are other BIM skills, not in your plan. Nearer the centre means sooner; the direction says what the skill is about. Each dot opens a card: what the skill is, how useful it is for your role, how long it takes and where to learn it.</p></details>
           <svg id="radar" viewBox="-50 20 740 600" role="group" aria-label="Radar of skills by verdict"></svg>
           <div class="legend">
             <span style="--c:var(--now)"><svg class="ic" aria-hidden="true"><use href="#i-now"/></svg>Learn now</span><span class="lg-chk" style="--c:var(--check)" hidden><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Check what changed</span><span style="--c:var(--later)"><svg class="ic" aria-hidden="true"><use href="#i-later"/></svg>Learn later</span><span style="--c:var(--watch)"><svg class="ic" aria-hidden="true"><use href="#i-watch"/></svg>Watch</span><span style="--c:var(--ignore)"><svg class="ic" aria-hidden="true"><use href="#i-ignore"/></svg>Ignore</span><span class="lg-rm"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Number: in your plan</span>
           </div>
         </div>
         <div>
-          <p class="small muted onlyphone" id="radarPhone">Numbers 1 to 6 are your plan, in order. The small dots are other BIM skills, not in your plan. Nearer the centre means sooner; the direction says what the skill is about.</p>
-          <p class="small muted notphone" style="margin:0">Numbers 1 to 6 are your plan, in order. The small dots are other BIM skills, not in your plan. Nearer the centre means sooner; the direction says what the skill is about.</p>
           <div class="rcard" id="rcard" aria-live="polite"></div>
         </div>
       </div>
@@ -1117,7 +1118,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     </div>
 
     <div class="panel" data-sub="courses" hidden>
-      <p class="muted" id="cplanHead"><span id="cplanNote" aria-live="polite"></span> <span id="signHelp"></span></p>
+      <details class="muted intro" id="cplanHead"><summary><span id="cplanNote" aria-live="polite"></span> <b id="cplanM">More</b></summary><p id="signHelp"></p></details>
       <div class="clist" id="courseList"></div>
       <div class="certbox" id="guideList"></div>
       <div class="cinfo">
@@ -1135,9 +1136,9 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     </div>
 
     <div class="panel" data-sub="videos" hidden>
-      <p class="muted intro">Short free videos for a first look at a skill. They don’t replace a course.</p>
+      <p class="muted intro">Free videos for a first look, not a full course.</p>
       <div class="filters" id="vfilters"></div>
-      <div class="fsel"><label for="vSel">Show:</label><select id="vSel"></select></div>
+      <div class="fsel"><label for="vSel">Videos:</label><select id="vSel"></select></div>
       <p class="small muted" id="vplanNote" aria-live="polite" style="margin:-4px 0 10px"></p>
       <div class="clist" id="videoList"></div>
       <details class="crank"><summary>How videos are chosen and checked</summary><p>Your roadmap and the <a href="#plan/courses">courses</a> are the main recommendation. These free YouTube videos are only a quick introduction to a skill. They come from official channels (the organisation behind the standard or product), from Italian channels, or from teachers whose video covers the skill from start to finish. Each one was confirmed to exist, with its title and channel, through YouTube’s official oEmbed service. Where a card says what the video teaches, that comes from the video’s own description and chapters, or from its publisher’s page; <b>the videos were not watched in full</b>, and they are not ranked by popularity.</p><p>Videos are linked, not embedded, so no YouTube player or Google tracking loads on this site. A skill without a video that is good enough says so and gives a YouTube search instead. Titles and channels are shown as YouTube lists them.</p></details>
@@ -1157,13 +1158,13 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     </nav>
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="problems">
-      <p class="muted intro">Find the problem you have and tap it: you see why it matters and what to do now. I have not tested the tools: try them on a copy of your file.</p>
+      <details class="muted intro" id="in-problems"><summary><span>Tap your problem to see what to do.</span> <b>More</b></summary><p>You also see why it matters. I have not tested the tools: try them on a copy of your file.</p></details>
       <div class="filters" id="hfilters" role="group" aria-label="Role or discipline"></div>
       <div class="fsel"><label for="hSel">Show:</label><select id="hSel"></select></div>
       <div id="probList"></div>
     </div>
     <div class="panel" data-sub="tools" hidden>
-      <p class="muted intro">Tools for repetitive work, those for your role first. I have not tested them: try them on a copy of your file, and ask IT first on a company computer.</p>
+      <details class="muted intro" id="in-tools"><summary><span>Tools for repetitive work, your role first.</span> <b>More</b></summary><p>I have not tested them: try them on a copy of your file, and ask IT first on a company computer.</p></details>
       <div class="filters" id="tfilters" role="group" aria-label="Role or discipline"></div>
       <div class="fsel"><label for="tSel">Show:</label><select id="tSel"></select></div>
       <div class="filters pf" id="pfilters" role="group" aria-label="Price"></div>
@@ -1171,7 +1172,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
       <div id="toolList"></div>
     </div>
     <div class="panel" data-sub="italy" hidden>
-      <p class="muted intro">What is new for BIM in Italy, by kind, and a few chosen articles on where BIM is going, also from abroad. Every item has a date and a source.</p>
+      <details class="muted intro" id="in-italy"><summary><span>What is new for BIM in Italy.</span> <b>More</b></summary><p>By kind, with a few chosen articles on where BIM is going, also from abroad. Every item has a date and a source.</p></details>
       <p class="icard" id="jobsLink"><span><b><a href="bim-jobs-italy/">What Italian BIM employers ask for</a></b><br>Software, standards and experience counted in public job adverts, updated every month. A small sample, not market statistics.</span></p>
       <details class="prob" id="itBasics"><summary><span class="pq">The basics: obligation, tenders and certified roles</span></summary>
       <div class="facts" style="max-width:75ch">
@@ -1200,7 +1201,7 @@ details.hw>summary,.road details.hw>summary,.view .rbox details.hw>summary{list-
     </nav>
     <h2 class="sr" data-viewh></h2>
     <div class="panel" data-sub="topics">
-      <p class="muted" id="filterNote" aria-live="polite"></p>
+      <details class="muted intro" id="filterNote"></details>
       <div id="list"></div>
     </div>
     <div class="panel" data-sub="guides" hidden>
