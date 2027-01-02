@@ -15,6 +15,7 @@ const {infodocsPage} = require('./infodocs-page.js');
 const {aiTopicPage} = require('./ai-topic-page.js');
 const {openbimPage} = require('./openbim-page.js');
 const {foreignersPage} = require('./foreigners-page.js');
+const {companiesPage} = require('./companies-page.js');
 const {taskPicture} = require('./task-pictures.js');
 const {questionCard} = require('./question-cards');
 
@@ -65,6 +66,7 @@ const PAGES = [
   {key:'coord', type:'role', role:'coord', en:'bim-coordinator-italy', it:'it/bim-coordinator', short:{en:'BIM coordinator in Italy', it:'BIM coordinator in Italia'}},
   {key:'consulting', type:'consulting', en:'bim-consultant-italy', it:'it/consulente-bim', short:{en:'BIM consultant in Italy', it:'Consulente BIM'}},
   {key:'cert', type:'cert', en:'which-bim-certificate', it:'it/quale-certificazione-bim', short:{en:'Which BIM certificate?', it:'Quale certificazione BIM?'}},
+  {key:'companies', type:'companies', en:'bim-for-companies', it:'it/bim-per-aziende', short:{en:'Hiring for a BIM role', it:'Cercare una figura BIM'}},
   {key:'aitopic', type:'aitopic', en:'ai-revit-dynamo', it:'it/ai-revit-dynamo', short:{en:'AI in Revit and Dynamo', it:'AI in Revit e Dynamo'}},
   {key:'openbim', type:'openbim', en:'openbim', it:'it/openbim', short:{en:'openBIM', it:'openBIM'}},
   {key:'jobs', type:'jobs', en:'bim-jobs-italy', it:'it/lavoro-bim', short:{en:'What Italian BIM employers ask for', it:'Che cosa chiedono gli annunci BIM'}}
@@ -336,6 +338,7 @@ const aiPage = (page, lang) => aiTopicPage({page, lang, l: L(lang), shell, chang
 const openPage = (page, lang) => openbimPage({page, lang, l: L(lang), jobs: JOBS, courses: data.courses, videos: data.videos, problems, shell, changed, esc});
 
 // words, rules and traps for people who come from another country
+const hirePage = (page, lang) => companiesPage({page, lang, l: L(lang), shell, changed, esc});
 const abroadPage = (page, lang) => foreignersPage({page, lang, l: L(lang), jobs: JOBS, problems, shell, changed, esc});
 
 // ---- consistency with app.js (Italian topic names) ----
@@ -346,7 +349,7 @@ else if (JSON.stringify(JSON.parse(m[1])) !== JSON.stringify(IT.topicNames)) pro
 
 // ---- build ----
 const out = {};
-for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage, openbim: openPage, foreigners: abroadPage, infodocs: docsPage})[p.type](p, lang);
+for (const p of PAGES) for (const lang of ['en','it']) out[p[lang] + '/index.html'] = ({topic: topicPage, role: rolePage, jobs: jobsPage, beginner: introPage, consulting: consultPage, cert: certPage, aitopic: aiPage, openbim: openPage, foreigners: abroadPage, companies: hirePage, infodocs: docsPage})[p.type](p, lang);
 // the review date is also in the HTML itself, for readers without JavaScript (search engines, AI tools); same text as reviewDates() in app.js
 const MON = {en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], it: ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic']};
 const shortDate = (d, lang) => { const [y, m, day] = d.split('-'); return `${+day} ${MON[lang][m - 1]} ${y}`; };
