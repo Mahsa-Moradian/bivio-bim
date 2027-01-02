@@ -204,6 +204,7 @@ Software, standards and experience counted in public job adverts, updated every 
 The basics: obligation, tenders and certified roles
 €2 millionBIM is mandatory in public works above this estimated cost since 1 Jan 2025, for new works and for work on existing buildings. For protected heritage buildings the EU threshold applies (€5,404,000 from 1 Jan 2026). D.Lgs. 36/2023 art. 43, as amended by D.Lgs. 209/2024. Source
 638 tendersBIM tender procedures in 2025, worth €1,496 million: 27% of engineering and architecture service tenders, up from 13.2% in 2024 (OICE 9th report). Source
+7.1% with advanced BIM skillsIn a survey of 3,793 registered engineers (autumn 2025), 7.1% report advanced BIM skills, 50.4% fragmented ones and 21.2% none. These are the engineers who answered, not all engineers in Italy. CNI, 2026
 4 certifiable rolesUNI 11337-7 defines BIM Specialist, BIM Coordinator, BIM Manager and CDE Manager, certified under UNI/PdR 78:2020. Modeler and data manager are not UNI roles. A draft revision, not in force, has six roles. Source
 # Guides
 Skills Articles Certificates How I scoreScoring What changedChanges

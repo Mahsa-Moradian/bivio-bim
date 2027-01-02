@@ -3,7 +3,7 @@ const {taskPicture} = require('./task-pictures.js');
 // The page for people who do not know BIM yet (architecture, civil, mechanical, electrical, infrastructure, geometri), English and Italian.
 // Used by build-pages.js. Job numbers come from jobs.json; laws and tenders are written here by hand, so LAW_CHECKED holds the hash
 // of the art. 43 status in radar.json that these texts were compared with: when that status changes, the build stops until they are read again.
-const LAW_CHECKED = '57c28e594cad';
+const LAW_CHECKED = '3399c84112ca';
 const CHECKED = '2026-12-25';   // the day the rules of the other countries were read
 
 const SOURCES = [
