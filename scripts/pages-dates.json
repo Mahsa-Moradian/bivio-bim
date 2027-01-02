@@ -1,11 +1,11 @@
 {
  "what-is-bim": {
-  "hash": "9475b4836f9135df",
-  "date": "2026-12-30"
+  "hash": "91c68c1f78dcc969",
+  "date": "2027-01-01"
  },
  "it/cos-e-il-bim": {
-  "hash": "4f9adc87a539c536",
-  "date": "2026-12-30"
+  "hash": "29f22a8553571279",
+  "date": "2027-01-01"
  },
  "iso-19650": {
   "hash": "4773ffe79ed9be45",
@@ -24,11 +24,11 @@
   "date": "2026-12-30"
  },
  "cde-acdat": {
-  "hash": "3a0fd3a538c54f1b",
+  "hash": "505affb997b55d12",
   "date": "2027-01-01"
  },
  "it/acdat-cde": {
-  "hash": "cd30a7c74a26e7ce",
+  "hash": "41c5c7f8e2db93a2",
   "date": "2027-01-01"
  },
  "bim-mandatory-italy": {
@@ -40,12 +40,12 @@
   "date": "2026-12-29"
  },
  "capitolato-informativo": {
-  "hash": "e5ade4d1ebee396e",
-  "date": "2026-12-30"
+  "hash": "30aa8028710ad831",
+  "date": "2027-01-01"
  },
  "it/capitolato-informativo": {
-  "hash": "4720710a903cb332",
-  "date": "2026-12-30"
+  "hash": "bab5c1699fe1caa9",
+  "date": "2027-01-01"
  },
  "bim-coordinator-italy": {
   "hash": "d6887185fe2bd2d6",
@@ -56,35 +56,35 @@
   "date": "2026-12-30"
  },
  "bim-consultant-italy": {
-  "hash": "17bec04831142330",
-  "date": "2026-12-30"
+  "hash": "909290a9f0223183",
+  "date": "2027-01-01"
  },
  "it/consulente-bim": {
-  "hash": "a4a1d10a49865890",
-  "date": "2026-12-30"
+  "hash": "d715c934929f2c8c",
+  "date": "2027-01-01"
  },
  "which-bim-certificate": {
-  "hash": "504b50f083a1086b",
+  "hash": "f42d5602727b618b",
   "date": "2027-01-01"
  },
  "it/quale-certificazione-bim": {
-  "hash": "1e0b5319344d9666",
+  "hash": "831358581a5ac665",
   "date": "2027-01-01"
  },
  "ai-revit-dynamo": {
-  "hash": "88c58a055742312c",
-  "date": "2026-12-30"
+  "hash": "07ece650d8d7c84e",
+  "date": "2027-01-01"
  },
  "it/ai-revit-dynamo": {
-  "hash": "ae2425b3831d25fe",
-  "date": "2026-12-30"
+  "hash": "834a9bde1e81a541",
+  "date": "2027-01-01"
  },
  "openbim": {
-  "hash": "c2ac573b24e7a82c",
+  "hash": "8088a0e484e1b5a5",
   "date": "2027-01-01"
  },
  "it/openbim": {
-  "hash": "8428afc3c87d772e",
+  "hash": "f223bc14e6c6317f",
   "date": "2027-01-01"
  }
 }
